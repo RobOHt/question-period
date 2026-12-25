@@ -1,7 +1,7 @@
 """Runs the study, one step after the other. Every answer is kept on disk, so a stopped run goes on where it was.
 
-    python study/run.py building            # all steps for the first round
-    python study/run.py civil review judge  # some steps for the second
+    python -m study.run building            # all steps for the first round
+    python -m study.run civil review judge  # some steps for the second
 
 Needs the tender files in work/files/<ref>/day1 and work/files/<ref>/later. They are not in the repository.
 """
@@ -22,7 +22,9 @@ from qp.match import hold, match
 from qp.order import SHAPES, score
 from qp.package import read
 from qp.review import review
-from qp.still_open import still_open
+from qp.still_open import same_answer, still_open
+
+from .analyse import labelled
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA, WORK = ROOT / "data", ROOT / "work"
@@ -82,13 +84,17 @@ def step_judge(t: dict, name: str) -> float:
     kind, seed = name.split(":")
     questions = load(DATA / "questions" / f"{t['ref']}.json")
     items = load(DATA / "lists" / kind / f"{t['ref']}.json")["items"]
-    found, cost = match(questions, items, model=MAIN, seed=int(seed))
+    found, cost = match(questions, items, model=MAIN, seed=int(seed), detail=False)
     save(DATA / "judge" / kind / f"{t['ref']}.{seed}.json", found)
     return cost
 
 
 def step_hold(t: dict, _: str) -> float:
-    """Collects what either judge run matched on any list and has a larger model look at every pair."""
+    """Collects what either judge run matched on any list and has a larger model look at every pair.
+
+    It sees only what an item asks, as the two kinds of list look alike there. For the items from reading that
+    hold, a second pass with the explanation says whether they also name what is wrong.
+    """
     questions = {q["id"]: q for q in load(DATA / "questions" / f"{t['ref']}.json")}
     pairs = []
     for kind in ("sonnet", "haiku", "blind"):
@@ -97,25 +103,40 @@ def step_hold(t: dict, _: str) -> float:
         for q in questions:
             for item in sorted({i for run in runs for i in run[str(q)]["items"]}):
                 pairs.append((kind, q, item, items[item]))
-    out, spent, size = [], 0.0, 60
-    for start in range(0, len(pairs), size):
-        part = pairs[start : start + size]
-        verdicts, cost = hold([(questions[q], item) for _, q, _, item in part], model=LARGE)
-        spent += cost
-        out += [
-            {"list": k, "question": q, "item": i, **v} for (k, q, i, _), v in zip(part, verdicts, strict=True)
-        ]
-    save(DATA / "matches" / f"{t['ref']}.json", out)
-    return spent
+    verdicts, spent = hold([(questions[q], item) for _, q, _, item in pairs], model=LARGE, detail=False)
+    good = [n for n, v in enumerate(verdicts) if v["asks"] and pairs[n][0] != "blind"]
+    why, more = hold([(questions[pairs[n][1]], pairs[n][3]) for n in good], model=LARGE, seed=4)
+    names = {n: v["names"] for n, v in zip(good, why, strict=True)}
+    rows = [
+        {
+            "list": k,
+            "question": q,
+            "item": i,
+            "asks": v["asks"],
+            "names": names.get(n, False),
+            "why": v["why"],
+        }
+        for n, ((k, q, i, _), v) in enumerate(zip(pairs, verdicts, strict=True))
+    ]
+    save(DATA / "matches" / f"{t['ref']}.json", rows)
+    return spent + more
 
 
 def step_open(t: dict, _: str) -> float:
-    """Draws ten questions from each list and asks, with the package in hand, which of them are still open."""
+    """Asks with the package in hand which questions are still open.
+
+    The questions are ten from each list and every question of the bidders that the labels call a gap, in mixed
+    order and without saying where they come from.
+    """
     dice = random.Random(f"open {t['ref']}")
     drawn = []
     for kind in ("sonnet", "blind"):
         items = load(DATA / "lists" / kind / f"{t['ref']}.json")["items"]
         drawn += [{"list": kind, "item": i["id"], "question": i["question"]} for i in dice.sample(items, 10)]
+    labels = labelled(t["ref"])
+    for q in load(DATA / "questions" / f"{t['ref']}.json"):
+        if labels[q["id"]]["about"] == "gap":
+            drawn.append({"list": "bidder", "item": q["id"], "question": q["question"]})
     dice.shuffle(drawn)
     package = read(WORK / "files" / t["ref"] / "day1", WORK / "pages")
     verdicts, cost = still_open(
@@ -123,6 +144,21 @@ def step_open(t: dict, _: str) -> float:
     )
     rows = [{**d, **v} for d, v in zip(drawn, verdicts, strict=True)]
     save(DATA / "open" / f"{t['ref']}.json", rows)
+    return cost
+
+
+def step_settled(t: dict, _: str) -> float:
+    """Compares what the package seems to say about a bidder's question with what the owner answered."""
+    questions = {q["id"]: q for q in load(DATA / "questions" / f"{t['ref']}.json")}
+    rows = [
+        r for r in load(DATA / "open" / f"{t['ref']}.json") if r["list"] == "bidder" and r["state"] != "open"
+    ]
+    known = [{**r, "answer": questions[r["item"]]["answer"]} for r in rows]
+    verdicts, cost = same_answer(known, model=LARGE) if known else ([], 0.0)
+    save(
+        DATA / "settled" / f"{t['ref']}.json",
+        {str(r["item"]): v for r, v in zip(rows, verdicts, strict=True)},
+    )
     return cost
 
 
@@ -146,7 +182,8 @@ STEPS = {
         8,
     ),
     "hold": (step_hold, ["all"], lambda t, n: DATA / "matches" / f"{t['ref']}.json", 8),
-    "open": (step_open, ["both"], lambda t, n: DATA / "open" / f"{t['ref']}.json", 4),
+    "open": (step_open, ["all"], lambda t, n: DATA / "open" / f"{t['ref']}.json", 5),
+    "settled": (step_settled, ["all"], lambda t, n: DATA / "settled" / f"{t['ref']}.json", 8),
     "score": (
         step_score,
         [f"{k}:{s}" for k in SHAPES for s in (1, 2, 3)],

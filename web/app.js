@@ -1,16 +1,21 @@
 const ORDERS = [
-  ["written", "As written", "the order in which the model listed them"],
-  ["severity", "Severity", "how bad the defect is as a defect in the documents"],
+  ["written", "The model's own order", "In the order in which the model wrote them, "],
+  ["severity", "Severity", "Sorted by how bad each point is as a defect in the documents, "],
+  [
+    "passes",
+    "Who pays",
+    "With the cleanup last and the rest by the money at stake, which are the two passes of a post by Provision, ",
+    "The post leaves the money to an estimator who knows the trade packages. The model did not know them.",
+  ],
   [
     "payer",
-    "Who pays",
-    "work nobody priced first, then work between two trades, then contradictions, then cleanup",
-    "The post by Provision that these four come from says they depend on how you package the trades, which the model did not know.",
+    "Bucket by bucket",
+    "With the four buckets of the same post one after the other, work that nobody priced first, ",
+    "The post names the buckets in this order and then sorts in two passes, which is the button before this one.",
   ],
-  ["dollars", "Dollars", "the money at stake if it is noticed after signing"],
-  ["asked", "Chance of being asked", "how likely a bidder is to send the question"],
+  ["asked", "Chance of being asked", "Sorted by how likely a bidder is to send the question, "],
 ];
-const DEPTHS = [10, 20, 40];
+const SHOWN = 20;
 const $ = (id) => document.getElementById(id);
 
 /** Builds an element. Strings always become text, never markup. */
@@ -148,84 +153,80 @@ const TOPICS = [
 function findings(front) {
   const c = front.coverage.all;
   const { questions: n, hits, named } = c.gaps;
-  const noise = front.noise;
+  const { noise } = front;
+  const range = (key) => c.intervals[key].map((v) => Math.round(v * 100)).join(" and ");
   document.querySelector('[data-n="headline"]').textContent =
-    `The model that read the package raised ${percent(hits.sonnet / n)} of what bidders asked about. A model that never opened it raised ${percent(hits.blind / n)}.`;
+    `A model that read the documents raised ${percent(hits.sonnet / n)} of the gaps that bidders asked about. With only the notice it raised ${percent(hits.blind / n)}.`;
+  $("marking").textContent =
+    `Models did the marking and no estimator has checked it. Drawing the tenders again at random moves the first number between ${range("hits sonnet")} and the second between ${range("hits blind")}.`;
   const figures = [
     el(
       "div",
       {},
-      el("h3", {}, "A list of old questions flatters any tool"),
+      el("h3", {}, front.words.flatters),
       el(
         "p",
         {},
-        `Bidders asked ${c.questions} questions, and ${n} of them were about gaps in the documents. The same model also wrote a list from the title and the notice alone, and that one raised more than a third of them without reading anything. It was the shorter list, too. Cut at random to the same length, the list from reading would raise ${percent(hits.read_cut / n)}.`,
+        `Bidders asked ${c.questions} questions, and ${n} of them were about gaps in the documents. The same model wrote a second list from the title and the notice alone. ${front.words.blind} It was the shorter list, too. Cut at random to the same length, the list from reading would raise ${percent(hits.read_cut / n)}.`,
       ),
       bar([
         ["both", hits.both, "raised by both lists"],
-        ["only-read", hits.only_read, "only by the model that read the package"],
-        ["only-blind", hits.only_blind, "only by the one that did not"],
+        ["only-read", hits.only_read, "only by the model that read the documents"],
+        ["only-blind", hits.only_blind, "only by the one with the notice"],
         ["neither", hits.neither, "by neither"],
       ]),
     ),
     el(
       "div",
       {},
-      el("h3", {}, "Reading pays off on products, sizes and pay items"),
-      el(
-        "p",
-        {},
-        `Questions about access and who pays come up on every job, so a list from experience has most of them. It has far fewer of the others, and it never says what is wrong in the documents. Counting only the items that do, such as which two sheets disagree, the list from reading keeps ${percent(named.sonnet / n)} and the other one has none.`,
-      ),
+      el("h3", {}, front.words.topics),
+      el("p", {}, front.words.topicsText.replace("{named}", percent(named.sonnet / n))),
       table(
-        ["The question is about", "Asked", "Read", "Not read"],
+        ["The question is about", "Asked", "Documents", "Notice"],
         TOPICS.map(([topic, words]) => {
           const row = c.topics[topic];
           return [words, row.questions, percent(row.hits.sonnet / row.questions), percent(row.hits.blind / row.questions)];
         }),
       ),
     ),
-    noise
-      ? el(
-          "div",
-          {},
-          el("h3", {}, "Most of a list written blind has been answered already"),
-          el(
-            "p",
-            {},
-            `I drew ${noise.sonnet.drawn} questions from each list and had a larger model look for the answers in the whole package, without telling it which list they came from.`,
-          ),
-          table(
-            ["", "Read", "Not read"],
-            [
-              [
-                "Still has to be asked",
-                percent(noise.sonnet.open / noise.sonnet.drawn),
-                percent(noise.blind.open / noise.blind.drawn),
-              ],
-              [
-                "The package answers it",
-                percent(noise.sonnet.answered / noise.sonnet.drawn),
-                percent(noise.blind.answered / noise.blind.drawn),
-              ],
-              ["Does not apply", percent(noise.sonnet.idle / noise.sonnet.drawn), percent(noise.blind.idle / noise.blind.drawn)],
-            ],
-          ),
-        )
-      : null,
+    el(
+      "div",
+      {},
+      el("h3", {}, front.words.open),
+      el("p", {}, front.words.openText.replace("{drawn}", noise.sonnet.drawn).replace("{bidder}", noise.bidder.drawn)),
+      table(
+        ["", "Documents", "Notice", "Bidders"],
+        [
+          ["Still has to be asked", "open"],
+          ["The package answers it", "answered"],
+          ["Does not apply", "idle"],
+        ].map(([words, state]) => [
+          words,
+          ...["sonnet", "blind", "bidder"].map((k) => percent(noise[k][state] / noise[k].drawn)),
+        ]),
+      ),
+    ),
   ];
-  $("figures").replaceChildren(...figures.filter(Boolean));
+  $("figures").replaceChildren(...figures);
 }
 
 /** The reader has training data up to October 2026, so answers that came later cannot have been in it. */
-function dates(front) {
+function datesKnown(front) {
   const { before, after } = front.coverage.all.dates;
-  const share = (part) => percent(part.hits.sonnet / part.questions);
-  $("dates").textContent = front.words.dates
-    .replace("{after}", share(after))
-    .replace("{late}", after.questions)
-    .replace("{before}", share(before))
-    .replace("{early}", before.questions);
+  const share = (part, list) => percent(part.hits[list] / part.questions);
+  return {
+    after: share(after, "sonnet"),
+    before: share(before, "sonnet"),
+    blindAfter: share(after, "blind"),
+    blindBefore: share(before, "blind"),
+    late: after.questions,
+    early: before.questions,
+  };
+}
+
+/** Puts the numbers into one of the written sentences. */
+function say(id, known, front) {
+  $(id).textContent = front.words[id].replace(/\{(\w+)\}/g, (_, name) => known[name].toLocaleString("en-CA"));
 }
 
 /* The orders */
@@ -297,18 +298,20 @@ function curve(front, order) {
       draw("path", { d: path(line(name)), fill: "none", stroke: "rgb(191 227 210 / 0.55)", "stroke-width": 1.6 });
   draw("path", { d: path(line("random")), fill: "none", stroke: "#fff", "stroke-width": 1.8, "stroke-dasharray": "2 5" });
   draw("path", { d: path(line(order)), fill: "none", stroke: "#ffe34d", "stroke-width": 3.4 });
-  const label = ORDERS.find(([name]) => name === order)[1];
+  const [, label, rule, note] = ORDERS.find(([name]) => name === order);
   const at = front.curves[order][26];
   draw("text", { class: "name", x: x(26) - 6, y: y(at) - 12, "text-anchor": "end" }, label);
-  if (order !== "payer") draw("text", { x: x(26), y: y(front.curves.payer[26]) - 9, "text-anchor": "end" }, "who pays");
+  if (order !== "payer") {
+    // The lowest line gets its name in the empty corner below it
+    const from = y(front.curves.payer[27]) + 3;
+    draw("line", { x1: x(27), x2: x(27), y1: from, y2: y(0.2), stroke: "rgb(191 227 210 / 0.55)" });
+    draw("text", { x: x(27) + 6, y: y(0.2) + 4 }, "bucket by bucket");
+  }
   const low = front.curves.random[44];
   draw("text", { x: x(44) + 4, y: y(low) + 22 }, "random");
   $("curve").replaceChildren(svg);
-  const some = all[order];
-  const [, , rule, note] = ORDERS.find(([name]) => name === order);
   $("reading").replaceChildren(
-    `Sorted by ${label.toLowerCase()}, that is ${rule}. `,
-    `The first 20 items hold ${percent(some[20].share)} of the questions the list raised. A shuffled list would hold ${percent(all.random[20])}.`,
+    `${rule}the first ${SHOWN} items hold ${percent(all[order][SHOWN].share)} of the questions the list raised. A shuffled list would hold ${percent(all.random[SHOWN])}.`,
     note ? ` ${note}` : "",
   );
 }
@@ -367,17 +370,42 @@ function drawTender() {
   const items = [...t.items].sort((a, b) => place(a) - place(b));
   $("list-title").textContent = `What the model listed, ${items.length} items`;
   $("asked-title").textContent = `What bidders asked, ${t.questions.length} questions`;
-  $("list").replaceChildren(...items.map((item) => itemRow(t, item)));
+  fill(
+    "list",
+    items.map((item) => itemRow(t, item)),
+    "items",
+  );
   const weight = (q) => (q.about !== "gap" ? 3 : q.read.length ? 0 : q.blind ? 1 : 2);
   const first = (q) => Math.min(...q.read.map((id) => place(t.items.find((i) => i.id === id))));
   const questions = [...t.questions].sort(
     (a, b) => weight(a) - weight(b) || (weight(a) === 0 ? first(a) - first(b) : a.id - b.id),
   );
-  $("asked").replaceChildren(...questions.map((q) => questionRow(t, q)));
+  fill(
+    "asked",
+    questions.map((q) => questionRow(t, q)),
+    "questions",
+  );
+}
+
+/** Shows the first rows and keeps the others behind a button. */
+function fill(id, rows, words) {
+  const list = $(id);
+  list.classList.toggle("short", rows.length > SHOWN);
+  list.replaceChildren(...rows);
+  const more = $(`${id}-more`);
+  more.hidden = rows.length <= SHOWN;
+  more.textContent = `Show all ${rows.length} ${words}`;
+  more.onclick = () => unfold(id);
+}
+
+function unfold(id) {
+  $(id).classList.remove("short");
+  $(`${id}-more`).hidden = true;
 }
 
 function open(id) {
   const row = $(id);
+  unfold(row.closest("ol").id);
   row.open = true;
   row.scrollIntoView({ block: "center" });
   row.querySelector("summary").focus({ preventScroll: true });
@@ -496,7 +524,9 @@ async function start() {
   const pairs = await load("pairs").catch(() => []);
   if (pairs.length) showPair(pairs, 0);
   findings(front);
-  dates(front);
+  say("dates", datesKnown(front), front);
+  say("key", front.key, front);
+  say("evidence", front.key, front);
   ordersWords(front);
   orders(front);
   $("which").replaceChildren(

@@ -3,9 +3,9 @@
   "list": "sonnet",
   "question": 1,
   "item": 1,
-  "asks": true,
-  "names": true,
-  "why": "Asks for overall length, exposed height and embedment; cites 6 m versus 30 ft."
+  "asks": false,
+  "names": false,
+  "why": "Asks only which new mast length governs, not for further data on the existing mast."
  },
  {
   "list": "sonnet",
@@ -13,7 +13,7 @@
   "item": 47,
   "asks": true,
   "names": true,
-  "why": "Asks for mast diameters and profile; notes S02 omits taper dimensions."
+  "why": "Requests mast diameters and taper, and states these dimensions are not given."
  },
  {
   "list": "sonnet",
@@ -21,23 +21,15 @@
   "item": 1,
   "asks": true,
   "names": true,
-  "why": "Asks how differences after field measurement are adjusted; cites 6 m versus 30 ft."
+  "why": "Asks how differences after field measurement are adjusted; names 6 m versus 30 ft."
  },
  {
   "list": "sonnet",
   "question": 4,
   "item": 72,
-  "asks": true,
-  "names": true,
-  "why": "Asks if a particular supplier must be used; notes the package names none."
- },
- {
-  "list": "sonnet",
-  "question": 5,
-  "item": 8,
   "asks": false,
   "names": false,
-  "why": "Mainly about parapet cap construction; the full repair extent stays open."
+  "why": "Asks about mandatory contractors for other trades, not a recommended pole supplier."
  },
  {
   "list": "sonnet",
@@ -45,7 +37,7 @@
   "item": 16,
   "asks": true,
   "names": true,
-  "why": "Asks what base repairs are included; notes no repair scope is given."
+  "why": "Asks whether base and column repair is included; names that it is unquantified."
  },
  {
   "list": "sonnet",
@@ -53,7 +45,7 @@
   "item": 19,
   "asks": true,
   "names": true,
-  "why": "Asks extent of rooftop repairs beyond mast, collar and anchors; says it is undefined."
+  "why": "Asks extent of rooftop repairs beyond S01 and S02; names the undefined term."
  },
  {
   "list": "sonnet",
@@ -61,7 +53,7 @@
   "item": 16,
   "asks": false,
   "names": false,
-  "why": "Already assumes the review happens; asks about repair pricing and notice instead."
+  "why": "Presumes engineer's review; asks about notice and pricing, not whether inspection occurs."
  },
  {
   "list": "sonnet",
@@ -69,15 +61,15 @@
   "item": 16,
   "asks": true,
   "names": true,
-  "why": "Asks to confirm repairs are a change order; notes no scope or allowance given."
+  "why": "Asks to confirm concealed repairs are a change order; names the unquantified column repair."
  },
  {
   "list": "sonnet",
   "question": 8,
   "item": 2,
-  "asks": true,
-  "names": true,
-  "why": "Asks for inventory of reused hardware and replacements; notes no list exists."
+  "asks": false,
+  "names": false,
+  "why": "Asks for hardware inventory and who supplies replacements, not which items are reused or replaced."
  },
  {
   "list": "sonnet",
@@ -85,7 +77,7 @@
   "item": 3,
   "asks": true,
   "names": true,
-  "why": "Asks if turnbuckles are reused or replaced alongside cables; notes 2026 details omit them."
+  "why": "Asks reuse or replacement of turnbuckles; names unspecified cable and swage requirements."
  },
  {
   "list": "sonnet",
@@ -93,15 +85,15 @@
   "item": 4,
   "asks": true,
   "names": true,
-  "why": "Asks if guy wires are fully replaced; cites Section 02 41 19 versus S01."
+  "why": "Asks extent of guy replacement; names the ambiguity between end loops and full cable."
  },
  {
   "list": "sonnet",
   "question": 8,
   "item": 50,
-  "asks": false,
+  "asks": true,
   "names": false,
-  "why": "Covers only the mast-end fitting detail; the wider reuse or replace split stays open."
+  "why": "Asks whether mast-end fitting is reused or replaced; names the undetailed guy attachment."
  },
  {
   "list": "sonnet",
@@ -109,7 +101,7 @@
   "item": 73,
   "asks": true,
   "names": true,
-  "why": "Asks for heritage restrictions on installation and new mast; notes none are given."
+  "why": "Asks heritage restrictions on fixing methods and the new mast; no document defect."
  },
  {
   "list": "sonnet",
@@ -117,15 +109,15 @@
   "item": 16,
   "asks": false,
   "names": false,
-  "why": "Already assumes the engineer's review; asks about repair scope and notice."
+  "why": "Asks about pricing column repair and notice, not whether the engineer inspects and approves."
  },
  {
   "list": "sonnet",
   "question": 12,
   "item": 32,
-  "asks": true,
-  "names": true,
-  "why": "Asks which submittals must be stamped; cites Section 01 33 00 versus S01."
+  "asks": false,
+  "names": false,
+  "why": "Asks only about stamped pole and guy submittals, not all drawings, reports and certifications."
  },
  {
   "list": "sonnet",
@@ -133,7 +125,7 @@
   "item": 9,
   "asks": false,
   "names": false,
-  "why": "Only guy anchor load testing; general acceptance requirements stay open."
+  "why": "Asks about load testing reused anchors, not final inspection and acceptance of work."
  },
  {
   "list": "sonnet",
@@ -141,7 +133,7 @@
   "item": 55,
   "asks": false,
   "names": false,
-  "why": "Only a leak test of the mast base; general acceptance requirements stay open."
+  "why": "Asks only about mast base leak test or roofing inspection, not overall acceptance requirements."
  },
  {
   "list": "sonnet",
@@ -149,7 +141,7 @@
   "item": 21,
   "asks": true,
   "names": true,
-  "why": "Asks permitted crane position and access limits; notes no drawing shows them."
+  "why": "Asks permitted crane position and access limits; names the missing site plan."
  },
  {
   "list": "sonnet",
@@ -157,15 +149,23 @@
   "item": 21,
   "asks": true,
   "names": true,
-  "why": "Asks for crane position, ground bearing and buried services; notes no drawing shows them."
+  "why": "Asks crane position, ground bearing and buried services; names the missing site plan."
  },
  {
   "list": "sonnet",
   "question": 16,
   "item": 38,
-  "asks": true,
-  "names": true,
-  "why": "Asks if surrounding grounds stay open during work and lifts; says package is silent."
+  "asks": false,
+  "names": false,
+  "why": "Asks if grounds stay open and hours, not whether contractor may close areas for lifts."
+ },
+ {
+  "list": "sonnet",
+  "question": 17,
+  "item": 21,
+  "asks": false,
+  "names": false,
+  "why": "Concerns crane, laydown and access routes, not scaffolding or elevated platforms."
  },
  {
   "list": "sonnet",
@@ -173,31 +173,7 @@
   "item": 37,
   "asks": true,
   "names": true,
-  "why": "Asks where scaffold or lifts may be placed and anchored; says package is silent."
- },
- {
-  "list": "sonnet",
-  "question": 17,
-  "item": 73,
-  "asks": false,
-  "names": false,
-  "why": "Asks about heritage limits on fixing to the tower, not access equipment restrictions generally."
- },
- {
-  "list": "sonnet",
-  "question": 18,
-  "item": 38,
-  "asks": false,
-  "names": false,
-  "why": "Asks about public access and hours, not who is responsible for safety arrangements."
- },
- {
-  "list": "sonnet",
-  "question": 18,
-  "item": 39,
-  "asks": false,
-  "names": false,
-  "why": "Covers only snow clearing and winter road access, not barricades or public safety."
+  "why": "Asks where exterior scaffold or lift may be placed and anchored; no document defect stated."
  },
  {
   "list": "sonnet",
@@ -205,15 +181,15 @@
   "item": 5,
   "asks": true,
   "names": true,
-  "why": "Asks for earliest site start; notes Section 01 11 00 leaves it unconfirmed."
+  "why": "Asks earliest site start and flags timing left unconfirmed in the specification."
  },
  {
   "list": "sonnet",
   "question": 20,
   "item": 5,
   "asks": true,
-  "names": true,
-  "why": "Asks the dates the tower is closed; notes off-season timing is unconfirmed."
+  "names": false,
+  "why": "Asks the dates the tower is closed; names timing unconfirmed in the specification."
  },
  {
   "list": "sonnet",
@@ -221,15 +197,15 @@
   "item": 38,
   "asks": false,
   "names": false,
-  "why": "Takes tower closure as given; asks about grounds, parking and hours."
+  "why": "Asks about grounds and parking staying open, not closure of the tower itself."
  },
  {
   "list": "sonnet",
   "question": 20,
   "item": 70,
-  "asks": true,
-  "names": true,
-  "why": "Asks whether anyone occupies the tower during work; notes off-season use is unstated."
+  "asks": false,
+  "names": false,
+  "why": "Asks about occupancy and live building systems, not closure to the public."
  },
  {
   "list": "sonnet",
@@ -237,7 +213,7 @@
   "item": 5,
   "asks": false,
   "names": false,
-  "why": "Asks about dates and weather-day treatment, not working hours or weekend restrictions."
+  "why": "Asks how weather days are treated, not working hours or weekend restrictions."
  },
  {
   "list": "sonnet",
@@ -245,7 +221,7 @@
   "item": 38,
   "asks": true,
   "names": true,
-  "why": "Asks limits on days, hours and weekend lifts; says package does not state them."
+  "why": "Asks limits on working days, hours and weekend lifts; no document defect stated."
  },
  {
   "list": "sonnet",
@@ -253,7 +229,7 @@
   "item": 5,
   "asks": true,
   "names": false,
-  "why": "Asks how weather days are treated, but the stated defect concerns completion dates."
+  "why": "Asks how wind and temperature days are treated; names deadline conflicting with unconfirmed timing."
  },
  {
   "list": "sonnet",
@@ -261,7 +237,15 @@
   "item": 5,
   "asks": true,
   "names": true,
-  "why": "Asks whether March 31, 2027 is binding; cites conflict with Section 01 11 00."
+  "why": "Asks if March 31, 2027 is binding and cites conflict with unconfirmed specification timing."
+ },
+ {
+  "list": "sonnet",
+  "question": 23,
+  "item": 35,
+  "asks": false,
+  "names": false,
+  "why": "Concerns anchor coating colour and curing conditions, not whether the project deadline is firm."
  },
  {
   "list": "sonnet",
@@ -269,7 +253,7 @@
   "item": 60,
   "asks": true,
   "names": true,
-  "why": "Asks if off-site pole and materials can be claimed; cites the payment and storage terms."
+  "why": "Asks whether off-site pole and materials qualify for progress payment; no defect stated."
  },
  {
   "list": "sonnet",
@@ -277,7 +261,7 @@
   "item": 16,
   "asks": true,
   "names": true,
-  "why": "Asks to confirm change order and notice for repairs; notes scope is unquantified."
+  "why": "Asks to confirm change order and engineer review notice; names unquantified concealed column repair."
  },
  {
   "list": "haiku",
@@ -285,7 +269,7 @@
   "item": 1,
   "asks": true,
   "names": true,
-  "why": "Asks for mast length, diameters and taper; notes conflict and missing dimensions."
+  "why": "Asks new pole length and diameters; answer confirming match to measured existing pole is drawn out."
  },
  {
   "list": "haiku",
@@ -293,7 +277,15 @@
   "item": 23,
   "asks": true,
   "names": true,
-  "why": "Asks what rooftop repairs are included; notes spec lists them but drawings do not."
+  "why": "Asks which rooftop repairs are included; names the specification versus ITT scope mismatch."
+ },
+ {
+  "list": "haiku",
+  "question": 6,
+  "item": 95,
+  "asks": false,
+  "names": false,
+  "why": "Asks for a pre-removal condition survey, not engineer inspection once exposed."
  },
  {
   "list": "haiku",
@@ -301,7 +293,7 @@
   "item": 13,
   "asks": true,
   "names": true,
-  "why": "Asks who pays for deficient base repairs; notes nothing in documents says."
+  "why": "Asks who pays for deficient column repair; names repair responsibility left unstated."
  },
  {
   "list": "haiku",
@@ -309,7 +301,7 @@
   "item": 96,
   "asks": true,
   "names": true,
-  "why": "Asks how deterioration found on opening is paid; notes cost basis is undefined."
+  "why": "Asks who replaces and prices hidden deterioration; names that documents do not address it."
  },
  {
   "list": "haiku",
@@ -317,15 +309,15 @@
   "item": 2,
   "asks": true,
   "names": true,
-  "why": "Asks whether cables and swages are replaced; cites spec versus drawing conflict."
+  "why": "Asks whether cables and swages are replaced; names the unclear remove-or-replace scope."
  },
  {
   "list": "haiku",
   "question": 8,
   "item": 8,
-  "asks": true,
-  "names": true,
-  "why": "Asks for list of items to reattach and replacement supply; notes no list given."
+  "asks": false,
+  "names": false,
+  "why": "Asks about antennae ownership and supply, not which hardware is reused or replaced."
  },
  {
   "list": "haiku",
@@ -333,7 +325,7 @@
   "item": 41,
   "asks": true,
   "names": true,
-  "why": "Asks for heritage approvals and procedures to follow; notes required information is missing."
+  "why": "Asks for heritage approvals and procedures to follow; names information not provided."
  },
  {
   "list": "haiku",
@@ -341,7 +333,7 @@
   "item": 66,
   "asks": true,
   "names": false,
-  "why": "Asks who designs and stamps scaffolding; stated defect is missing location and size."
+  "why": "Asks who designs and stamps scaffolding, which is temporary works; notes it is not shown."
  },
  {
   "list": "haiku",
@@ -349,7 +341,7 @@
   "item": 69,
   "asks": true,
   "names": true,
-  "why": "Asks for all required tests and inspections; notes technical sections specify none."
+  "why": "Asks for required tests and inspections, and notes none are specified though lab storage is."
  },
  {
   "list": "haiku",
@@ -357,7 +349,7 @@
   "item": 10,
   "asks": true,
   "names": true,
-  "why": "Asks where the crane may be set up; notes position is not shown."
+  "why": "Asks where crane may be set up and lifting method; names contradictory site-use statements."
  },
  {
   "list": "haiku",
@@ -365,7 +357,7 @@
   "item": 103,
   "asks": false,
   "names": false,
-  "why": "Asks who supplies the crane and its capacity, not what restrictions apply."
+  "why": "Asks who supplies crane and required capacity, not restrictions on size or positioning."
  },
  {
   "list": "haiku",
@@ -373,7 +365,7 @@
   "item": 10,
   "asks": true,
   "names": true,
-  "why": "Asks where the crane may be set up; notes position is not shown."
+  "why": "Asks where the crane may be set up; its contradiction is not the bidder's gap."
  },
  {
   "list": "haiku",
@@ -381,39 +373,23 @@
   "item": 94,
   "asks": false,
   "names": false,
-  "why": "Asks about roof and mast services, not crane areas or underground services."
- },
- {
-  "list": "haiku",
-  "question": 16,
-  "item": 37,
-  "asks": false,
-  "names": false,
-  "why": "Asks what access to keep open, not whether public areas may be closed."
+  "why": "Concerns tower roof and mast services, not crane setup, bearing or underground services."
  },
  {
   "list": "haiku",
   "question": 16,
   "item": 68,
-  "asks": true,
-  "names": true,
-  "why": "Asks which road closures are allowed during the lift; notes no traffic plan."
+  "asks": false,
+  "names": false,
+  "why": "Asks about traffic control and road closures, not closing surrounding public areas."
  },
  {
   "list": "haiku",
-  "question": 18,
-  "item": 37,
+  "question": 17,
+  "item": 66,
   "asks": false,
   "names": false,
-  "why": "Asks what access must stay open, not whether Parks Canada will assist."
- },
- {
-  "list": "haiku",
-  "question": 18,
-  "item": 68,
-  "asks": false,
-  "names": false,
-  "why": "Asks for traffic control plan and quantities, not Parks Canada's assistance."
+  "why": "Asks scaffold location, height and design, not restrictions on its use."
  },
  {
   "list": "haiku",
@@ -421,15 +397,15 @@
   "item": 6,
   "asks": true,
   "names": true,
-  "why": "Asks what start date to price from; notes start is left unconfirmed."
+  "why": "Asks what start date to price from and notes timing is still to be confirmed."
  },
  {
   "list": "haiku",
   "question": 20,
   "item": 6,
-  "asks": true,
-  "names": true,
-  "why": "Asks the window when the tower is closed; notes timing is unconfirmed."
+  "asks": false,
+  "names": false,
+  "why": "Asks when the tower's off-season closure is, not whether it closes throughout the work."
  },
  {
   "list": "haiku",
@@ -437,7 +413,7 @@
   "item": 77,
   "asks": true,
   "names": true,
-  "why": "Asks permitted working hours and lift restrictions; notes hours are undefined."
+  "why": "Asks permitted working hours and states that normal hours are undefined in the documents."
  },
  {
   "list": "haiku",
@@ -445,7 +421,7 @@
   "item": 6,
   "asks": true,
   "names": true,
-  "why": "Asks if March 31, 2027 is firm; cites spec and bid form mismatch."
+  "why": "Asks directly whether March 31, 2027 is firm; notes timing still unconfirmed."
  },
  {
   "list": "haiku",
@@ -453,23 +429,23 @@
   "item": 82,
   "asks": false,
   "names": false,
-  "why": "Assumes progress payments exist; asks which payment cycle governs."
+  "why": "Asks which payment cycle governs, assuming progress payments already exist."
  },
  {
   "list": "haiku",
   "question": 26,
   "item": 13,
-  "asks": true,
-  "names": true,
-  "why": "Asks who designs and pays for deficient base repairs; notes the documents are silent."
+  "asks": false,
+  "names": false,
+  "why": "Asks who designs and pays for repair, not the approval process for extra work."
  },
  {
   "list": "haiku",
   "question": 26,
   "item": 96,
-  "asks": true,
-  "names": true,
-  "why": "Asks how hidden roof and wall damage is handled and priced; notes it is undefined."
+  "asks": false,
+  "names": false,
+  "why": "Asks who replaces and how priced for hidden damage, not the approval process."
  },
  {
   "list": "haiku",
@@ -477,39 +453,31 @@
   "item": 91,
   "asks": false,
   "names": false,
-  "why": "Asks about addenda already issued, not whether further documents are expected."
+  "why": "Asks about addenda already issued, not further documents expected before closing."
  },
  {
   "list": "blind",
   "question": 1,
+  "item": 1,
+  "asks": true,
+  "names": false,
+  "why": "Asks for record drawings with existing mast dimensions and details; no defect stated."
+ },
+ {
+  "list": "blind",
+  "question": 1,
+  "item": 51,
+  "asks": false,
+  "names": false,
+  "why": "Asks for roof access to measure, not for existing measurements or specifications."
+ },
+ {
+  "list": "blind",
+  "question": 2,
   "item": 3,
   "asks": true,
   "names": false,
-  "why": "Both ask whether further measurements or drawings of the existing mast are available."
- },
- {
-  "list": "blind",
-  "question": 1,
-  "item": 8,
-  "asks": true,
-  "names": false,
-  "why": "Asks for the mast's dimensions and details; no missing document information is stated."
- },
- {
-  "list": "blind",
-  "question": 2,
-  "item": 4,
-  "asks": true,
-  "names": false,
-  "why": "Asks whether alternatives to the specified mast material will be accepted."
- },
- {
-  "list": "blind",
-  "question": 2,
-  "item": 5,
-  "asks": true,
-  "names": false,
-  "why": "Asks whether substitutions are accepted if specified timber stock is unavailable."
+  "why": "Asks whether mast material substitutions are accepted; does not cite the specified pole."
  },
  {
   "list": "blind",
@@ -517,7 +485,15 @@
   "item": 15,
   "asks": true,
   "names": false,
-  "why": "Both ask the extent of work on base, collars and anchors."
+  "why": "Asks whether collars, base plate and anchors are reused, refurbished or replaced; no defect stated."
+ },
+ {
+  "list": "blind",
+  "question": 5,
+  "item": 18,
+  "asks": false,
+  "names": false,
+  "why": "Asks about roofing and flashing, not mast base, collar and anchor repairs."
  },
  {
   "list": "blind",
@@ -525,183 +501,183 @@
   "item": 16,
   "asks": true,
   "names": false,
-  "why": "Asks whether hidden deterioration repairs are paid by change order."
+  "why": "Asks how repairs found after mast removal are authorized and paid; generic wording."
  },
  {
   "list": "blind",
   "question": 8,
   "item": 15,
-  "asks": false,
-  "names": false,
-  "why": "Covers base supports only, leaving cables, swage fittings and fasteners open."
- },
- {
-  "list": "blind",
-  "question": 8,
-  "item": 22,
   "asks": true,
   "names": false,
-  "why": "Asks which rigging and fittings are new, which settles replacement versus reuse."
+  "why": "Asks which mast brackets, collars and anchors are reused or replaced; no defect stated."
  },
  {
   "list": "blind",
   "question": 8,
-  "item": 23,
+  "item": 20,
+  "asks": true,
+  "names": false,
+  "why": "Asks which components are new or salvaged and reinstalled; generic, no defect stated."
+ },
+ {
+  "list": "blind",
+  "question": 8,
+  "item": 21,
   "asks": false,
   "names": false,
-  "why": "Only guy anchorages are covered; cables, fittings and fasteners remain open."
+  "why": "Asks whether new rigging is included and its sizes, not what is reused versus replaced."
  },
  {
   "list": "blind",
   "question": 9,
-  "item": 19,
-  "asks": true,
+  "item": 29,
+  "asks": false,
   "names": false,
-  "why": "Both ask what heritage conservation requirements constrain the work."
+  "why": "Asks about review approvals and durations, not heritage requirements on materials or methods."
  },
  {
   "list": "blind",
   "question": 10,
-  "item": 42,
+  "item": 49,
   "asks": false,
   "names": false,
-  "why": "Asks if an engineered lift plan is needed, not contractor's engineer for temporary works, supports."
+  "why": "Asks which submittals need stamps, not whether contractor must retain an engineer."
  },
  {
   "list": "blind",
   "question": 12,
-  "item": 43,
+  "item": 49,
   "asks": true,
   "names": false,
-  "why": "Asks which shop drawings and submittals are required, as the bidder does."
+  "why": "Asks which submittals, shop drawings and stamps are required; generic question."
  },
  {
   "list": "blind",
   "question": 12,
-  "item": 45,
-  "asks": false,
+  "item": 55,
+  "asks": true,
   "names": false,
-  "why": "Asks about testing and final certification, leaving shop drawings and reports open."
+  "why": "Asks if post-installation certification and inspection deliverables are required; no document defect stated."
  },
  {
   "list": "blind",
   "question": 13,
-  "item": 45,
-  "asks": true,
-  "names": false,
-  "why": "Both ask what testing and final certification is required for completion."
- },
- {
-  "list": "blind",
-  "question": 14,
-  "item": 9,
-  "asks": true,
-  "names": false,
-  "why": "Both ask about crane positioning and equipment limits near the tower."
- },
- {
-  "list": "blind",
-  "question": 14,
-  "item": 10,
+  "item": 55,
   "asks": false,
   "names": false,
-  "why": "Asks about alternative lifting methods, not restrictions on crane size or position."
+  "why": "Asks about closeout engineering certification and manuals, not inspection or testing before acceptance."
+ },
+ {
+  "list": "blind",
+  "question": 14,
+  "item": 4,
+  "asks": true,
+  "names": false,
+  "why": "Asks where crane may be set up and outrigger restrictions; no document defect."
+ },
+ {
+  "list": "blind",
+  "question": 14,
+  "item": 5,
+  "asks": false,
+  "names": false,
+  "why": "Asks whether helicopter is allowed, not crane size or positioning restrictions."
  },
  {
   "list": "blind",
   "question": 15,
-  "item": 9,
+  "item": 4,
   "asks": true,
   "names": false,
-  "why": "Both ask where the crane may set up and ground-bearing limits."
+  "why": "Asks crane location, ground bearing and buried services; states no document gap."
  },
  {
   "list": "blind",
   "question": 16,
-  "item": 14,
+  "item": 9,
   "asks": true,
   "names": false,
-  "why": "Asks which surrounding public areas may be closed during work and how long."
+  "why": "Asks which surrounding areas may be closed for an exclusion zone; no defect stated."
+ },
+ {
+  "list": "blind",
+  "question": 16,
+  "item": 48,
+  "asks": true,
+  "names": false,
+  "why": "Asks if road or summit parking may be closed temporarily during lifts; no defect stated."
  },
  {
   "list": "blind",
   "question": 17,
-  "item": 13,
+  "item": 12,
   "asks": true,
   "names": false,
-  "why": "Both ask whether scaffolding or work platforms are permitted or restricted."
+  "why": "Asks whether scaffolding or platforms are permitted and restricted; no document defect."
+ },
+ {
+  "list": "blind",
+  "question": 18,
+  "item": 48,
+  "asks": false,
+  "names": false,
+  "why": "Asks about road closures and who arranges them, not Parks Canada's help with access and barricades."
  },
  {
   "list": "blind",
   "question": 19,
-  "item": 2,
+  "item": 8,
   "asks": true,
   "names": false,
-  "why": "Asks for the earliest on-site start date, matching the bidder's question."
+  "why": "Asks award date and earliest site start; generic for any job."
  },
  {
   "list": "blind",
   "question": 20,
-  "item": 14,
+  "item": 9,
   "asks": true,
   "names": false,
-  "why": "Both ask whether the tower stays open or closes during the work."
+  "why": "Asks whether tower stays open to the public during work; generic question."
  },
  {
   "list": "blind",
   "question": 21,
-  "item": 30,
-  "asks": false,
-  "names": false,
-  "why": "Point concerns delay compensation, not restrictions on hours, weekends or weather scheduling."
- },
- {
-  "list": "blind",
-  "question": 21,
-  "item": 32,
+  "item": 10,
   "asks": true,
   "names": false,
-  "why": "Both ask about permitted working hours and weekend work."
+  "why": "Asks permitted days, hours, weekends and weather windows; no document defect stated."
  },
  {
   "list": "blind",
   "question": 22,
-  "item": 30,
-  "asks": true,
-  "names": false,
-  "why": "Both ask how weather delays at the exposed site will be treated."
- },
- {
-  "list": "blind",
-  "question": 23,
-  "item": 2,
-  "asks": false,
-  "names": false,
-  "why": "Asks the required completion date, not whether it holds regardless of start date."
- },
- {
-  "list": "blind",
-  "question": 23,
   "item": 31,
   "asks": true,
   "names": false,
-  "why": "Asks about deferring installation to next season, which tests whether the deadline is firm."
+  "why": "Asks how weather delays are treated for time and cost; generic."
  },
  {
   "list": "blind",
-  "question": 24,
-  "item": 57,
+  "question": 23,
+  "item": 6,
+  "asks": true,
+  "names": false,
+  "why": "Asks whether installation may slip past March 31, 2027, which is deadline firmness; no defect stated."
+ },
+ {
+  "list": "blind",
+  "question": 23,
+  "item": 7,
   "asks": false,
   "names": false,
-  "why": "Asks about payment for deposits and off-site materials, not progress payments generally."
+  "why": "Asks whether completion date extends for late material, not whether it is firm generally."
  },
  {
   "list": "blind",
   "question": 25,
-  "item": 57,
+  "item": 56,
   "asks": true,
   "names": false,
-  "why": "Both ask whether off-site materials and fabrication qualify for progress payment."
+  "why": "Asks whether off-site fabricated materials may be invoiced; no document defect stated."
  },
  {
   "list": "blind",
@@ -709,6 +685,14 @@
   "item": 16,
   "asks": true,
   "names": false,
-  "why": "Asks how extra repairs are measured and paid, including by change order, the answer given."
+  "why": "Asks how concealed damage repairs are authorized and paid; generic question."
+ },
+ {
+  "list": "blind",
+  "question": 27,
+  "item": 52,
+  "asks": false,
+  "names": false,
+  "why": "Asks about site visit information and another visit, not further documents generally."
  }
 ]

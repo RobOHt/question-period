@@ -1,366 +1,366 @@
 {
  "model": "claude-sonnet-5-6",
- "cost_usd": 0.0394,
+ "cost_usd": 0.0377,
  "items": [
   {
    "id": 1,
    "detail": "",
-   "title": "Design responsibility",
-   "question": "Is this a design-build contract in which we engineer the HVAC, lighting and controls, or will the owner issue stamped design drawings and specifications that we only price and install?"
+   "title": "Environmental setpoints",
+   "question": "What temperature and relative humidity setpoints and allowable tolerances are required in each insectary room, for both day and night conditions?"
   },
   {
    "id": 2,
    "detail": "",
-   "title": "Room environmental setpoints",
-   "question": "What temperature and relative humidity setpoints and ranges must each insectary room or chamber achieve, including any day/night or seasonal profiles?"
+   "title": "Design drawings and specs",
+   "question": "Is this a design-build scope, or will the owner issue stamped mechanical, electrical and controls drawings and specifications that bidders must price as shown?"
   },
   {
    "id": 3,
    "detail": "",
-   "title": "Control tolerances",
-   "question": "What tolerances apply to temperature and humidity at the setpoint (e.g. ±0.5 °C, ±5% RH), and where and over what period are they measured?"
+   "title": "Rooms and areas",
+   "question": "How many rooms or chambers are included in the retrofit, what are their dimensions and ceiling heights, and which require independent environmental control?"
   },
   {
    "id": 4,
    "detail": "",
-   "title": "Room list and areas",
-   "question": "How many rooms are in scope, what are their dimensions and ceiling heights, and what is each used for (rearing, infection, quarantine, prep, anteroom, storage)?"
+   "title": "Site visit",
+   "question": "Will there be a site visit, is it mandatory, and when will it be held?"
   },
   {
    "id": 5,
    "detail": "",
-   "title": "Drawings and as-builts",
-   "question": "Can you provide as-built architectural, mechanical and electrical drawings of the insectary and the building systems that serve it?"
+   "title": "Existing HVAC condition",
+   "question": "What existing HVAC equipment serves the insectary (make, model, capacity, age), and which items are to be reused, modified or removed?"
   },
   {
    "id": 6,
    "detail": "",
-   "title": "Containment level",
-   "question": "What containment classification applies to the insectary (e.g. Arthropod Containment Level 1, 2 or 3, or plant pest quarantine), and which standard or regulator's requirements must the retrofit meet?"
+   "title": "Lighting requirements",
+   "question": "What light intensity, measured at what height or rearing shelf level, is required in each insectary room?"
   },
   {
    "id": 7,
    "detail": "",
-   "title": "Species and agents",
-   "question": "Which insect or arthropod species will be reared, and will any be infected with pathogens, genetically modified or regulated as quarantine pests?"
+   "title": "Light spectrum",
+   "question": "What spectrum, colour temperature or UV content is required for the insect species reared, and are specific LED fixtures or manufacturers mandated?"
   },
   {
    "id": 8,
    "detail": "",
-   "title": "Occupancy during work",
-   "question": "Will the insectary be fully decommissioned and emptied during construction, or must live colonies remain in any part of the space?"
+   "title": "Photoperiod and dawn/dusk",
+   "question": "Must the lighting controls provide programmable photoperiods with gradual dawn and dusk dimming, and what ramp durations and independent zoning are required?"
   },
   {
    "id": 9,
    "detail": "",
-   "title": "Phasing and temporary conditions",
-   "question": "If colonies must be maintained, who provides temporary environmental rooms or equipment, and what phasing and maximum outage durations apply?"
+   "title": "Occupancy during work",
+   "question": "Will the insectary or adjacent areas remain in operation during construction, with live insect colonies that must be maintained?"
   },
   {
    "id": 10,
    "detail": "",
-   "title": "Existing HVAC system",
-   "question": "What HVAC equipment currently serves the insectary (make, model, capacity, age), and is it to be removed, reused or supplemented?"
+   "title": "Temporary conditions",
+   "question": "If colonies stay on site, must the contractor provide temporary HVAC and lighting, and to what conditions and for what duration?"
   },
   {
    "id": 11,
    "detail": "",
-   "title": "Dedicated or shared air system",
-   "question": "Must the insectary have a dedicated air-handling system, or may it stay connected to the central building supply and exhaust?"
+   "title": "BMS integration",
+   "question": "Must the new controls integrate with an existing building automation system, and if so what make, protocol and approved controls vendor apply?"
   },
   {
    "id": 12,
    "detail": "",
-   "title": "Central plant utilities",
-   "question": "Which building utilities (chilled water, heating hot water, steam, condenser water) are available, with what temperatures, spare capacity, tie-in points and year-round availability?"
+   "title": "Schedule",
+   "question": "What are the required start, substantial completion and commissioning dates, and are there any blackout periods?"
   },
   {
    "id": 13,
    "detail": "",
    "title": "Electrical capacity",
-   "question": "What spare capacity and breaker space exist in the panels and service feeding the insectary, and is any upgrade included in our scope?"
+   "question": "Is there spare capacity in the existing electrical panels and service for the new equipment, or are panel or service upgrades part of this scope?"
   },
   {
    "id": 14,
    "detail": "",
-   "title": "Emergency power",
-   "question": "Which HVAC, lighting and control loads must be on emergency or standby power, and does the existing generator have capacity for them?"
+   "title": "Heating source",
+   "question": "What heating source is available (hot water, steam, electric, gas), and what are its capacity, temperatures and tie-in locations?"
   },
   {
    "id": 15,
    "detail": "",
-   "title": "Redundancy",
-   "question": "Is redundancy (N+1 units, backup compressor, heater or humidifier) required so conditions hold when a component fails?"
+   "title": "Cooling source",
+   "question": "Is building chilled water available year-round, or must the contractor supply dedicated DX or chiller equipment?"
   },
   {
    "id": 16,
    "detail": "",
-   "title": "Ventilation rates",
-   "question": "What air change rate, outdoor air quantity and maximum recirculation are required for each room?"
+   "title": "Humidification",
+   "question": "What humidification method is required (steam, electric, ultrasonic, atomizing), and is building steam available?"
   },
   {
    "id": 17,
    "detail": "",
-   "title": "Pressurization",
-   "question": "What pressure differentials and airflow direction are required between rooms, anterooms and corridors, and must they be continuously monitored and alarmed?"
+   "title": "Water quality",
+   "question": "Is RO or DI water available for humidifiers, or must the contractor supply water treatment equipment?"
   },
   {
    "id": 18,
    "detail": "",
-   "title": "Insect screening and filtration",
-   "question": "What mesh size, HEPA or other filtration is required on supply, return, exhaust and transfer openings to prevent insect escape?"
+   "title": "Dehumidification",
+   "question": "Is dedicated dehumidification required to hold the humidity setpoints in summer, and what outdoor design conditions should be used?"
   },
   {
    "id": 19,
    "detail": "",
-   "title": "Air velocity at cages",
-   "question": "Is there a maximum air velocity at cage or rearing shelf level, or a required type of low-velocity diffuser?"
+   "title": "Ventilation rates",
+   "question": "What minimum air change rates and outdoor air quantities are required for each room?"
   },
   {
    "id": 20,
    "detail": "",
-   "title": "Humidification",
-   "question": "What humidification method is acceptable (steam, electric steam, ultrasonic, atomizing), and is RO or DI water available or to be supplied by us?"
+   "title": "Containment level",
+   "question": "What arthropod containment level applies (e.g. ACL-1, 2 or 3), and which regulatory guidelines must the retrofit comply with?"
   },
   {
    "id": 21,
    "detail": "",
-   "title": "Dehumidification",
-   "question": "Is dedicated dehumidification such as desiccant or low-temperature cooling with reheat needed to reach the lowest required humidity?"
+   "title": "Insect escape prevention",
+   "question": "What mesh size, screening or filtration is required on supply, return and exhaust openings to prevent insect escape?"
   },
   {
    "id": 22,
    "detail": "",
-   "title": "Internal heat and moisture loads",
-   "question": "What heat and moisture loads should be designed for, including incubators, growth chambers, water trays, equipment and peak occupancy?"
+   "title": "Room pressurization",
+   "question": "Are pressure differentials required between insectary rooms, anterooms and corridors, and what values must be maintained and monitored?"
   },
   {
    "id": 23,
    "detail": "",
-   "title": "Equipment location",
-   "question": "Where can new air handlers, condensing units and humidifiers be located (mechanical room, roof, interstitial space, grade), and what access and structural capacity exist there?"
+   "title": "Filtration",
+   "question": "What filtration is required on supply and exhaust air, including any HEPA or carbon filtration, and are bag-in/bag-out housings needed?"
   },
   {
    "id": 24,
    "detail": "",
-   "title": "Ductwork and piping reuse",
-   "question": "Are existing ductwork, piping, insulation and terminal devices to be reused, cleaned and tested, or fully replaced?"
+   "title": "Air velocity limits",
+   "question": "Is there a maximum air velocity at rearing racks or cages, and are special diffusers required?"
   },
   {
    "id": 25,
    "detail": "",
-   "title": "Lighting photoperiod",
-   "question": "What photoperiod schedules are required for each room, and must each room or rack be independently programmable?"
+   "title": "Internal heat loads",
+   "question": "What internal heat and moisture loads (incubators, chambers, freezers, water trays, occupants) should be used for equipment sizing?"
   },
   {
    "id": 26,
    "detail": "",
-   "title": "Dawn and dusk simulation",
-   "question": "Is gradual dawn/dusk dimming required, and over what ramp duration and minimum light level?"
+   "title": "Redundancy",
+   "question": "Is N+1 or other backup equipment required to protect colonies if a unit fails?"
   },
   {
    "id": 27,
    "detail": "",
-   "title": "Light spectrum and intensity",
-   "question": "What illuminance levels, spectrum or colour temperature, UV content and flicker limits are required, and at what measurement height?"
+   "title": "Emergency power",
+   "question": "Which HVAC, lighting and control loads must be on emergency or standby power, and does the existing generator have spare capacity?"
   },
   {
    "id": 28,
    "detail": "",
-   "title": "Work and red lighting",
-   "question": "Is separate task or red observation lighting required for staff, including during the dark period, with override and automatic timeout?"
+   "title": "Alarms and monitoring",
+   "question": "What alarm points, limits and remote notification method are required for temperature, humidity, lighting and equipment faults?"
   },
   {
    "id": 29,
    "detail": "",
-   "title": "Light-tightness",
-   "question": "Must rooms be light-tight during dark cycles, and is sealing of doors, windows and indicator lights part of this contract?"
+   "title": "Data logging",
+   "question": "What trend logging, data retention, reporting and remote access are required from the control system, and what owner IT or cybersecurity rules apply?"
   },
   {
    "id": 30,
    "detail": "",
-   "title": "Fixture ratings and mounting",
-   "question": "What fixture construction is required (sealed, wet-rated, washdown, corrosion resistant), and is rack- or shelf-mounted lighting included?"
+   "title": "Commissioning criteria",
+   "question": "What are the commissioning acceptance criteria, including the duration of the stability test, uniformity tolerances and mapping requirements?"
   },
   {
    "id": 31,
    "detail": "",
-   "title": "Controls platform",
-   "question": "Must the new controls integrate with an existing building automation system, and if so which vendor, protocol and proprietary installer requirements apply?"
+   "title": "Commissioning agent",
+   "question": "Will the owner engage an independent commissioning agent, or is third-party commissioning, sensor calibration and balancing in the contractor's price?"
   },
   {
    "id": 32,
    "detail": "",
-   "title": "Monitoring and alarms",
-   "question": "Which parameters must be alarmed, to whom and by what method (BAS, SMS, phone, email), with what delays and after-hours response?"
+   "title": "Equipment location",
+   "question": "Where may new air handlers, condensing units and humidifiers be located (mechanical room, roof, ceiling space, ground), and is the space confirmed available?"
   },
   {
    "id": 33,
    "detail": "",
-   "title": "Data logging and validation",
-   "question": "What data logging interval, retention period, remote access, audit trail and export format are required?"
+   "title": "Structural work",
+   "question": "Are structural assessment and reinforcement for roof or suspended equipment included in this contract?"
   },
   {
    "id": 34,
    "detail": "",
-   "title": "Independent sensors",
-   "question": "Is an independent monitoring system with separate, calibrated sensors required in addition to the control sensors, and who supplies it?"
+   "title": "Existing drawings",
+   "question": "Are as-built drawings, existing controls documentation and previous balancing reports available to bidders?"
   },
   {
    "id": 35,
    "detail": "",
-   "title": "Network and cybersecurity",
-   "question": "What are the owner's IT requirements for connecting controllers to the network and providing remote access?"
+   "title": "Hazardous materials",
+   "question": "Has a designated substances or asbestos survey been completed, and who is responsible for any abatement?"
   },
   {
    "id": 36,
    "detail": "",
-   "title": "Failure modes",
-   "question": "What fail-safe behaviour is required on loss of power, communications or a sensor, including protection against overheating and automatic restart of schedules?"
+   "title": "Demolition and disposal",
+   "question": "Is removal and disposal of existing equipment, lights, controls and refrigerants included, and does the owner want to keep any items?"
   },
   {
    "id": 37,
    "detail": "",
-   "title": "Associated equipment",
-   "question": "What exactly is included in \"associated equipment\" (e.g. incubators, environmental chambers, racks, humidifiers, water treatment, sinks, autoclaves)?"
+   "title": "Room envelope",
+   "question": "Are upgrades to walls, ceilings, doors, insulation or vapour barriers part of this scope, or is the existing envelope adequate and by others?"
   },
   {
    "id": 38,
    "detail": "",
-   "title": "Room envelope work",
-   "question": "Are envelope upgrades (vapour barrier, insulation, wall and ceiling panels, sealing, doors, floors) in our scope, by others, or not required?"
+   "title": "Architectural patching",
+   "question": "Who is responsible for cutting, coring, patching, painting, ceiling repair and firestopping associated with the new work?"
   },
   {
    "id": 39,
    "detail": "",
-   "title": "Envelope condition",
-   "question": "Are there known condensation, mould, air leakage or insulation problems in the existing rooms that the retrofit is expected to resolve?"
+   "title": "Penetration sealing and finishes",
+   "question": "What sealing, material and cleanability requirements apply to penetrations, ductwork, fixtures and finishes inside the insectary?"
   },
   {
    "id": 40,
    "detail": "",
-   "title": "Current performance problems",
-   "question": "What deficiencies in the existing systems are driving the retrofit, and are trend logs or test reports available?"
+   "title": "Corrosion and moisture rating",
+   "question": "Must fixtures, sensors and ductwork be wet-rated, sealed or stainless steel to withstand high humidity and washdown or chemical disinfection?"
   },
   {
    "id": 41,
    "detail": "",
-   "title": "Hazardous materials",
-   "question": "Is there a hazardous materials survey for asbestos, lead, mercury lamps or PCBs, and who carries abatement?"
+   "title": "Restricted materials",
+   "question": "Are there restrictions on sealants, adhesives, paints, pesticides or volatile compounds that could harm the colonies during construction?"
   },
   {
    "id": 42,
    "detail": "",
-   "title": "Decontamination",
-   "question": "Who decontaminates and certifies the rooms, ductwork and equipment as safe before demolition, and when will that be complete?"
+   "title": "Plumbing and drainage",
+   "question": "Are water supply, condensate drains, floor drains and drain traps or screens part of this scope, and where are the tie-in points?"
   },
   {
    "id": 43,
    "detail": "",
-   "title": "Cleaning chemicals and pesticides",
-   "question": "What cleaning or decontamination methods will be used in the finished rooms, and are there restrictions on sealants, adhesives, refrigerants or materials that may harm insects?"
+   "title": "Effluent treatment",
+   "question": "Does condensate or drain water from the insectary require screening, decontamination or other treatment before discharge?"
   },
   {
    "id": 44,
    "detail": "",
-   "title": "Commissioning criteria",
-   "question": "What acceptance testing is required, including temperature and humidity mapping, duration of continuous stable operation, and loaded versus empty rooms?"
+   "title": "Engineering and permits",
+   "question": "Is the contractor responsible for engineered stamped drawings, permit applications and fees, and inspections?"
   },
   {
    "id": 45,
    "detail": "",
-   "title": "Commissioning agent",
-   "question": "Will the owner engage an independent commissioning agent or biosafety certifier, or must we include third-party testing and balancing and certification?"
+   "title": "Approved equipment",
+   "question": "Are there specified or preferred manufacturers, and will alternates or equals be accepted?"
   },
   {
    "id": 46,
    "detail": "",
-   "title": "Mandatory site visit",
-   "question": "Is there a mandatory pre-bid site visit, when is it, and what entry, biosecurity or training requirements apply to attend?"
+   "title": "Work hours",
+   "question": "What working hours are permitted, and are there noise, vibration or after-hours restrictions?"
   },
   {
    "id": 47,
    "detail": "",
-   "title": "Schedule",
-   "question": "What are the anticipated award date, site availability date, required substantial completion date and any milestones tied to research programs?"
+   "title": "Shutdowns",
+   "question": "What notice and timing are required for shutdowns of building power, water, HVAC or fire alarm, and must they occur after hours?"
   },
   {
    "id": 48,
    "detail": "",
-   "title": "Long-lead equipment",
-   "question": "Will the schedule be adjusted for long equipment lead times, and can the owner pre-approve shop drawings or pay for early procurement and stored materials?"
+   "title": "Vibration and noise limits",
+   "question": "Are there noise or vibration limits for the operating equipment, given the sensitivity of the insects?"
   },
   {
    "id": 49,
    "detail": "",
-   "title": "Work hours and access",
-   "question": "What working hours, noise and vibration limits, shutdown notice, escort rules and delivery routes apply in the occupied building?"
+   "title": "Access and biosecurity",
+   "question": "What access, security clearance, biosafety training or gowning requirements apply to contractor personnel?"
   },
   {
    "id": 50,
    "detail": "",
-   "title": "Adjacent operations",
-   "question": "What sensitive operations adjoin the work area, and what dust, infection control or isolation measures are required?"
+   "title": "Staging and access",
+   "question": "What laydown space, parking, elevator and equipment access routes are available, including for craning?"
   },
   {
    "id": 51,
    "detail": "",
-   "title": "Approved manufacturers",
-   "question": "Are there named or sole-source manufacturers for HVAC, lighting or controls, and will alternates or equals be accepted?"
+   "title": "Fire alarm and life safety",
+   "question": "Are changes to fire alarm, sprinklers, emergency lighting or exit signs included, and is a designated base-building vendor required?"
   },
   {
    "id": 52,
    "detail": "",
-   "title": "Permits and fees",
-   "question": "Who obtains and pays for building, mechanical and electrical permits, inspections and any biosafety or regulatory approvals?"
+   "title": "Manual lighting override",
+   "question": "Are separate work lights, red observation lights or manual overrides with automatic reset required for staff entry?"
   },
   {
    "id": 53,
    "detail": "",
-   "title": "Patching and related trades",
-   "question": "Are cutting, patching, roofing, structural supports, fire stopping, fire alarm and sprinkler modifications part of this contract?"
+   "title": "Light leakage",
+   "question": "Must the rooms be light-tight during dark cycles, and is sealing of doors and windows or suppression of indicator lights in scope?"
   },
   {
    "id": 54,
    "detail": "",
-   "title": "Demolition and disposal",
-   "question": "Are removal and disposal of existing equipment, fixtures and refrigerant included, and does the owner want to keep any items?"
+   "title": "Warranty and service",
+   "question": "What warranty period is required, and should preventive maintenance, emergency response times and service costs be included in the price?"
   },
   {
    "id": 55,
    "detail": "",
-   "title": "Warranty",
-   "question": "What warranty period is required for parts, labour and compressors, when does it start, and what emergency response time applies?"
+   "title": "Training and documentation",
+   "question": "What owner training, O&M manuals, as-builts, spare parts and software licences must be provided?"
   },
   {
    "id": 56,
    "detail": "",
-   "title": "Maintenance and training",
-   "question": "Should the price include preventive maintenance, sensor recalibration, spare parts and operator training, and for what duration?"
+   "title": "Lead times and phasing",
+   "question": "Will the owner accept a schedule extension for long-lead equipment, and can work and payment be phased room by room?"
   },
   {
    "id": 57,
    "detail": "",
-   "title": "Contract terms and security",
-   "question": "What contract form, bid bond, performance and payment bonds, insurance limits, liquidated damages and prevailing wage requirements apply?"
+   "title": "Bonds and insurance",
+   "question": "What bid security, performance and payment bonds, insurance limits and prequalification requirements apply?"
   },
   {
    "id": 58,
    "detail": "",
-   "title": "Pricing format",
-   "question": "Is a single lump sum required, or separate, alternate and unit prices by system or room, and is there a budget or contingency allowance?"
+   "title": "Budget and pricing form",
+   "question": "What is the construction budget, and is pricing to be a single lump sum or broken down with separate, unit or optional prices?"
   },
   {
    "id": 59,
    "detail": "",
-   "title": "Bidder qualifications",
-   "question": "Are prior insectary or controlled-environment projects, specific trade licences or prequalification required to bid?"
+   "title": "Bid evaluation and closing",
+   "question": "What are the bid closing date, question deadline, submission requirements and evaluation criteria?"
   },
   {
    "id": 60,
    "detail": "",
-   "title": "Bid deadlines and evaluation",
-   "question": "What are the closing date and time, the last date for questions, the bid validity period and the evaluation criteria?"
+   "title": "Contract terms",
+   "question": "What form of contract applies, and what are the liquidated damages, holdback, payment terms and liability for colony loss caused by system failure?"
   }
  ]
 }

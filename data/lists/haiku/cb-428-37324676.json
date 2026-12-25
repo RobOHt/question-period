@@ -1,0 +1,2430 @@
+{
+ "model": "claude-haiku-5-5",
+ "files": [
+  "30008380 - Drawings EN- Ladner Dredging & Harbour Repairs - 2026-09-15.pdf",
+  "30008380 - ITT_EN.pdf",
+  "30008380 - Specifications EN - Ladner Dredging and Harbour Repairs - 2026-09-15.pdf",
+  "Appendix A PYR-00567-1-eng.pdf",
+  "Appendix B EN DREDGED MATERIAL DISPOSAL PLAN.pdf",
+  "Appendix C EN PYR-00567-1-variance-eng_0.pdf"
+ ],
+ "cost_usd": 0.7848,
+ "seconds": 533,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Wharf callouts point to sheets A14–A18, which are not in the package",
+   "detail": "The wharf plan (A8) cites sections and views on A14 to A18, but the drawing list ends at A12. The wharf view and section titles on A9 to A11 cite A12, which is the typical float sections sheet.",
+   "question": "Please issue sheets A14 to A18, or confirm the correct sheet for each wharf section and view (A, B, C, D, E, S1, S2). Please also correct the A12 references on A9 to A11.",
+   "kind": "conflict",
+   "trade": "Wharf and timber",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "A18",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "A12",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "A12",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Spec Section 35 20 23 Dredging is blank beyond its heading",
+   "detail": "Section 35 20 23 has five pages that carry only the section header. Section 01 11 00 refers to it for dredging method and survey requirements, so the dredging performance requirements are missing.",
+   "question": "Please issue the full text of Section 35 20 23 Dredging before bid closing.",
+   "kind": "missing",
+   "trade": "Dredging",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 57,
+     "quote": "FISHERIES & OCEANS DREDGING Section 35 20 23",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "in accordance with Section 35",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Spec Section 01 35 43 Environmental Procedures is blank",
+   "detail": "Section 01 35 43 has a heading and an end-of-section line but no requirements. Section 01 11 00 refers to it for environmental monitoring and the Environmental Protection Plan.",
+   "question": "Please issue the full text of Section 01 35 43, and confirm who prepares the Environmental Protection Plan and who pays for the environmental monitor.",
+   "kind": "missing",
+   "trade": "Environmental",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 26,
+     "quote": "01 35 43 ENVIRONMENTAL PROCEDURES",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "Environmental Protection Plan (EPP)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Pile lengths and tip elevations are not shown on any pile drawing",
+   "detail": "The approach and wharf pile details give diameters (Ø305, Ø356, Ø508) but no lengths, cut-off or tip elevations. The spec says piles are driven to tip elevations shown on the drawings and that the contractor must confirm pile lengths on site.",
+   "question": "Please provide a pile schedule with length, cut-off elevation and minimum tip elevation for every pile on the approaches, wharf, fenders and batter piles.",
+   "kind": "missing",
+   "trade": "Pile driving and timber piles",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "Ø305 TIMBER",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 47,
+     "quote": "Install each pile to achieve a minimum pile tip elevation as shown on the Drawings.",
+     "state": "other page"
+    },
+    {
+     "file": 3,
+     "page": 41,
+     "quote": "Contractor to confirm size and length of pile.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Dredge tonnage in the price form conflicts with permit volume basis",
+   "detail": "The price form prices dredging and disposal per tonne (36,000 t), but the permit limits disposal to 48,000 cubic metres place measure. The dredge unit volumes total 47,606 cu.m., and no tonne-to-volume conversion is given.",
+   "question": "Please state the conversion from cubic metres to tonnes (in-situ or place, wet or dry density) and how tonnes will be measured for payment.",
+   "kind": "conflict",
+   "trade": "Dredging",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 62,
+     "quote": "2 01 11 00, 7.2 Dredging Tonne 36,000",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "not to exceed 48 000 cubic metres, place measure.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 16,
+     "quote": "47,606 cu.m.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Optional dredging pushes total beyond the permitted 48,000 m³ cap",
+   "detail": "Mandatory dredging is 36,000 t and optional additional dredging is 18,000 t, a total of 54,000 t. The permit caps disposal at 48,000 cubic metres, and the dredge unit volumes already total 47,606 cu.m.",
+   "question": "Will the permit volume be increased to cover mandatory and optional dredging, or is optional dredging limited to what remains under the cap? Please confirm the permitted total.",
+   "kind": "conflict",
+   "trade": "Dredging",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 63,
+     "quote": "Additional Dredging Tonne 18,000",
+     "state": "picture only"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "not to exceed 48 000 cubic metres, place measure.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Dredge layout is conceptual, but spec says dredge per the drawings",
+   "detail": "Drawing note 9 on the conceptual dredge sheet says the dredge design and units are conceptual only. Spec 01 11 00 requires dredging within the boundary in accordance with the drawings and specifications.",
+   "question": "Is the dredge boundary and DU layout fixed for pricing, or is it conceptual? If conceptual, which dredge boundary is the contract boundary?",
+   "kind": "conflict",
+   "trade": "Dredging",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 16,
+     "quote": "DREDGE DESIGN AND DREDGE UNITS (DU) SHOWN ARE CONCEPTUAL ONLY.",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "Dredge within the dredge boundary as directed by the Owner in accordance with the drawings and specifications.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Which dredge units get 2:1 slopes is not shown; triangles have no legend",
+   "detail": "The note says slopes are 2:1 where noted, otherwise a vertical box cut is assumed. No slope note appears on the dredge plan, and the black triangle symbols along DU boundaries are not explained.",
+   "question": "Please mark which DU boundaries are 2:1 slope and which are vertical box cut, and add a legend for the triangle symbols.",
+   "kind": "unclear",
+   "trade": "Dredging",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 16,
+     "quote": "DREDGE SLOPES DESIGNED AT 2:1 WHERE NOTED, OTHERWISE A VERTICAL BOX CUT IS ASSUMED.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Dredge depth datum and overdredge allowance are not stated",
+   "detail": "The dredge units are labelled -4.5m, but the plan does not say whether this is chart datum (LLWLT). The survey says soundings are reduced to chart datum, and no overdredge or allowance depth is given.",
+   "question": "Is -4.5 m referenced to chart datum LLWLT? What overdepth or allowance applies, and is it paid under the tonne rate?",
+   "kind": "unclear",
+   "trade": "Dredging",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 16,
+     "quote": "-4.5m",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 14,
+     "quote": "SOUNDINGS ARE IN METRES AND REDUCED TO CHART DATUM (LLWLT=0m).",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Dredge priority order is deferred until after award",
+   "detail": "The spec says the Owner will provide the priority order of dredge areas only upon contract award. Sequencing affects barge, dredge and disposal planning and the price.",
+   "question": "Please provide the planned dredge sequence (priority of DU1 to DU9) with the tender, or state the sequencing assumption to price against.",
+   "kind": "missing",
+   "trade": "Dredging",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "Owner will target -4.5m design depth and provide priority order of dredge areas within the boundary upon contract award.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Hydrographic survey is optional, yet mandatory dredging needs pre/post surveys",
+   "detail": "Hydrographic surveying is priced only as an optional item, and its execution is at the Project Authority's discretion. Dredge quantities and cut/fill volumes depend on pre- and post-dredge surveys.",
+   "question": "Is the pre-dredge survey included in the mandatory dredging rate, and who pays for the pre- and post-dredge surveys?",
+   "kind": "unclear",
+   "trade": "Hydrographic survey",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 63,
+     "quote": "Hydrographic Surveying Each 4",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "Part or all of this item may be executed at the discretion of the Project Authority",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "Provide cut/fill volumes within dredge boundaries",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Repair scope and quantities are not identified for the optional items",
+   "detail": "The spec says ground crew repairs are to complete a scope identified by the Owner. No repair schedule, pile or member counts or lengths appear in the drawings for replacement work.",
+   "question": "Please provide the list of floats, decking, wheel guards, piles, brow logs and other members to be replaced, with counts and sizes, or state the provisional quantities to price against.",
+   "kind": "missing",
+   "trade": "Wharf and float repairs",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "to complete scope identified by the Owner",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 69,
+     "quote": "replacement of wheel guard, decking, bullrail, rubboards, gangway repairs",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Gangway repairs are in the scope but no gangway is drawn",
+   "detail": "The Statement of Work lists gangway repairs, but no drawing shows a gangway, its location, its connection to the floats, or the repair required.",
+   "question": "Please provide the gangway drawings and the repair scope, or confirm that gangway repairs are excluded.",
+   "kind": "missing",
+   "trade": "Floats and gangways",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 69,
+     "quote": "gangway repairs",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Float layout plans are missing and float widths are not assigned",
+   "detail": "Floats A to D (801 to 808) appear on the site plan, and the typical sections show 2.75m and 1.25m wide floats, but no float plan gives lengths, finger sizes or which float has which width.",
+   "question": "Please provide float layout plans for floats <801> to <810> with lengths, finger sizes, and the typical section used for each float.",
+   "kind": "missing",
+   "trade": "Floats",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "FLOAT C <803>",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "2.75m WIDE FLOATS",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "1.25m WIDE FLOATS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Float D is marked Harbour Authority owned; scope is unclear",
+   "detail": "The site plan labels Float D <808> as Harbour Authority owned, yet the spec and price form make no exclusion for it. No drawing gives Float D details.",
+   "question": "Is Float D <808> in or out of the contract scope? If in, please provide its details; if out, please confirm the exclusion.",
+   "kind": "unclear",
+   "trade": "Floats",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "FLOAT D <808> - HA OWNED",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Finger float removal sentence is incomplete and unclear",
+   "detail": "Spec 01 11 00 says the Owner may temporarily remove finger floats, but the sentence stops mid-thought and points to optional item 7 without saying what is removed or who pays for it.",
+   "question": "Please complete the sentence: who removes and re-sets the finger floats, when, and under which price item is this work paid?",
+   "kind": "unclear",
+   "trade": "Floats",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "Owner may decide to temporarily remove finger floats depending on the",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Electrical scope is undefined despite transformer, pedestals and power pole",
+   "detail": "The site plan shows a main power transformer and BC Hydro service, the wharf plan shows a power pole, and float squares suggest power pedestals. No electrical drawing or spec section covers this work, but safety clauses refer to installing or modifying facilities.",
+   "question": "Is any electrical work in scope (float power pedestals, power pole, transformer or BC Hydro service)? If yes, provide the drawings and spec; if no, confirm the exclusion.",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "MAIN POWER TRANSFORMER",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "FIRE EXTINGUISHER AND POWER POLE",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 24,
+     "quote": "installing new facilities or modifying existing facilities",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Wharf deck is 'assumed' hollow-core concrete with no concrete spec",
+   "detail": "The wharf sections label the deck as concrete panels 'assumed hollow core'. The package has no concrete section and no survey of the deck, so the repair or replacement method and quantity cannot be priced.",
+   "question": "Please confirm the deck type from a condition survey, state whether the concrete panels are in scope, and provide a concrete specification if they are.",
+   "kind": "unclear",
+   "trade": "Concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "CONCRETE DECK PANELS (ASSUMED HOLLOW CORE)",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "CONCRETE DECK PANELS (ASSUMED HOLLOW CORE)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "In-water work window is named but its dates are not given",
+   "detail": "All work must be finished within the least risk fisheries window, but the spec gives no start or end dates for that window or says whether it applies to float and wharf work as well as dredging.",
+   "question": "Please provide the in-water timing window dates for Ladner and confirm which work items it applies to.",
+   "kind": "missing",
+   "trade": "General / scheduling",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "least risk fisheries window",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Mitigation measures are written for clamshell dredging only",
+   "detail": "The Material Management Plan requires single grabs and a soft start for the clamshell bucket. The variance now allows cutter suction, suction, trailing hopper, barge excavator and land-based equipment, and the MMP does not address these methods.",
+   "question": "Which mitigation measures apply to non-clamshell methods? Will the MMP be amended for the methods the contractor selects, and who obtains the approval?",
+   "kind": "conflict",
+   "trade": "Dredging and environmental",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "only use single-grabs (i.e. per cycle)",
+     "state": "found"
+    },
+    {
+     "file": 6,
+     "page": 1,
+     "quote": "Loading will be carried out using a cutter suction dredge",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Permit fees, reports and written authorization roles are not assigned",
+   "detail": "The permit names DFO as permittee, requires written authorization for any person doing the loading or disposal, and requires DGPS on every vessel. The spec gives the contractor disposal duties but is silent on fees, the four reports and the authorization.",
+   "question": "Will DFO issue the written authorization, pay the permit fee and submit the four reports and 48-hour notices? Is the contractor required to fit DGPS and supply the tracking data for each vessel?",
+   "kind": "unclear",
+   "trade": "Dredging and disposal",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 2,
+     "quote": "must be paid by the permittee",
+     "state": "picture only"
+    },
+    {
+     "file": 4,
+     "page": 2,
+     "quote": "must not be carried out by any person without written authorization from the permittee.",
+     "state": "picture only"
+    },
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "equipped with a differential global positioning system",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "Environment and Climate Change Canada (ECCC) permit requirements",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "MMP figures are captions only and dredge units lack coordinates",
+   "detail": "The MMP's load site boundary and route figures appear as captions with no drawing. The dredge units DU1 to DU9 carry no coordinates, so their fit within the permitted load site cannot be checked.",
+   "question": "Please provide Figure 1 (load site boundary) and Figure 2 (route to disposal site), and confirm that DU1 to DU9 fall within the permitted load site with corner coordinates.",
+   "kind": "missing",
+   "trade": "Dredging and environmental",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 2,
+     "quote": "Figure 1. Load Site Boundary",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "Figure 2. Route to Disposal Site",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Salt retention is 6.4 kg/m³ yet the spec calls for UC5A marine exposure",
+   "detail": "The timber spec sets salt-treated timber to UC5A (marine salt water) but gives a minimum retention of 6.4 kg/m³ with 10 mm penetration. That retention appears low for UC5A, so the treated material cost depends on which level applies.",
+   "question": "Please confirm the retention and penetration required for ACZA timbers in marine exposure, and whether the 6.4 kg/m³ figure applies to float or wharf timbers.",
+   "kind": "conflict",
+   "trade": "Timber",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 38,
+     "quote": "UC5A (Marine (salt water) applications)",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 39,
+     "quote": "minimum retention of 6.4 kg/m3 (0.40 lb. per cubic foot)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Float section units and billet sizes are not stated",
+   "detail": "The typical float sections mix nominal imperial-looking sizes (2x12, 6x6) with billet sizes given without units. The approach drawings use metric sizes, so the units on the float sections cannot be confirmed.",
+   "question": "Please state the units for the float sections and billets (48x95x25 and 35x48x18), and the billet material and density specified.",
+   "kind": "unclear",
+   "trade": "Floats",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "48x95x25 BILLET",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "35x48x18 BILLET",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 1,
+   "title": "Wharf grid dimension arithmetic does not add up",
+   "detail": "The wharf plan says eight spaces at 4000 total 33500. Eight times 4000 is 32000, so either the spacing or the overall dimension is wrong.",
+   "question": "Please confirm the correct grid spacing and overall length for grids 9 to 1 on the wharf plan.",
+   "kind": "conflict",
+   "trade": "Wharf and timber",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "8-SPACES @ 4000 = 33500",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Decking and rub board fastener schedules are truncated and unreadable",
+   "detail": "Section 05 51 00 says to secure each decking contact point with '2' and each rub board contact point with '3 152mm', with no fastener type or count. The float and approach drawings give no fastener schedule.",
+   "question": "Please complete the fastener schedule for decking and rub boards (type, size, count per contact point).",
+   "kind": "missing",
+   "trade": "Hardware and decking",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 33,
+     "quote": "Secure each contact point with 2",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 33,
+     "quote": "Secure each contact point with 3 152mm",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Drift pin quantity at pile and stringer contacts is missing",
+   "detail": "Section 06 01 00 requires galvanized drift pins at every pile and stringer contact, but the count and diameter are blank. The drawings show no connection detail for drift pins.",
+   "question": "Please state the number and diameter of drift pins at each pile and stringer contact, and show the connection on the details.",
+   "kind": "missing",
+   "trade": "Timber and hardware",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 41,
+     "quote": "x ) galvanized drift pins",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Field-treatment requirement for submerged cut timbers is incomplete",
+   "detail": "The field-treating clause for submerged cut members breaks off after 'must also' and then jumps to a fragment about roof patch mastic and copper caps. The required treatment sequence cannot be read.",
+   "question": "Please restate the complete field-treatment requirement for cut or drilled submerged timbers.",
+   "kind": "unclear",
+   "trade": "Timber",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 39,
+     "quote": "All field cut submerged timber members excluding fascia board must also",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Bolt thread standard conflicts with metric bolt sizes",
+   "detail": "Section 05 51 00 says all bolts must be National Course Thread unless shown otherwise, but the plate washer table is set out for M20, M24 and M30 metric bolts. Metric bolts are not National Course Thread.",
+   "question": "Which thread form and bolt sizes apply, imperial or metric? Please confirm the bolt schedule.",
+   "kind": "conflict",
+   "trade": "Hardware",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 31,
+     "quote": "All bolts must be National Course Thread, unless shown otherwise.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 32,
+     "quote": "M20",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Bolt torque is given in N·m and lbf·ft that do not match",
+   "detail": "Section 05 51 00 says bolts are tightened to '100 newton meters (80 lbs feet)'. 100 N·m is about 74 lbf·ft, so the two values do not agree.",
+   "question": "Please confirm the bolt torque value to be used: 100 N·m or 80 lbf·ft.",
+   "kind": "conflict",
+   "trade": "Hardware",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 32,
+     "quote": "100 newton meters (80 lbs feet)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Galvanizing coverage is given in wrong units",
+   "detail": "Section 05 51 00 gives galvanizing as '610gm/m3 (2oz/ft2)'. Coating weight is per square metre, not per cubic metre, so the required coating cannot be priced as written.",
+   "question": "Please confirm the zinc coating requirement in g/m² for all hardware and fasteners.",
+   "kind": "unclear",
+   "trade": "Hardware",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 32,
+     "quote": "610gm/m3 (2oz/ft2)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Drift pin hole undersize differs between hardware and pile sections",
+   "detail": "Section 05 51 00 requires drift pin holes 1.5 mm under size, while Section 31 09 16 requires holes 2 mm undersize. The two sections cannot both be met.",
+   "question": "Which hole undersize governs for drift pins: 1.5 mm or 2 mm?",
+   "kind": "conflict",
+   "trade": "Hardware and piles",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 32,
+     "quote": "Holes for drift pins must be 1.5 mm under size",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 50,
+     "quote": "Holes for drift pins must be 2 mm undersize",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Hydrographic survey priced per each in form but lump sum in spec",
+   "detail": "The price form prices hydrographic surveying at 4 each. Section 01 11 00 describes the item as a lump sum cost, so the bidder cannot tell whether to price four surveys or one lump sum.",
+   "question": "Please confirm the pricing basis for hydrographic surveying: lump sum or four surveys at a unit price.",
+   "kind": "conflict",
+   "trade": "Hydrographic survey",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 63,
+     "quote": "Hydrographic Surveying Each 4",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "The lump sum cost must include the supply of materials",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Pile measurement basis is in metres but priced under materials allowance",
+   "detail": "Section 31 62 19 measures piles per metre from tip to cut-off, with two alternative measurement methods. The price form has no pile line, and piles appear only inside the materials allowance at 'Materials % $100,000'.",
+   "question": "Where are piles priced, per metre under the timber pile section or inside the materials allowance? Which of Method 1 or Method 2 applies?",
+   "kind": "conflict",
+   "trade": "Timber piles",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 52,
+     "quote": "Unit of Measurement for piles: in metres",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 52,
+     "quote": "Method 2:",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 63,
+     "quote": "Materials % $100,000",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Notice periods for pile driving submittals conflict across sections",
+   "detail": "Section 31 09 16 asks for pile driving details 10 days before mobilization, but elsewhere the piling hammer specification is due two weeks before piling starts. Section 01 14 00 requires 4 weeks' notice for mobilization.",
+   "question": "Please confirm one submittal date for pile driving equipment and the hammer specification relative to mobilization and to the 4-week notice.",
+   "kind": "conflict",
+   "trade": "Pile driving",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 44,
+     "quote": "a minimum of 10 days prior to mobilization of pile driving equipment",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 46,
+     "quote": "sent at least two weeks before commencement",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 12,
+     "quote": "subject to minimum 4 week notice",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Work hours conflict: normal hours and daylight vs any shift required",
+   "detail": "Section 01 11 00 says the rig and crew work Monday to Friday, 8 am to 4 pm. Section 01 14 00 says the contractor must work whatever shifts are required to meet the completion date and normally work within daylight hours.",
+   "question": "Are the 8 am to 4 pm hours a limit for priced work, or can shift and extended hours be assumed without extra cost?",
+   "kind": "conflict",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "normal working hours of",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 17,
+     "quote": "The Contractor must work whatever shifts required",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Owner-supplied materials are referenced but none are identified",
+   "detail": "Section 01 14 00 refers to materials 'including Owner supplied materials' and makes the contractor responsible for them, but no drawing or spec section says what the Owner supplies.",
+   "question": "Does the Owner supply any materials, plant or floats for this work? If so, please list them with quantities and locations.",
+   "kind": "missing",
+   "trade": "General and materials",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 17,
+     "quote": "including Owner supplied materials",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Pile submittals go to 'Consultant' and 'Engineer' with no defined role",
+   "detail": "Section 31 09 16 has equipment approved by the 'Consultant', Section 31 62 19 sends installation procedures to the 'Consultant', and Section 01 11 00 defines the 'Engineer' as the Owner's representative. The approving party is unclear.",
+   "question": "Who approves pile equipment, installation procedures and pile acceptance: the Owner, the Engineer, the Project Authority or a consultant? Please confirm.",
+   "kind": "unclear",
+   "trade": "Pile driving",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 47,
+     "quote": "approved by the Consultant",
+     "state": "other page"
+    },
+    {
+     "file": 3,
+     "page": 52,
+     "quote": "Submit installation procedures to Consultant",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Pile acceptance and blow-count criteria are left to the Engineer",
+   "detail": "Minimum penetration and refusal blow count for bearing, fender and batter piles are 'to be determined by the Engineer', and the target set criteria will be given later. Cost of re-driving and extra piles depends on these criteria.",
+   "question": "Please provide the minimum penetration and refusal criteria now, for each pile type.",
+   "kind": "missing",
+   "trade": "Pile driving",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 48,
+     "quote": "to be determined by the Engineer",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Health and safety jurisdiction is split between federal and BC rules",
+   "detail": "Section 01 35 29.06 requires compliance with the BC Workers Compensation Act and also with the Canada Labour Code. Section 01 14 00 says all work follows WorkSafe BC rules, so the governing regime is unclear.",
+   "question": "Which jurisdiction governs site safety for this work, federal or BC? Please confirm the governing regulation and the authority to be notified.",
+   "kind": "unclear",
+   "trade": "Health and safety",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 21,
+     "quote": "Comply with Workers Compensation Act, B.C.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 21,
+     "quote": "Comply with Canada Labour Code",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Brow log, anchor chain and chain ladder have no material specification",
+   "detail": "The wharf drawings show a Ø508 brow log, Ø19 brow log anchor chain and chain ladders, and the repair list includes brow logs and ladders. No spec section gives the brow log species, treatment, anchor chain grade or ladder material.",
+   "question": "Please specify the brow log species and treatment, anchor chain size and grade, and chain ladder material for this work.",
+   "kind": "missing",
+   "trade": "Wharf",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "Ø19 BROW LOG ANCHOR CHAIN",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "brow logs, ladders",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Wheel guards, fender chocks and corbels are not sized or specified",
+   "detail": "The wharf sections show wheel guards 292x191, fender chocks 279x191 and corbels, but no spec section covers them. The timber spec lists chocks in the creosote substructure group, which may or may not fit fender chocks.",
+   "question": "Please confirm the treatment (creosote or ACZA) and sizes for wheel guards, fender chocks and corbels, and whether all are in the repair scope.",
+   "kind": "unclear",
+   "trade": "Timber",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "FENDER CHOCK",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 38,
+     "quote": "chocks",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Approach stringer dimension is written two ways, 90x190 and 190X90",
+   "detail": "Approach drawing A2 gives the stringer as 90x190 and the section on A3 gives it as 190X90. The orientation of the member (width by depth) cannot be confirmed.",
+   "question": "Please confirm the stringer size and orientation: 90 mm wide by 190 mm deep, or the reverse?",
+   "kind": "conflict",
+   "trade": "Timber",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "90x190",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "190X90",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Float joists, stringers and flanges: creosote or ACZA is unclear",
+   "detail": "Section 06 01 00 puts stringers, joists, flanges and crossties in the creosote substructure group, but puts float superstructure, including decking and rub boards, in ACZA. The float sections show 6x6 joists and 6x8 flanges, which fall between the two groups.",
+   "question": "Please confirm the treatment for float joists, stringers, flanges and cross ties (creosote or ACZA).",
+   "kind": "unclear",
+   "trade": "Floats and timber",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 38,
+     "quote": "All substructure dimensional timbers",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 38,
+     "quote": "All float superstructure elements including decking, rub board, guards, bull rails, risers must be ACZA treated",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "TYPICAL FLOAT SECTIONS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "Spec calls for UHMW liners, pontoon webbing and mooring wells not drawn",
+   "detail": "Sections 05 51 00 describes UHMW liners, mooring wells and pontoon webbing with stainless washers. No drawing shows these items, so it is unclear whether they form part of the work.",
+   "question": "Are UHMW liners, mooring wells and pontoon webbing part of this contract? If yes, please show where they go on the drawings.",
+   "kind": "unclear",
+   "trade": "Floats and piles",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 33,
+     "quote": "Secure pontoon webbing to top of each crosstie",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 2,
+   "title": "No staging or laydown area is designated for materials and plant",
+   "detail": "Section 01 14 00 says the contractor may not occupy ground outside the Harbour Authority property. The site plan shows parking and roadway, but no area is set aside for storage of timber, floats or the dredge barge.",
+   "question": "Which area on site may the contractor use for laydown, float storage and the dredge barge? Please mark it on the site plan.",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 17,
+     "quote": "The Contractor must not enter on nor occupy",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "PARKING",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 2,
+   "title": "Plan sheets carry no scale, so quantities cannot be taken off",
+   "detail": "The wharf and approach plans are marked NTS, and the site plan has no scale bar. Lengths of floats, fingers, piles and decks are not fully dimensioned, so quantities can only be taken from dimensions that are shown.",
+   "question": "Please issue plan sheets at a stated scale, or dimension all members needed to take off quantities.",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "NTS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 2,
+   "title": "Pile driving capacity limit of 456 mm is below the 508 mm brow log",
+   "detail": "Optional pile driving is described for piles up to 456 mm diameter and 18 m long. The wharf drawings show a 508 mm brow log, and it is unclear whether brow logs are to be driven or handled by this rig.",
+   "question": "Are the 508 mm brow logs to be driven or handled by the pile rig? If so, does the 456 mm limit need to change?",
+   "kind": "unclear",
+   "trade": "Pile driving",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 9,
+     "quote": "piles up to 456mm in diameter and 18m long",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "ø508 BROW LOG",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 2,
+   "title": "Survey coordinate system uses NAD83 CSRS but spec asks for UTM",
+   "detail": "The survey note gives horizontal positions in NAD83 CSRS, while Section 01 11 00 requires UTM-georeferenced drawings. The UTM zone is not stated, so the grid for the deliverables is not set.",
+   "question": "Which UTM zone should the hydrographic deliverables use, and is it NAD83 CSRS?",
+   "kind": "unclear",
+   "trade": "Hydrographic survey",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "UTM georeferenced",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 14,
+     "quote": "HORIZONTAL POSITIONS ARE REFERENCED TO NAD83 CSRS DATUM.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 2,
+   "title": "45-day air-dry for treated timber is not scheduled against the works",
+   "detail": "Section 06 01 00 says treated timber in contact with seawater must air-dry 45 days before contact. The 4-week mobilization notice and the February 28, 2027 completion date do not show when timber must be ordered and treated.",
+   "question": "Will the Owner accept the treatment lead time in the schedule, or is the timber to be supplied pre-dried? Please state the lead time assumed.",
+   "kind": "unclear",
+   "trade": "Timber",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 39,
+     "quote": "must be allowed to air-dry for 45 days prior to contact with seawater",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Barge, scow and tug for dredge material are not assigned to anyone",
+   "detail": "Spec 01 11 00 requires dredged material to be stored on a barge before disposal, and the permit allows hopper or flat scows. Neither the spec nor the drawings say who supplies or pays for the barge, scow or tug, or how many are needed.",
+   "question": "Will the contractor supply the barge, scow and tug for both loading and disposal, or will the Owner supply any of them? Please state the number and size of barges assumed.",
+   "kind": "unclear",
+   "trade": "Dredging and marine transport",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "must be stored on a barge",
+     "state": "found"
+    },
+    {
+     "file": 6,
+     "page": 1,
+     "quote": "hopper scow/barge",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "No vertical accuracy or tolerance is given for the dredged surface",
+   "detail": "The dredge plan sets a -4.5 m design depth and boxed units, but no vertical tolerance, overdepth or allowable high spot is stated for the finished surface. A dredger cannot know how close to -4.5 m the bottom must finish.",
+   "question": "What vertical tolerance applies to the finished dredge surface, both high and low, and how is it measured?",
+   "kind": "missing",
+   "trade": "Dredging",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 16,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Silt curtains are optional in wording but no quantity or condition is set",
+   "detail": "The MMP says silt curtains should be available and used only if the environmental monitor deems them feasible. No length, depth or placement is given, so the bidder cannot know whether to price them.",
+   "question": "Are silt curtains required for this work? If so, please state the length, depth and locations, and who decides whether they are used.",
+   "kind": "unclear",
+   "trade": "Dredging and environmental",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "Silt curtains should be available on site and used if deemed feasible by the environmental monitor.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Indigenous monitors and archaeology work are conditional with no owner",
+   "detail": "The MMP says Indigenous monitors will be present if the site is near a culturally important site, and that an archaeology assessment should be done for each site. It does not say whether the assessment is done, who does it, or who pays for monitors and chance-find training.",
+   "question": "Has an archaeology assessment been done for this site? Will Indigenous monitors be provided by the Owner, and what is the contractor's role and cost?",
+   "kind": "unclear",
+   "trade": "Environmental and archaeology",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 4,
+     "quote": "Indigenous monitors will be present if the site is located near a culturally important site.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 4,
+     "quote": "An archeology assessment should be conducted for each site",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Monitoring programs are referenced but none are specified",
+   "detail": "The pile driving section requires the contractor to submit 'any results of monitoring programs', but no monitoring program (vibration, noise, water quality or turbidity) is defined in the spec or drawings.",
+   "question": "Which monitoring programs are required during pile driving and dredging, what parameters, and who installs and reads them?",
+   "kind": "missing",
+   "trade": "Environmental",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 45,
+     "quote": "any results of monitoring programs",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Bracing is to be installed as indicated, but no bracing is drawn",
+   "detail": "Section 31 62 19 says to install bracing as indicated, but the approach drawings show no bracing. Only the wharf batter piles have bracing drawn.",
+   "question": "Is bracing required on the approaches? If so, please show the bracing layout, member sizes and connections.",
+   "kind": "missing",
+   "trade": "Timber and piles",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 55,
+     "quote": "Install bracing as indicated.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Temporary falsework and shoring are required but not shown or assigned",
+   "detail": "Section 01 35 29.06 requires falsework to be designed and built to CSA S269, and the general conditions give the contractor sole design responsibility for temporary works. No temporary support for cap, deck or stringer replacement is shown, so cost and design responsibility are unclear.",
+   "question": "Will the contractor design and pay for temporary support when replacing caps, stringers or decks? If the Owner expects a particular temporary support scheme, please show it.",
+   "kind": "unclear",
+   "trade": "Temporary works",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 24,
+     "quote": "Design and construct falsework in accordance with CSA S269.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "Spliced pile design is required but who engages the engineer is unclear",
+   "detail": "Section 31 62 19 allows spliced piles only when authorized, and then requires design details signed and stamped by a BC professional engineer. The spec does not say whether the Owner or the contractor engages and pays the engineer, or whether splices are priced.",
+   "question": "Will splicing be authorized, and who engages and pays the professional engineer for splice design?",
+   "kind": "unclear",
+   "trade": "Timber piles",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 53,
+     "quote": "submit design details of splice complete with signature and stamp of qualified professional engineer",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Blocking and shims are required but no sizes or quantities are shown",
+   "detail": "Section 06 01 00 says creosote treated blocking and shims must be supplied by the contractor when caps are replaced, but no drawing shows shims, and their sizes and quantities are not stated.",
+   "question": "Please give the size, treatment and quantity of blocking and shims to be supplied for cap replacement, or state the allowance to price against.",
+   "kind": "missing",
+   "trade": "Timber",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 41,
+     "quote": "Creosote treated blocking and shims must be supplied by the Contractor.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Approach superstructure treatment is not stated, only float superstructure",
+   "detail": "The ACZA requirement names float superstructure only. The approach decks, rails, guard rails and posts (40x292, 38x140, 90x146, 89x89) are not named as float or approach, so their treatment is not clear.",
+   "question": "Are the approach decking, rails, guard rails and posts treated as ACZA salt-treated timber? Please confirm for each approach member.",
+   "kind": "unclear",
+   "trade": "Timber",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 38,
+     "quote": "Salt-treated Materials",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Flotation billet product and density are not specified",
+   "detail": "The material list and the float sections include flotation billets, but no spec gives the billet material, density, buoyancy or product. Floatation repairs cannot be priced without them.",
+   "question": "Please specify the flotation billet product, density and buoyancy, or name an approved product.",
+   "kind": "missing",
+   "trade": "Floats",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 11,
+     "quote": "flotation billets",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "Painting and pressure washing are in scope but not specified",
+   "detail": "The ground crew scope lists pressure washing, painting and floatation work, but no spec section gives paint type, coats, surface preparation or wash requirements. The timber section only mentions acceptable finishes.",
+   "question": "Is painting in scope? If yes, please state paint type, number of coats, colour and surface preparation for each element.",
+   "kind": "missing",
+   "trade": "Painting",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "pressure washing, painting and floatation",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "Miscellaneous metals are listed but no metal items are specified",
+   "detail": "The materials item includes miscellaneous metals, and the disposal item includes disposal of miscellaneous metals. No metal item, such as plates, brackets, angles, anchors or straps, is shown or specified.",
+   "question": "Which metal items are to be supplied, and what are their sizes, finishes and quantities?",
+   "kind": "missing",
+   "trade": "Metals",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 11,
+     "quote": "miscellaneous metals",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 3,
+   "title": "Materials and disposal allowances have no quantity basis",
+   "detail": "Materials is priced at a $100,000 allowance and disposal at a $50,000 allowance, each with a mark-up. Neither allowance states a quantity, list of items or weight of waste, so the bidder cannot test whether the allowance is reasonable.",
+   "question": "Please state the basis of the $100,000 materials allowance and the $50,000 disposal allowance, including the expected quantities.",
+   "kind": "unclear",
+   "trade": "General and disposal",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 63,
+     "quote": "Disposal % $50,000",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 3,
+   "title": "Derrick crane and lifting plant for floats and piles not defined",
+   "detail": "The wharf plan shows a wharf derrick crane, but the spec gives no lifting requirement. It is unclear whether the crane is to be used, protected, repaired or removed, and what lifting plant the contractor must supply for floats and piles.",
+   "question": "Is the wharf derrick crane to be used, protected or removed? If the contractor must supply lifting plant, please state the capacity and reach needed.",
+   "kind": "unclear",
+   "trade": "Lifting and plant",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "WHARF DERRICK CRANE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 3,
+   "title": "Tidal data supply is assigned to the contractor without a source",
+   "detail": "Section 01 14 00 requires the contractor to understand tide cycles and supply accurate hourly tidal elevation data while working. No tide gauge, benchmark or Owner source is named.",
+   "question": "Will the Owner supply the tide data, or must the contractor install its own gauge? If the contractor, what datum and benchmark should be used?",
+   "kind": "unclear",
+   "trade": "Survey and marine",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 14,
+     "quote": "supply accurate hourly tidal elevation data",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 3,
+   "title": "Temporary access to floats during works is not provided for",
+   "detail": "Section 01 14 00 requires 24 hours' notice for work that may interrupt harbour operations, including access to floats. It does not say how boat owners will reach their berths while floats are being repaired or relocated.",
+   "question": "Must the contractor provide temporary walkways or float access during repairs, and is temporary access part of the price?",
+   "kind": "unclear",
+   "trade": "Floats and general",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 18,
+     "quote": "including access to floats",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 3,
+   "title": "Water source for onshore and wash work is left to the contractor",
+   "detail": "Section 01 14 00 requires the contractor to make its own arrangements for water and electricity. Pressure washing, concrete and timber work all need water, but no Owner hydrant or water point is shown on the site plan.",
+   "question": "Is a water source available on site, and where? If not, is the contractor to bring water in?",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 15,
+     "quote": "make their own arrangements for supply of water and electricity",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 3,
+   "title": "Subcontractor divisions are referenced but none are listed",
+   "detail": "The listing of subcontractors requires the bidder to name subcontractors for each division of the work. The appendix table has blank division numbers and the package does not define the divisions.",
+   "question": "Please list the divisions of work for which subcontractor and supplier names are required.",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 65,
+     "quote": "Division",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 3,
+   "title": "Fish habitat and eelgrass locations are referenced but not shown",
+   "detail": "Section 31 62 19 requires water-borne equipment to be positioned to avoid identified fish habitat, such as eelgrass. The drawings and survey show no eelgrass or habitat areas, so the bidder cannot plan anchor and spud locations.",
+   "question": "Please show the eelgrass and fish habitat areas, and any anchor or spud restrictions, on the plans.",
+   "kind": "missing",
+   "trade": "Environmental and marine",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 55,
+     "quote": "identified fish habitat (i.e. eelgrass)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 3,
+   "title": "Buoys and markers are required but quantity and positions are not given",
+   "detail": "Section 01 35 29.06 requires the contractor to place and maintain buoys, markers and lights to define work and disposal areas. No buoy count, positions or type is given.",
+   "question": "How many buoys and markers are required, where, and of what type? Does the Owner or the Harbour Authority supply any?",
+   "kind": "missing",
+   "trade": "Marine",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 20,
+     "quote": "Place and maintain buoys, markers and lights required to define work and disposal areas.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 3,
+   "title": "Light marking rules conflict: International Rules versus Harbour Master",
+   "detail": "Section 01 35 29.06 says floating equipment must be lit under the International Rules of the Road, and later says it must be lit under the King's Harbour Master's requirements and directives. The two requirements may differ.",
+   "question": "Which lighting and marking requirement governs floating plant: the International Rules of the Road or the Harbour Master's directives? Please provide the Harbour Master's requirements.",
+   "kind": "conflict",
+   "trade": "Marine",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 20,
+     "quote": "Mark floating equipment with lights in accordance with International Rules of Road",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 21,
+     "quote": "requirements and directives of King's Harbour Master",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 3,
+   "title": "Wood waste percentage is visually estimated with no check or basis",
+   "detail": "The MMP says the percentage of wood waste in each dredge load is visually estimated and recorded. Wood waste affects the disposal class and tracking, and no check or sampling method is given.",
+   "question": "Who verifies the visual wood waste estimate, and does the wood waste percentage change the disposal rate or the disposal allowance?",
+   "kind": "unclear",
+   "trade": "Dredging and disposal",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "visually estimated at the time of dredging",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 3,
+   "title": "Fencing for stored materials is required but no length or location is given",
+   "detail": "Section 01 14 00 requires the contractor to fence any stored material accessible to the public, but the site plan shows no storage area and gives no fence length.",
+   "question": "Where will materials be stored and what length of fence is expected? Please mark the storage and fence locations on the site plan.",
+   "kind": "missing",
+   "trade": "General and fencing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 17,
+     "quote": "provide fencing around any stored materials",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 3,
+   "title": "Pile head and toe protection method is required but no detail is given",
+   "detail": "Section 31 62 19 requires the contractor to submit the method of pile head and toe protection during driving. No protection detail is drawn and no method is named in the spec.",
+   "question": "Please give the required pile head and toe protection (for example cushion, helmet or driving shoe), or state that the contractor chooses the method.",
+   "kind": "missing",
+   "trade": "Pile driving",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 55,
+     "quote": "Submit details of proposed method of pile head and toe protection during driving",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Bid security submission route conflicts: electronic bond or paper to Ottawa",
+   "detail": "SI04 says paper bid security must be received by closing at the Ottawa procurement hub if the bidder does not use an electronic format. GI09 and GI02 require the complete bid, including security, to be submitted electronically by email.",
+   "question": "How should bid security be delivered: electronically by email, or as paper security to the Ottawa address? Please confirm which route is accepted.",
+   "kind": "conflict",
+   "trade": "General and bonding",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "Should a bidder choose to submit their bid security in a format other than an electronic format",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "Bids must be submitted electronically by email to the bid receiving email address",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Facsimile revisions allowed in GI10 but facsimile submissions refused in GI09",
+   "detail": "GI09 says facsimile submissions will not be accepted, while GI10 says a bid may be revised by letter or facsimile before closing.",
+   "question": "May a bid revision be sent by facsimile, or only electronically or by letter?",
+   "kind": "conflict",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "Facsimile submissions will not be accepted.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "may be revised by letter or facsimile",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Floating Plant Appendix referenced but not in the bid package",
+   "detail": "GI06 requires non-Canadian dredges or floating plant to have a certificate of qualification that must accompany the bid, and points to a Floating Plant Appendix of the Bid and Acceptance Form. The appendices in the package are 1 to 4 and none is a floating plant appendix.",
+   "question": "Please issue the Floating Plant Appendix referred to in GI06, or confirm that no such form is required.",
+   "kind": "missing",
+   "trade": "Dredging and marine plant",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "Floating Plant Appendix of the Bid and Acceptance Form",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Unclear whether any float or wharf repair is mandatory",
+   "detail": "The Statement of Work says the scope 'may also include float and wharf repairs as optional items', and the price form prices only dredging and disposal as mandatory. A bidder cannot tell whether any repair work must be done under the base price.",
+   "question": "Is any float or wharf repair work mandatory under the base contract, or are all repairs optional items that Canada may or may not award?",
+   "kind": "unclear",
+   "trade": "General and wharf/float repairs",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 69,
+     "quote": "as optional items",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "Earliest on-site start date is not given",
+   "detail": "Section 01 14 00 says off-site work may begin immediately upon award, but mobilization needs 4 weeks' notice and Harbour Authority approval. No earliest on-site start is stated against the February 28, 2027 completion date.",
+   "question": "What is the earliest date on which the contractor may start work on site, and what is the latest date for mobilization to still meet February 28, 2027?",
+   "kind": "missing",
+   "trade": "General and scheduling",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 12,
+     "quote": "All off-site work may commence immediately upon award.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Late completion damages have no daily rate or basis",
+   "detail": "GC5.10 makes the contractor pay Canada's costs of delay, including staff salaries and loss of use, but states no daily rate or cap. The bidder cannot price the risk of delay.",
+   "question": "Will a fixed daily amount apply for late completion, or will actual costs be assessed? If a daily rate applies, please state it.",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 38,
+     "quote": "all salaries, wages and travelling expenses incurred by Canada",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 4,
+   "title": "Day-rate items have no trigger or basis for the 10-day quantity",
+   "detail": "Optional items 7 and 8 are priced at 10 days each. The spec says the rig is used 'where specified by the Owner' and the ground crew completes scope 'identified by the Owner', but nothing states when a day is called or how many days are expected.",
+   "question": "What trigger calls out the dredge and pile driving rig and the ground crew day rates, and is 10 days an estimate or a minimum?",
+   "kind": "unclear",
+   "trade": "General and day-rate work",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 62,
+     "quote": "Dredging and Pile Driving Rig Day Rate Days 10",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "where specified by the Owner",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 4,
+   "title": "Municipal permits for Delta are not identified",
+   "detail": "GC1.8.3 requires the contractor to tender building permit fees to the municipal authority before work starts, but no Delta permit is named, and GI05 excludes special development charges. The bidder cannot tell whether a municipal permit or fee applies.",
+   "question": "Which municipal permits (City of Delta or other) apply to this work, and does any building permit fee need to be tendered?",
+   "kind": "unclear",
+   "trade": "General and permits",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "tender to a municipal authority an amount",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 4,
+   "title": "Provincial sales tax on materials is not clearly in or out of the price",
+   "detail": "GC1.8.12 says the contractor must pay applicable provincial sales tax, including on material incorporated into real property. GI04 excludes applicable taxes from the bid, so it is unclear whether the PST on materials must be included in unit prices or the materials allowance.",
+   "question": "Should provincial sales tax on materials incorporated into the work be included in the unit prices and the materials allowance, or is it added at invoice?",
+   "kind": "unclear",
+   "trade": "General and materials",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "The Contractor must pay applicable provincial sales tax",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 4,
+   "title": "Sediment contamination testing is required but no data is provided",
+   "detail": "The MMP says the contaminant levels of the dredged material must meet the Disposal at Sea criteria, and the permit covers rock, gravel, sand, silt and clay. No sediment chemistry or grain-size test results are in the package.",
+   "question": "Please provide the sediment chemistry and grain-size results for the dredge units, and say who will test each load before disposal.",
+   "kind": "missing",
+   "trade": "Dredging and environmental",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 4,
+     "quote": "the contaminant levels will meet the criteria stipulated",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "rock, gravel, sand, silt",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 4,
+   "title": "No geotechnical or subsurface report for piles and dredge material",
+   "detail": "Pile driving and dredging depend on soil conditions, and the permit includes rock in the dredge material. The ITT says Canada does not warrant any subsurface report, and no geotechnical report is included, so pile tip and dredge difficulty cannot be assessed.",
+   "question": "Is a geotechnical or subsurface report available for the wharf, approaches and dredge area? If so, please issue it; if not, please say so.",
+   "kind": "missing",
+   "trade": "Geotechnical and pile driving",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 40,
+     "quote": "Canada does not warrant the content expressed in any subsurface report",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 4,
+   "title": "Disposal route for creosote-treated timber and piles is not classified",
+   "detail": "Section 31 62 19 says treated wood must go to a sanitary landfill and must not be incinerated or recycled, but creosote-treated piles and brow logs may be regulated as hazardous waste. The spec does not say how they are classified or where they are disposed.",
+   "question": "Are creosote-treated piles and brow logs to be disposed of as hazardous or non-hazardous waste, and which disposal facility is designated?",
+   "kind": "unclear",
+   "trade": "Waste disposal",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 53,
+     "quote": "Dispose of treated wood, end pieces, wood scraps and sawdust at sanitary landfill",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 4,
+   "title": "Testing costs and failed-test retreatment responsibility are not stated",
+   "detail": "The Owner may carry out testing of materials, including core sampling at the treatment plant, and a testing lab is designated by the Owner. The spec does not say who pays for testing, or who pays for retreatment or replacement of material that fails.",
+   "question": "Who pays for material testing and core sampling, and who pays for re-treatment or replacement of material that fails?",
+   "kind": "unclear",
+   "trade": "Timber testing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 36,
+     "quote": "The Owner may carry out testing of materials, including core sampling",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 4,
+   "title": "Other contractors may be sent to site with no list of planned works",
+   "detail": "GC3.7 reserves Canada's right to send other contractors or workers onto the site, and the contractor must coordinate with them. No other works are identified, so the coordination effort cannot be priced.",
+   "question": "Are other contractors or workers, including BC Hydro or the Harbour Authority, expected on site during the work? If so, what work and when?",
+   "kind": "unclear",
+   "trade": "General and coordination",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 30,
+     "quote": "Canada reserves the right to send other contractors or workers",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 4,
+   "title": "Site access routes, gates and crane access are not defined",
+   "detail": "The spec says general site access must be coordinated with the Owner, but no access route, gate, truck turning area or crane access to the floats and wharf is shown on the site plan.",
+   "question": "Please show the site access route, gates, truck and crane access, and any restrictions on hours or weight through the parking area and roadway.",
+   "kind": "missing",
+   "trade": "General and access",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 14,
+     "quote": "General site access must be coordinated with the Owner.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 4,
+   "title": "Harbour standing orders and site rules are referred to but not provided",
+   "detail": "The ITT requires the contractor to comply with security measures, standing orders, policies and other rules in force at the site, but none are provided in the package.",
+   "question": "Please provide the harbour standing orders, site rules and security measures in force at Ladner Harbour.",
+   "kind": "missing",
+   "trade": "General and site rules",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 59,
+     "quote": "standing orders, policies or other rules in force at the site",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 4,
+   "title": "Builder's risk limit depends on Canada-supplied materials not declared",
+   "detail": "The Builder's Risk limit must be at least the contract value plus any declared value of material and equipment supplied by Canada. No declared value is given, so the insurance limit cannot be set.",
+   "question": "Does Canada supply any material or equipment with a declared value? If so, please state the value so the Builder's Risk limit can be set.",
+   "kind": "missing",
+   "trade": "Insurance",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 68,
+     "quote": "declared value (if any) set forth in the contract documents",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 4,
+   "title": "Berth closures and out-of-service limits are not defined",
+   "detail": "Section 01 14 00 says the harbour remains in operation and the contractor must interfere as little as possible with berthing spaces, but no maximum number of berths or floats that may be out of service at one time is given.",
+   "question": "What is the maximum number of berths or floats that may be out of service at any time, and are any full shutdowns permitted?",
+   "kind": "unclear",
+   "trade": "Harbour operations",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 13,
+     "quote": "interfere as little as possible with the use of berthing spaces",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 4,
+   "title": "Existing utilities and services are not shown on any plan",
+   "detail": "The spec makes the contractor responsible for damage to overhead, underwater and underground utilities, but no site plan shows service runs, pedestals, power lines, water lines or underground services.",
+   "question": "Please show the existing utilities and services (overhead, underwater and underground) on the site plan, with their owners and locating requirements.",
+   "kind": "missing",
+   "trade": "Utilities",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 16,
+     "quote": "The Contractor must be responsible for any damage to overhead, underwater and/or underground utilities",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 4,
+   "title": "Pre-construction condition survey of floats and wharf is not required",
+   "detail": "The spec requires protection of existing structures and makes the contractor pay for any damage it causes. There is no pre-construction condition survey, so the existing condition of the floats and wharf is not recorded against which damage would be measured.",
+   "question": "Will a joint pre-construction condition survey of the floats, approaches and wharf be carried out before work starts?",
+   "kind": "missing",
+   "trade": "General and protection",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 15,
+     "quote": "Existing structures, adjacent marine facilities, roads, services, piping or equipment within the work area which are not to be replaced must be properly protected",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 4,
+   "title": "Hot work authorization and fire watch responsibility are not assigned",
+   "detail": "The spec says hot work requires authorization before any welding, cutting or torch work, but does not say who gives the authorization, who provides the fire watch or extinguishers, or who pays for them.",
+   "question": "Who issues hot work authorization and provides fire watch and extinguishers on the floats and wharf, and is this cost included in the contractor's price?",
+   "kind": "unclear",
+   "trade": "Health and safety",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 25,
+     "quote": "Obtain authorization before any welding, cutting or any other hot work operations can be carried out on site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 4,
+   "title": "Hazardous products to be used are not listed for MSDS and disposal",
+   "detail": "The spec requires the contractor to advise the Project Authority of hazardous products before use and to submit MSDS sheets. Creosote, copper naphthenate, roof patch mastic and paints are expected but no product list is given.",
+   "question": "Please list the hazardous products expected for this work (for example creosote, copper naphthenate, mastic and paints) so the contractor can plan and price their handling and disposal.",
+   "kind": "missing",
+   "trade": "Health and safety and materials",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 23,
+     "quote": "Advise Project Authority beforehand of the product(s) intended for use.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 4,
+   "title": "Inspection hold points before cap and pile work are not scheduled",
+   "detail": "The spec says the Owner or Engineer must inspect pile heads and approve before a new cap is installed, and that the contractor must notify the Owner of inspections. No hold points, notice periods or inspection schedule are given, so waiting time cannot be planned.",
+   "question": "What inspection hold points apply to pile heads, caps, piles and final works, and what notice period is required for each inspection?",
+   "kind": "missing",
+   "trade": "Timber and inspection",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 40,
+     "quote": "wait for approval before installing the new cap.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 4,
+   "title": "Extended warranty list is required before completion but no warranty terms are stated",
+   "detail": "GC3.13 requires the contractor to list all extended warranties and guarantees before the Certificate of Completion, and to transfer them to Canada. The spec does not say which products (treated timber, floats, billets, hardware) carry manufacturer warranties.",
+   "question": "Which products are expected to carry manufacturer or extended warranties, and for how long? Please state the warranty period expected for treated timber and flotation.",
+   "kind": "unclear",
+   "trade": "Warranty",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 32,
+     "quote": "provide, to Canada prior to the issuance of the Certificate of Completion, a list of all extended warranties",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "turn": 5,
+   "title": "Maximum time a float or wharf section may be out of service is not stated",
+   "detail": "The spec requires 24 hours' notice for work that interrupts harbour operations, including access to floats, but gives no maximum duration for any float, finger or wharf section to be out of service. Boat owners' access cannot be planned without it.",
+   "question": "What is the longest a single float, finger or wharf section may be out of service, and is there a maximum total over the contract?",
+   "kind": "missing",
+   "trade": "Floats and harbour operations",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 18,
+     "quote": "minimum 24 hours notice for work that may interrupt harbour operations including access to floats",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "turn": 5,
+   "title": "No condition assessment of existing piles, caps and floats",
+   "detail": "The drawings show repair details but no condition survey of existing piles, caps, decking or float billets. The spec only requires the Owner or Engineer to inspect pile heads after removal, so the extent of repair cannot be priced from the package.",
+   "question": "Has a condition assessment been carried out for the piles, caps, decking, billets and wharf deck? If so, please issue the report; if not, please say so.",
+   "kind": "missing",
+   "trade": "Condition assessment",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 40,
+     "quote": "allow the Owner or Engineer to inspect the condition of the pile heads",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "turn": 5,
+   "title": "Ownership and salvage of removed items is given to the contractor",
+   "detail": "Section 01 14 00 says material designated to be replaced or removed becomes the contractor's property. The spec does not say whether any removed item, such as wheel guards, hardware, fittings or sound timber, is to be salvaged or returned to the Owner.",
+   "question": "Are any removed items to be salvaged, stockpiled or returned to the Owner? If so, please list them and the delivery location.",
+   "kind": "unclear",
+   "trade": "Demolition and salvage",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 16,
+     "quote": "All material designated to be replaced or removed will become the property of the Contractor",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "turn": 5,
+   "title": "Storage of removed material before haul-out is not addressed",
+   "detail": "Replaced items, cut-offs and waste must be disposed of by the contractor, but the spec does not say where removed material may be stored on site, how long it may stay, or whether it must be stored on the barge or on land.",
+   "question": "Where may removed timber, piles, billets and metal be stored before disposal, and for how long?",
+   "kind": "missing",
+   "trade": "Demolition and waste",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 16,
+     "quote": "All replaced items, cut-offs and waste material must be disposed by the Contractor",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "turn": 5,
+   "title": "Wharf access during brow log replacement is not defined",
+   "detail": "The wharf plan shows a Ø508 brow log at the landward end of the wharf. Replacing it will affect the only vehicle or foot access to the wharf, but the drawings and spec say nothing about how access is maintained during the work.",
+   "question": "How must access to the wharf be maintained while the brow log is replaced, and is a temporary access or closure period allowed?",
+   "kind": "unclear",
+   "trade": "Wharf",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "ø508 BROW LOG",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "turn": 5,
+   "title": "Storage building and wharfinger's office access during works is not addressed",
+   "detail": "The site plan shows a storage building <951> and the wharfinger's office <952> next to the work area. Neither the drawings nor the spec say whether these buildings stay in use, whether access to them must be kept, or whether they may be used by the contractor.",
+   "question": "Will the storage building and wharfinger's office remain in use during the works, and must access to them be kept open at all times?",
+   "kind": "unclear",
+   "trade": "General and site",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "STORAGE BUILDING",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "turn": 5,
+   "title": "Parking loss during works is not addressed",
+   "detail": "The site plan shows parking along the shore, and the harbour uses it for vehicles and trailers. The spec does not say whether any parking can be taken for storage or work, or whether it must stay available to harbour users.",
+   "question": "How many parking spaces must stay available to harbour users during the works, and may the contractor use any of the parking area?",
+   "kind": "unclear",
+   "trade": "General and site",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "PARKING",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "turn": 5,
+   "title": "Navigation fairway width and depth to be kept open are not dimensioned",
+   "detail": "Section 01 14 00 requires the contractor to avoid interfering with berthing spaces, fairways and passages, but no minimum fairway width or depth is shown. Barges and the dredge will need to pass through open water.",
+   "question": "What minimum fairway width and depth must be kept open for navigation during the works, and where is it?",
+   "kind": "missing",
+   "trade": "Marine and navigation",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 13,
+     "quote": "fairways and passages",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "turn": 5,
+   "title": "Noise by-law hours and limits are referenced but not stated",
+   "detail": "The spec requires compliance with local or other noise by-laws, but no Delta by-law hours, decibel limits or quiet periods are given. Pile driving and dredging hours cannot be planned without them.",
+   "question": "What noise by-law hours and limits apply to pile driving and dredging at this site, and is there a quiet period the Owner requires?",
+   "kind": "missing",
+   "trade": "Noise and general",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 12,
+     "quote": "Noise By Laws",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "turn": 5,
+   "title": "Overnight site security is required but who provides it is not stated",
+   "detail": "Section 01 35 29.06 requires the site to be secured at night as deemed necessary, and the spec requires fencing and barriers for public safety. The spec does not say whether a night guard, lighting or monitored security is required, or who provides it.",
+   "question": "Is a night security guard, lighting or monitoring required for the site, and who provides and pays for it?",
+   "kind": "unclear",
+   "trade": "Security",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 20,
+     "quote": "Secure site at night time as deemed necessary to protect site against entry",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "turn": 5,
+   "title": "Moving berthed boats is required but who moves them is not stated",
+   "detail": "The spec requires 48 hours' notice for work that needs vessels moved, but does not say who moves berthed boats owned by others, who pays, or what happens if an owner cannot be reached.",
+   "question": "Who moves boats belonging to others that are in the way of the work, and who pays for the moves? Will the Harbour Authority provide the moves?",
+   "kind": "unclear",
+   "trade": "Marine and harbour operations",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 18,
+     "quote": "minimum 48 hours notice for work that requires vessels to be moved",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "turn": 5,
+   "title": "Notice to berth holders and tenants is not assigned",
+   "detail": "The harbour is to remain in operation during the work, but no one is named to tell berth holders, tenants or the public about the works, or to hold the notice list.",
+   "question": "Who notifies berth holders, tenants and the public of the works and the closures, and who keeps the notice list?",
+   "kind": "unclear",
+   "trade": "General and communication",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 13,
+     "quote": "The harbour is expected to be remain in operation during the work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "turn": 5,
+   "title": "Mooring and anchorage area for idle barges and dredge is not shown",
+   "detail": "The MMP says anchors and spuds should avoid sensitive aquatic habitats, and the barges and dredge will need to stay somewhere when not working. No mooring or anchorage area is shown on the plans.",
+   "question": "Where may the dredge and barges moor or anchor when idle, and what anchor and spud locations are acceptable?",
+   "kind": "missing",
+   "trade": "Marine",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "Anchors and spuds should avoid sensitive aquatic habitats.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "turn": 5,
+   "title": "Fisheries Act authorization for in-water work is not provided",
+   "detail": "The spec requires the contractor to follow the Fisheries Act and avoid releasing deleterious material. No Fisheries Act authorization, DFO work-in-water notice or conditions are included, so the mitigation cost is not known.",
+   "question": "Has a Fisheries Act authorization or DFO in-water work notice been obtained for this work? If so, please provide the conditions that apply.",
+   "kind": "missing",
+   "trade": "Environmental and regulatory",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 13,
+     "quote": "The Contractor must follow all regulations in accordance with the Fisheries Act.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "turn": 5,
+   "title": "Third parties to be used are named only as 'designated' by the Owner",
+   "detail": "Testing is to be done by a testing laboratory designated by the Owner, and the Owner's environmental monitor is a QEP consultant. No lab, monitor or consultant is named, so the bidder cannot price coordination or know whether it must use them.",
+   "question": "Please name the testing laboratory and environmental monitor the Owner will use, and state whether the contractor must engage them or only coordinate with them.",
+   "kind": "unclear",
+   "trade": "Testing and environmental monitoring",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 36,
+     "quote": "Testing Laboratory designated by Owner",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "turn": 5,
+   "title": "Pressure treatment plant is not named and certification is not confirmed",
+   "detail": "Plant inspection of pressure-treated products is to be done by a designated testing laboratory, but the spec does not name any treatment plant, nor say whether the contractor must use a specific plant or whether a plant must hold a particular certificate.",
+   "question": "Must the timber be treated at a named plant or one approved by the Owner, and which certification does the plant need?",
+   "kind": "unclear",
+   "trade": "Timber treatment",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 36,
+     "quote": "Plant inspection of products treated with preservative by pressure impregnation will be carried out by designated testing laboratory",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "turn": 5,
+   "title": "Fire extinguisher and power pole on the wharf are not marked to stay or move",
+   "detail": "The wharf plan shows a fire extinguisher and power pole next to the work area. The drawings do not say whether they remain, are protected, or must be relocated during the work, or whether they are part of the scope.",
+   "question": "Will the fire extinguisher and power pole remain in service during the works, and are they to be protected or relocated?",
+   "kind": "unclear",
+   "trade": "Electrical and fire safety",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "FIRE EXTINGUISHER AND POWER POLE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "turn": 5,
+   "title": "Commercial fish landings at the wharf during the works are not addressed",
+   "detail": "The wharf is a working berth and commercial vessels may land fish there. The package does not say whether landings must continue during repairs or how a landing berth is to be kept clear.",
+   "question": "Must commercial fish landings continue at the wharf during repairs, and if so, which berths and times must stay open?",
+   "kind": "unclear",
+   "trade": "Wharf and harbour operations",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "turn": 5,
+   "title": "Roadway closures and traffic routing are not defined",
+   "detail": "The site plan shows a roadway running along the wharf and approach. The spec requires the contractor to regulate construction traffic and to keep routes approved by the Owner, but does not say whether the roadway may be closed or for how long.",
+   "question": "May the roadway be closed or narrowed during the works? If so, for what periods and with what traffic control?",
+   "kind": "unclear",
+   "trade": "Traffic and access",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "ROADWAY",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "turn": 5,
+   "title": "Public pedestrian and traffic access during works is not defined",
+   "detail": "GC4.2 requires that pedestrian and other traffic on any public or private road or waterway is not unduly impeded. No public walkway, dyke path or waterway access is identified, so the level of protection needed cannot be priced.",
+   "question": "Which public walkways, dyke paths and waterway routes must stay open, and what protection is required for them?",
+   "kind": "unclear",
+   "trade": "Traffic and public protection",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "pedestrian and other traffic on any public or private road or waterway is not unduly impeded",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "turn": 5,
+   "title": "Emergency access and vehicle routes to wharf and floats are not shown",
+   "detail": "The spec says the Owner is the sole judge of routes of travel, but no emergency or fire-access route to the wharf and floats is shown, and the contractor's equipment could block it.",
+   "question": "Please show the emergency and fire access routes to the wharf and floats that must stay clear at all times.",
+   "kind": "missing",
+   "trade": "Health and safety and access",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 14,
+     "quote": "The Contractor must maintain routes of travel",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "turn": 5,
+   "title": "Removal of existing piles is not specified: pull, cut or leave in place",
+   "detail": "The spec requires the contractor to remove and replace damaged piles, but does not say whether old piles are pulled, cut at mudline or left in place. The method affects equipment, disposal and whether the old pile is treated as waste.",
+   "question": "For replaced piles, must the old pile be pulled, cut off at mudline, or left in place? Please state the cut-off level and removal method required.",
+   "kind": "missing",
+   "trade": "Pile removal",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 56,
+     "quote": "Remove and replace damage piles",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "turn": 5,
+   "title": "Existing piles and structures inside dredge units are not addressed",
+   "detail": "The dredge units run to -4.5 m, but the drawings do not show which existing piles, anchors or float structures sit inside the dredge units or whether they must be removed or left below the dredge level.",
+   "question": "Are existing piles, anchors or structures inside the dredge units to be removed or left in place, and to what level must any remaining piles be cut?",
+   "kind": "missing",
+   "trade": "Dredging and piles",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 16,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "turn": 5,
+   "title": "Setback from occupied floats and the wharf for dredging and pile driving is not stated",
+   "detail": "The spec requires care when driving piles adjacent to existing structures, but gives no setback distance from occupied floats, the wharf or the fenders for dredging or pile driving.",
+   "question": "What minimum setback must be kept between dredging, pile driving and the occupied floats, wharf and fenders?",
+   "kind": "missing",
+   "trade": "Dredging and pile driving",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 47,
+     "quote": "Exercise care when driving piles adjacent to existing structures",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

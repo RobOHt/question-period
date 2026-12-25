@@ -1,0 +1,1252 @@
+{
+ "model": "claude-sonnet-5-6",
+ "files": [
+  "30008535 - Drawing - 100051.127 - C2-00123_Cover W1  W2_2026-09-08_Rev0_EN_FR.pdf",
+  "30008535 - Floating Docks - 01 00 10 - General Instructions R1.pdf",
+  "30008535 - Floating Docks - 05 55 50 - Miscellaneous Fabrications R1.pdf",
+  "30008535 - Floating Docks - 06 30 00 - Treated Dimension timber.pdf",
+  "30008535 - ITT EN .pdf"
+ ],
+ "cost_usd": 1.1497,
+ "seconds": 242,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Second delivery site: Pointe-Sauvage or Le Goulet?",
+   "detail": "Section 01 00 10 sends ten modules to 283 Rue du Havre, Pointe-Sauvage, but the Statement of Work sends them to Le Goulet. The Statement of Work also garbles the counts as \"six (10)\" and \"five (8\".",
+   "question": "Please confirm the civic address for the second delivery site and that it receives ten modules (8 Type A and 2 Type B).",
+   "kind": "conflict",
+   "trade": "transportation",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "floating dock modules on land at 283 Rue du Havre,",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 67,
+     "quote": "Le Goulet, New Brunswick: Delivery of six (10) floating wharf modules, consisting of five (8 Type A modules and",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Pontoon end cap thickness: 25 mm or 12.7 mm",
+   "detail": "Detail D13 requires HDPE end caps at least 25 thick. Section 05 55 50 calls for 12.7 mm thick DR17 end caps.",
+   "question": "Which end cap thickness is required, 25 mm minimum as in D13 or 12.7 mm as in Section 05 55 50 2.1.7.5?",
+   "kind": "conflict",
+   "trade": "HDPE pontoon fabrication",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "END CAP, HDPE, MIN. 25 THICK.",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "Provide purpose-made, 12.7 mm thick end caps, DR17.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Pontoon pipe product, standard, diameter and wall are not consistently defined",
+   "detail": "The specification calls for smooth sewer-class pipe to CSA B182.6 (a profile-wall sewer pipe standard) at 180 kPa stiffness, with DR17 end caps. The drawings require only 400 diameter with 12.7 mm minimum wall, while DR17 at 400 mm would be a much thicker wall.",
+   "question": "Please specify the pontoon pipe: material standard, whether 400 is the outside or inside diameter, the DR or wall thickness, and whether DR17 pressure pipe is required instead of CSA B182.6 sewer pipe.",
+   "kind": "conflict",
+   "trade": "HDPE pontoon fabrication",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "Smooth High Density Polyethylene (HDPE): to CSA-B182.6.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "MINIMUM WALL THICKNESS IS 12.7 mm.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Appendix 2 lists no parts of the Work for subcontractor naming",
+   "detail": "The bidder must name subcontractors and suppliers for the listed parts or be disqualified. The table shows only blank rows numbered 1 to 4.",
+   "question": "Which divisions or parts of the Work must be named in Appendix 2? Please issue the completed table.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 10,
+     "quote": "The Bidder must submit the names of Subcontractors and Suppliers for the part or parts of the Work listed.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 63,
+     "quote": "Subcontractor and Suppliers Division",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Plan refers to Note 1, which does not exist",
+   "detail": "The W1 plan flags \"SEE NOTE 1\" at two 1500 bays. Neither W1 nor W2 has a numbered Note 1 among the general or construction notes.",
+   "question": "Please provide Note 1 referenced on the W1 wharf module plan and state what it applies to.",
+   "kind": "missing",
+   "trade": "structural fabrication",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "SEE NOTE 1",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Type B end rail support in Section D-D has no member sizes",
+   "detail": "Section D-D on W2 shows a bolted bracket or angle under the deck at the Type B end rail. No member size, length, bolt size, quantity or weld is given; only a 50 offset is dimensioned.",
+   "question": "Please provide member sizes, bolts, welds and spacing for the Type B end foot rail and its supports shown in Section D-D.",
+   "kind": "missing",
+   "trade": "metal fabrication",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "SECTION 'D–D'",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "ALTERNATE END DETAIL (TYPE 'B')",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Rubber connector quantity and supply per module end",
+   "detail": "Each inter-dock unit joins two modules, but installation is by others and the modules are delivered on land. The package does not say how many rubber units, angle assemblies and 22 dia. bolts to supply, or whether Type B railed ends receive them.",
+   "question": "How many rubber connecting units and bolt sets are to be supplied at each delivery site, which module ends (including the Type B railed end) get connector steelwork, and are the rubber units shipped loose?",
+   "kind": "unclear",
+   "trade": "metal fabrication",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "(EACH END OF WHARF)",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "The on-site installation is not included as part of this contract. This will be done by Others.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 1,
+     "quote": "inter-dock rubber connectors and connection bolts",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Which bolts must be A325 and which A307?",
+   "detail": "Carriage bolts are to ASTM A307, but \"all bolts for connections of steel framing\" are to A325. Many carriage bolts pass through both timber and steel framing, and the drawings give no grades.",
+   "question": "Please list which connections require ASTM A325 (F3125) bolts, including the 22 dia. connector bolts, the X-brace bolts and the carriage bolts through steel framing.",
+   "kind": "unclear",
+   "trade": "metal fabrication",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "All bolts for connections of steel framing for the floating dock module shall be to ASTM A325.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "Carriage bolts, nuts and washers shall be in accordance with the latest edition of ASTM A307,",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "End cap weld in D13 is not an ASTM F2620 joint",
+   "detail": "D13 shows the end cap attached with 25 mm throat fillet-type fusion welds. The specification requires end cap welding to ASTM F2620, which covers heat fusion joints such as butt and socket fusion, not fillet welds.",
+   "question": "Please confirm the required end cap joint (butt fusion, or fillet/extrusion welds as drawn in D13) and the welding standard and welder certification that apply.",
+   "kind": "conflict",
+   "trade": "HDPE pontoon fabrication",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "FUSION WELD, MIN. 25mm THROAT",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "Heat fusion welding procedures to be in accordance with ASTM F2620.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Single-length pontoon pipe versus fusion joint shown in D13",
+   "detail": "The construction notes require the pipe to be a single length. D13 also shows a second fusion weld through the pipe wall, inboard of the end cap.",
+   "question": "Is the inboard fusion weld in D13 a permitted pipe joint (for example a capped stub butt-fused to the pipe), or must the pipe be one unjointed length?",
+   "kind": "unclear",
+   "trade": "HDPE pontoon fabrication",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "HDPE PIPE – HIGH DENSITY POLYETHYLENE PIPE, (SINGLE LENGTH)",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "FUSION WELD",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Pontoon length is not given",
+   "detail": "The specification refers to the drawings for the continuous pipe length. Neither sheet states or directly dimensions the overall pontoon length.",
+   "question": "What is the overall length of each HDPE pontoon, including the end caps?",
+   "kind": "missing",
+   "trade": "HDPE pontoon fabrication",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "Continuous length as specified on drawings.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "4 PONTOONS – 400 DIA. HDPE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "No adhesive specified for glued cross bracing",
+   "detail": "W1 requires the 38x140 cross bracing to be glued and screwed. No adhesive is specified in Section 06 30 00 or on the drawings.",
+   "question": "What adhesive is required for the cross bracing on wet-service treated timber, and which joints are to be glued?",
+   "kind": "missing",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "TO BE GLUED AND SCREWED",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Rubber unit 178 wide, but D11 shows 188 between angles",
+   "detail": "The unit is specified as 178 x 254 x 200. D11 dimensions the space it fills between the connector angles as 188 (94 each side of centre).",
+   "question": "Please confirm the rubber unit dimensions and the clear spacing between the connector angles, and whether shims are intended.",
+   "kind": "conflict",
+   "trade": "metal fabrication",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "178x254x200 RUBBER",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "188",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Rubber unit test standard and hardness do not match",
+   "detail": "A 13 MPa tensile strength is to be tested to ASTM D2240, which is a durometer hardness test. No hardness value is given.",
+   "question": "Please confirm the tensile test standard and state the required durometer hardness for the rubber connector units.",
+   "kind": "conflict",
+   "trade": "rubber connector supply",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "Minimum tensile strength to be 13 MPa, when tested to ASTM D2240.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 1,
+     "quote": "ASTM D2240-15 (2021), Standard Test Method for Rubber Property – Durometer Hardness.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Timber preservative: CCA or \"AZCA\", including on decking",
+   "detail": "The retention table gives CCA and \"AZCA\" columns without saying which to use. \"AZCA\" appears to mean ACZA, and it is unclear whether CCA is acceptable on walking surfaces.",
+   "question": "Is either preservative acceptable for every member including decking, or is one required? Please confirm that \"AZCA\" means ACZA.",
+   "kind": "unclear",
+   "trade": "treated timber supply",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 3,
+     "quote": "CCA AZCA",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 3,
+     "quote": "(Decking, Cross-bracing – Table 10, Use UC4.1)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "38x89 edge timber has no use class or retention",
+   "detail": "W1 shows a full-length treated 38x89 on both sides. Section 06 30 00 assigns treatment only to fascia, stringers, decking and cross-bracing.",
+   "question": "What species, grade, use class and preservative retention apply to the 38x89 treated timber?",
+   "kind": "missing",
+   "trade": "treated timber supply",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "TREATED TIMBER 38x89",
+     "state": "picture only"
+    },
+    {
+     "file": 4,
+     "page": 3,
+     "quote": "(Fascia, Stringers – Table 22, Use UC5A)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Extent of snow removal is not defined",
+   "detail": "The contractor is to include snow removal, with no location, area or duration. It could mean only access for unloading, or also keeping stored modules clear until installation.",
+   "question": "Where, over what area and until what date must the contractor provide snow removal at each delivery site?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "Contractors to include snow removal.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Strap hinge quantity, purpose and location unclear",
+   "detail": "The plan shows two hinge symbols at one end and calls for a hinge \"at each end of floating wharf\". It is unclear whether this means every module end or only the ends of an assembled run, and what the hinge connects.",
+   "question": "How many stainless strap hinges are required per module of each type, what do they connect, and where exactly are they fixed?",
+   "kind": "unclear",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "S.S. STRAP HINGE AT EACH",
+     "state": "picture only"
+    },
+    {
+     "file": 4,
+     "page": 3,
+     "quote": "Stainless Steel Strap Hinges: Marine grade, heavy duty, electropolished, 18-8 alloy, 16 gauge, 150 by 38 mm open size.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 2,
+   "title": "600 g/m2 galvanizing on bolts and small hardware",
+   "detail": "The specification requires 600 g/m2 zinc on all bolts and washers, referencing ASTM A123, which covers fabricated steel products. Standard hardware galvanizing (ASTM A153 or F2329) gives a lighter coating, so stock fasteners may not comply.",
+   "question": "Please confirm whether bolts, nuts, washers and nails may be galvanized to ASTM F2329 or A153 coating weights instead of 600 g/m2.",
+   "kind": "unclear",
+   "trade": "metal fabrication",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "fabrications, washers, bolts, etc. shall be hot",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "Galvanizing: hot-dipped galvanizing with zinc",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 2,
+   "title": "A325 bolts paired with Grade A nuts and mild steel washers",
+   "detail": "Section 05 55 50 requires A325 bolts for steel framing but calls for A563 Grade A nuts and AISI 1010/1020 washers on structural bolts. A325 (F3125) assemblies require higher-grade nuts and hardened washers.",
+   "question": "Which nut grade and washer type are required with the A325 bolts?",
+   "kind": "conflict",
+   "trade": "metal fabrication",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "All bolts for connections of steel framing for the floating dock module shall be to ASTM A325.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "nuts to ASTM A563 Grade A, and washer to AISI",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 2,
+   "title": "No steel grade or standard for HSS rails and blocks",
+   "detail": "The specification gives a grade for steel plate and angles only. The HSS 51x51x6.4 foot and tying rails and blocks have no material standard.",
+   "question": "What standard, grade and class apply to the HSS 51x51x6.4 rails and blocks?",
+   "kind": "missing",
+   "trade": "metal fabrication",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "Steel plate and angles: to CSA-G40.20/G40.21",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "(HSS 51x51x6.4)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 2,
+   "title": "Module weight and lifting design criteria are not given",
+   "detail": "The drawings detail four lifting points, but no module mass, sling arrangement or rated load is given. These are needed to price handling, hauling, unloading and stacking.",
+   "question": "What is the design weight of a Type A and Type B module, and what rigging arrangement and load were the lifting points designed for?",
+   "kind": "missing",
+   "trade": "transportation and rigging",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "LIFTING POINT DETAILS",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Each dock to be furnished with lift label at each",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 2,
+   "title": "Storage on ground or above ground",
+   "detail": "Section 05 55 50 says to store assemblies above ground. The W2 site delivery note says docks are to bear evenly on the ground.",
+   "question": "Are modules to be set directly on the ground or on blocking, and if on blocking, who supplies it and does it stay with the Owner?",
+   "kind": "conflict",
+   "trade": "transportation",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "Store assemblies above ground and so as not to",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "EVENLY ON GROUND AND NOT TO BE STACKED",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 2,
+   "title": "Foam infill: polystyrene only or any two-part foam",
+   "detail": "The drawings require polystyrene. The specification also allows a two-part expandable foam, which is normally not polystyrene, and gives no density, closed-cell or water absorption requirement.",
+   "question": "Is a two-part injected polyurethane foam acceptable, and what density and water absorption limits apply to either option?",
+   "kind": "conflict",
+   "trade": "HDPE pontoon fabrication",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "400 DIA. HDPE PIPE FILLED WITH",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "a 2 part expandable foam that will be injected",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 2,
+   "title": "Countersinking rules differ between the two sections",
+   "detail": "Section 05 55 50 allows countersinking only where the drawings indicate it. Section 06 30 00 requires it wherever necessary for clearance, and the drawings indicate no locations.",
+   "question": "Please identify every bolt location that is to be countersunk.",
+   "kind": "conflict",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "Countersink bolt heads and washers only where",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 3,
+     "quote": "Countersink bolts where necessary to provide",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Two different zinc touch-up products specified",
+   "detail": "One article names Zinga or an approved alternate for touch-up. Another requires a zinc-rich primer to CAN/CGSB-1.181.",
+   "question": "Which touch-up product is required, Zinga or a CAN/CGSB-1.181 primer?",
+   "kind": "conflict",
+   "trade": "metal fabrication",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "surfaces: Zinga or approved alternate.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "CAN/CGSB-1.181, purpose made for field touch-up.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Lock washer requirement differs between drawing and specification",
+   "detail": "W2 adds lock washers at all bolts between nuts and plate washers, which includes bolts bearing on wood. Section 05 55 50 requires them under nuts of bolts bearing on steel.",
+   "question": "Are galvanized lock washers required on every bolt, including nuts bearing on plate washers against wood?",
+   "kind": "conflict",
+   "trade": "metal fabrication",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "GALVANIZED LOCKWASHERS TO BE ADDED AT ALL BOLTS",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "Install lock washers under the nuts of all bolts",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Peel-and-stick membrane material and thickness not defined",
+   "detail": "The drawings call for a rubber membrane, while Section 06 30 00 describes a thermoplastic polyolefin membrane. No thickness or product standard is given.",
+   "question": "Is the membrane to be TPO or rubber (such as rubberized asphalt), and what minimum thickness and width are required?",
+   "kind": "conflict",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "WITH PEEL–AND–STICK RUBBER MEMBRANE.",
+     "state": "picture only"
+    },
+    {
+     "file": 4,
+     "page": 3,
+     "quote": "Peel-and-stick rubber membrane. Thermoplastic",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Decking board spacing is not dimensioned",
+   "detail": "The plan shows individual 38x140 decking boards, but neither the drawings nor Section 06 30 00 gives the gap between them. This sets the board and screw quantities.",
+   "question": "What gap is required between the 38x140 deck boards?",
+   "kind": "missing",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "DECKING 38x140 (TYP.)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Required samples and mock-ups are not identified",
+   "detail": "Section 01 00 10 asks for samples for all materials and describes field samples and mock-ups. It refers to sizes and quantities \"specified\", but no section specifies any.",
+   "question": "Which samples and mock-ups are required, in what sizes and quantities, and is a prototype module needed before production?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "review, shop drawings, product data and samples",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "Submit samples in sizes and quantities",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Specification refers to a standing offer and call-ups",
+   "detail": "The invitation is for a fixed quantity of 23 modules, but the specifications mention a standing offer and call-up. This could mean additional or staged orders.",
+   "question": "Please confirm this is a single firm contract for 23 modules, with no standing offer or later call-ups.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "under this standing offer.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "be within seven (7) days of award or call-up.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Float identification number content and format",
+   "detail": "D1 shows a year and a contractor code. The specification requires date of manufacture and the Contractor's float identification number, as directed.",
+   "question": "What exact characters must each module carry, who assigns the contractor code, and is a unique serial number needed for each module?",
+   "kind": "unclear",
+   "trade": "metal fabrication",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "CONTRACTOR CODE",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "die-stamped, indicating date of manufacture, and",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Project number on cover differs from the rest",
+   "detail": "The drawing cover reads C0-00123, while the drawing title blocks and specifications read C2-00123.",
+   "question": "Please confirm that the project number is C2-00123 and that the cover belongs to this drawing set.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "C0–00123",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "Project No. C2-00123",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 3,
+   "title": "Shackles and anchor connection hardware are assigned to nobody",
+   "detail": "Chains and concrete blocks are by Others, and the modules have anchor plates with 40 dia. holes. Nothing says who supplies the shackles or links that join chain to plate.",
+   "question": "Are shackles or other anchor connection hardware part of this contract? If so, give the type, size, finish and quantity.",
+   "kind": "unclear",
+   "trade": "metal fabrication",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "The chains and concrete blocks will be",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "FOR ANCHORING SYSTEM",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 3,
+   "title": "Which insurance policies are required?",
+   "detail": "The certificate lists policy types as \"Required when Checked\", including marine and aviation liability. No check marks are apparent in the text of the issued form.",
+   "question": "Please confirm which insurance types are required for this contract, in particular Builder's Risk, Contractors Pollution, Marine and Aviation Liability.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 65,
+     "quote": "(Required when Checked)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 3,
+   "title": "Splice plate count and inner plate size per joint",
+   "detail": "D2 sizes a 6x250x600 splice plate, and the plan labels \"splice plates\" in the plural. The number per joint and the size of any inner plate are not scheduled.",
+   "question": "How many steel splice plates are required at each fascia and stringer joint, and what is the size and drilling of each?",
+   "kind": "unclear",
+   "trade": "metal fabrication",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "6x250x600 LONG",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "SPLICE PLATES",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 3,
+   "title": "Pontoon half rings are not fully dimensioned",
+   "detail": "The half rings are given only as PL 6x100 with 12.7x51 bolts and a weld. Inside diameter, flange length, hole positions and the number per pontoon are not stated.",
+   "question": "Please provide a half ring fabrication detail with inside diameter, flange and hole dimensions, and confirm the cross members at which each pontoon is strapped.",
+   "kind": "missing",
+   "trade": "metal fabrication",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "HALF RINGS PL6x100",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 3,
+   "title": "Stringer notch size is not given",
+   "detail": "The plan says to notch stringers, but no detail shows the notch depth, length or which face and locations are notched.",
+   "question": "Please dimension the stringer notches and identify where they occur.",
+   "kind": "missing",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "NOTCH STRINGERS (TYP.)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 3,
+   "title": "Screws for cross bracing to stringers are not specified",
+   "detail": "Screw sizes are given for decking and for the brace splice A-A. The screws shown where the cross bracing meets the stringers have no size or number callout.",
+   "question": "What screw size, type and number are required at each cross-brace connection to the stringers and at brace crossings?",
+   "kind": "missing",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "CROSS BRACING 38x140",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 3,
+   "title": "Stringer piece lengths and lap positions are not scheduled",
+   "detail": "Stringers are to be staggered with a 200 minimum lap, and only the fascia has a splice location plan. Stringer lengths affect the timber order, and field cutting of treated material is to be avoided.",
+   "question": "Please provide the stringer lengths and lap locations, or confirm they are the Contractor's choice within the 200 minimum lap.",
+   "kind": "missing",
+   "trade": "treated timber supply",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "TO BE STAGGERED",
+     "state": "picture only"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "Ordering of material is to follow the requirements",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 3,
+   "title": "No watertightness test specified for pontoons",
+   "detail": "Pontoon ends must be watertight, but no test method, frequency or acceptance criterion is given.",
+   "question": "Is leak or pressure testing of the welded pontoons required? If so, state the method, pressure, frequency and whether it is witnessed.",
+   "kind": "missing",
+   "trade": "HDPE pontoon fabrication",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "TO PROVIDE WATERTIGHT SEAL.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 3,
+   "title": "Who carries design responsibility under the stamped shop drawings?",
+   "detail": "The drawings are a sealed consultant design, yet each metal shop drawing must be sealed by a New Brunswick engineer and detail design responsibility stays with the Contractor.",
+   "question": "Is the Contractor's engineer only sealing fabrication details, or must they also verify the structural, lifting and flotation design?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "Each shop drawing submittal shall bear the stamp",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "approves the detail design inherent in the shop",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 3,
+   "title": "When responsibility for delivered modules passes to Canada",
+   "detail": "Modules are stored on land for installation by others, possibly long after delivery. The package does not say when acceptance occurs or who is responsible for damage, securing and insurance in the meantime.",
+   "question": "At what point are delivered modules accepted and transferred to Canada's care, and is the Contractor responsible for any storage period after unloading?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "The on-site installation is not included as part",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 33,
+     "quote": "The Contractor shall protect the Work and its site against loss or damage from any cause",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 3,
+   "title": "Connector bolt holes and washers are not specified",
+   "detail": "D9 to D11 show 22 dia. x 260 bolts through the angles and rubber units. No hole diameter or washer size is given, or who drills the rubber.",
+   "question": "What hole sizes and washers are required for the 22 dia. connector bolts, and are the rubber units to be supplied pre-drilled?",
+   "kind": "missing",
+   "trade": "rubber connector supply",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "22 DIA. BOLTS BY",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 3,
+   "title": "Vent holes for galvanizing seal-welded hollow rails",
+   "detail": "All edges are to be seal welded before hot-dip galvanizing. HSS rail assemblies need vent and drain holes to be dipped safely, and none are shown.",
+   "question": "Are vent and drain holes permitted in the HSS rail assemblies, and where, and are they to be plugged afterwards?",
+   "kind": "unclear",
+   "trade": "metal fabrication",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "PROVIDE MIN. 3mm SEAL WELD ALL AROUND ALL EDGES OF",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 3,
+   "title": "Progress payment for modules fabricated but not delivered",
+   "detail": "Progress claims cover completed work and material delivered to the Work site. It is unclear whether modules and materials held in the fabricator's shop or yard can be claimed.",
+   "question": "Can completed modules and purchased materials held off site be included in progress claims, and on what conditions?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 35,
+     "quote": "Material that was delivered to the Work site but not incorporated into the Work",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 4,
+   "title": "Invitation title and bid form name only one of two sites",
+   "detail": "The title, destination and BA01 name only Cap-de-Saint-Louis, and the Bid and Acceptance Form prices \"the above named project\". The Statement of Work and Section 01 00 10 include 23 modules at two sites.",
+   "question": "Please confirm that the Total Bid Amount covers all 23 modules and delivery to both sites, and amend the title and BA01 if so.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 60,
+     "quote": "Gulf NB 12 Metre Module - Floating Docks – Cap-de-Saint-Louis, NB",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 67,
+     "quote": "twenty-three (23) floating wharf",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 4,
+   "title": "Expected contract award date is not stated",
+   "detail": "All work must be complete before March 31, 2027, but no award date is given. The time available for shop drawings, material orders, treatment, galvanizing and fabrication depends on it.",
+   "question": "What contract award date should bidders assume when pricing and scheduling to the March 31, 2027 completion?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 60,
+     "quote": "The Contractor must perform and complete all the Work before March 31, 2027.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 4,
+   "title": "Departmental review time for shop drawings is not stated",
+   "detail": "The Contractor must schedule submissions seven days before reviewed copies are needed, while the conditions only promise review within a reasonable time. This affects when material can be ordered.",
+   "question": "How many working days will the Departmental Representative take to review each shop drawing and submittal?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "Schedule submissions at least seven (7) days",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 25,
+     "quote": "within a reasonable time, review and respond to submissions",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 4,
+   "title": "Delivery hours, seasonal restrictions and site access are not defined",
+   "detail": "The delivery sites are public wharves. Nothing states permitted delivery days or hours, harbour activity restrictions, access limits for trailers and cranes, or whether modules may be delivered in batches.",
+   "question": "Are there restrictions on delivery dates, hours, truck or crane access at either site, and may modules be delivered in several shipments as they are completed?",
+   "kind": "missing",
+   "trade": "transportation",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 67,
+     "quote": "delivered on land to two public wharf locations in New Brunswick.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 4,
+   "title": "Unloading and storage area at each site is not identified",
+   "detail": "The location is to be directed only before delivery. Bidders cannot judge crane reach, ground bearing, space for stacks of modules or who prepares the area.",
+   "question": "Please identify the unloading and storage area at each site, its size and surface, and confirm who prepares it.",
+   "kind": "missing",
+   "trade": "transportation and rigging",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "OBTAIN DIRECTIONS IN RESPECT TO LOCATION",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 4,
+   "title": "Is an escort required at the delivery sites?",
+   "detail": "The invitation says there is no security requirement, but the security clause requires escorts at DFO sites except in public zones. It does not say whether the delivery areas are public zones.",
+   "question": "Are the two unloading areas public zones, and if not, who provides the escort, at whose cost and with what notice?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 58,
+     "quote": "escort required at DFO site(s) (except for public zones)",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "There is no security requirement for this project.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 4,
+   "title": "Prior permission for subcontracts conflicts with the general conditions",
+   "detail": "GC3.6 lets subcontracting proceed unless Canada objects within six days. The security clause forbids subcontracts without prior written permission and refers to a new SRCL, although there is no security requirement.",
+   "question": "Is prior written permission needed for each subcontract, or does the GC3.6 notification procedure apply?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 58,
+     "quote": "Subcontracts or arrangements with a third party are not to be awarded without the prior written permission of",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 30,
+     "quote": "Canada may for reasonable cause, object to the intended subcontracting",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 4,
+   "title": "Bid revisions by facsimile: allowed or not?",
+   "detail": "GI10 allows a bid to be revised by letter or facsimile, while GI09 and the cover page refuse facsimile and require email submission.",
+   "question": "How are bid revisions to be submitted: by email, letter or facsimile, and to what address?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 13,
+     "quote": "A bid submitted in accordance with these instructions may be revised by letter or facsimile",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 12,
+     "quote": "Facsimile submissions will not be accepted.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 4,
+   "title": "Three different deadlines bear on alternative product submissions",
+   "detail": "The instructions require alternative materials at least ten calendar days before closing, while Section 01 00 10 says ten working days. A bidder cannot tell which governs a request already permitted by the package.",
+   "question": "Which deadline applies to alternative product or design submissions, 10 calendar days or 10 working days before closing?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 15,
+     "quote": "at least ten (10) calendar days prior to the solicitation",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "Allow a minimum of 10 working days before tender",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 5,
+   "title": "Who pays if a site cannot receive modules when ready?",
+   "detail": "Delivery depends on directions from the Departmental Representative, and installation is by others. The specifications do not say what happens if a site is not available when modules are finished, and the general conditions limit payment for delay.",
+   "question": "If a delivery site cannot receive modules when they are ready, will Canada pay for storage, extra handling and redelivery, and will the modules count as complete for the March 31, 2027 date?",
+   "kind": "unclear",
+   "trade": "transportation",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "PRIOR TO DELIVERY TO SITE, CONTRACTOR TO",
+     "state": "picture only"
+    },
+    {
+     "file": 5,
+     "page": 43,
+     "quote": "no payment, other than a payment that is expressly stipulated in the Contract",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 5,
+   "title": "Must the new modules connect to existing floats?",
+   "detail": "The package does not say whether either harbour has floating docks that the new modules will join. If they do, connector geometry and end hardware may need to match what is there.",
+   "question": "Will any new module connect to an existing float or gangway at either harbour, and if so, please provide the existing connection details and the modules affected.",
+   "kind": "missing",
+   "trade": "metal fabrication",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "INTER–DOCK CONNECTION DETAIL",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 5,
+   "title": "Notice period before delivery is not stated",
+   "detail": "The Contractor must notify the Departmental Representative before delivery to get unloading and storage directions, but no lead time or response time is given.",
+   "question": "How many working days' notice is required before each delivery, and how soon will unloading directions be given?",
+   "kind": "unclear",
+   "trade": "transportation",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "NOTIFY DEPARTMENTAL REPRESENTATIVE TO",
+     "state": "picture only"
+    }
+   ]
+  }
+ ]
+}

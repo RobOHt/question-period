@@ -1,57 +1,15 @@
 [
  {
-  "list": "blind",
-  "item": 39,
-  "question": "Is a City of London building permit or any other approval required, and who applies and pays for it?",
-  "state": "answered",
-  "why": "GC1.8 makes the Contractor obtain all permits and tender the building permit fees to the municipality before site work starts.",
-  "evidence": [
-   {
-    "file": 5,
-    "page": 24,
-    "quote": "Unless stipulated otherwise in the Contract, the Contractor shall obtain and maintain all permits, certificates, \nlicences, registrations and authorizations required for the lawful performance of the Work.",
-    "state": "found"
-   },
-   {
-    "file": 5,
-    "page": 24,
-    "quote": "the Contractor shall tender to a municipal authority an amount \nequal to all fees and charges that would be lawfully payable to that municipal authority in respect of building \npermits",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 3,
-  "question": "Please confirm how many escorted days will be available, who provides and pays for escorts, whether exterior work areas need escort, and whether weekend shutdown work is covered.",
+  "list": "bidder",
+  "item": 18,
+  "question": "Please confirm crane access, staging/storage areas, lifting restrictions and any site security or contractor-clearance requirements.",
   "state": "open",
-  "why": "Escort is required at all times but limited to 5 days yearly, which cannot cover the job. Cost, exterior areas and weekends are not addressed.",
+  "why": "Security and general crane coordination are covered, but no crane location, access route, staging or storage area, or ground-loading limit is given.",
   "evidence": [
    {
-    "file": 5,
-    "page": 59,
-    "quote": "The contractor(s)MUST, AT ALL TIMES, be escorted on Agriculture and Agri-Food Canada premises",
-    "state": "found"
-   },
-   {
-    "file": 5,
-    "page": 59,
-    "quote": "The escort can be for only 5 days \nper calendar year.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 98,
-  "question": "After completion, who lays up, starts up in spring and maintains the new tower, and must the bid include a return visit or any maintenance period?",
-  "state": "open",
-  "why": "Only make-up piping winterization is assigned to maintenance staff. Tower lay-up, spring start-up, a seasonal return visit and routine maintenance are not assigned.",
-  "evidence": [
-   {
-    "file": 3,
-    "page": 3,
-    "quote": "NOTE: PIPING IS DRAINED AND WINTERIZED BY MAINTENANCE STAFF",
+    "file": 4,
+    "page": 23,
+    "quote": "All lifting operations requiring the use of a crane must be planned in coordination with the General Contractor, the city where the hoisting takes place and the Owner.",
     "state": "found"
    }
   ]
@@ -61,7 +19,7 @@
   "item": 54,
   "question": "What controls the block heater and ventilation fan, and which trade supplies and wires those controls?",
   "state": "open",
-  "why": "Block heater and its power are specified, but no thermostat or control trade is given. Only general VFD cabinet fan control is described.",
+  "why": "Drawings require the heater and fan and give the heater's power source, but no thermostat, control method or controls trade for either.",
   "evidence": [
    {
     "file": 1,
@@ -70,9 +28,368 @@
     "state": "found"
    },
    {
+    "file": 3,
+    "page": 5,
+    "quote": "CABINET TO BE COMPLETE WITH INTERNAL SMALL VENTILATION FAN TO PROVIDE COOLING OF THE CABINET",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 3,
+  "question": "Please confirm how many escorted days will be available, who provides and pays for escorts, whether exterior work areas need escort, and whether weekend shutdown work is covered.",
+  "state": "open",
+  "why": "Escort is mandatory at all times yet capped at 5 days per year, which cannot cover the job. Cost, exterior areas and weekends are unaddressed.",
+  "evidence": [
+   {
+    "file": 5,
+    "page": 6,
+    "quote": "The successful Bidder’s resources will be escorted while on Agriculture and Agri-Food Canada premises.",
+    "state": "found"
+   },
+   {
+    "file": 5,
+    "page": 59,
+    "quote": "The escort can be for only 5 days per calendar year.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 48,
+  "question": "Is bid security required, and in what form and amount?",
+  "state": "answered",
+  "why": "GI08 requires a bid bond or security deposit of at least 10 percent of the bid, to a maximum of $2,000,000.",
+  "evidence": [
+   {
+    "file": 5,
+    "page": 11,
+    "quote": "The Bidder must submit bid security with the bid in the form of a bid bond or a security deposit in an amount that is equal to not less than 10 percent of the bid amount.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 59,
+  "question": "If the tower arrives before the shutdown window, can it be stored on site, and who bears responsibility for it?",
+  "state": "answered",
+  "why": "Specifications provide for equipment to be stored on site, and make the Contractor responsible for its safekeeping and any loss.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 14,
+    "quote": "Materials and equipment must be delivered and stored on site in a way that protects the Manufacturer’s seal and label.",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 11,
+    "quote": "The Contractor is responsible for the safekeeping of materials and tools brought to the worksite.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 22,
+  "question": "Specification calls for cooling tower to be FM Approved with thermal performance certified by CTI. The specified Evapco LSTA cooling tower is a previous generation product and is not CTI Certified. It is uncertain if the Evapco LSTA cooling tower is available with FM Approval.",
+  "state": "open",
+  "why": "Specification demands FM approval and CTI certification, while the schedule names the LSTA 10-181. Nothing resolves whether that model complies or the requirement is waived.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 99,
+    "quote": "FM approved, forced draft, counterflow, vertical air discharge, factory assembled cooling tower as per the drawing schedule, with thermal performance certified by the Cooling Technology Institute.",
+    "state": "found"
+   },
+   {
+    "file": 3,
+    "page": 6,
+    "quote": "EVAPCO LSTA 10-181",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 20,
+  "question": "Tender documents call for spare parts to be provided with the cooling tower however there is a discrepancy between what's called for on the schedule vs. what's called for on the spec. Please confirm which is accurate.",
+  "state": "answered",
+  "why": "Specifications govern over drawings, so the longer spare parts list in Section 23 65 13 applies.",
+  "evidence": [
+   {
+    "file": 5,
+    "page": 22,
+    "quote": "specifications shall govern over drawings;",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 103,
+    "quote": "In addition to one full set of additional fan shaft bearings; manufacturer shall include:",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 55,
+  "question": "What is the last date for submitting questions and by when will the final addendum be issued?",
+  "state": "answered",
+  "why": "Enquiries are due 5 business days before the October 27, 2026 closing; alternative materials need 10 calendar days. No final addendum date is given.",
+  "evidence": [
+   {
+    "file": 5,
+    "page": 5,
+    "quote": "enquiries should be received no later than 5 business days prior to the date set for solicitation closing",
+    "state": "found"
+   },
+   {
+    "file": 5,
+    "page": 16,
+    "quote": "at least ten (10) calendar days prior to the solicitation closing date",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 64,
+  "question": "Is any equipment owner-supplied? If so, please list it with delivery dates and what the contractor provides.",
+  "state": "answered",
+  "why": "The Contractor must supply all Material. No owner-supplied item is listed, and the M000 note on such equipment is generic.",
+  "evidence": [
+   {
+    "file": 5,
+    "page": 30,
+    "quote": "The Contractor shall perform, use or supply and pay for, all labour, Plant, Material, tools, construction machinery and equipment",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 39,
+  "question": "How much notice is required for shutdowns of water, power or controls, and will AAFC staff perform the isolations?",
+  "state": "open",
+  "why": "Two mechanical sections conflict: one requires 15 days' written notice, the other 72 hours. Who performs isolations is not stated.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 64,
+    "quote": "inform the Owner and Consultant in writing 15 days in advance of the proposed shut-down or interruption",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 69,
+    "quote": "inform the Owner in writing seventy-two hours in advance of the proposed shut-down or interruption",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 24,
+  "question": "Please issue the designated substances report for the work areas, including the existing tower, piping, gaskets and insulation, or confirm in writing that none are present.",
+  "state": "open",
+  "why": "No designated substances report or statement of absence is included; only generic hazardous material handling clauses appear.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 69,
+    "quote": "If hazardous waste not listed in the Specification is found, notify the Owner and Consultant immediately and await directions.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 8,
+  "question": "Section 20 05 35 item 3.3.1 indicates mechanical services may only be shut down from 12:00 midnight Friday until 6:00 a.m. Monday morning. Please confirm when cooling tower replacement work may be performed, and when shutdown and start-up of tower is generally performed.",
+  "state": "open",
+  "why": "Weekend shutdown hours do not say whether the longer tower replacement is confined to them, and the tower's seasonal shutdown and start-up dates are absent.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 69,
+    "quote": "Generally, shut-downs may be performed only between the hours of 12:00 midnight Friday until 6:00 a.m. Monday morning.",
+    "state": "found"
+   },
+   {
     "file": 2,
-    "page": 92,
-    "quote": "This can be achieved by using a control relay to disable cabinet \nfans when drives are not in run mode and a temperature sensor.",
+    "page": 3,
+    "quote": "The site may be used without restriction until substantial completion of the work.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 21,
+  "question": "Is new chemical treatment equipment part of the scope, or will the existing system and AAFC's water treatment vendor be retained?",
+  "state": "answered",
+  "why": "M200 keeps the existing injection ports and buried feed piping and reuses the sump pump; treatment is coordinated with Jutzi. No new treatment equipment is shown.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 6,
+    "quote": "EXISTING CHEMICAL INJECTION PORTS FOR INHIBITOR, BIOCIDE & BIOCIDE ACID",
+    "state": "found"
+   },
+   {
+    "file": 3,
+    "page": 6,
+    "quote": "MECHANICAL CONTRACTOR TO CONNECT NEW CHEMICAL RE-CIRCULATION PIPING TO EXISTING PIPING ABOVE GRADE",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 90,
+    "quote": "Contractor to coordinate with Jutzi Water Technologies for the necessary treatment of the system.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 6,
+  "question": "Must the contractor provide temporary cooling (rental tower or chiller) during the changeover to serve research laboratories, growth chambers or other critical loads, and if so, at what capacity and for how long?",
+  "state": "open",
+  "why": "No document mentions temporary cooling, a rental tower or chiller, critical loads, capacity or duration.",
+  "evidence": []
+ },
+ {
+  "list": "blind",
+  "item": 49,
+  "question": "Are performance and labour and material payment bonds required, and at what percentage of the contract value?",
+  "state": "answered",
+  "why": "GC9.2 requires both bonds at 50 percent of the Contract Amount each, or alternatively a 20 percent deposit or letter of credit.",
+  "evidence": [
+   {
+    "file": 5,
+    "page": 56,
+    "quote": "A performance bond and a labour and material payment bond each in an amount that is equal to not less than 50 percent of the Contract Amount (excluding applicable tax(es)).",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 98,
+  "question": "After completion, who lays up, starts up in spring and maintains the new tower, and must the bid include a return visit or any maintenance period?",
+  "state": "open",
+  "why": "Only draining of the make-up piping is assigned to maintenance staff. Tower lay-up, spring start-up, maintenance and any seasonal return visit are not addressed.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 3,
+    "quote": "PIPING IS DRAINED AND WINTERIZED BY MAINTENANCE STAFF",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 65,
+  "question": "Is there a Commissioning Agent, who pays for it, and what commissioning plan, forms and attendance must the bid include?",
+  "state": "open",
+  "why": "A Commissioning Agent is mentioned once in passing; whether one is appointed, who pays, and the plan and forms are not stated.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 16,
+    "quote": "Submit the training plan for approval by the Engineer, Commissioning Agent or Owner one month in advance.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 4,
+  "question": "Is there a base building controls or chemical treatment contractor, if so, are you able to provide their contact information?",
+  "state": "open",
+  "why": "Jutzi Water Technologies is named for water treatment without contact details, and no base building controls contractor is identified.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 90,
+    "quote": "Contractor to coordinate with Jutzi Water Technologies for the necessary treatment of the system.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 13,
+  "question": "Is the successful contractor required to engage the incumbent controls contractor? Please confirm responsibility for BAS programming, graphics, licences, point integration and commissioning.",
+  "state": "open",
+  "why": "Section 25 00 00 assigns Metasys programming, graphics and commissioning to a BAS Contractor, but never says whether the incumbent must be used.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 105,
+    "quote": "The BAS Contractor shall provide: • Modification of existing Metasys programming.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 6,
+  "question": "The Bid and Acceptance form (BA04 - Bid Validity Period) indicates the bid must not be withdrawn for a period of 30 days, however, the PWGSC-TPSGC bid bond form 504 indicates 60 day bid validity. Please confirm if 30 or 60 day bid validity is required.",
+  "state": "answered",
+  "why": "BA04 sets the bid validity period at 30 days. No tender document asks for 60 days.",
+  "evidence": [
+   {
+    "file": 5,
+    "page": 61,
+    "quote": "The bid must not be withdrawn for a period of 30 days following the date of solicitation closing.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 21,
+  "question": "Vibration isolation - existing unit(s) is not on vibration isolation and does not look to be required based on installation location. Is vibration isolation required for the new cooling tower?",
+  "state": "answered",
+  "why": "Section 23 65 13 requires vibration isolation rails supplied with the tower, and the tower secured on them.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 103,
+    "quote": "Vibration Isolation: Weatherproof vibration isolation rails, zinc coated after fabrication, designed for a 25 mm (1\") static deflection",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 104,
+    "quote": "Secure the tower in place, level, and plumb, on vibration isolation on the support base or structure provided.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 71,
+  "question": "What are the expected award date and earliest date for site work, and may the tower be ordered before contract security and insurance are accepted?",
+  "state": "open",
+  "why": "Deadlines for security and insurance are given, but no award date, earliest site start, or position on ordering before their acceptance.",
+  "evidence": [
+   {
+    "file": 5,
+    "page": 56,
+    "quote": "within 14 days after the date that the Contractor receives notice that the Contractor's bid was accepted by Canada",
+    "state": "found"
+   },
+   {
+    "file": 5,
+    "page": 59,
+    "quote": "Before commencement of the Work, and no later than thirty (30) days after contract award",
     "state": "found"
    }
   ]
@@ -82,7 +399,7 @@
   "item": 35,
   "question": "Which cleaning solution applies, which parts of the existing system must be cleaned and flushed, and who pays the water treatment specialist and initial chemicals?",
   "state": "open",
-  "why": "Section 23 08 02 lists trisodium phosphate, while 23 21 13 requires phosphate-free detergent. The extent of existing piping to be cleaned is not defined.",
+  "why": "One section lists trisodium phosphate; another requires phosphate-free detergent. The extent of existing piping to be cleaned is not defined either.",
   "evidence": [
    {
     "file": 4,
@@ -99,117 +416,43 @@
   ]
  },
  {
-  "list": "blind",
-  "item": 55,
-  "question": "Please confirm the closing time: is it 2:00 pm Central Time (3:00 pm in London, Ontario) on October 27, 2026?",
+  "list": "bidder",
+  "item": 7,
+  "question": "SC01 of the ITT indicates that an escort can only be provided for 5 days per calendar year. Please confirm that a Commissionaire/Escort will be provided at no cost to the contractor for the duration or the project (as required).",
   "state": "open",
-  "why": "Cover page says 2:00 without am or pm, and CST although daylight time applies on October 27. The exact closing time is ambiguous.",
+  "why": "SC01 requires escort at all times but limits it to 5 days a year; cover beyond that and its cost are not stated.",
   "evidence": [
    {
     "file": 5,
-    "page": 1,
-    "quote": "At: 2:00",
+    "page": 59,
+    "quote": "The contractor(s)MUST, AT ALL TIMES, be escorted on Agriculture and Agri-Food Canada premises by the project authority",
     "state": "found"
    },
    {
     "file": 5,
-    "page": 1,
-    "quote": "CST",
+    "page": 59,
+    "quote": "The escort can be for only 5 days per calendar year.",
     "state": "found"
    }
   ]
  },
  {
-  "list": "blind",
-  "item": 58,
-  "question": "Will the site visit attendance list, questions and answers be issued by addendum to all bidders, including those who did not attend?",
+  "list": "bidder",
+  "item": 17,
+  "question": "Please confirm the required completion date, permitted shutdown duration and any restrictions on daytime, weekend or after-hours work. Must the north tower and small tower remain operational throughout construction, and is temporary cooling required?",
   "state": "answered",
-  "why": "GI02 says amendments, significant enquiries and replies are posted on CanadaBuys for everyone. Only the attendance list is not mentioned.",
+  "why": "Completion is March 31, 2027, with shutdowns generally limited to weekends. Temporary cooling is not addressed; see question 14.",
   "evidence": [
-   {
-    "file": 5,
-    "page": 10,
-    "quote": "Canada will post all amendments to bid solicitations and related documents, including significant \nenquiries received and their replies.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 71,
-  "question": "What are the expected award date and earliest date for site work, and may the tower be ordered before contract security and insurance are accepted?",
-  "state": "open",
-  "why": "No award date or earliest site start is given. Only the 30-day bid validity and the March 31, 2027 completion date are stated.",
-  "evidence": [
-   {
-    "file": 5,
-    "page": 61,
-    "quote": "The bid must not be withdrawn for a period of 30 days following the date of solicitation closing.",
-    "state": "found"
-   },
    {
     "file": 5,
     "page": 61,
     "quote": "The Contractor must perform and complete the Work by March 31,2027.",
     "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 24,
-  "question": "Please issue the designated substances report for the work areas, including the existing tower, piping, gaskets and insulation, or confirm in writing that none are present.",
-  "state": "open",
-  "why": "No designated substances report or statement of absence is included. The specifications give only general procedures for hazardous materials that are found.",
-  "evidence": [
+   },
    {
     "file": 4,
     "page": 69,
-    "quote": "If hazardous waste not listed in the Specification is found, notify the Owner and \nConsultant immediately and await directions.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 6,
-  "question": "Must the contractor provide temporary cooling during the changeover? If so, what capacity, for which loads, for how long, and where can the temporary equipment be located and connected?",
-  "state": "open",
-  "why": "Nothing in the drawings, specifications or conditions requires or excludes temporary cooling, or gives a capacity, loads, duration or connection point.",
-  "evidence": []
- },
- {
-  "list": "sonnet",
-  "item": 64,
-  "question": "Is any equipment owner-supplied? If so, please list it with delivery dates and what the contractor provides.",
-  "state": "answered",
-  "why": "GC3.4 has the Contractor supply all Material. No owner-supplied item is identified; the M000 note on such equipment is generic.",
-  "evidence": [
-   {
-    "file": 5,
-    "page": 30,
-    "quote": "The Contractor shall perform, use or supply and pay for, all labour, Plant, Material, tools, construction machinery and \nequipment",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 21,
-  "question": "Is the existing electrical supply, including breaker, feeder and MCC, adequate for the new tower, and what voltage is available?",
-  "state": "answered",
-  "why": "The design reuses the existing MCC protection, circuits and feeders for the new tower. Supply is 600 V, 3-phase.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 3,
-    "quote": "EXISTING 300A VERT. AND 600A HORIZ., 600V, 3-PH, 42kAIC KLOCKNER-MOELLER SOUTH MCC. REUSE THE EXISTING PROTECTION DEVICES FOR THE EXISTING COOLING TOWER TO SERVE THE NEW COOLING TOWER",
-    "state": "found"
-   },
-   {
-    "file": 1,
-    "page": 2,
-    "quote": "ELECTRICAL CONTRACTOR TO REUSE THE EXISTING CIRCUITS",
+    "quote": "Generally, shut-downs may be performed only between the hours of 12:00 midnight Friday until 6:00 a.m. Monday morning.",
     "state": "found"
    }
   ]
@@ -219,54 +462,18 @@
   "item": 29,
   "question": "Are thermistors required in the tower fan motors, and if so who wires them to the VFDs?",
   "state": "open",
-  "why": "Fan motors are 20 HP. The electrical specification requires thermistors from 20 HP, the mechanical specification only from 30 HP, including the wiring.",
+  "why": "Fan motors are 20 HP. The electrical specification requires thermistors from 20 HP, the mechanical only from 30 HP, and wiring is assigned only from 30 HP.",
   "evidence": [
    {
     "file": 2,
     "page": 38,
-    "quote": "Motors of 20 HP and above must be equipped with thermal \nprotection devices using thermistor sensors.",
+    "quote": "Motors of 20 HP and above must be equipped with thermal protection devices using thermistor sensors.",
     "state": "found"
    },
    {
     "file": 4,
     "page": 49,
-    "quote": "Unless otherwise indicated, motors 30 HP and larger are to be \ncomplete with a heat sensing PTC thermistor",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 48,
-  "question": "What warranty periods apply to the tower, fan, motor and gearbox and to workmanship, and does the warranty start at substantial completion or at start-up?",
-  "state": "answered",
-  "why": "Work is warranted 12 months from Substantial Performance, and tower rotating equipment four more years. The drive is V-belt, so there is no gearbox.",
-  "evidence": [
-   {
-    "file": 5,
-    "page": 34,
-    "quote": "Performance within 12 months from the date of Substantial Performance",
-    "state": "found"
-   },
-   {
-    "file": 4,
-    "page": 99,
-    "quote": "for four years following the date of expiration of the \none year Contract warranty",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 65,
-  "question": "Is there a Commissioning Agent, who pays for it, and what commissioning plan, forms and attendance must the bid include?",
-  "state": "open",
-  "why": "A Commissioning Agent is mentioned once, but no document says whether one is appointed, who pays, or what plan and forms apply.",
-  "evidence": [
-   {
-    "file": 4,
-    "page": 16,
-    "quote": "Submit the training plan for approval by the Engineer, Commissioning Agent or Owner one month in \nadvance.",
+    "quote": "Unless otherwise indicated, motors 30 HP and larger are to be complete with a heat sensing PTC thermistor",
     "state": "found"
    }
   ]
@@ -274,26 +481,14 @@
  {
   "list": "blind",
   "item": 11,
-  "question": "Is the new tower to be installed in the existing location, and is it at grade, on the roof or on an elevated platform?",
+  "question": "If the new tower's weight or footprint differs from the existing, who is responsible for structural analysis and stamped design of modifications, and is it included in the contract price?",
   "state": "answered",
-  "why": "The tower goes in the same location, outdoors on the existing supports and foundation over a granular base, not on a roof.",
+  "why": "Section 23 65 13 puts structural analysis and support reconstruction at the manufacturer's and contractor's expense when an alternate differs in size or weight.",
   "evidence": [
    {
     "file": 4,
-    "page": 105,
-    "quote": "The existing cooling towers shall be removed and replaced with new cooling towers located in \nthe same location.",
-    "state": "found"
-   },
-   {
-    "file": 4,
     "page": 103,
-    "quote": "reuse existing tower supports and foundation",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 6,
-    "quote": "100 MM (4\") OVERFLOW DRAIN PIPED DOWN TO DISCHARGE INTO GRANULAR BASE UNDER COOLING TOWER.",
+    "quote": "shall require structural analysis and reconstruction of structural supports as necessary at the manufacturer’s and contractor’s expense",
     "state": "found"
    }
   ]
@@ -301,20 +496,14 @@
  {
   "list": "blind",
   "item": 43,
-  "question": "What are the permitted working hours, and are evening or weekend premiums required for shutdowns, noisy work or crane lifts?",
-  "state": "answered",
-  "why": "Site use is unrestricted, but shutdowns are generally limited to midnight Friday until 6:00 a.m. Monday, so weekend work must be priced.",
+  "question": "Are there biosecurity, containment, research-plot or air-intake restrictions affecting access, dust, emissions or work methods?",
+  "state": "open",
+  "why": "Only general compliance with site rules is required; no biosecurity, containment, research-plot or air-intake restriction is described.",
   "evidence": [
    {
-    "file": 4,
-    "page": 69,
-    "quote": "Generally, shut-downs may be performed only between the hours of 12:00 \nmidnight Friday until 6:00 a.m. Monday morning.",
-    "state": "found"
-   },
-   {
-    "file": 2,
-    "page": 3,
-    "quote": "The site may be used without restriction until substantial completion of the work.",
+    "file": 5,
+    "page": 60,
+    "quote": "The Contractor must comply and ensure that its employees and subcontractors comply with all security measures, standing orders, policies or other rules in force at the site",
     "state": "found"
    }
   ]
@@ -324,7 +513,7 @@
   "item": 50,
   "question": "Must the north process tower stay in operation during the work, and is temporary maintenance access or protection to be included in the bid?",
   "state": "answered",
-  "why": "The north tower remains, and services to items that remain must be kept in operation. The Contractor must also protect existing property.",
+  "why": "The north tower remains, and services to items that remain must be kept in operation. Temporary maintenance access is not detailed.",
   "evidence": [
    {
     "file": 3,
@@ -335,7 +524,7 @@
    {
     "file": 4,
     "page": 68,
-    "quote": "Where existing mechanical services extend through, or are in an area to serve items \nwhich are to remain, maintain the services in operation.",
+    "quote": "Where existing mechanical services extend through, or are in an area to serve items which are to remain, maintain the services in operation.",
     "state": "found"
    }
   ]
@@ -343,41 +532,68 @@
  {
   "list": "blind",
   "item": 15,
-  "question": "Are lifts permitted over occupied areas, or must they be done outside working hours or with areas evacuated?",
-  "state": "open",
-  "why": "Crane lifts must be planned with the Owner and city, but nothing says whether lifting over occupied areas is allowed or needs evacuation.",
+  "question": "Are the existing isolation valves able to hold for tie-ins, and if not, who pays for draining, freezing or replacing them?",
+  "state": "answered",
+  "why": "Bidders are told valves may not hold and to assume pipe freezing is required, so freezing belongs in the bid.",
   "evidence": [
    {
     "file": 4,
-    "page": 23,
-    "quote": "All lifting operations requiring the use of a crane must be planned in coordination with the General \nContractor, the city where the hoisting takes place and the Owner.",
+    "page": 64,
+    "quote": "shut-off valves may be seized or will not hold. Where connecting to existing hydronic piping, it is to be assumed that pipe freezing will be required.",
     "state": "found"
    }
   ]
  },
  {
-  "list": "blind",
-  "item": 49,
-  "question": "Is maintenance during the warranty period, operator training or a supply of spare parts to be included in the price?",
+  "list": "bidder",
+  "item": 16,
+  "question": "M102 calls for removal of the existing upper condenser-water control-valve body, while M200 shows existing two-way valves used for cold-start mixing. Please confirm the intended final valve arrangement and control sequence.",
   "state": "answered",
-  "why": "Warranty service calls, an eight-hour training day and listed spare parts are all specified, so they belong in the price.",
+  "why": "They are different valves: abandoned tower inlet valves are removed and replaced by butterfly valves; basement bypass valves stay, with their sequence in Section 25 00 00.",
   "evidence": [
    {
     "file": 4,
-    "page": 19,
-    "quote": "as well as all service calls required to keep the systems in \nproper working condition",
+    "page": 105,
+    "quote": "Existing cooling tower inlet control valves that have been removed from service and BAS programming.",
+    "state": "found"
+   },
+   {
+    "file": 3,
+    "page": 5,
+    "quote": "CONNECT NEW UPPER CONDENSER RETURN WATER PIPING TO INLETS OF COOLING TOWER C/W BUTTERFLY VALVES",
     "state": "found"
    },
    {
     "file": 4,
-    "page": 104,
-    "quote": "Include for one eight hour day of on-site operation \ndemonstration and training session.",
+    "page": 107,
+    "quote": "Existing condenser water bypass valves located in the basement shall remain operational.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 15,
+  "question": "Please confirm how the new VFDs will interface with the existing controls—hardwired signals or a communications protocol—and whether the existing controller has sufficient capacity.",
+  "state": "open",
+  "why": "Points list implies hardwired signals, but alarms require monitoring loss of VFD communication; no interface is specified. Controller capacity is only assumed sufficient.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 109,
+    "quote": "CT1-VFD-SPD Cooling Tower 1 Speed Command AO",
     "state": "found"
    },
    {
     "file": 4,
-    "page": 103,
-    "quote": "In addition to one full set of additional fan shaft bearings; manufacturer \nshall include:",
+    "page": 108,
+    "quote": "Loss of communication with: • VFDs.",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 109,
+    "quote": "Existing FEC2610 and IOM4711 controllers have sufficient capacity to accommodate the required programming modifications.",
     "state": "found"
    }
   ]

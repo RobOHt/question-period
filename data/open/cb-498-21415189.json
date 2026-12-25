@@ -1,18 +1,197 @@
 [
  {
+  "list": "sonnet",
+  "item": 84,
+  "question": "Are there unsupported cables or devices resting on the tiles or grid? State which stay in service and whether the Contractor must permanently support or remove them.",
+  "state": "open",
+  "why": "No drawing, specification or photo caption identifies unsupported cables or devices resting on tiles or grid, or says who supports or removes them.",
+  "evidence": []
+ },
+ {
+  "list": "bidder",
+  "item": 12,
+  "question": "Per section 01.10.00 subsection 20.2:\n.2 The Contractor is to minimize their movements within the Building other than to perform Tasks directly related to the Project.\nWill access to all adjacent rooms be provided? Contractor will need to seal grilles and required voids in the drop ceiling throughout the entire floor in order to maintain negative air pressure within our containments.",
+  "state": "open",
+  "why": "The package requires upper seals and shows ceiling spaces open to rooms, but never says NRC will give access to adjacent rooms.",
+  "evidence": []
+ },
+ {
+  "list": "blind",
+  "item": 3,
+  "question": "Is there asbestos-containing debris or dust on top of the tiles, T-bar grid or services in the ceiling space that must be cleaned up under this contract?",
+  "state": "answered",
+  "why": "Fireproofing debris is assumed on all surfaces above the tiles, and removal of all accessible debris is in the contract.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 158,
+    "quote": "Fireproofing debris is assumed to be present on all surfaces",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 159,
+    "quote": "The project is to include removal and disposal of all",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 39,
+  "question": "Who removes and reinstates furniture, equipment, signs, display cases and other items in the corridors before and after the work?",
+  "state": "answered",
+  "why": "The Contractor's preparation work includes cleaning moveable furniture and moving it out to a temporary location; fixed items are cleaned and covered.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 161,
+    "quote": "Pre-clean moveable furniture and carpeting within proposed work area",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 162,
+    "quote": "Pre-clean fixed casework and equipment within proposed work area(s),",
+    "state": "found"
+   }
+  ]
+ },
+ {
   "list": "blind",
   "item": 26,
-  "question": "Where may decontamination enclosures be set up, and is there space on each floor?",
+  "question": "How is access to labs and offices opening onto the corridors to be maintained while containment is in place, and can any rooms be temporarily closed?",
   "state": "open",
-  "why": "Specifications require decontamination rooms and a Contractor-proposed layout, but no document gives permitted locations or confirms available space on each floor.",
+  "why": "Documents require minimal disruption and full access by Monday 06:00, but not how rooms are reached during containment or whether any may close.",
   "evidence": []
+ },
+ {
+  "list": "bidder",
+  "item": 15,
+  "question": "Section 02.82.00.03 subsection 3.3.3.7:\n.7 After wire brushing and wet sponging to remove visible asbestos and after encapsulating asbestos containing material impossible to remove, wet clean entire work area including Equipment and Access Room, and equipment used in process. After 24-hour period to allow for dust settling, wet clean these areas and objects again. During this settling period no entry, activity, or ventilation will be permitted. After second 24-hour period under same conditions, clean these areas and objects again using HEPA vacuum followed by wet cleaning. After inspection by Departmental Representative or designate, apply continuous coat of slow drying sealer to surfaces of work area. Allow up to 16 hours with no entry, activity, ventilation, or disturbance other than operation of negative pressure units during this period.\nBased on timelines and requirements included in subsection above. The minimum required timeline would be:\n• Thursday – 6pm to 6am\no Installation of hoarding in designated phase.\n• Friday – 6pm\no Complete hoarding\no Subtrades (HVAC & Electrician) disconnections.\no Completion of ceiling tile removal and first cleaning\n• Friday 6pm to Saturday 6pm\no First 24 hour settling period\n• Saturday – 6pm\no Complete second cleaning\n• Saturday 6pm to Sunday 6pm\no Second 24 hour settling period\n• Sunday – 6pm\no Departmental representative conducts visual inspection of cleaning.\no Lockdown application\n• Sunday 6pm to Monday 6am\no Final settling period - maximum possible 12 hours\nBased on the above, there is no allowance for contractor’s scope of work to be completed and doesn’t allow for:\no Contractor scope of work\n▪ Hoarding\n▪ Ceiling tile removal\n▪ Abatement mitigation\n▪ Removal of hoarding and final clean\n▪ Demobilization\no Electrical work\no HVAC work\no Air clearance testing\no Or any other additional work required\na. Please confirm whether there are no reductions in the settlement timelines permitted?\nb. Based on the above timelines, please confirm additional time will be allowed when/if required?",
+  "state": "open",
+  "why": "Two 24-hour settling periods plus up to 16 hours for sealer cannot fit the Friday evening to Monday 06:00 window. No relaxation is stated.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 166,
+    "quote": "After second 24-hour period under same conditions, clean these areas",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 160,
+    "quote": "In all cases, work areas must return to standard conditions and full tenant access",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 50,
+  "question": "What size is the green EMT from 229 to 222A, how many cables are to be pulled, and is the coiled cable long enough to reach the security panel without splicing?",
+  "state": "open",
+  "why": "Sheet G03 note 4 gives the route only. Conduit size, cable count and coiled cable length are missing; the specification gives only a minimum size.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 4,
+    "quote": "PROVIDE GREEN EMT IN CEILING SPACE FROM ROOM 229 TO SECURITY CABINET IN ROOM 222A.",
+    "state": "picture only"
+   },
+   {
+    "file": 2,
+    "page": 214,
+    "quote": "Conduit, unless otherwise noted, to be EMT, no smaller than 16mm (1/2\").",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 13,
+  "question": "Will there be any designated water source area for a type 3 shower? Or will the location change per phase? If designated, can you specify designated area?",
+  "state": "open",
+  "why": "Temporary water is promised if required, but no source location is given, by phase or otherwise.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 42,
+    "quote": "A source of temporary water will be made available if",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 51,
+  "question": "What qualifications, worker certifications and years of experience are required of the abatement contractor, and may abatement be subcontracted?",
+  "state": "answered",
+  "why": "Mandatory criteria set bidder experience, the abatement section sets worker and supervisor training, and GC4.1 allows subcontracting.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 7,
+    "quote": "The bidder must have a minimum of ten (10) years’ experience in the execution of",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 155,
+    "quote": "Asbestos Abatement Worker Training Program.",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 282,
+    "quote": "Subject to this General Condition, the Contractor may subcontract any part of the work.",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 3,
+  "question": "Please advise whether the National Research Council has any base building service contractors for the following: Fire Alarm System Contractor, Fire Sprinkler Contractor, Security System Contractor (access control, sensors, etc.).",
+  "state": "open",
+  "why": "No base building contractor for fire alarm, sprinkler or security systems is named anywhere in the package.",
+  "evidence": []
+ },
+ {
+  "list": "sonnet",
+  "item": 57,
+  "question": "Please confirm the size of each hatched area inside a room, whether it is included in the labelled phase area, and what enclosure and room availability apply.",
+  "state": "open",
+  "why": "Hatched patches inside rooms such as 116, 221 and 229 have no separate size, and inclusion in phase areas, enclosure and availability are unstated.",
+  "evidence": []
+ },
+ {
+  "list": "bidder",
+  "item": 11,
+  "question": "Per section 01.10.04 subsection 12.4/.5:\n• .4 This may also require that the Contractor will have to perform Work Off Hours in order to maintain the End Date of Construction. This Contractor is to cover all those related Costs pertaining to Off Hours Work. NRC will provide and pay for Commissionaires for this Off Hours Work if required.\n.5 An escort may be required whenever working outside normal hours. Contractor to bear the associated costs.\nCould you please clarify the difference between subsection .4 and .5?",
+  "state": "open",
+  "why": "One clause has NRC paying for off-hours commissionaires, the next has the Contractor paying for escorts. The difference between them is not explained.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 39,
+    "quote": "NRC will provide and pay",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 39,
+    "quote": "An escort may be required whenever working outside normal",
+    "state": "found"
+   }
+  ]
  },
  {
   "list": "sonnet",
   "item": 40,
   "question": "Please confirm existing duct sizes at each D1 location and whether the Contractor is to provide square-to-round transitions, or revise the neck size.",
   "state": "open",
-  "why": "D1 schedule gives a 533x533 neck, but only one location shows a duct size (300 dia.), and transitions are not mentioned.",
+  "why": "D1 is scheduled with a 533x533 neck, but existing duct sizes are not given at each location and transitions are not mentioned.",
   "evidence": [
    {
     "file": 1,
@@ -24,148 +203,50 @@
  },
  {
   "list": "sonnet",
-  "item": 50,
-  "question": "What size is the green EMT from 229 to 222A, how many cables are to be pulled, and is the coiled cable long enough to reach the security panel without splicing?",
-  "state": "open",
-  "why": "Note 4 gives the route only. EMT size for this run, cable count and coiled cable length are not stated; only a general 16mm minimum exists.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 4,
-    "quote": "PULL EXISTING COILED CABLE FROM 229 TO 222A.",
-    "state": "picture only"
-   }
-  ]
- },
- {
-  "list": "sonnet",
   "item": 86,
   "question": "If existing ducts, dampers or insulation are found damaged or contaminated, is repair excluded from the lump sum and paid as a change?",
   "state": "open",
-  "why": "Nothing says whether repairing pre-existing damaged or contaminated ducts, dampers or insulation is in the lump sum or paid as a change.",
+  "why": "Nothing says whether repairing ducts, dampers or insulation already damaged or contaminated is in the lump sum or paid as a change.",
   "evidence": []
  },
  {
   "list": "blind",
-  "item": 21,
-  "question": "Can the ventilation serving each work area be shut down and sealed, for how long, and who performs the shutdown?",
-  "state": "answered",
-  "why": "The Departmental Representative shuts down HVAC on Fridays; units restart Monday 6:00 AM. The Contractor caps ducts and coordinates.",
+  "item": 22,
+  "question": "Who retains and pays the independent consultant for air monitoring, inspections and clearance testing: NRC or the contractor?",
+  "state": "open",
+  "why": "Abatement sections make the Contractor retain and pay the consultant, but Section 01 14 00 assigns the same monitoring and testing to the Departmental Representative.",
   "evidence": [
    {
     "file": 2,
-    "page": 51,
-    "quote": "Departmental Representative to shutdown all HVAC system in",
+    "page": 167,
+    "quote": "Contractor shall carry all costs and shall retain an Environmental Consultant for all",
     "state": "found"
    },
    {
-    "file": 1,
-    "page": 9,
-    "quote": "AFTER ABATEMENT WORK IS COMPLETED OVER THE WEEKEND, ARRANGE TO RE-ENERGIZE THE AHUS ON MONDAY MORNING AT 6:00 AM WITH NRC REPRESENTATIVE.",
-    "state": "picture only"
-   },
-   {
     "file": 2,
-    "page": 160,
-    "quote": "Ventilation system must be re-engaged in the building by 06:00 on Monday",
+    "page": 51,
+    "quote": "Air-monitoring by Departmental Representative.",
     "state": "found"
    }
   ]
  },
  {
   "list": "sonnet",
-  "item": 84,
-  "question": "Are there unsupported cables or devices resting on the tiles or grid? State which stay in service and whether the Contractor must permanently support or remove them.",
-  "state": "open",
-  "why": "Documents address detectors, speakers, signs and sensors, but not unsupported cables resting on tiles or grid, their status, or responsibility for permanent support.",
-  "evidence": []
- },
- {
-  "list": "blind",
-  "item": 39,
-  "question": "Is the repair of unsealed penetrations in corridor walls above the ceiling included, and if so how many are there?",
-  "state": "open",
-  "why": "Photos show existing holes in drywall above ceilings, but no document clearly includes or excludes sealing them or gives a quantity.",
-  "evidence": [
-   {
-    "file": 2,
-    "page": 227,
-    "quote": "holes in \ndrywall (adjacent 162 \n& 128)",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 51,
-  "question": "Is the bid to be a single lump sum, or broken down by floor with unit rates for additional work?",
+  "item": 11,
+  "question": "Will NRC remove and reinstate furniture, cubicles and their power and data connections in Areas 332 and 160/172? If the Contractor is to do it, please provide an inventory and the storage location.",
   "state": "answered",
-  "why": "The tender form asks for one Total Tender Amount, and the Unit Price Table is N/A. A cost breakdown follows only after award.",
+  "why": "Moving furniture out of the work area is Contractor preparation work, and the survey counts Area 332 cubicles as furniture. No inventory is given.",
   "evidence": [
    {
     "file": 2,
-    "page": 3,
-    "quote": "for the Total Tender \nAmount (to be expressed in numbers only)",
+    "page": 161,
+    "quote": "Pre-clean moveable furniture and carpeting within proposed work area",
     "state": "found"
    },
    {
     "file": 2,
-    "page": 31,
-    "quote": "The part of the work that is not designated in the Unit Price Table referred to in A5.2 is the part of \nthe work to which a Fixed Price Arrangement is applicable.",
-    "state": "found"
-   },
-   {
-    "file": 2,
-    "page": 38,
-    "quote": "cost breakdown of tender 72 hours after the contract is\nawarded.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 3,
-  "question": "Under O. Reg. 278/05 and federal requirements, is the tile removal to be performed as Type 1, Type 2 or Type 3 asbestos work, or does the classification differ by area?",
-  "state": "answered",
-  "why": "Specifications require Type 3 enclosures on each floor; High Risk section covers removal over one square metre. Later cable pulling is Type 2.",
-  "evidence": [
-   {
-    "file": 2,
-    "page": 51,
-    "quote": "Build Type 3 enclosure. To occur Thursday and Fridays.",
-    "state": "found"
-   },
-   {
-    "file": 2,
-    "page": 152,
-    "quote": "Removal or disturbance of more than one square metre of friable asbestos-containing material.",
-    "state": "found"
-   },
-   {
-    "file": 2,
-    "page": 159,
-    "quote": "Set-up of Type 3 work area Thursday/Friday to extent possible below ceiling",
-    "state": "other page"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 62,
-  "question": "Please issue the Special Instructions to Tenderers, or confirm that Reliability Status and a Designated Organization Screening as described in the general instructions are the complete requirements.",
-  "state": "answered",
-  "why": "No document bears that title, but section 6.0 states the mandatory security requirements: Reliability Status for personnel and a valid DOS before award.",
-  "evidence": [
-   {
-    "file": 2,
-    "page": 11,
-    "quote": "All personnel that will be involved with the project must be security screened to RELIABILITY\nSTATUS level as defined in the security policy of Canada.",
-    "state": "found"
-   },
-   {
-    "file": 2,
-    "page": 11,
-    "quote": "Before contract award, the Bidder must provide proof of a valid Designated Organization \nScreening (DOS)",
+    "page": 59,
+    "quote": "Office furniture throughout (including cubicles)",
     "state": "found"
    }
   ]
@@ -173,78 +254,20 @@
  {
   "list": "blind",
   "item": 36,
-  "question": "What is the anticipated award date and earliest date for site mobilization?",
-  "state": "open",
-  "why": "Only closing, a 30-day acceptance period and September 2026 completion are given; no anticipated award or earliest mobilization date is stated.",
-  "evidence": []
- },
- {
-  "list": "sonnet",
-  "item": 57,
-  "question": "Please confirm the size of each hatched area inside a room, whether it is included in the labelled phase area, and what enclosure and room availability apply.",
-  "state": "open",
-  "why": "Drawings hatch parts of rooms such as 116, 221 and 229 without individual sizes, inclusion in phase areas, enclosure details or room availability.",
-  "evidence": []
- },
- {
-  "list": "sonnet",
-  "item": 11,
-  "question": "Will NRC remove and reinstate furniture, cubicles and their power and data connections in Areas 332 and 160/172? If the Contractor is to do it, please provide an inventory and the storage location.",
+  "question": "What security screening level do workers require, how long does processing take, and are uncleared workers allowed under escort?",
   "state": "answered",
-  "why": "The high-risk abatement section makes the Contractor pre-clean moveable furniture and relocate it temporarily; fixed items are cleaned and covered in place.",
+  "why": "All project personnel must be screened to Reliability Status, so uncleared workers are not accepted. Processing time is not stated.",
   "evidence": [
    {
     "file": 2,
-    "page": 161,
-    "quote": "Pre-clean moveable furniture and carpeting within proposed work area \nusing HEPA vacuum and remove from work area to an appropriate \ntemporary location.",
+    "page": 11,
+    "quote": "All personnel that will be involved with the project must be security screened to RELIABILITY",
     "state": "found"
    },
    {
     "file": 2,
-    "page": 162,
-    "quote": "Pre-clean fixed casework and equipment within proposed work area(s), \nusing HEPA vacuum and cover with polyethylene sheeting sealed with \ntape.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 22,
-  "question": "Will NRC retain and pay the third-party consultant for air monitoring and inspections, or must the contractor include these costs?",
-  "state": "answered",
-  "why": "The Contractor retains and pays the Environmental Consultant for all inspection and air sampling, and must name the consultant in its bid.",
-  "evidence": [
-   {
-    "file": 2,
-    "page": 167,
-    "quote": "Contractor shall carry all costs and shall retain an Environmental Consultant for all \ninspection and air sampling to meet the needs of the project.",
-    "state": "found"
-   },
-   {
-    "file": 2,
-    "page": 8,
-    "quote": "The Bidder must identify the asbestos Consultant who will be responsible for \nmonitoring the work.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 2,
-  "question": "Will NRC provide the designated substances and hazardous materials survey for the M-24 corridors and ceiling spaces, including sample locations and laboratory results?",
-  "state": "answered",
-  "why": "The Englobe project-specific survey is already in the tender package, with laboratory certificates and sample location drawings.",
-  "evidence": [
-   {
-    "file": 2,
-    "page": 54,
-    "quote": "Subject: Project-Specific Designated Substances Survey",
-    "state": "found"
-   },
-   {
-    "file": 2,
-    "page": 55,
-    "quote": "Laboratory \ncertificates of analysis are included in Appendix B. A drawing with sample locations is included in Appendix \nC.",
+    "page": 38,
+    "quote": "All persons employed by the Contractor, or by any sub-contractor and present on the site must be security cleared",
     "state": "found"
    }
   ]
@@ -252,26 +275,112 @@
  {
   "list": "blind",
   "item": 50,
-  "question": "What certifications, years of experience and reference projects are mandatory for the abatement firm and its workers?",
-  "state": "answered",
-  "why": "M1 sets ten years' experience and two asbestos projects within five years; the abatement section sets worker training, fit-test and supervisor proof.",
+  "question": "Can NRC provide reflected ceiling plans, floor plans and as-built mechanical and electrical drawings for all three floors?",
+  "state": "open",
+  "why": "Floor plans and partial ceiling plans are included, but no full reflected ceiling plans or as-built drawings, nor any statement that bidders can get them.",
+  "evidence": []
+ },
+ {
+  "list": "sonnet",
+  "item": 62,
+  "question": "Please issue the Special Instructions to Tenderers, or confirm that Reliability Status and a Designated Organization Screening as described in the general instructions are the complete requirements.",
+  "state": "open",
+  "why": "Section 01 10 00 relies on \"Special Instructions to Tenderers\", which is not in the package. Nothing confirms that item 6.0 replaces it.",
   "evidence": [
    {
     "file": 2,
-    "page": 7,
-    "quote": "The bidder must have a minimum of ten (10) years’ experience in the execution of",
+    "page": 38,
+    "quote": "Special Instructions to Tenderers.",
     "state": "found"
    },
    {
     "file": 2,
-    "page": 7,
-    "quote": "The Bidder must include two (2) comparable projects completed by the bidder",
+    "page": 11,
+    "quote": "6.0 SECURITY REQUIREMENT FOR CANADIAN CONTRACTORS",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 21,
+  "question": "Are there interim completion milestones, liquidated damages or other consequences for late completion?",
+  "state": "answered",
+  "why": "GC37 charges the Contractor NRC's actual costs and damages for delay, not a fixed rate. Completion is September 2026, with Monday 06:00 weekend turnovers.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 297,
+    "quote": "If the Contractor does not complete the work by the day fixed for its completion by the Articles of Agreement but completes it thereafter, the Contractor shall pay Her Majesty an amount equal to the aggregate of",
+    "state": "picture only"
+   },
+   {
+    "file": 2,
+    "page": 36,
+    "quote": "Complete all work by September 2026.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 2,
+  "question": "Do the lay-in ceiling tiles themselves contain asbestos or another designated substance, and if so, what type and percentage?",
+  "state": "answered",
+  "why": "Yes. The abatement sections list each tile type with asbestos type and percentage, and all tiles are assumed to contain asbestos.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 147,
+    "quote": "tiles (0.5-5% Chrysotile asbestos)",
     "state": "found"
    },
    {
     "file": 2,
-    "page": 155,
-    "quote": "worker involved in a high-risk operation has successfully completed the \nAsbestos Abatement Worker Training Program.",
+    "page": 147,
+    "quote": "Chrysotile and 5-10% Amosite asbestos)",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 147,
+    "quote": "All ceiling tiles shall be assumed to be asbestos containing.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 4,
+  "question": "Could you please confirm whether the contractor is allowed to work on two floors at the same time? Section 01 14 00/Tender package outlines the required sequence per phase, but it does not state whether concurrent work on multiple floors is permitted.",
+  "state": "open",
+  "why": "The sequence is typical of each floor and needs acceptance before the next phase, but working on two floors at once is neither allowed nor forbidden.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 51,
+    "quote": "The submitted schedule shall be based on the following Sequence of",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 10,
+  "question": "Who is responsible for the removal of contents, including decks, cubicles, and decorations during the abatement phases?\n• Is the Owner/Department representative responsible for clearing these items from each phase prior to our access, or;\n• Is the Contractor expected to include all labor, equipment, and protection to remove, store, and reinstall these items as part of our scope?",
+  "state": "answered",
+  "why": "The Contractor's work area preparation includes cleaning moveable furniture and removing it to a temporary location, and covering fixed items.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 161,
+    "quote": "Pre-clean moveable furniture and carpeting within proposed work area",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 162,
+    "quote": "Pre-clean fixed casework and equipment within proposed work area(s),",
     "state": "found"
    }
   ]
@@ -281,24 +390,39 @@
   "item": 24,
   "question": "Please confirm whether NRC or the Contractor pays for security escorts or commissionaires during evening and weekend work. If the Contractor pays, give the hourly rate and number required.",
   "state": "open",
-  "why": "Documents conflict: NRC pays for off-hours Commissionaires, yet the Contractor bears off-hours escort costs. No rate or number is given.",
+  "why": "NRC pays for commissionaires in one clause, while others charge escort costs to the Contractor. No rate or number is given.",
   "evidence": [
    {
     "file": 2,
     "page": 39,
-    "quote": "NRC will provide and pay\nfor Commissionaires for this Off Hours Work if required.",
+    "quote": "NRC will provide and pay",
     "state": "found"
    },
    {
     "file": 2,
     "page": 39,
-    "quote": "An escort may be required whenever working outside normal\nhours. Contractor to bear the associated costs.",
+    "quote": "hours. Contractor to bear the associated costs.",
     "state": "found"
    },
    {
     "file": 2,
     "page": 52,
-    "quote": "Associated costs\nof security escort or any costs incurred by late request\nwill be Contractor's responsibility.",
+    "quote": "Personnel must be escorted in all areas after normal",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 5,
+  "question": "The tender notes that the contractor is to reinstate the ceiling using new tiles provided by the Departmental Representative. Could you please confirm whether the ceiling grid is to be replaced or if the existing grid will be reused?",
+  "state": "open",
+  "why": "Only tiles are described as removed and replaced. No document says whether the existing grid stays or is replaced.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 197,
+    "quote": "Install lay-in acoustical panels in ceiling suspension system in",
     "state": "found"
    }
   ]
@@ -306,17 +430,51 @@
  {
   "list": "blind",
   "item": 59,
-  "question": "How will existing ceiling devices, fixtures or cabling found to be defective before removal be documented and paid for if they need replacement?",
+  "question": "Will other contractors or NRC projects be working in Building M-24 during the contract period, and who acts as constructor under the Occupational Health and Safety Act?",
+  "state": "answered",
+  "why": "The Contractor is constructor under the Act. No other projects are listed, but GC16 requires cooperation with any other contractors sent to site.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 101,
+    "quote": "Contractor will be responsible and assume the role Constructor as",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 286,
+    "quote": "Where, in the opinion of the Departmental Representative, it is necessary that other contractors or workers with or without plant and material, be sent onto the work or its site, the Contractor shall, to the satisfaction of the Departmental Representative, allow them access and cooperate with them",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 8,
+  "question": "Can you please provide clarification as to whether or not the bidder is to carry the environmental consultant for air monitoring?",
   "state": "open",
-  "why": "No procedure covers documenting pre-existing defects in ceiling devices, fixtures or cabling, or says who pays for replacements.",
-  "evidence": []
+  "why": "Abatement sections tell the Contractor to carry the consultant, but Section 01 14 00 gives air monitoring to the Departmental Representative.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 151,
+    "quote": "Contractor shall carry all costs and shall retain an Environmental Consultant for all",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 51,
+    "quote": "Air-monitoring by Departmental Representative.",
+    "state": "found"
+   }
+  ]
  },
  {
   "list": "sonnet",
   "item": 92,
   "question": "Is ground penetrating radar acceptable for scanning, or is X-ray required at any location? Are existing structural or embedded service drawings available?",
   "state": "open",
-  "why": "Drawings only require scanning before coring; the method is not specified and availability of structural or embedded service drawings is not addressed.",
+  "why": "Sheet G01 requires scanning before coring but names no method, and no structural or embedded service drawings are included or offered.",
   "evidence": [
    {
     "file": 1,
@@ -327,22 +485,64 @@
   ]
  },
  {
+  "list": "bidder",
+  "item": 7,
+  "question": "Please confirm whether the contractor is responsible for the costs associated with the asbestos consultant, including air monitoring, air sampling, air testing, and Pre-contamination inspection. Specification 01 14 00 indicates that the consultant will be provided by the Owner to do (all the inspections and air samplings); however, Section 02 82 00.02 states that the Contractor shall carry all related costs and retain an Environmental Consultant for all inspections and air sampling (so please clarify).",
+  "state": "open",
+  "why": "The conflict is real: Section 01 14 00 assigns inspection and air testing to the Departmental Representative, the abatement sections to the Contractor's consultant.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 51,
+    "quote": "Pre-inspection by Departmental Representative of enclosure",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 52,
+    "quote": "Abatement Completion Inspection by Departmental",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 151,
+    "quote": "Contractor shall carry all costs and shall retain an Environmental Consultant for all",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 14,
+  "question": "When the fire alarm conduits are being installed under section 01.14.00 subsection 1.06.2.5.13:\n.13 Departmental Representative shall provide required cable for installation. The Contractor shall pull cable as directed within corridor conduit and leave bundled for Departmental Representative termination. Work shall be performed within a Type 2 portable enclosure. Air-monitoring by Departmental Representative will be required in the outside area adjacent to the enclosure. Departmental Representative shall supply notice of acceptance in writing prior to further work being performed.\nIs there an estimated amount of type 2 portable enclosures required to reach all termination points?",
+  "state": "open",
+  "why": "Cable pulling must be done in a Type 2 portable enclosure, but no number of enclosures or termination points is given.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 52,
+    "quote": "Work shall be performed within a Type 2 portable",
+    "state": "found"
+   }
+  ]
+ },
+ {
   "list": "sonnet",
   "item": 42,
   "question": "Which filters are to be removed and replaced in each phase? Please give sizes, ratings and quantities, or confirm that NRC supplies and installs replacements.",
   "state": "open",
-  "why": "Specifications call for removing HVAC filters and replacing filters, but give no sizes, ratings, quantities or locations by phase.",
+  "why": "The Contractor must remove HVAC filters as asbestos waste and replace filters at final clean-up, but no filter locations, sizes, ratings or quantities are given.",
   "evidence": [
    {
     "file": 2,
     "page": 163,
-    "quote": "After work area isolation, remove heating, ventilating, and air conditioning \nfilters, pack in sealed plastic bags",
+    "quote": "After work area isolation, remove heating, ventilating, and air conditioning",
     "state": "found"
    },
    {
     "file": 2,
     "page": 48,
-    "quote": "Clean all new surfaces, lights, existing surfaces affected by\nthis work, replace filters, etc.",
+    "quote": "this work, replace filters, etc.",
     "state": "found"
    }
   ]

@@ -5,7 +5,7 @@
   "item": 1,
   "asks": true,
   "names": true,
-  "why": "Directly asks if paving can be deferred; cites dates and 5 °C paving limit."
+  "why": "Asks if paving can be deferred past winter, tied to the stated completion dates."
  },
  {
   "list": "sonnet",
@@ -13,15 +13,7 @@
   "item": 16,
   "asks": true,
   "names": true,
-  "why": "Asks connection point, depth, pits and valve/drain detail; states these are missing."
- },
- {
-  "list": "sonnet",
-  "question": 3,
-  "item": 56,
-  "asks": false,
-  "names": false,
-  "why": "Asks about service station water connection and testing, not blow-off assembly or chamber."
+  "why": "Requests connection point and pit, valve, drain detail; says these are not detailed."
  },
  {
   "list": "sonnet",
@@ -29,15 +21,7 @@
   "item": 19,
   "asks": true,
   "names": true,
-  "why": "Asks whether DFO supplies barrier post blocks; notes sheet 08 supply note omits them."
- },
- {
-  "list": "sonnet",
-  "question": 5,
-  "item": 1,
-  "asks": false,
-  "names": false,
-  "why": "Asks about dates and deferral, not whether to price cold weather concreting measures."
+  "why": "Asks whether DFO supplies barrier concrete blocks and says supplier is not stated."
  },
  {
   "list": "sonnet",
@@ -45,7 +29,15 @@
   "item": 4,
   "asks": true,
   "names": true,
-  "why": "Same mismatch: two fixed poles listed, three drawn; asks if DFO supplies all."
+  "why": "Same two-versus-three fixed pole mismatch, asking whether DFO supplies the third."
+ },
+ {
+  "list": "sonnet",
+  "question": 6,
+  "item": 61,
+  "asks": false,
+  "names": false,
+  "why": "Asks about delivery and handling, not the number of poles DFO supplies."
  },
  {
   "list": "sonnet",
@@ -53,7 +45,7 @@
   "item": 84,
   "asks": true,
   "names": true,
-  "why": "Asks how delivery shortages and defects are handled; notes unclear responsibility for DFO items."
+  "why": "Asks how shortages and defects in DFO items are handled; no document gap stated."
  },
  {
   "list": "sonnet",
@@ -69,7 +61,7 @@
   "item": 5,
   "asks": true,
   "names": true,
-  "why": "Asks which foundation and conduit governs, citing civil sheet 06 versus electrical sheet 4."
+  "why": "Asks which lamp post conduit governs, citing civil sheet 06 versus electrical sheet 4/5."
  },
  {
   "list": "sonnet",
@@ -77,7 +69,7 @@
   "item": 6,
   "asks": true,
   "names": true,
-  "why": "Asks which conduit depth governs, citing the civil and electrical details that disagree."
+  "why": "Asks which conduit burial depth governs and gives the two conflicting values."
  },
  {
   "list": "sonnet",
@@ -85,23 +77,7 @@
   "item": 14,
   "asks": true,
   "names": true,
-  "why": "Asks which conduit size governs, citing civil 75 mm versus electrical 41 mm."
- },
- {
-  "list": "sonnet",
-  "question": 9,
-  "item": 36,
-  "asks": false,
-  "names": false,
-  "why": "Asks price item allocation, not which drawing governs the conduit information."
- },
- {
-  "list": "sonnet",
-  "question": 9,
-  "item": 54,
-  "asks": false,
-  "names": false,
-  "why": "Concerns cribwork drilling, supports and routing, not the civil/electrical drawing discrepancy."
+  "why": "Asks which conduit size governs and trade split; cites civil versus electrical mismatch."
  },
  {
   "list": "sonnet",
@@ -109,15 +85,15 @@
   "item": 3,
   "asks": true,
   "names": true,
-  "why": "Same conflict between 01 11 01 and payment item 8 over who supplies."
+  "why": "Asks who supplies station and plates, but never mentions the conflicting sections."
  },
  {
   "list": "sonnet",
   "question": 11,
   "item": 1,
-  "asks": true,
-  "names": true,
-  "why": "Asks whether weather-sensitive work can be deferred past winter; cites conflicting dates and paving limits."
+  "asks": false,
+  "names": false,
+  "why": "Asks about governing date and deferring weather-sensitive work, not postponing the whole project."
  },
  {
   "list": "haiku",
@@ -125,7 +101,7 @@
   "item": 59,
   "asks": true,
   "names": true,
-  "why": "Asks requirements for purge device, valves and connection wells; notes no specification exists."
+  "why": "Asks for purge device and connection well requirements; states plumbing specification is missing."
  },
  {
   "list": "haiku",
@@ -133,7 +109,7 @@
   "item": 66,
   "asks": true,
   "names": true,
-  "why": "Asks who supplies barrier post concrete blocks; notes the supply note omits them."
+  "why": "Asks whether DFO supplies barrier post blocks and says supply is not assigned."
  },
  {
   "list": "haiku",
@@ -141,7 +117,7 @@
   "item": 1,
   "asks": true,
   "names": true,
-  "why": "Asks which completion date governs, citing Annex B versus Section 01 11 01."
+  "why": "Asks which completion date governs and cites the conflicting dates and their locations."
  },
  {
   "list": "haiku",
@@ -149,7 +125,7 @@
   "item": 7,
   "asks": true,
   "names": true,
-  "why": "Asks which lamp base conduit governs, citing conflicting civil and electrical details."
+  "why": "Asks which lamp base conduit applies, citing the civil and electrical sheets that disagree."
  },
  {
   "list": "haiku",
@@ -157,7 +133,7 @@
   "item": 8,
   "asks": true,
   "names": true,
-  "why": "Asks which conduit size governs, citing civil sheet 07 versus electrical trench schedule."
+  "why": "Asks which conduit size applies, citing civil sheet 07 against electrical trench schedule."
  },
  {
   "list": "haiku",
@@ -165,15 +141,7 @@
   "item": 27,
   "asks": false,
   "names": false,
-  "why": "Asks missing depth and bedding under slab, not which conflicting drawing governs."
- },
- {
-  "list": "haiku",
-  "question": 9,
-  "item": 71,
-  "asks": false,
-  "names": false,
-  "why": "Asks which lump sum prices conduits, not which drawing's conduit information governs."
+  "why": "Asks for unspecified depth and bedding under slab, not which discipline's drawings govern."
  },
  {
   "list": "haiku",
@@ -181,15 +149,15 @@
   "item": 94,
   "asks": true,
   "names": false,
-  "why": "Asks governing document for conduit conflicts, but never states the civil versus electrical discrepancy."
+  "why": "Asks governing document for conduit conflicts, but does not say what disagrees."
  },
  {
   "list": "haiku",
   "question": 10,
   "item": 4,
-  "asks": true,
-  "names": true,
-  "why": "Same item 8 versus DFO-supply conflict; asks who is responsible for station work."
+  "asks": false,
+  "names": false,
+  "why": "Asks who installs and who supplies anchors; station and plate supply conflict stays open."
  },
  {
   "list": "haiku",
@@ -197,86 +165,86 @@
   "item": 49,
   "asks": false,
   "names": false,
-  "why": "Asks which pay item covers cable protection, not who supplies it or the station."
+  "why": "Asks about missing pay items, not who supplies the island and plates."
  },
  {
   "list": "blind",
   "question": 1,
-  "item": 1,
-  "asks": false,
+  "item": 9,
+  "asks": true,
   "names": false,
-  "why": "Asks dates and winter work, not whether paving may follow the completion date."
- },
- {
-  "list": "blind",
-  "question": 1,
-  "item": 42,
-  "asks": false,
-  "names": false,
-  "why": "Asks about damages and delay treatment, not deferring paving past completion."
+  "why": "Asks if work may run into a second season, covering spring paving; generic wording."
  },
  {
   "list": "blind",
   "question": 2,
-  "item": 14,
-  "asks": false,
+  "item": 18,
+  "asks": true,
   "names": false,
-  "why": "Asks pavement extent and mix generally, not acceptability of PG58H-34 binder."
+  "why": "Asks for the asphalt performance-grade binder among others; generic, no defect stated."
  },
  {
   "list": "blind",
   "question": 3,
+  "item": 35,
+  "asks": false,
+  "names": false,
+  "why": "Broad civil scope question; blow-off configuration and chamber details would stay open."
+ },
+ {
+  "list": "blind",
+  "question": 6,
   "item": 28,
   "asks": false,
   "names": false,
-  "why": "Broad civil services question; leaves blow-off and chamber configuration open."
+  "why": "General electrical equipment supply; does not address poles, luminaires or their count."
  },
  {
   "list": "blind",
   "question": 6,
-  "item": 23,
+  "item": 33,
   "asks": false,
   "names": false,
-  "why": "Generic switchgear and panel supply question; does not reach pole or luminaire quantities."
- },
- {
-  "list": "blind",
-  "question": 6,
-  "item": 26,
-  "asks": false,
-  "names": false,
-  "why": "Asks lighting types and performance, not pole quantity or DFO supply."
+  "why": "Generic lighting specification question; does not ask whether DFO supplies all four assemblies."
  },
  {
   "list": "blind",
   "question": 7,
-  "item": 23,
+  "item": 28,
   "asks": false,
   "names": false,
-  "why": "Asks general supply split and brands, not a detailed list or shortage responsibility."
+  "why": "Asks what Contractor supplies; not a detailed DFO list or liability for shortages."
  },
  {
   "list": "blind",
   "question": 8,
-  "item": 1,
+  "item": 8,
   "asks": true,
   "names": false,
-  "why": "Asks completion date and milestones, but does not mention that the documents' dates conflict."
+  "why": "Asks required completion date and milestones, but generically, without noting conflicting dates."
  },
  {
   "list": "blind",
   "question": 9,
-  "item": 27,
+  "item": 34,
   "asks": false,
   "names": false,
-  "why": "Concerns future-phase conduits generally, not the civil versus electrical discrepancy."
+  "why": "Concerns future-phase conduits, not the civil versus electrical discrepancy."
+ },
+ {
+  "list": "blind",
+  "question": 10,
+  "item": 28,
+  "asks": false,
+  "names": false,
+  "why": "Covers panels and switchgear, not the service island or protection plates."
  },
  {
   "list": "blind",
   "question": 11,
-  "item": 1,
+  "item": 9,
   "asks": false,
   "names": false,
-  "why": "Asks dates and whether winter work is allowed, not postponing all work to spring."
+  "why": "Asks about spanning two seasons and shutdown costs, not postponing all work to spring."
  }
 ]

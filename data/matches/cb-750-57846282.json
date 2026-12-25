@@ -4,8 +4,8 @@
   "question": 1,
   "item": 10,
   "asks": true,
-  "names": true,
-  "why": "Asks sizes, number and routing of the shed conduits, stating condition is unknown."
+  "names": false,
+  "why": "Seeks condition and as-built routing from the shed, saying condition is unknown."
  },
  {
   "list": "sonnet",
@@ -13,7 +13,7 @@
   "item": 10,
   "asks": true,
   "names": false,
-  "why": "Asks for as-built conduit routing from shed, which would show location; notes it is unknown."
+  "why": "As-built routing from the shed would show conduit location; the location discrepancy is not stated."
  },
  {
   "list": "sonnet",
@@ -21,7 +21,7 @@
   "item": 44,
   "asks": true,
   "names": true,
-  "why": "Asks route of seabed ground conductor from shed to water, noting none is shown."
+  "why": "Asks for the seabed ground conductor route and says it is not shown."
  },
  {
   "list": "sonnet",
@@ -29,7 +29,7 @@
   "item": 46,
   "asks": false,
   "names": false,
-  "why": "Asks which trade provides the pad, not whether pad is needed or wall mounting allowed."
+  "why": "Asks which trade provides the pad, not whether DP-1 may be wall-mounted."
  },
  {
   "list": "sonnet",
@@ -37,23 +37,31 @@
   "item": 67,
   "asks": true,
   "names": true,
-  "why": "Asks what is known of existing crib condition, noting no condition report is given."
+  "why": "Asking what is known of crib condition would draw out the dive report."
  },
  {
   "list": "sonnet",
   "question": 6,
   "item": 68,
   "asks": true,
-  "names": true,
-  "why": "Requests inspection or diving reports of existing wharf, noting they are not in package."
+  "names": false,
+  "why": "Requests diving reports and says existing wharf records were not issued."
  },
  {
   "list": "sonnet",
   "question": 7,
   "item": 67,
-  "asks": true,
-  "names": true,
-  "why": "Asks what is known about existing crib founding; states founding level is unknown."
+  "asks": false,
+  "names": false,
+  "why": "Asks about crib condition and risk, not soil depth beneath."
+ },
+ {
+  "list": "sonnet",
+  "question": 8,
+  "item": 67,
+  "asks": false,
+  "names": false,
+  "why": "Asks about crib condition and support, not a geotechnical report."
  },
  {
   "list": "sonnet",
@@ -61,15 +69,15 @@
   "item": 61,
   "asks": true,
   "names": true,
-  "why": "Asks to name the accepting landfill, noting approval for landfill without identifying it."
+  "why": "Asks owner to name the accepting landfill; does not state what documents omit."
  },
  {
   "list": "sonnet",
   "question": 11,
   "item": 62,
   "asks": true,
-  "names": true,
-  "why": "Asks to confirm water body permit validity through completion; flags expiry dates and lapsed approvals."
+  "names": false,
+  "why": "Asks that the water body permit be valid through the work's end date, naming permit."
  },
  {
   "list": "sonnet",
@@ -77,7 +85,23 @@
   "item": 58,
   "asks": true,
   "names": true,
-  "why": "Asks for closed periods for in-water work; cites Section 35 20 23 lacking dates."
+  "why": "Asks for closed work periods and says they are not stated."
+ },
+ {
+  "list": "sonnet",
+  "question": 12,
+  "item": 59,
+  "asks": false,
+  "names": false,
+  "why": "Asks about daily working hours, not shut-down periods or seasonal restrictions."
+ },
+ {
+  "list": "sonnet",
+  "question": 12,
+  "item": 79,
+  "asks": false,
+  "names": false,
+  "why": "Asks about award, milestones and demobilization, not shut-downs or timing restrictions."
  },
  {
   "list": "sonnet",
@@ -85,15 +109,15 @@
   "item": 16,
   "asks": true,
   "names": true,
-  "why": "Same mismatch: 26 24 02 owner's metering absent from single line diagram."
+  "why": "Same question, stating owner's metering is specified but not shown on the single line."
  },
  {
   "list": "sonnet",
   "question": 14,
   "item": 61,
   "asks": true,
-  "names": true,
-  "why": "Asks accepting landfill and test results, but not the wrong page reference; landfill unnamed."
+  "names": false,
+  "why": "Asks for accepting landfill and test results; does not mention the wrong page reference."
  },
  {
   "list": "haiku",
@@ -109,7 +133,7 @@
   "item": 23,
   "asks": false,
   "names": false,
-  "why": "Asks electrode type and whether seabed conductor is needed, not its routing."
+  "why": "Asks about electrode type and need for conductor, not its routing."
  },
  {
   "list": "haiku",
@@ -117,7 +141,7 @@
   "item": 24,
   "asks": true,
   "names": true,
-  "why": "Same conflict between E1 removal and panel schedule circuit for pedestal #1."
+  "why": "Same pedestal #1 conflict, removed on one sheet and kept on another."
  },
  {
   "list": "haiku",
@@ -125,15 +149,7 @@
   "item": 10,
   "asks": true,
   "names": true,
-  "why": "Asks if current geotechnical investigation is available, noting only 1983 borehole log included."
- },
- {
-  "list": "haiku",
-  "question": 11,
-  "item": 3,
-  "asks": false,
-  "names": false,
-  "why": "Asks for missing permit copy, not whether an expired permit will be renewed."
+  "why": "Asks for a current geotechnical investigation, noting only 1983 information is provided."
  },
  {
   "list": "haiku",
@@ -141,7 +157,7 @@
   "item": 75,
   "asks": true,
   "names": true,
-  "why": "Asks for permitted in-water window or season, noting specification gives none beyond DFO letter."
+  "why": "Asks for permitted in-water work window and says it is not defined."
  },
  {
   "list": "haiku",
@@ -149,110 +165,94 @@
   "item": 93,
   "asks": false,
   "names": false,
-  "why": "Asks when test results arrive, not disposal requirements or approved location."
- },
- {
-  "list": "blind",
-  "question": 5,
-  "item": 41,
-  "asks": false,
-  "names": false,
-  "why": "Broad question on existing services; does not single out pedestals or the drawing conflict."
+  "why": "Asks about test timing and consequences, not disposal requirements or location."
  },
  {
   "list": "blind",
   "question": 6,
-  "item": 7,
+  "item": 15,
   "asks": true,
   "names": false,
-  "why": "Asks for inspection reports on existing crib wharf, drawing out dive report; generic wording."
+  "why": "Asks for inspection reports on the existing wharf; generic request."
  },
  {
   "list": "blind",
   "question": 7,
-  "item": 2,
-  "asks": false,
+  "item": 4,
+  "asks": true,
   "names": false,
-  "why": "Concerns bedrock depth under new crib footprint, not soil beneath existing cribwork."
+  "why": "Asks for overburden thickness data under the cribs; no document gap stated."
  },
  {
   "list": "blind",
   "question": 8,
-  "item": 2,
+  "item": 4,
   "asks": true,
   "names": false,
-  "why": "Requests borehole data be issued, which draws out the geotechnical report; no defect stated."
- },
- {
-  "list": "blind",
-  "question": 9,
-  "item": 17,
-  "asks": true,
-  "names": false,
-  "why": "Asks species required for fender timber and whether hardwood is untreated; generic question."
+  "why": "Asking what borehole data exists would draw out the geotechnical report; no defect stated."
  },
  {
   "list": "blind",
   "question": 9,
   "item": 19,
-  "asks": false,
+  "asks": true,
   "names": false,
-  "why": "Asks about alternate species for lead time, not whether treated hardwood is acceptable for fenders."
+  "why": "Asks if hardwood is accepted for fenders; states no document defect."
  },
  {
   "list": "blind",
   "question": 10,
-  "item": 6,
+  "item": 1,
   "asks": true,
   "names": false,
-  "why": "Asks where demolished treated timber can be disposed of; no document defect stated."
+  "why": "Asks where the offsite timber disposal location is; generic question."
  },
  {
   "list": "blind",
   "question": 11,
-  "item": 11,
+  "item": 48,
   "asks": false,
   "names": false,
-  "why": "Asks generally which permits are obtained; expired permit's renewal could remain open."
+  "why": "Asks which approvals are obtained; the permit's expiry could remain unaddressed."
  },
  {
   "list": "blind",
   "question": 12,
-  "item": 10,
+  "item": 8,
   "asks": true,
   "names": false,
-  "why": "Asks what timing windows or restrictions apply to in-water work; no document defect stated."
+  "why": "Asks for timing windows restricting work; generic, with no document defect stated."
  },
  {
   "list": "blind",
   "question": 12,
-  "item": 12,
-  "asks": false,
+  "item": 9,
+  "asks": true,
   "names": false,
-  "why": "Asks about completion date and permitted winter shutdown, not imposed timing restrictions."
+  "why": "Asks if there are periods when work must stop; generic question."
  },
  {
   "list": "blind",
   "question": 12,
-  "item": 14,
-  "asks": false,
+  "item": 30,
+  "asks": true,
   "names": false,
-  "why": "Asks about harbour operations and berth access, not construction shutdowns or timing restrictions generally."
+  "why": "Asks if a shutdown period is expected, though only winter; generic question."
  },
  {
   "list": "blind",
   "question": 13,
-  "item": 38,
+  "item": 42,
   "asks": false,
   "names": false,
-  "why": "Concerns pedestal metering, not owner's metering in the service switchboard."
+  "why": "Concerns pedestal count and metering, not owner's metering in the switchboard specification."
  },
  {
   "list": "blind",
   "question": 14,
-  "item": 6,
+  "item": 1,
   "asks": true,
   "names": false,
-  "why": "Asks where demolished treated timber can go; does not mention the wrong SEED reference."
+  "why": "Asks for approved timber disposal location; does not mention the wrong reference."
  }
 ]

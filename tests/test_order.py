@@ -28,7 +28,14 @@ def test_orders():
     a = {"place": 1, "severity": 20, "bucket": 4, "dollars": 90_000, "chance": 10}
     b = {"place": 2, "severity": 80, "bucket": 1, "dollars": 500, "chance": 60}
     first = {name: min((a, b), key=key) is a for name, key in ORDERS.items()}
-    assert first == {"written": True, "severity": False, "payer": False, "dollars": True, "asked": False}
+    assert first == {
+        "written": True,
+        "severity": False,
+        "payer": False,
+        "passes": False,  # cleanup goes last, whatever it would cost
+        "dollars": True,
+        "asked": False,
+    }
 
 
 def test_within_a_bucket_the_larger_sum_comes_first():

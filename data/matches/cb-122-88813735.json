@@ -5,15 +5,7 @@
   "item": 1,
   "asks": true,
   "names": true,
-  "why": "Asks to mark replaced breakers on E01 to E03; notes scope is undefined."
- },
- {
-  "list": "sonnet",
-  "question": 1,
-  "item": 38,
-  "asks": false,
-  "names": false,
-  "why": "Only asks about CB98; would not identify the 26 breakers on the single line."
+  "why": "Asks to mark the breakers on E01 to E03; notes they are undefined."
  },
  {
   "list": "sonnet",
@@ -21,7 +13,7 @@
   "item": 1,
   "asks": true,
   "names": true,
-  "why": "Asks for exact scope and quotes the same vague scope clause."
+  "why": "Asks what the work includes and says scope and breakers are undefined."
  },
  {
   "list": "sonnet",
@@ -29,7 +21,7 @@
   "item": 2,
   "asks": true,
   "names": true,
-  "why": "Asks what the high voltage scope covers; notes title conflicts with breaker-only spec."
+  "why": "Asks what high voltage scope includes; notes title conflicts with low-voltage specification."
  },
  {
   "list": "sonnet",
@@ -37,7 +29,7 @@
   "item": 11,
   "asks": true,
   "names": true,
-  "why": "Asks if contractor must carry a coordination study; notes this is not stated."
+  "why": "Asks whether contractor must carry coordination study, but states no document defect."
  },
  {
   "list": "sonnet",
@@ -45,7 +37,7 @@
   "item": 9,
   "asks": true,
   "names": true,
-  "why": "Asks whether temporary power is part of contract; notes package gives no requirement."
+  "why": "Asks if temporary power is in contract and says documents do not state it."
  },
  {
   "list": "sonnet",
@@ -53,7 +45,7 @@
   "item": 25,
   "asks": true,
   "names": true,
-  "why": "Asks which rating basis governs new breakers; notes the ratings given are existing only."
+  "why": "Asks whether Table 1 kA values govern new breakers; says required rating is unstated."
  },
  {
   "list": "sonnet",
@@ -61,7 +53,7 @@
   "item": 9,
   "asks": true,
   "names": true,
-  "why": "Asks if outages must be evenings or weekends; notes windows are not given."
+  "why": "Asks if outages must be evenings or weekends; notes windows are not stated."
  },
  {
   "list": "sonnet",
@@ -69,7 +61,7 @@
   "item": 3,
   "asks": true,
   "names": true,
-  "why": "Requests existing breaker catalogue and serial numbers; notes Table 1 lacks them."
+  "why": "Requests existing breaker catalogue, serial numbers and cell details, noting no model named."
  },
  {
   "list": "sonnet",
@@ -77,7 +69,7 @@
   "item": 27,
   "asks": true,
   "names": true,
-  "why": "Asks if coils are needed and on which breakers; cites the conflicting clause."
+  "why": "Asks if anti-single-phasing coils are required and where; cites the fuse exclusion conflict."
  },
  {
   "list": "sonnet",
@@ -85,15 +77,15 @@
   "item": 11,
   "asks": true,
   "names": true,
-  "why": "Asks if contractor carries arc flash and coordination studies; says it is unstated."
+  "why": "Asks whether contractor carries the studies, but states no document defect."
  },
  {
   "list": "sonnet",
   "question": 12,
   "item": 14,
   "asks": true,
-  "names": true,
-  "why": "Asks whether all breakers require undervoltage accessories; cites the listing lacking details."
+  "names": false,
+  "why": "Asks whether all breakers require undervoltage accessories; notes missing control details."
  },
  {
   "list": "sonnet",
@@ -101,23 +93,23 @@
   "item": 46,
   "asks": false,
   "names": false,
-  "why": "Asks for undervoltage sensing voltages on three breakers, not whether relays are required."
+  "why": "Asks undervoltage sensing values for three breakers, not whether every breaker needs relays."
  },
  {
   "list": "sonnet",
   "question": 13,
   "item": 14,
-  "asks": true,
-  "names": true,
-  "why": "Asks if pilot lights are required on all breakers; notes details are missing."
+  "asks": false,
+  "names": false,
+  "why": "Asks about light mounting and trip controls, not what the light indicates."
  },
  {
   "list": "sonnet",
-  "question": 14,
-  "item": 14,
+  "question": 13,
+  "item": 29,
   "asks": false,
   "names": false,
-  "why": "Asks about control voltage, initiation and switch mounting, not what the switch operates."
+  "why": "Asks where pilot lights mount, not what they indicate."
  },
  {
   "list": "sonnet",
@@ -125,7 +117,15 @@
   "item": 24,
   "asks": true,
   "names": true,
-  "why": "Asks if ground fault protection applies to all breakers; notes scheme is not described."
+  "why": "Asks whether ground fault protection is required on all breakers; notes sensors unaddressed."
+ },
+ {
+  "list": "haiku",
+  "question": 1,
+  "item": 3,
+  "asks": false,
+  "names": false,
+  "why": "Asks reuse versus new and who supplies, not which breakers on the diagram."
  },
  {
   "list": "haiku",
@@ -133,15 +133,7 @@
   "item": 13,
   "asks": true,
   "names": true,
-  "why": "Asks which breakers are in scope; notes drawn breakers missing from Table 1."
- },
- {
-  "list": "haiku",
-  "question": 3,
-  "item": 76,
-  "asks": false,
-  "names": false,
-  "why": "Asks which buildings are included, not what work the scope covers."
+  "why": "Asks which drawn breakers are in scope, noting Table 1 and drawings mismatch."
  },
  {
   "list": "haiku",
@@ -149,7 +141,7 @@
   "item": 61,
   "asks": true,
   "names": true,
-  "why": "Asks if the coordination study is in contract; notes nobody is assigned."
+  "why": "Asks whether coordination study is in contract; notes nobody is assigned it."
  },
  {
   "list": "haiku",
@@ -157,7 +149,7 @@
   "item": 103,
   "asks": true,
   "names": true,
-  "why": "Asks if temporary supply is required during outages; says spec is silent."
+  "why": "Asks if temporary supply is required during outages; notes it is undefined."
  },
  {
   "list": "haiku",
@@ -165,15 +157,7 @@
   "item": 27,
   "asks": false,
   "names": false,
-  "why": "Questions only CB77's fault current, not whether kA ratings generally suit breaker selection."
- },
- {
-  "list": "haiku",
-  "question": 9,
-  "item": 13,
-  "asks": true,
-  "names": true,
-  "why": "Requests existing breaker data; notes make, model and rating missing for many breakers."
+  "why": "Queries available fault current at one breaker, not kA ratings for selection generally."
  },
  {
   "list": "haiku",
@@ -181,7 +165,7 @@
   "item": 105,
   "asks": false,
   "names": false,
-  "why": "Asks for condition, age and test history, not nameplate data or quantity."
+  "why": "Asks condition, age and test history, not nameplate data or quantity."
  },
  {
   "list": "haiku",
@@ -189,7 +173,7 @@
   "item": 61,
   "asks": true,
   "names": true,
-  "why": "Asks who prepares coordination study and if it is included; notes no assignment."
+  "why": "Asks if coordination study is in contract; notes nobody is assigned it."
  },
  {
   "list": "haiku",
@@ -197,7 +181,7 @@
   "item": 62,
   "asks": true,
   "names": true,
-  "why": "Asks if arc flash study is required and by whom; notes package omits it."
+  "why": "Asks if arc flash study is in contract; notes it is unspecified despite ARMS."
  },
  {
   "list": "haiku",
@@ -205,102 +189,86 @@
   "item": 26,
   "asks": false,
   "names": false,
-  "why": "Asks whether features apply to existing units, not ARMS by size or CSA threshold."
+  "why": "Asks if units are new or features waived, not ARMS by breaker size."
  },
  {
   "list": "blind",
   "question": 1,
-  "item": 1,
+  "item": 13,
   "asks": false,
   "names": false,
-  "why": "Asks for existing drawings generally; could be answered without identifying the 26 breakers."
- },
- {
-  "list": "blind",
-  "question": 1,
-  "item": 2,
-  "asks": true,
-  "names": false,
-  "why": "Asks exactly which items, including breakers, are replaced with tags; no defect stated."
- },
- {
-  "list": "blind",
-  "question": 3,
-  "item": 2,
-  "asks": true,
-  "names": false,
-  "why": "Asks exactly what is in the replacement scope, but does not cite vague clause."
+  "why": "Requests current diagrams generally, not identification of the 26 breakers."
  },
  {
   "list": "blind",
   "question": 4,
-  "item": 15,
+  "item": 14,
   "asks": true,
   "names": false,
-  "why": "Asks if coordination study is part of contract; no document gap stated."
+  "why": "Asks if coordination study is in scope; generic question without a stated defect."
  },
  {
   "list": "blind",
   "question": 5,
-  "item": 4,
-  "asks": false,
-  "names": false,
-  "why": "Asks about premium-time outages, not temporary power."
- },
- {
-  "list": "blind",
-  "question": 5,
-  "item": 5,
-  "asks": true,
-  "names": false,
-  "why": "Asks directly whether temporary power is required, but states no document gap."
- },
- {
-  "list": "blind",
-  "question": 7,
-  "item": 3,
-  "asks": true,
-  "names": false,
-  "why": "Asks permitted shutdown windows and days, which covers after-hours outages; no defect stated."
- },
- {
-  "list": "blind",
-  "question": 7,
-  "item": 4,
-  "asks": true,
-  "names": false,
-  "why": "Asks if shutdowns must be on nights or weekends; no document defect stated."
- },
- {
-  "list": "blind",
-  "question": 7,
-  "item": 49,
-  "asks": false,
-  "names": false,
-  "why": "Asks normal hours and occupancy restrictions, not whether outages must be after hours."
- },
- {
-  "list": "blind",
-  "question": 9,
-  "item": 1,
-  "asks": false,
-  "names": false,
-  "why": "Asks for single line and as-builts, not breaker nameplate information."
- },
- {
-  "list": "blind",
-  "question": 9,
   "item": 2,
   "asks": false,
   "names": false,
-  "why": "Asks which items are replaced, not existing breaker nameplate data."
+  "why": "Asks about after-hours work and premium time, not temporary power."
+ },
+ {
+  "list": "blind",
+  "question": 5,
+  "item": 3,
+  "asks": true,
+  "names": false,
+  "why": "Directly asks if temporary power is required and its details; generic wording."
+ },
+ {
+  "list": "blind",
+  "question": 6,
+  "item": 28,
+  "asks": false,
+  "names": false,
+  "why": "Asks generic new switchgear ratings, not whether the given kA is reliable."
+ },
+ {
+  "list": "blind",
+  "question": 7,
+  "item": 1,
+  "asks": true,
+  "names": false,
+  "why": "Asks when outages can occur, which draws out permitted hours; no defect stated."
+ },
+ {
+  "list": "blind",
+  "question": 7,
+  "item": 2,
+  "asks": true,
+  "names": false,
+  "why": "Asks if shutdowns must be evenings or weekends; generic, no defect stated."
+ },
+ {
+  "list": "blind",
+  "question": 7,
+  "item": 33,
+  "asks": false,
+  "names": false,
+  "why": "Asks general working hours, not whether outages must be after hours."
+ },
+ {
+  "list": "blind",
+  "question": 9,
+  "item": 13,
+  "asks": true,
+  "names": false,
+  "why": "Requests existing equipment data, which would cover nameplates; states no defect."
  },
  {
   "list": "blind",
   "question": 11,
-  "item": 15,
+  "item": 14,
   "asks": true,
   "names": false,
-  "why": "Asks if arc flash and coordination studies are in contract; no defect stated."
+  "why": "Asks if both studies are in contractor's scope; no document defect stated."
  }
 ]

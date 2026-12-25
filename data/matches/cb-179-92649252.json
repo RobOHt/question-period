@@ -5,7 +5,7 @@
   "item": 22,
   "asks": true,
   "names": true,
-  "why": "Asks when escorts are required and the rate; notes no rate is given."
+  "why": "Asks escort hourly rate for off-hours work; states escort cost is unquantified."
  },
  {
   "list": "sonnet",
@@ -13,7 +13,7 @@
   "item": 43,
   "asks": true,
   "names": false,
-  "why": "Asks who pays for escorts, but the defect named is a blank security checklist."
+  "why": "Asks who pays for escort, but the defect named is a blank security checklist."
  },
  {
   "list": "sonnet",
@@ -21,7 +21,7 @@
   "item": 15,
   "asks": true,
   "names": true,
-  "why": "Asks types and quantities for detail D; notes no schedule or plan ties them."
+  "why": "Asks types and quantities for detail D; says detail is tied to no fixture."
  },
  {
   "list": "sonnet",
@@ -29,7 +29,7 @@
   "item": 25,
   "asks": false,
   "names": false,
-  "why": "Asks about price adjustment for quantity differences, not for the quantities themselves."
+  "why": "Asks about adjustment basis for E05 quantities, not what or where the quantities are."
  },
  {
   "list": "sonnet",
@@ -37,7 +37,7 @@
   "item": 9,
   "asks": true,
   "names": true,
-  "why": "Asks which fixtures contain the 307 ballasts; notes no drawing or list shows them."
+  "why": "Asks which fixtures and rooms hold the 307 ballasts; says they are unidentified."
  },
  {
   "list": "sonnet",
@@ -53,7 +53,7 @@
   "item": 5,
   "asks": true,
   "names": true,
-  "why": "Asks where the 50 switches are; notes no drawing locates them."
+  "why": "Takes the 50 as known; its location request draws out the same answer, gap named."
  },
  {
   "list": "haiku",
@@ -61,7 +61,7 @@
   "item": 45,
   "asks": true,
   "names": true,
-  "why": "Asks who pays after-hours escorts; cites section 01 10 00 and night work notes."
+  "why": "Asks who pays escorts for night and weekend work; names that open point."
  },
  {
   "list": "haiku",
@@ -69,7 +69,7 @@
   "item": 94,
   "asks": true,
   "names": true,
-  "why": "Asks how many pendants get detail D modification; says drawings omit the count."
+  "why": "Asks how many pendants get detail D; says the number is not stated."
  },
  {
   "list": "haiku",
@@ -77,15 +77,15 @@
   "item": 5,
   "asks": true,
   "names": true,
-  "why": "Asks which fixtures the 307 ballasts cover; notes table has no PCB flag."
+  "why": "Asks which fixtures contain the 307 ballasts, settling removed versus stored; names the gap."
  },
  {
   "list": "haiku",
   "question": 7,
   "item": 10,
-  "asks": true,
-  "names": true,
-  "why": "Same panel with label misread; notes it is on plan but absent from table."
+  "asks": false,
+  "names": false,
+  "why": "Concerns a different panel label, PR-A225, not PR-A025."
  },
  {
   "list": "haiku",
@@ -93,23 +93,15 @@
   "item": 4,
   "asks": true,
   "names": true,
-  "why": "Asks for switch locations and count; notes details B1, B2 lack a schedule."
+  "why": "Asks to locate and confirm count of switches; states they are not identified."
  },
  {
   "list": "blind",
   "question": 1,
-  "item": 26,
-  "asks": true,
-  "names": false,
-  "why": "Asks who bears escort cost; generic question with no document defect."
- },
- {
-  "list": "blind",
-  "question": 2,
-  "item": 1,
+  "item": 32,
   "asks": false,
   "names": false,
-  "why": "Covers sizes of removed and new luminaires, not the modified detail D housings."
+  "why": "Asks whether escorts are provided, not who pays or what they cost."
  },
  {
   "list": "blind",
@@ -117,7 +109,7 @@
   "item": 1,
   "asks": false,
   "names": false,
-  "why": "Covers removed and new luminaires, not the count of fixtures modified per detail D."
+  "why": "Asks for general removal and installation schedule, not fixtures modified under detail D."
  },
  {
   "list": "blind",
@@ -125,38 +117,30 @@
   "item": 1,
   "asks": true,
   "names": false,
-  "why": "Requests quantity of every luminaire, but states no defect in the documents."
+  "why": "Asks for fixture quantities, but generically, without citing any document defect."
  },
  {
   "list": "blind",
   "question": 5,
-  "item": 56,
-  "asks": true,
+  "item": 41,
+  "asks": false,
   "names": false,
-  "why": "Asks about seismic restraint and engineered certification; generic, no document gap cited."
+  "why": "Asks about sealed drawings or attestation generally, never mentions seismic installation of fixtures."
  },
  {
   "list": "blind",
   "question": 6,
-  "item": 13,
+  "item": 12,
   "asks": false,
   "names": false,
-  "why": "Asks about PCB presence and disposal responsibility, not what the 307 count covers."
+  "why": "Asks disposal responsibility and quantities, not whether the 307 are installed or stored."
  },
  {
   "list": "blind",
   "question": 7,
-  "item": 2,
+  "item": 3,
   "asks": false,
   "names": false,
-  "why": "Broad panel replacement scope; could be answered without addressing PR-A025."
- },
- {
-  "list": "blind",
-  "question": 8,
-  "item": 16,
-  "asks": false,
-  "names": false,
-  "why": "Asks what control types are required, not how many switches to replace."
+  "why": "Generic electrical panel replacement question; leaves relay panel PR-A025 open."
  }
 ]

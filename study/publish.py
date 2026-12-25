@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import re
+from collections import Counter
 from pathlib import Path
 
 from qp.order import ORDERS
@@ -97,6 +98,33 @@ def key_file(ref: str) -> list[dict]:
     ]
 
 
+def key_facts(results: dict) -> dict:
+    """What became of the labels and of the citations."""
+    refs = [t["ref"] for t in results["each"]]
+    pairs = [
+        (
+            load(DATA / "labels" / "claude-sonnet-5-6" / f"{ref}.json"),
+            load(DATA / "labels" / "claude-opus-5-6" / f"{ref}.json"),
+        )
+        for ref in refs
+    ]
+    c = results["coverage"]["all"]
+    quotes = Counter(c["quotes"])
+    text = quotes["found"] + quotes["in pieces"]
+    return {
+        "questions": c["questions"],
+        "agreed": sum(a["about"] == b["about"] for one, two in pairs for a, b in zip(one, two, strict=True)),
+        "settled": sum(v["by"] == "package" for ref in refs for v in final_labels(ref).values()),
+        "cites": sum(quotes.values()),
+        "text": text,
+        "recognized": quotes["recognized"],
+        "elsewhere": quotes["other page"],
+        "unread": quotes["picture only"],
+        "missing": quotes["not found"] + quotes["no such page"],
+        "seen": quotes["seen"],
+    }
+
+
 def main() -> None:
     WEB.mkdir(parents=True, exist_ok=True)
     (DATA / "keys").mkdir(exist_ok=True)
@@ -137,6 +165,7 @@ def main() -> None:
                 "curves": curves,
                 **{k: results[k] for k in ("coverage", "orders", "noise")},
                 "lists": LISTS,
+                "key": key_facts(results),
                 "words": load(DATA / "words.json"),
             },
             ensure_ascii=False,

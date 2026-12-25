@@ -5,7 +5,7 @@
   "item": 26,
   "asks": true,
   "names": true,
-  "why": "Asks to confirm the refrigerant; flags R404A against the low GWP requirement."
+  "why": "Asks to confirm R404A as refrigerant, but does not say it is no longer permitted."
  },
  {
   "list": "sonnet",
@@ -13,7 +13,7 @@
   "item": 2,
   "asks": true,
   "names": true,
-  "why": "Same -20°F versus 25°F mismatch on M300; asks for design temperatures."
+  "why": "Asks design temperatures for both units and states their scheduled temperatures differ."
  },
  {
   "list": "sonnet",
@@ -21,7 +21,7 @@
   "item": 10,
   "asks": true,
   "names": true,
-  "why": "Same reuse-or-new turret question, citing the conflicting M100 notes and new plan."
+  "why": "Asks the same new or reused question about the same turrets, naming the ambiguity."
  },
  {
   "list": "sonnet",
@@ -29,7 +29,7 @@
   "item": 14,
   "asks": true,
   "names": true,
-  "why": "Asks which existing grilles are removed; notes M200's new grilles and ambiguous remain/remove wording."
+  "why": "Asks which grilles are removed or new, but names missing sizes, not the contradiction."
  },
  {
   "list": "sonnet",
@@ -37,7 +37,7 @@
   "item": 92,
   "asks": true,
   "names": true,
-  "why": "Requests incumbent contractors with contacts, including sprinkler; notes only Argus and Signify are named."
+  "why": "Requests incumbent contractors with contacts, but is generic and cites no sprinkler note."
  },
  {
   "list": "sonnet",
@@ -45,7 +45,7 @@
   "item": 24,
   "asks": false,
   "names": false,
-  "why": "Asks about colour channels and ordering codes, not the fixture generation."
+  "why": "Asks about spectrum and ordering codes, not whether Generation 3.1 is acceptable."
  },
  {
   "list": "sonnet",
@@ -53,7 +53,7 @@
   "item": 47,
   "asks": false,
   "names": false,
-  "why": "Asks for shelf elevations and mounting, not the fixture schedule quantities."
+  "why": "Asks for elevations and mounting, not clarification of the fixture schedule quantities."
  },
  {
   "list": "sonnet",
@@ -61,31 +61,23 @@
   "item": 46,
   "asks": false,
   "names": false,
-  "why": "Asks about power connections and cords, not a layout with fixture dimensions."
+  "why": "Asks about power connections and cords, not the lighting layout drawing."
  },
  {
   "list": "sonnet",
   "question": 8,
   "item": 47,
   "asks": true,
-  "names": true,
-  "why": "Requests drawings of fixture arrangement and mounting; states the plans lack these details."
+  "names": false,
+  "why": "Requests the missing lighting arrangement drawings with fixtures per tier and mounting."
  },
  {
   "list": "sonnet",
   "question": 9,
-  "item": 1,
+  "item": 20,
   "asks": false,
   "names": false,
-  "why": "Asks allowance amount and coverage, not which trade is responsible for what."
- },
- {
-  "list": "sonnet",
-  "question": 9,
-  "item": 22,
-  "asks": false,
-  "names": false,
-  "why": "Asks for points list and device scope, not the division of responsibilities between trades."
+  "why": "Concerns one communication cable run and room location, not the controls responsibility split."
  },
  {
   "list": "sonnet",
@@ -93,15 +85,15 @@
   "item": 23,
   "asks": false,
   "names": false,
-  "why": "Limited to the Modbus interface; the overall controls responsibility split stays open."
+  "why": "Only the Modbus interface; overall controls responsibilities stay open."
  },
  {
   "list": "sonnet",
   "question": 9,
   "item": 28,
-  "asks": true,
-  "names": true,
-  "why": "Asks who wires control power and circuits; cites conflicting Sections 25 00 00 and 26 09 24."
+  "asks": false,
+  "names": false,
+  "why": "Limited to power circuits and low-voltage wiring method; overall controls split stays open."
  },
  {
   "list": "sonnet",
@@ -109,7 +101,7 @@
   "item": 49,
   "asks": false,
   "names": false,
-  "why": "Limited to the Argus cabinet; the overall controls responsibility split stays open."
+  "why": "Limited to the Argus cabinet; overall controls split stays open."
  },
  {
   "list": "sonnet",
@@ -117,7 +109,7 @@
   "item": 50,
   "asks": false,
   "names": false,
-  "why": "Covers only removal of existing controls; responsibility for the new system stays open."
+  "why": "Covers only removal of existing controls, not responsibility for the new system."
  },
  {
   "list": "sonnet",
@@ -125,15 +117,7 @@
   "item": 51,
   "asks": false,
   "names": false,
-  "why": "Covers only WCC-1 to ECU-1 interlock wiring; wider controls responsibility split stays open."
- },
- {
-  "list": "haiku",
-  "question": 1,
-  "item": 61,
-  "asks": false,
-  "names": false,
-  "why": "Asks charge quantity and reclaimed refrigerant handling, not which replacement refrigerant to use."
+  "why": "Only evaporator to condenser interlock wiring; wider controls split stays open."
  },
  {
   "list": "haiku",
@@ -141,7 +125,7 @@
   "item": 1,
   "asks": true,
   "names": true,
-  "why": "Same evaporator and condensing unit temperature mismatch; asks for the design temperatures."
+  "why": "Asks design temperatures and states the condensing unit and evaporator do not match."
  },
  {
   "list": "haiku",
@@ -149,7 +133,7 @@
   "item": 59,
   "asks": false,
   "names": false,
-  "why": "Asks turret versus hose cock product type, not reuse versus new."
+  "why": "Asks turret versus hose cock type, not re-use versus new."
  },
  {
   "list": "haiku",
@@ -157,23 +141,39 @@
   "item": 21,
   "asks": true,
   "names": true,
-  "why": "Same question on reusing or replacing grilles, citing the contradictory M200 notes."
+  "why": "Same grille question, citing the same M200 contradiction."
  },
  {
   "list": "haiku",
   "question": 5,
   "item": 26,
-  "asks": true,
-  "names": true,
-  "why": "Asks who does the sprinkler extension; notes no fire protection subcontractor is listed."
+  "asks": false,
+  "names": false,
+  "why": "Asks for specification and responsibility, not the base building contractor's contact details."
+ },
+ {
+  "list": "haiku",
+  "question": 8,
+  "item": 51,
+  "asks": false,
+  "names": false,
+  "why": "Asks mounting heights and supports, not layout with fixture dimensions and runs."
+ },
+ {
+  "list": "haiku",
+  "question": 8,
+  "item": 52,
+  "asks": false,
+  "names": false,
+  "why": "Asks conduit and box quantities, not the fixture layout, dimensions and runs."
  },
  {
   "list": "haiku",
   "question": 9,
   "item": 3,
-  "asks": true,
-  "names": true,
-  "why": "Asks which division supplies and wires units and controls; cites the conflicting divisions."
+  "asks": false,
+  "names": false,
+  "why": "Covers only refrigeration unit wiring, leaving the overall controls responsibility split open."
  },
  {
   "list": "haiku",
@@ -181,38 +181,62 @@
   "item": 4,
   "asks": true,
   "names": true,
-  "why": "Asks who supplies, installs, wires and removes Argus controls; cites the conflicting notes."
+  "why": "Asks who supplies, installs, wires and removes the main controls; notes supply route unstated."
+ },
+ {
+  "list": "haiku",
+  "question": 9,
+  "item": 48,
+  "asks": false,
+  "names": false,
+  "why": "Only control valve supply; overall controls split stays open."
  },
  {
   "list": "haiku",
   "question": 9,
   "item": 64,
-  "asks": true,
-  "names": true,
-  "why": "Asks which trade supplies and wires control devices; cites Section 20 00 02 versus Division 25."
+  "asks": false,
+  "names": false,
+  "why": "Covers only thermostat, humidistat and fan controller; the wider controls split stays open."
  },
  {
   "list": "blind",
   "question": 2,
-  "item": 2,
+  "item": 1,
   "asks": false,
   "names": false,
-  "why": "Asks room setpoints; the mismatch between evaporator and condensing unit ratings would stay open."
+  "why": "Asks room setpoints; the mismatch in equipment rating temperatures would stay open."
  },
  {
   "list": "blind",
   "question": 4,
-  "item": 24,
-  "asks": true,
+  "item": 5,
+  "asks": false,
   "names": false,
-  "why": "Asks whether terminal devices are reused or replaced, but generically, without citing the M200 conflict."
+  "why": "Broad question on existing HVAC equipment; could be answered without settling the grilles."
  },
  {
   "list": "blind",
-  "question": 9,
-  "item": 1,
+  "question": 5,
+  "item": 51,
   "asks": false,
   "names": false,
-  "why": "Asks about design-build versus owner design, not the split of controls work."
+  "why": "Asks whether a designated vendor is required, not the sprinkler contractor's contact details."
+ },
+ {
+  "list": "blind",
+  "question": 6,
+  "item": 7,
+  "asks": false,
+  "names": false,
+  "why": "Asks about spectrum and mandated manufacturers, not fixture generation."
+ },
+ {
+  "list": "blind",
+  "question": 6,
+  "item": 45,
+  "asks": false,
+  "names": false,
+  "why": "Generic alternates question; does not raise fixture generation availability."
  }
 ]

@@ -107,18 +107,57 @@ def test_places(study):
     assert a["rankings"]["written"] == [1, 2, 3, 4]
     assert a["rankings"]["severity"] == [4, 3, 2, 1]
     assert a["rankings"]["payer"] == [4, 3, 2, 1]  # bucket 1 with the larger sum first, bucket 4 last
+    assert a["rankings"]["passes"] == [4, 3, 2, 1]  # only bucket 4 goes to the end, the rest goes by dollars
     assert a["rankings"]["asked"] == [1, 2, 3, 4]
     assert a["found"] == [1]
     assert {k: v[1] for k, v in a["places"].items()} == {
         "written": 2,
         "severity": 1,
         "payer": 1,
+        "passes": 1,
         "dollars": 1,
         "asked": 2,
     }
     assert analyse.share([a, b], "written", 1) == 0.5  # b1 is raised by item 1, a1 by item 2
     assert analyse.share([a, b], "severity", 1) == 0.5
     assert analyse.by_chance([a, b], 1) == pytest.approx((2 / 4 + 1 / 4) / 2)
+
+
+def test_a_gap_that_the_package_settles_is_none(study):
+    write(study / "settled" / "a.json", {"2": {"same": True, "why": ""}, "3": {"same": False, "why": ""}})
+    assert {q: v["about"] for q, v in analyse.final_labels("a").items()} == {
+        1: "gap",
+        2: "settled",
+        3: "gap",
+        4: "other",
+    }
+    assert analyse.labelled("a")[2]["about"] == "gap"
+
+
+def test_quotes_that_only_the_recognition_can_read(study):
+    cites = [
+        ("a", "found"),
+        ("b", "picture only"),
+        ("c", "picture only"),
+        ("d", "picture only"),
+        ("", "seen"),
+    ]
+    evidence = [{"file": 1, "page": 2, "quote": q, "state": state} for q, state in cites]
+    data = {"files": ["plans.pdf"], "items": [{"evidence": evidence[:2]}, {"evidence": evidence[2:]}]}
+    page = {"file": "plans.pdf", "page": 2}
+    rows = [
+        {**page, "quote": "b", "read": 0.97},
+        {**page, "quote": "c", "read": 0.4},
+        {**page, "quote": "d", "read": 0.1, "elsewhere": 7},
+    ]
+    write(study / "ocr.json", {"a": rows})
+    assert analyse.quotes("a", data) == {
+        "found": 1,
+        "recognized": 1,
+        "picture only": 1,
+        "other page": 1,
+        "seen": 1,
+    }
 
 
 def test_labels_that_differ_need_a_decision(study):
@@ -156,10 +195,12 @@ def test_noise(study):
             {"list": "sonnet", "state": "open"},
             {"list": "sonnet", "state": "answered"},
             {"list": "blind", "state": "idle"},
+            {"list": "bidder", "state": "open"},
         ],
     )
     assert analyse.noise() == {
         "sonnet": {"drawn": 2, "open": 1, "answered": 1, "idle": 0},
         "blind": {"drawn": 1, "open": 0, "answered": 0, "idle": 1},
+        "bidder": {"drawn": 1, "open": 1, "answered": 0, "idle": 0},
         "tenders": 1,
     }

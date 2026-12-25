@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import io
 import json
 import sys
 from pathlib import Path
@@ -26,47 +27,66 @@ DETAILS = ("detail", "details", "description", "body", "text")
 ASKS = ("question", "rfi", "suggested question")
 
 
+def read_json(path: Path) -> list[dict]:
+    """The rows of a JSON file, which is either a list or an object that holds one under `items`."""
+    try:
+        data = json.loads(path.read_text(encoding="utf-8-sig"))
+    except json.JSONDecodeError as error:
+        raise SystemExit(f"{path} is not valid JSON ({error})") from None
+    rows = data.get("items") if isinstance(data, dict) else data
+    if not isinstance(rows, list) or not rows or not all(isinstance(r, dict) for r in rows):
+        raise SystemExit(f"{path} holds no list of items")
+    return rows
+
+
+def read_table(path: Path) -> list[dict[str, str]]:
+    """The rows of a CSV, with the column names in small letters. Excel likes semicolons and older encodings."""
+    raw = path.read_bytes()
+    try:
+        words = raw.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        words = raw.decode("cp1252", errors="replace")
+    head = words.split("\n", 1)[0]
+    mark = max(",;\t", key=head.count)
+    rows = csv.DictReader(io.StringIO(words, newline=""), delimiter=mark)
+    return [
+        {(k or "").strip().lower(): (v or "").strip() for k, v in row.items() if isinstance(v, str)}
+        for row in rows
+    ]
+
+
 def read_list(path: Path) -> list[dict]:
     """A list from this tool, or a CSV from any other, best item first."""
     if path.suffix.lower() == ".json":
-        data = json.loads(path.read_text())
-        rows = data["items"] if isinstance(data, dict) else data
-        return [{**row, "id": n} for n, row in enumerate(rows, 1)]
-    with path.open(newline="", encoding="utf-8-sig") as file:
-        rows = [
-            {(k or "").strip().lower(): (v or "").strip() for k, v in row.items()}
-            for row in csv.DictReader(file)
-        ]
+        return [{**row, "id": n} for n, row in enumerate(read_json(path), 1)]
 
     def pick(row: dict, names: tuple[str, ...]) -> str:
         return next((row[n] for n in names if row.get(n)), "")
 
     items = [
         {"id": n, "title": pick(r, TITLES), "detail": pick(r, DETAILS), "question": pick(r, ASKS)}
-        for n, r in enumerate(rows, 1)
+        for n, r in enumerate(read_table(path), 1)
     ]
-    if not items or not any(i["title"] or i["detail"] or i["question"] for i in items):
-        raise SystemExit(f"{path} needs a column called title, detail or question")
+    if not any(i["title"] or i["detail"] or i["question"] for i in items):
+        raise SystemExit(f"{path} needs a column called title, detail or question, and at least one row")
     return items
 
 
 def read_key(path: Path) -> list[dict]:
     """A key from this tool, or a CSV with the columns question and answer, such as the RFI log of a closed job."""
     if path.suffix.lower() == ".json":
-        rows = json.loads(path.read_text())
-        return [q for q in rows if q.get("about", "gap") == "gap"]
-    with path.open(newline="", encoding="utf-8-sig") as file:
-        rows = [
-            {(k or "").strip().lower(): (v or "").strip() for k, v in row.items()}
-            for row in csv.DictReader(file)
-        ]
+        rows = [q for q in read_json(path) if q.get("about", "gap") == "gap"]
+    else:
+        rows = read_table(path)
     asked = [
-        {"id": n, "question": r["question"], "answer": r.get("answer", "")}
+        {**r, "id": r.get("id", n), "question": r["question"], "answer": r.get("answer") or ""}
         for n, r in enumerate(rows, 1)
         if r.get("question")
     ]
     if not asked:
-        raise SystemExit(f"{path} needs a column called question")
+        raise SystemExit(
+            f"{path} holds no question. It needs a column called question, and answer if you have it"
+        )
     return asked
 
 
@@ -160,6 +180,9 @@ def main(argv: list[str] | None = None) -> None:
     one.add_argument("list", type=Path)
     one.add_argument("-o", "--out", type=Path)
     args = parser.parse_args(argv)
+    for path in (args.folder,) if hasattr(args, "folder") else (args.key, args.list):
+        if not path.exists():
+            raise SystemExit(f"there is no {path}")
 
     if args.todo == "review":
         package = read(args.folder)

@@ -23,6 +23,38 @@ def test_a_csv_without_a_column_to_read_says_so(tmp_path):
         cli.read_list(path)
 
 
+def test_a_csv_from_an_old_excel(tmp_path):
+    path = tmp_path / "findings.csv"
+    path.write_bytes("Titre;Title;Question\nPorte;Door, type é;Which door?\n".encode("cp1252"))
+    assert cli.read_list(path) == [
+        {"id": 1, "title": "Door, type é", "detail": "", "question": "Which door?"}
+    ]
+
+
+@pytest.mark.parametrize("words", ["[]", "{}", '{"items": []}', '["a"]', "not json"])
+def test_a_json_file_without_items_says_so(tmp_path, words):
+    path = tmp_path / "list.json"
+    path.write_text(words)
+    with pytest.raises(SystemExit, match="list.json"):
+        cli.read_list(path)
+
+
+def test_an_empty_csv_and_a_missing_file_say_so(tmp_path):
+    empty, key = tmp_path / "empty.csv", tmp_path / "key.csv"
+    empty.write_text("title\n")
+    key.write_text("question\nWhich pipe?\n")
+    with pytest.raises(SystemExit, match="at least one row"):
+        cli.main(["grade", str(key), str(empty)])
+    with pytest.raises(SystemExit, match="there is no"):
+        cli.main(["grade", str(key), str(tmp_path / "nothing.csv")])
+
+
+def test_a_key_does_not_need_answers(tmp_path):
+    path = tmp_path / "key.json"
+    path.write_text(json.dumps([{"question": "Which pipe?"}, {"id": 7, "question": "b", "answer": None}]))
+    assert [(q["id"], q["answer"]) for q in cli.read_key(path)] == [(1, ""), (7, "")]
+
+
 def test_only_gaps_of_a_key_are_graded(tmp_path):
     path = tmp_path / "key.json"
     path.write_text(

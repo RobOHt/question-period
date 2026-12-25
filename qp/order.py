@@ -61,6 +61,7 @@ ORDERS: dict[str, Callable[[dict], tuple]] = {
     "written": lambda s: (s["place"],),
     "severity": lambda s: (-s["severity"],),
     "payer": lambda s: (s["bucket"], -s["dollars"]),
+    "passes": lambda s: (s["bucket"] == 4, -s["dollars"]),
     "dollars": lambda s: (-s["dollars"],),
     "asked": lambda s: (-s["chance"],),
 }

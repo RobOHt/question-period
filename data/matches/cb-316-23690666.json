@@ -5,7 +5,7 @@
   "item": 63,
   "asks": true,
   "names": true,
-  "why": "Requests the same missing Annex E PDF by name."
+  "why": "Both request the same missing Annex E file."
  },
  {
   "list": "sonnet",
@@ -13,7 +13,15 @@
   "item": 16,
   "asks": true,
   "names": true,
-  "why": "Requests Section 07 84 00 or confirmation it does not apply; names it as missing."
+  "why": "Requests Section 07 84 00 by number and says it is not included."
+ },
+ {
+  "list": "sonnet",
+  "question": 3,
+  "item": 16,
+  "asks": false,
+  "names": false,
+  "why": "Same type of defect, but lists different missing specification sections."
  },
  {
   "list": "sonnet",
@@ -21,7 +29,7 @@
   "item": 49,
   "asks": true,
   "names": true,
-  "why": "Asks if reduced separation is accepted, settling whether alignment must move; same shortfall named."
+  "why": "Both raise substandard watermain-sewer separation and whether the alignment stands; point states the shortfall."
  },
  {
   "list": "sonnet",
@@ -29,7 +37,7 @@
   "item": 50,
   "asks": false,
   "names": false,
-  "why": "Bidder wants the watermain moved across the tunnel; point asks about staged excavation lengths and payment."
+  "why": "Point asks excavation lengths and payment, not relocating the watermain centreline."
  },
  {
   "list": "sonnet",
@@ -37,7 +45,7 @@
   "item": 78,
   "asks": false,
   "names": false,
-  "why": "Bidder asks to relocate the watermain; point asks about tunnel load limits."
+  "why": "Asks tunnel loads, not whether the watermain may be moved."
  },
  {
   "list": "sonnet",
@@ -45,7 +53,7 @@
   "item": 80,
   "asks": true,
   "names": true,
-  "why": "Asks whether City forces must make connections; says the package leaves this open."
+  "why": "Asks whether City forces must make connections, at identified tie-in stations."
  },
  {
   "list": "sonnet",
@@ -53,7 +61,7 @@
   "item": 17,
   "asks": true,
   "names": true,
-  "why": "Asks temporary supply sizes and notes that sizes are not shown."
+  "why": "Asks temporary supply sizes and says they are undefined, though not pipe type."
  },
  {
   "list": "sonnet",
@@ -61,15 +69,15 @@
   "item": 17,
   "asks": true,
   "names": true,
-  "why": "Asks which buildings and hydrants need temporary supply and sizes; notes services not shown."
+  "why": "Asks which buildings and hydrants need temporary supply and sizes; says scope is undefined."
  },
  {
   "list": "sonnet",
   "question": 12,
   "item": 55,
   "asks": true,
-  "names": true,
-  "why": "Asks sizes and details of every building service; notes this information is missing."
+  "names": false,
+  "why": "Asks sizes of permanent services, not temporary supply; but service size was requested and is unknown."
  },
  {
   "list": "sonnet",
@@ -77,7 +85,7 @@
   "item": 18,
   "asks": true,
   "names": false,
-  "why": "Asks sewer sections and lengths in scope, but names the information-only stamp, not outside lengths."
+  "why": "Asks sections and lengths of CCTV, but not the first-length-outside-limits discrepancy."
  },
  {
   "list": "sonnet",
@@ -85,7 +93,7 @@
   "item": 73,
   "asks": true,
   "names": true,
-  "why": "Asks which permits apply and fees to carry; notes none are identified."
+  "why": "Asks which permits are required, obtained and what fees; no specific defect stated."
  },
  {
   "list": "sonnet",
@@ -93,15 +101,7 @@
   "item": 8,
   "asks": true,
   "names": true,
-  "why": "Asks which trees are to be felled versus stumps; names the civil and landscape mismatch."
- },
- {
-  "list": "sonnet",
-  "question": 17,
-  "item": 6,
-  "asks": false,
-  "names": false,
-  "why": "Concerns a different tree, T0039 on C107, not the three on C111."
+  "why": "Asks which trees are to be removed and names the civil/landscape mismatch."
  },
  {
   "list": "sonnet",
@@ -109,7 +109,7 @@
   "item": 7,
   "asks": true,
   "names": true,
-  "why": "Asks whether the three C111 butternuts are removed and under what approval; cites the X marks."
+  "why": "Same three butternuts, asks removal and species-at-risk approval; names the crossed-out trees."
  },
  {
   "list": "sonnet",
@@ -117,7 +117,7 @@
   "item": 47,
   "asks": false,
   "names": false,
-  "why": "Point concerns surface removal areas, not whether the work fits within construction limits."
+  "why": "Point concerns surface removal areas, not working outside the construction limits."
  },
  {
   "list": "sonnet",
@@ -125,7 +125,7 @@
   "item": 71,
   "asks": true,
   "names": true,
-  "why": "Asks if NRC power is available for tunnel work; notes documents omit electricity supply."
+  "why": "Asks if owner power is available for tunnel work; notes source not stated."
  },
  {
   "list": "sonnet",
@@ -133,7 +133,7 @@
   "item": 15,
   "asks": true,
   "names": true,
-  "why": "Asks for the fire alarm vendor for the supervised valve; notes it is unspecified."
+  "why": "Point asks for fire alarm vendor or who does work, noting the missing fire alarm design."
  },
  {
   "list": "sonnet",
@@ -141,7 +141,7 @@
   "item": 49,
   "asks": true,
   "names": true,
-  "why": "Asks whether sewer replacement is in the contract; cites the close, uncertain sewer along tunnel."
+  "why": "Asks whether sewer replacement is in contract; names inadequate separation from the sewer."
  },
  {
   "list": "sonnet",
@@ -149,7 +149,15 @@
   "item": 15,
   "asks": true,
   "names": true,
-  "why": "Asks for the fire alarm vendor for the supervised valve and notes missing information."
+  "why": "Asks for the fire alarm vendor and says fire alarm design is missing."
+ },
+ {
+  "list": "sonnet",
+  "question": 28,
+  "item": 64,
+  "asks": true,
+  "names": false,
+  "why": "Asks how to send two envelopes, noting instructions missing; would draw out process."
  },
  {
   "list": "sonnet",
@@ -157,7 +165,7 @@
   "item": 62,
   "asks": false,
   "names": false,
-  "why": "Point asks only where the Indigenous plan goes, not the full submission list."
+  "why": "Point covers only Indigenous plan placement, not the full submission list."
  },
  {
   "list": "sonnet",
@@ -165,15 +173,15 @@
   "item": 68,
   "asks": true,
   "names": true,
-  "why": "Asks for any milestones or order within 58 weeks; notes none are given."
+  "why": "Asks for any imposed schedule and notes none within the 58 weeks."
  },
  {
   "list": "sonnet",
   "question": 33,
   "item": 77,
-  "asks": true,
-  "names": true,
-  "why": "Asks which other projects overlap and how they interface; says timing and interfaces are undescribed."
+  "asks": false,
+  "names": false,
+  "why": "Asks which projects exist, not what interruptions to allow for Terra Labs."
  },
  {
   "list": "sonnet",
@@ -181,7 +189,7 @@
   "item": 77,
   "asks": false,
   "names": false,
-  "why": "Asks which projects overlap, not whether watermain precedes or follows the Terra Labs forcemain."
+  "why": "Point asks about other projects generally, not the forcemain and watermain order."
  },
  {
   "list": "sonnet",
@@ -189,15 +197,15 @@
   "item": 30,
   "asks": true,
   "names": true,
-  "why": "Asks which roads may be closed; says documents do not state this."
+  "why": "Asks which roads may be closed and says allowable closures are not shown."
  },
  {
   "list": "sonnet",
   "question": 38,
   "item": 63,
-  "asks": false,
+  "asks": true,
   "names": false,
-  "why": "Point seeks a missing file; bidder asks whether descriptions must accompany the tender."
+  "why": "Asks whether statement and description are what must be submitted; names Annex E gap."
  },
  {
   "list": "sonnet",
@@ -205,7 +213,7 @@
   "item": 55,
   "asks": true,
   "names": true,
-  "why": "Asks sizes of services to reconnect; notes size is left for contractor to find."
+  "why": "Asks size of every service to be reconnected and states sizes are unknown."
  },
  {
   "list": "sonnet",
@@ -213,23 +221,23 @@
   "item": 67,
   "asks": true,
   "names": true,
-  "why": "Directly asks whether tunnels are confined spaces and says the package is silent."
+  "why": "Asks whether tunnels are confined spaces and says this is not stated."
  },
  {
   "list": "sonnet",
   "question": 43,
   "item": 14,
-  "asks": false,
+  "asks": true,
   "names": false,
-  "why": "Point concerns insulation extents and special shallow cases, not the general W22 thickness."
+  "why": "Asks insulation thickness at shallow cover, but the defect named is station limits."
  },
  {
   "list": "sonnet",
   "question": 44,
   "item": 37,
-  "asks": true,
-  "names": true,
-  "why": "Asks if chambers are required; identifies W3 district metering detail as the only one."
+  "asks": false,
+  "names": false,
+  "why": "Point asks about valve chambers, not whether District Metering Area Chambers are required."
  },
  {
   "list": "sonnet",
@@ -237,7 +245,7 @@
   "item": 36,
   "asks": true,
   "names": true,
-  "why": "Asks drain route and length to the catch basin; cites the same S101 gap."
+  "why": "Both ask drain length to catch basin; point states route is missing."
  },
  {
   "list": "sonnet",
@@ -245,7 +253,7 @@
   "item": 15,
   "asks": true,
   "names": true,
-  "why": "Requests tunnel wiring and conduit requirements; states there are no electrical drawings."
+  "why": "Requests tunnel wiring requirements and states the electrical design is missing."
  },
  {
   "list": "sonnet",
@@ -253,7 +261,7 @@
   "item": 9,
   "asks": true,
   "names": true,
-  "why": "Asks which tests bidder's allowance covers versus NRC's testing; names the unclear split."
+  "why": "Asks the testing payment split, but the defect named is the missing allowance amount."
  },
  {
   "list": "sonnet",
@@ -261,7 +269,7 @@
   "item": 73,
   "asks": true,
   "names": true,
-  "why": "Asks which City permits apply and what fee amount to carry; notes none identified."
+  "why": "Point asks which City permits are required and fees to carry; generic wording."
  },
  {
   "list": "sonnet",
@@ -269,7 +277,7 @@
   "item": 47,
   "asks": false,
   "names": false,
-  "why": "Point concerns surface removal areas, not whether work may exceed the construction limit."
+  "why": "Asks surface removal limits for pricing, not whether work may exceed construction limits."
  },
  {
   "list": "sonnet",
@@ -277,15 +285,15 @@
   "item": 3,
   "asks": true,
   "names": true,
-  "why": "Asks what inflow to carry; flags the 550 to 1100 L/s conversion error."
+  "why": "Asks what design inflow to carry given the 550 to 1100 L/s estimate."
  },
  {
   "list": "sonnet",
   "question": 54,
   "item": 17,
   "asks": true,
-  "names": true,
-  "why": "Asks area build order and notes phase limits are left to be decided with NRC."
+  "names": false,
+  "why": "Asks order of Areas 1 to 4 and says phasing is not defined."
  },
  {
   "list": "sonnet",
@@ -293,7 +301,7 @@
   "item": 68,
   "asks": false,
   "names": false,
-  "why": "Asks for milestones and dates, not whether WM-A1 and WM-A2 can proceed together."
+  "why": "Asks for milestones and dates, not whether WM-A1 and WM-A2 may run together."
  },
  {
   "list": "sonnet",
@@ -301,7 +309,15 @@
   "item": 91,
   "asks": true,
   "names": true,
-  "why": "Asks whether hatches in the work are rebuilt or kept; notes no requirement given."
+  "why": "Asks if tunnel hatches are to be rebuilt, but not the trench conflict at 1+179."
+ },
+ {
+  "list": "sonnet",
+  "question": 56,
+  "item": 4,
+  "asks": false,
+  "names": false,
+  "why": "Point concerns crossings under tunnels; bidder asks about watermain over tunnel depth conflict."
  },
  {
   "list": "sonnet",
@@ -309,7 +325,7 @@
   "item": 78,
   "asks": true,
   "names": true,
-  "why": "Asks what loads tunnels may take and states no allowable loads are given."
+  "why": "Asks what loads may be placed on the tunnels, identifying the missing limits."
  },
  {
   "list": "sonnet",
@@ -317,7 +333,7 @@
   "item": 17,
   "asks": true,
   "names": true,
-  "why": "Asks for temporary supply needs and sizes; notes no drawing shows them."
+  "why": "Asks which buildings need temporary supply, sizes and flows; says scope undefined."
  },
  {
   "list": "sonnet",
@@ -325,7 +341,7 @@
   "item": 4,
   "asks": true,
   "names": true,
-  "why": "Requests watermain elevations at under-tunnel crossings; notes none are given and rock cannot be priced."
+  "why": "Requests watermain elevations at each under-tunnel crossing and says they are missing."
  },
  {
   "list": "sonnet",
@@ -333,7 +349,7 @@
   "item": 4,
   "asks": true,
   "names": true,
-  "why": "Requests tunnel data at under-tunnel crossings; says support cannot be priced without it."
+  "why": "Both request tunnel data for the under-crossing; point names the missing dimensions."
  },
  {
   "list": "sonnet",
@@ -341,7 +357,7 @@
   "item": 78,
   "asks": true,
   "names": true,
-  "why": "Asks allowable loads on the tunnels and states none are given."
+  "why": "Both ask allowable loads on the tunnels from equipment; point identifies shallow tunnel limits."
  },
  {
   "list": "sonnet",
@@ -349,7 +365,7 @@
   "item": 73,
   "asks": false,
   "names": false,
-  "why": "Covers permits and fees only; City role in shutdowns, flushing and inspections stays open."
+  "why": "Covers permits only; City role in shutdowns, flushing, chlorination, inspections stays open."
  },
  {
   "list": "sonnet",
@@ -357,7 +373,7 @@
   "item": 80,
   "asks": true,
   "names": true,
-  "why": "Asks whether City forces do connections, valve operation or inspection; notes package is silent."
+  "why": "Asks whether City forces do connections, valve operation or inspection at specific tie-ins."
  },
  {
   "list": "sonnet",
@@ -365,7 +381,7 @@
   "item": 73,
   "asks": true,
   "names": true,
-  "why": "Asks which City permits apply and fees to carry; notes permits are not identified."
+  "why": "Asks which City permits apply and fees to carry; no document defect stated."
  },
  {
   "list": "sonnet",
@@ -373,7 +389,7 @@
   "item": 49,
   "asks": true,
   "names": true,
-  "why": "Same C102 2.5 m separation conflict with the sanitary sewer, asking how it is handled."
+  "why": "Same 2.5 m sewer separation conflict and how to resolve it."
  },
  {
   "list": "sonnet",
@@ -381,7 +397,7 @@
   "item": 17,
   "asks": true,
   "names": true,
-  "why": "Asks the order of Areas 1 to 4 and notes phasing is left undecided."
+  "why": "Asks order of Areas 1 to 4 with shutdown limits; says phasing undefined."
  },
  {
   "list": "sonnet",
@@ -389,7 +405,7 @@
   "item": 68,
   "asks": false,
   "names": false,
-  "why": "Asks for milestones and dates, not whether Areas 1 and 2 may run concurrently."
+  "why": "Asks for milestones and dates, not whether areas may proceed concurrently."
  },
  {
   "list": "sonnet",
@@ -397,15 +413,7 @@
   "item": 4,
   "asks": true,
   "names": true,
-  "why": "Requests tunnel crossing sections and elevations; states the crossing detail is only conceptual."
- },
- {
-  "list": "sonnet",
-  "question": 72,
-  "item": 50,
-  "asks": false,
-  "names": false,
-  "why": "Point asks excavation lengths and payment, not the assessment's specification or methodology."
+  "why": "Requests tunnel sections at each crossing and says the crossing design is missing."
  },
  {
   "list": "sonnet",
@@ -413,23 +421,15 @@
   "item": 78,
   "asks": false,
   "names": false,
-  "why": "Point asks allowable loads and crossings, not the assessment's specification or methodology."
- },
- {
-  "list": "sonnet",
-  "question": 73,
-  "item": 50,
-  "asks": false,
-  "names": false,
-  "why": "Bidder wants a cash allowance for the assessment; point asks about excavation lengths and payment."
+  "why": "Asks if review is needed and who pays, not the assessment's specifications or methodology."
  },
  {
   "list": "sonnet",
   "question": 73,
   "item": 78,
-  "asks": false,
+  "asks": true,
   "names": false,
-  "why": "Point asks about loads over tunnels, not a cash allowance for the excavation stability assessment."
+  "why": "Asks who pays for structural review, not specifically an allowance; answer would settle cost."
  },
  {
   "list": "sonnet",
@@ -437,7 +437,7 @@
   "item": 6,
   "asks": true,
   "names": false,
-  "why": "Asks restrictions on work within 25 m, but the defect named is T0039's species conflict."
+  "why": "Asks what restrictions apply to work within 25 m, but defect named is species conflict."
  },
  {
   "list": "sonnet",
@@ -445,15 +445,15 @@
   "item": 7,
   "asks": true,
   "names": true,
-  "why": "Asks if excavation within 25 m butternut buffer is permitted; notes trench lies inside it."
+  "why": "Asks if excavation in the 25 m buffer is permitted; notes buffer overlaps trench."
  },
  {
   "list": "sonnet",
   "question": 75,
   "item": 16,
-  "asks": true,
-  "names": true,
-  "why": "Asks for missing divisional specification sections to be issued or ruled out; says they are absent."
+  "asks": false,
+  "names": false,
+  "why": "Requests other specific sections, not the Div 03 or Div 32 sections."
  },
  {
   "list": "sonnet",
@@ -461,7 +461,7 @@
   "item": 78,
   "asks": true,
   "names": true,
-  "why": "Asks what equipment loads tunnel roofs may take and says none are given."
+  "why": "Asks what loads the shallow tunnels may carry, the same open limit."
  },
  {
   "list": "sonnet",
@@ -469,7 +469,7 @@
   "item": 67,
   "asks": true,
   "names": true,
-  "why": "Directly asks whether tunnels are confined spaces and says the package is silent."
+  "why": "Directly asks whether tunnels are confined spaces and notes rules are not stated."
  },
  {
   "list": "sonnet",
@@ -477,7 +477,7 @@
   "item": 15,
   "asks": true,
   "names": true,
-  "why": "Asks whether NRC does the electrical work; names tunnel wiring and supervised valve gaps."
+  "why": "Asks whether NRC does the electrical work, but names missing design, not the split."
  },
  {
   "list": "sonnet",
@@ -485,7 +485,7 @@
   "item": 25,
   "asks": true,
   "names": true,
-  "why": "Both ask if a sealed cored penetration may replace M001's cast-in sleeve in existing walls."
+  "why": "Both note cast-in sleeve detail in existing wall and ask if cored, sealed penetration is acceptable."
  },
  {
   "list": "sonnet",
@@ -493,7 +493,7 @@
   "item": 10,
   "asks": true,
   "names": true,
-  "why": "Both ask workers' clearance level; point cites the blank SRCL and conflicting site visit clause."
+  "why": "Asks screening level workers need and states the level is not established."
  },
  {
   "list": "sonnet",
@@ -501,7 +501,7 @@
   "item": 78,
   "asks": true,
   "names": true,
-  "why": "Both ask what equipment loads are allowed over tunnels; point notes none are given."
+  "why": "Asks allowable loads and equipment crossing over the shallow tunnels, the same open limit."
  },
  {
   "list": "sonnet",
@@ -509,7 +509,7 @@
   "item": 17,
   "asks": true,
   "names": true,
-  "why": "Both ask location and size of temporary services and hydrants missing from drawings."
+  "why": "Asks which services and hydrants need supply and sizes, noting scope is undefined."
  },
  {
   "list": "sonnet",
@@ -517,7 +517,15 @@
   "item": 17,
   "asks": true,
   "names": true,
-  "why": "Both ask which services need temporary water and their sizes; point says none are shown."
+  "why": "Asks which buildings need temporary supply and sizes; states scope is undefined."
+ },
+ {
+  "list": "sonnet",
+  "question": 84,
+  "item": 55,
+  "asks": true,
+  "names": false,
+  "why": "Asks the size of every building service and states these are unknown."
  },
  {
   "list": "sonnet",
@@ -525,15 +533,7 @@
   "item": 49,
   "asks": false,
   "names": false,
-  "why": "Point asks about separation and sewer location, not pipe material or bypass flow."
- },
- {
-  "list": "sonnet",
-  "question": 88,
-  "item": 50,
-  "asks": false,
-  "names": false,
-  "why": "Point asks about trench lengths and payment, not tunnel loading or assessment scope."
+  "why": "Bidder wants existing sewer pipe material and bypass flow; point asks location, support, replacement scope."
  },
  {
   "list": "sonnet",
@@ -541,7 +541,7 @@
   "item": 75,
   "asks": false,
   "names": false,
-  "why": "Point asks about monitoring buildings; bidder asks about tunnel loads, assessment and tunnel monitors."
+  "why": "Point concerns building vibration monitoring; bidder asks about tunnel capacity and assessment."
  },
  {
   "list": "sonnet",
@@ -549,15 +549,15 @@
   "item": 78,
   "asks": true,
   "names": true,
-  "why": "Both ask allowable loads on the tunnels; point says none are given."
+  "why": "Asks allowable loads on the tunnels and equipment crossing; states limits are open."
  },
  {
   "list": "sonnet",
   "question": 89,
   "item": 37,
-  "asks": true,
-  "names": true,
-  "why": "Point asks what chambers are required, noting the only detail is a district metering chamber."
+  "asks": false,
+  "names": false,
+  "why": "Point does not ask about DMA chambers or who supplies meters."
  },
  {
   "list": "sonnet",
@@ -565,7 +565,7 @@
   "item": 17,
   "asks": true,
   "names": true,
-  "why": "Both seek temporary water locations and extent; point says no drawing shows them."
+  "why": "Asks which buildings and supply points need temporary water; states scope is undefined."
  },
  {
   "list": "haiku",
@@ -573,7 +573,7 @@
   "item": 2,
   "asks": true,
   "names": true,
-  "why": "Point requests the missing excavation, granular base and asphalt sections that are referenced but absent."
+  "why": "Asks for missing referenced Division 31 to 33 sections and names the gap."
  },
  {
   "list": "haiku",
@@ -581,7 +581,23 @@
   "item": 73,
   "asks": false,
   "names": false,
-  "why": "Point asks test parameters and lab costs, not whether City or contractor connects and disinfects."
+  "why": "Requests test criteria and lab responsibility, not who performs connections or disinfection."
+ },
+ {
+  "list": "haiku",
+  "question": 8,
+  "item": 99,
+  "asks": false,
+  "names": false,
+  "why": "Building service locations and outages, not whether all existing mains are shown."
+ },
+ {
+  "list": "haiku",
+  "question": 9,
+  "item": 75,
+  "asks": false,
+  "names": false,
+  "why": "Asks for unit price schedule for variable items, but not void fill or membrane specifically."
  },
  {
   "list": "haiku",
@@ -589,7 +605,7 @@
   "item": 75,
   "asks": false,
   "names": false,
-  "why": "Point asks generally about unit pricing; imported subgrade material is never raised."
+  "why": "Asks for general unit price schedule, not a select subgrade item."
  },
  {
   "list": "haiku",
@@ -597,15 +613,15 @@
   "item": 75,
   "asks": false,
   "names": false,
-  "why": "Point asks generally about unit pricing; sub-bedding and geotextile are never raised."
+  "why": "Asks for unit price schedule generally, not sub-bedding or geotextile items."
  },
  {
   "list": "haiku",
   "question": 12,
   "item": 97,
-  "asks": false,
+  "asks": true,
   "names": false,
-  "why": "Point asks about shutdown fire measures, not building service sizes, phasing or temporary hydrants."
+  "why": "Asks which hydrants must stay in service and alternatives; says measures are undefined."
  },
  {
   "list": "haiku",
@@ -613,7 +629,7 @@
   "item": 99,
   "asks": true,
   "names": true,
-  "why": "Point asks building service locations and whether temporary supply is needed, noting neither is defined."
+  "why": "Asks building service locations and temporary supply need, both stated as undefined."
  },
  {
   "list": "haiku",
@@ -621,7 +637,7 @@
   "item": 58,
   "asks": false,
   "names": false,
-  "why": "Bidder wants relocation before contract; point asks for gas main locations and support requirements."
+  "why": "Point asks gas main data and support, not relocation before the contract."
  },
  {
   "list": "haiku",
@@ -629,23 +645,23 @@
   "item": 60,
   "asks": false,
   "names": false,
-  "why": "Point asks which trade removes trees, not for a list of the 77 trees."
+  "why": "Point asks which trade removes trees, not which trees are removed."
  },
  {
   "list": "haiku",
   "question": 17,
   "item": 18,
-  "asks": true,
-  "names": true,
-  "why": "Point asks if the butternut on the removals sheet is removed and who gets permits."
+  "asks": false,
+  "names": false,
+  "why": "Concerns tree T0039 only, not the three butternuts marked for removal on C111."
  },
  {
   "list": "haiku",
   "question": 17,
   "item": 19,
   "asks": true,
-  "names": true,
-  "why": "Point asks whether butternuts are removed or protected and permit needs, noting this is unstated."
+  "names": false,
+  "why": "Asks removal or protection and permits; names an inventory gap, not C111's removals."
  },
  {
   "list": "haiku",
@@ -653,7 +669,7 @@
   "item": 107,
   "asks": true,
   "names": true,
-  "why": "Both ask whether power is available and who supplies it; point cites silent Section 01 51 00."
+  "why": "Asks where temporary power is available and who supplies; says it is not addressed."
  },
  {
   "list": "haiku",
@@ -661,7 +677,7 @@
   "item": 25,
   "asks": true,
   "names": true,
-  "why": "Point asks who supplies the supervised valve's fire-alarm connection and notes it is unassigned."
+  "why": "Asks who does the fire-alarm connection and notes the scope is missing."
  },
  {
   "list": "haiku",
@@ -669,7 +685,7 @@
   "item": 25,
   "asks": true,
   "names": true,
-  "why": "Point asks who provides the supervised valve's fire-alarm connection and notes missing scope."
+  "why": "Asks who does the fire-alarm connection and notes the scope is missing."
  },
  {
   "list": "haiku",
@@ -677,15 +693,15 @@
   "item": 80,
   "asks": true,
   "names": true,
-  "why": "Both ask how the two-envelope process works; point says it is undefined in the package."
+  "why": "Asks what the two envelopes contain and states they are not defined."
  },
  {
   "list": "haiku",
   "question": 30,
   "item": 83,
   "asks": true,
-  "names": false,
-  "why": "Point requests the AFR form or web version, but does not say the link fails."
+  "names": true,
+  "why": "Requests the AFR form itself and flags that it is only hyperlinked."
  },
  {
   "list": "haiku",
@@ -693,7 +709,7 @@
   "item": 80,
   "asks": true,
   "names": true,
-  "why": "Point asks which documents go in each envelope, which is the submission list."
+  "why": "Asks the contents of each bid part and says they are not defined."
  },
  {
   "list": "haiku",
@@ -701,7 +717,7 @@
   "item": 81,
   "asks": false,
   "names": false,
-  "why": "Point covers only timing of one certification, leaving the full submission list open."
+  "why": "Only covers Canadian Materials certification timing, not the full submission list."
  },
  {
   "list": "haiku",
@@ -709,7 +725,7 @@
   "item": 28,
   "asks": true,
   "names": true,
-  "why": "Both ask for prescribed schedule dates; point identifies the missing milestone list."
+  "why": "Asks for prescribed milestones and dates, naming the section that lacks them."
  },
  {
   "list": "haiku",
@@ -717,15 +733,15 @@
   "item": 6,
   "asks": true,
   "names": true,
-  "why": "Point asks which rock methods are allowed and cites the drawing versus report conflict."
+  "why": "Asks which rock methods are permitted; names drawing versus geotechnical report conflict."
  },
  {
   "list": "haiku",
   "question": 37,
   "item": 112,
-  "asks": false,
+  "asks": true,
   "names": false,
-  "why": "Point asks for detour and lane closure plans, not whether full road closure is permitted."
+  "why": "Asks for lane closure sequence and detours; road closure permission is closely covered."
  },
  {
   "list": "haiku",
@@ -733,7 +749,15 @@
   "item": 109,
   "asks": false,
   "names": false,
-  "why": "Point asks about storage and responsibility, not details of the features to be priced."
+  "why": "Asks about storage of salvaged features, not details of which features exist."
+ },
+ {
+  "list": "haiku",
+  "question": 41,
+  "item": 99,
+  "asks": false,
+  "names": false,
+  "why": "Bidder asks size of existing services; point asks location, temporary supply and outage."
  },
  {
   "list": "haiku",
@@ -741,7 +765,7 @@
   "item": 17,
   "asks": true,
   "names": true,
-  "why": "Both ask W22 insulation thickness; point notes no thickness or cover depths are given."
+  "why": "Asks insulation thickness and explains that the W22 formula lacks depths."
  },
  {
   "list": "haiku",
@@ -749,7 +773,7 @@
   "item": 34,
   "asks": true,
   "names": true,
-  "why": "Point asks thickness for the buried watermain and notes W22 depends on unstated depths."
+  "why": "Asks buried watermain insulation thickness and notes that W22 varies with depth."
  },
  {
   "list": "haiku",
@@ -757,7 +781,7 @@
   "item": 53,
   "asks": true,
   "names": true,
-  "why": "Point asks which catch basin the stair drain meets, noting none is shown nearby."
+  "why": "Asks to identify the catch basin and show connection, which settles distance; names gap."
  },
  {
   "list": "haiku",
@@ -765,7 +789,7 @@
   "item": 25,
   "asks": true,
   "names": true,
-  "why": "Both seek scope for relocated wiring and conduit; point notes no electrical drawings exist."
+  "why": "Asks for electrical relocation scope and drawings, and says they are missing."
  },
  {
   "list": "haiku",
@@ -773,7 +797,7 @@
   "item": 68,
   "asks": true,
   "names": true,
-  "why": "Both ask who removes the platform, stairs and railings; point notes missing drawing and assignment."
+  "why": "Asks who removes the raised platform and notes there is no drawing."
  },
  {
   "list": "haiku",
@@ -781,7 +805,7 @@
   "item": 9,
   "asks": true,
   "names": true,
-  "why": "Both ask who pays for testing; point cites conflicting civil notes and Section 01 45 00."
+  "why": "Asks who pays for which tests and says this is not stated."
  },
  {
   "list": "haiku",
@@ -789,15 +813,23 @@
   "item": 3,
   "asks": true,
   "names": true,
-  "why": "Both challenge the 550 to 1,100 L/s inflow; point identifies the unit error."
+  "why": "Challenges the 550 to 1,100 L/s inflow and asks for correction of memo units."
  },
  {
   "list": "haiku",
   "question": 54,
   "item": 11,
   "asks": true,
-  "names": true,
-  "why": "Point asks for area limits and required sequence, citing the same C102 phasing note."
+  "names": false,
+  "why": "Asks area limits and required sequence; names zones on plan as unclear."
+ },
+ {
+  "list": "haiku",
+  "question": 55,
+  "item": 115,
+  "asks": false,
+  "names": false,
+  "why": "Asks which accesses stay open, not the trench conflict or removal and reinstatement."
  },
  {
   "list": "haiku",
@@ -805,7 +837,7 @@
   "item": 13,
   "asks": true,
   "names": false,
-  "why": "Tunnel crown elevations would settle it, but point misses the depth chart conflict."
+  "why": "Asks tunnel elevations along alignment, settling tunnel depth, but not the depth conflict."
  },
  {
   "list": "haiku",
@@ -813,15 +845,15 @@
   "item": 99,
   "asks": true,
   "names": true,
-  "why": "Point asks whether temporary supply is needed and notes that none is defined."
+  "why": "Asks whether temporary supply is needed and says it is not defined."
  },
  {
   "list": "haiku",
   "question": 59,
   "item": 13,
-  "asks": true,
-  "names": true,
-  "why": "Dimensioned crossing sections and elevations would cover this; point notes crossing depth is missing."
+  "asks": false,
+  "names": false,
+  "why": "Asks tunnel elevations, not the existing watermain's top elevations under the tunnel."
  },
  {
   "list": "haiku",
@@ -829,7 +861,7 @@
   "item": 13,
   "asks": true,
   "names": true,
-  "why": "Both seek tunnel elevations at the crossing; point says they are missing and detail is conceptual."
+  "why": "Asks for tunnel elevations and crossing sections, stating these are unknown or conceptual."
  },
  {
   "list": "haiku",
@@ -837,7 +869,7 @@
   "item": 75,
   "asks": false,
   "names": false,
-  "why": "Point asks about bid form pricing, not whether imported backfill is a paid extra."
+  "why": "Asks bid form structure, not whether imported subgrade is an extra."
  },
  {
   "list": "haiku",
@@ -845,7 +877,7 @@
   "item": 73,
   "asks": false,
   "names": false,
-  "why": "Point asks test parameters and lab costs, not the City's role in shutdowns or permits."
+  "why": "Asks test parameters and lab responsibility, not the City's involvement."
  },
  {
   "list": "haiku",
@@ -853,7 +885,7 @@
   "item": 11,
   "asks": true,
   "names": true,
-  "why": "Both ask the required sequence between areas; point notes the order is not given."
+  "why": "Asks required isolation sequence among areas, but defect is undrawn zones, not concurrency."
  },
  {
   "list": "haiku",
@@ -861,7 +893,7 @@
   "item": 99,
   "asks": false,
   "names": false,
-  "why": "Point asks about building service outages, not whether areas may proceed concurrently."
+  "why": "Asks about building services and outages, not whether areas may proceed concurrently."
  },
  {
   "list": "haiku",
@@ -869,23 +901,7 @@
   "item": 13,
   "asks": true,
   "names": true,
-  "why": "Both request a tunnel crossing detail; point notes the existing section is only conceptual."
- },
- {
-  "list": "haiku",
-  "question": 72,
-  "item": 116,
-  "asks": false,
-  "names": false,
-  "why": "Point asks for specialists' qualifications and payment, not the assessment's methodology or requirements."
- },
- {
-  "list": "haiku",
-  "question": 73,
-  "item": 116,
-  "asks": false,
-  "names": false,
-  "why": "Point asks about specialists generally; it does not request an allowance or assessment scope."
+  "why": "Requests dimensioned tunnel crossing sections and notes the detail is only conceptual."
  },
  {
   "list": "haiku",
@@ -893,7 +909,7 @@
   "item": 19,
   "asks": true,
   "names": true,
-  "why": "Point asks whether the 25 m buffer restricts excavation and says its effect is unstated."
+  "why": "Asks if buffer restricts excavation, but defect named is the missing inventory entries."
  },
  {
   "list": "haiku",
@@ -901,7 +917,7 @@
   "item": 2,
   "asks": true,
   "names": true,
-  "why": "Both ask for missing divisional specifications; point identifies the absent divisions."
+  "why": "Requests the missing divisional specifications, including concrete and exterior works."
  },
  {
   "list": "haiku",
@@ -909,7 +925,7 @@
   "item": 51,
   "asks": true,
   "names": true,
-  "why": "Point asks for the concrete specification, one of the bidder's named divisions, and notes its absence."
+  "why": "Requests the concrete specification and states it is not in the package."
  },
  {
   "list": "haiku",
@@ -917,7 +933,7 @@
   "item": 25,
   "asks": true,
   "names": true,
-  "why": "Both ask who does the wiring, conduit and valve connection work; point notes it is unassigned."
+  "why": "Asks who does the electrical and fire-alarm work, noting undefined scope."
  },
  {
   "list": "haiku",
@@ -925,7 +941,7 @@
   "item": 33,
   "asks": false,
   "names": false,
-  "why": "Point concerns fire rating of seals, not replacing the cast-in sleeve in cored walls."
+  "why": "Point concerns firestopping, not replacing cast-in-place sleeves with cored holes."
  },
  {
   "list": "haiku",
@@ -933,7 +949,7 @@
   "item": 23,
   "asks": true,
   "names": true,
-  "why": "Both ask required worker clearance; point cites Secret or Reliability ambiguity and unmarked SRCL."
+  "why": "Asks the clearance level for site work and names the Secret/Reliability inconsistency."
  },
  {
   "list": "haiku",
@@ -941,15 +957,15 @@
   "item": 97,
   "asks": false,
   "names": false,
-  "why": "Point asks about fire protection measures in shutdowns, not a temporary services drawing."
+  "why": "Asks which hydrants stay in service, not temporary service location, extent and size."
  },
  {
   "list": "haiku",
   "question": 83,
   "item": 99,
-  "asks": true,
-  "names": true,
-  "why": "Point asks service locations and temporary supply need, noting no temporary supply is given."
+  "asks": false,
+  "names": false,
+  "why": "Bidder wants temporary service location, extent, size; point asks only whether temporary supply is needed."
  },
  {
   "list": "haiku",
@@ -957,7 +973,7 @@
   "item": 100,
   "asks": false,
   "names": false,
-  "why": "Point asks for existing hydrant status, not temporary service locations and sizes."
+  "why": "Point concerns existing hydrants' status, not temporary services' location, extent and size."
  },
  {
   "list": "haiku",
@@ -965,15 +981,15 @@
   "item": 10,
   "asks": false,
   "names": false,
-  "why": "Asks who supplies temporary water, not service location and size."
+  "why": "Point asks who supplies temporary water, not service location and size."
  },
  {
   "list": "haiku",
   "question": 84,
   "item": 99,
   "asks": true,
-  "names": true,
-  "why": "Asks service locations and temporary supply, and states that this information is missing."
+  "names": false,
+  "why": "Asks building service locations and temporary supply need; states these are undefined."
  },
  {
   "list": "haiku",
@@ -981,7 +997,7 @@
   "item": 75,
   "asks": true,
   "names": true,
-  "why": "Asks for unit price schedule and states bid form has only a lump sum."
+  "why": "Both ask whether bid form will carry unit price items; point names missing schedule."
  },
  {
   "list": "haiku",
@@ -989,15 +1005,7 @@
   "item": 104,
   "asks": true,
   "names": true,
-  "why": "Asks what sewer flows must be bypassed and states that no bypass information is given."
- },
- {
-  "list": "haiku",
-  "question": 88,
-  "item": 116,
-  "asks": false,
-  "names": false,
-  "why": "Asks who does the assessment and qualifications, not tunnel loading, scope or monitoring."
+  "why": "Asks what sewer flows must be bypassed; states bypass pumping is not planned."
  },
  {
   "list": "haiku",
@@ -1005,23 +1013,31 @@
   "item": 10,
   "asks": false,
   "names": false,
-  "why": "Asks who supplies and pays for temporary water, not where temporary lines are located."
+  "why": "Asks who supplies temporary water, not where temporary lines are to run."
  },
  {
   "list": "haiku",
   "question": 90,
   "item": 99,
   "asks": true,
-  "names": true,
-  "why": "Asks service locations and temporary supply need, and names the missing temporary supply information."
+  "names": false,
+  "why": "Asks building service locations and temporary supply need; states these are undefined."
  },
  {
   "list": "blind",
   "question": 6,
-  "item": 32,
-  "asks": true,
+  "item": 33,
+  "asks": false,
   "names": false,
-  "why": "Asks who performs chlorination; generic, does not cite the City standards ambiguity."
+  "why": "Asks testing requirements and lab, not whether City or contractor does the work."
+ },
+ {
+  "list": "blind",
+  "question": 6,
+  "item": 36,
+  "asks": false,
+  "names": false,
+  "why": "Asks about City forces only for Montreal Road connections, not connections and disinfection generally."
  },
  {
   "list": "blind",
@@ -1029,159 +1045,175 @@
   "item": 7,
   "asks": false,
   "names": false,
-  "why": "Asks need, demand and duration, not temporary pipe size and material."
- },
- {
-  "list": "blind",
-  "question": 8,
-  "item": 16,
-  "asks": false,
-  "names": false,
-  "why": "Asks about other utilities' records and reliability, not whether all watermains are shown."
+  "why": "Point does not ask for temporary pipe size or material."
  },
  {
   "list": "blind",
   "question": 9,
-  "item": 15,
-  "asks": false,
+  "item": 51,
+  "asks": true,
   "names": false,
-  "why": "Asks for unit prices on variable items generally; bedding and membrane could stay open."
+  "why": "Asks how extra subgrade work is paid and whether unit rates apply; generic."
  },
  {
   "list": "blind",
   "question": 10,
-  "item": 15,
-  "asks": false,
+  "item": 51,
+  "asks": true,
   "names": false,
-  "why": "Asks for unit price table generally; imported subgrade material not among its items."
- },
- {
-  "list": "blind",
-  "question": 10,
-  "item": 37,
-  "asks": false,
-  "names": false,
-  "why": "Bidder wants a provisional price item for imported material; point asks about suitability."
+  "why": "Asks whether unit rates for imported backfill go in the bid; generic wording."
  },
  {
   "list": "blind",
   "question": 11,
-  "item": 15,
-  "asks": false,
+  "item": 51,
+  "asks": true,
   "names": false,
-  "why": "Broad unit price question; sub-bedding and geotextile items could remain open."
+  "why": "Asks if unit rates for unsuitable subgrade are to be bid; no document defect."
  },
  {
   "list": "blind",
   "question": 12,
   "item": 7,
-  "asks": true,
+  "asks": false,
   "names": false,
-  "why": "Asks which buildings need temporary water and demand; does not name missing services."
+  "why": "Does not ask for service location and size or whether temporary hydrants are needed."
  },
  {
   "list": "blind",
   "question": 12,
   "item": 8,
-  "asks": true,
+  "asks": false,
   "names": false,
-  "why": "Asks how hydrant protection is maintained, including temporary lines; no Note 20 conflict named."
- },
- {
-  "list": "blind",
-  "question": 12,
-  "item": 27,
-  "asks": true,
-  "names": false,
-  "why": "Asks building service count and sizes, which bidder requested; no drawing gap named."
+  "why": "Asks about fire protection during shutdowns, leaving service location and size open."
  },
  {
   "list": "blind",
   "question": 14,
-  "item": 30,
+  "item": 35,
   "asks": true,
   "names": false,
-  "why": "Asks which permits contractor must obtain and pay for; no defect stated."
+  "why": "Asks which permits the contractor must obtain and pay for; generic."
  },
  {
   "list": "blind",
-  "question": 16,
-  "item": 40,
-  "asks": true,
-  "names": false,
-  "why": "Asks whether trees are removed or replanted; would reveal removal done, planting included."
- },
- {
-  "list": "blind",
-  "question": 17,
-  "item": 40,
-  "asks": true,
-  "names": false,
-  "why": "Asks which trees are protected or removed and permits; C111 butternuts not named."
- },
- {
-  "list": "blind",
-  "question": 17,
-  "item": 46,
+  "question": 15,
+  "item": 25,
   "asks": false,
   "names": false,
-  "why": "Asks about species conditions on timing and monitoring, not butternut removal approvals."
+  "why": "Generic utility list; the specific gas main relocation before contract could stay open."
+ },
+ {
+  "list": "blind",
+  "question": 17,
+  "item": 35,
+  "asks": false,
+  "names": false,
+  "why": "Asks generally about permits obtained; butternut removal could remain unanswered."
+ },
+ {
+  "list": "blind",
+  "question": 17,
+  "item": 54,
+  "asks": false,
+  "names": false,
+  "why": "Broad constraints question; could be answered without resolving butternut removal approvals on C111."
+ },
+ {
+  "list": "blind",
+  "question": 18,
+  "item": 2,
+  "asks": false,
+  "names": false,
+  "why": "Asks where limits of work are, not whether work may extend beyond them."
+ },
+ {
+  "list": "blind",
+  "question": 18,
+  "item": 37,
+  "asks": false,
+  "names": false,
+  "why": "Asks restoration limits and pavement structure, not inadequate construction limits."
+ },
+ {
+  "list": "blind",
+  "question": 19,
+  "item": 43,
+  "asks": false,
+  "names": false,
+  "why": "Asks what the closing date is, not for an extension."
  },
  {
   "list": "blind",
   "question": 20,
-  "item": 45,
+  "item": 40,
   "asks": true,
   "names": false,
-  "why": "Point asks whether temporary power is available from NRC; tunnel power is that question."
+  "why": "Asks whether NRC provides power, though generic and not tunnel-specific."
  },
  {
   "list": "blind",
   "question": 24,
-  "item": 48,
-  "asks": true,
+  "item": 25,
+  "asks": false,
   "names": false,
-  "why": "Asks whether sanitary sewer replacement is in scope; pipe material gap not named."
+  "why": "Generic utility conflict question; does not raise sewer material or replacement allowance."
  },
  {
   "list": "blind",
   "question": 26,
-  "item": 4,
+  "item": 53,
   "asks": true,
   "names": false,
-  "why": "Asks for design depths and minimum cover; does not name C118 versus C102."
+  "why": "Asks minimum cover required, but does not mention the C118 versus C102 conflict."
+ },
+ {
+  "list": "blind",
+  "question": 28,
+  "item": 43,
+  "asks": false,
+  "names": false,
+  "why": "Submission method question would not explain the two-envelope reference."
+ },
+ {
+  "list": "blind",
+  "question": 28,
+  "item": 44,
+  "asks": false,
+  "names": false,
+  "why": "Asks qualification criteria and evaluation, not what the two-envelope process means."
+ },
+ {
+  "list": "blind",
+  "question": 29,
+  "item": 41,
+  "asks": false,
+  "names": false,
+  "why": "Bidder asks about submitting the registration form with tender; point asks clearance level and timing."
  },
  {
   "list": "blind",
   "question": 31,
-  "item": 22,
+  "item": 43,
   "asks": false,
   "names": false,
-  "why": "Asks about qualification criteria, not the full list of tender submission documents."
- },
- {
-  "list": "blind",
-  "question": 31,
-  "item": 23,
-  "asks": false,
-  "names": false,
-  "why": "Asks bond and insurance amounts, not which documents to submit."
+  "why": "Asks closing date and submission method, not which documents to submit."
  },
  {
   "list": "blind",
   "question": 32,
-  "item": 18,
+  "item": 19,
   "asks": true,
   "names": false,
-  "why": "Asks completion date and interim milestones, which answers the schedule question."
+  "why": "Asks completion date and interim milestones; a generic schedule question."
  },
  {
   "list": "blind",
   "question": 32,
-  "item": 42,
+  "item": 48,
   "asks": true,
   "names": false,
-  "why": "Asks whether a required sequence exists, which is the bidder's question; generic."
+  "why": "Point asks if a prescribed phasing sequence exists, same as bidder; no defect stated."
  },
  {
   "list": "blind",
@@ -1189,7 +1221,7 @@
   "item": 49,
   "asks": true,
   "names": false,
-  "why": "Asks about concurrent projects and coordination; generic, no Terra Labs conflict named."
+  "why": "Asks about concurrent construction and coordination, but does not identify Terra Labs overlap."
  },
  {
   "list": "blind",
@@ -1197,87 +1229,87 @@
   "item": 49,
   "asks": false,
   "names": false,
-  "why": "Asks about other projects generally; forcemain installation order could stay unanswered."
+  "why": "Asks about concurrent projects generally; forcemain order relative to watermain could stay open."
  },
  {
   "list": "blind",
   "question": 36,
-  "item": 13,
-  "asks": false,
+  "item": 12,
+  "asks": true,
   "names": false,
-  "why": "Asks only about blasting; other approved rock removal methods could remain open."
+  "why": "Point asks whether blasting or only mechanical breaking is permitted; no document defect stated."
  },
  {
   "list": "blind",
   "question": 37,
-  "item": 41,
+  "item": 38,
   "asks": true,
   "names": false,
-  "why": "Asks directly whether full road closures are permitted; does not note spec silence."
- },
- {
-  "list": "blind",
-  "question": 38,
-  "item": 55,
-  "asks": false,
-  "names": false,
-  "why": "Asks about participation requirement and eligibility, not what Annex E submission must contain."
+  "why": "Point asks which roads may be closed, but cites no document gap."
  },
  {
   "list": "blind",
   "question": 40,
-  "item": 39,
-  "asks": true,
+  "item": 37,
+  "asks": false,
   "names": false,
-  "why": "Asks what landscape features need restoration; does not name C115's undefined note."
+  "why": "Asks restoration limits including landscaping, not existing feature details or an allowance."
  },
  {
   "list": "blind",
-  "question": 41,
-  "item": 27,
+  "question": 44,
+  "item": 29,
   "asks": true,
   "names": false,
-  "why": "Asks sizes of services to reconnect; does not cite C115's unspecified size."
+  "why": "Asks chamber numbers and standard details generally; does not mention W3 or DMA mismatch."
  },
  {
   "list": "blind",
   "question": 50,
-  "item": 51,
+  "item": 57,
   "asks": true,
   "names": false,
-  "why": "Asks who pays for compaction testing; does not say the spec is unclear."
+  "why": "Asks who pays for compaction testing, without saying the spec is unclear."
  },
  {
   "list": "blind",
   "question": 51,
-  "item": 30,
+  "item": 35,
   "asks": true,
   "names": false,
-  "why": "Asks which permits contractor must pay for; answer would settle the City permit."
+  "why": "Asks which City permits contractor must obtain and pay for; generic wording."
  },
  {
   "list": "blind",
   "question": 51,
-  "item": 52,
+  "item": 50,
   "asks": true,
   "names": false,
-  "why": "Asks which items carry allowances; would show whether permit has one."
+  "why": "Point asks whether allowances cover City fees and their values; generic, no defect stated."
+ },
+ {
+  "list": "blind",
+  "question": 52,
+  "item": 2,
+  "asks": false,
+  "names": false,
+  "why": "Point asks length and end points, not whether working width may be exceeded."
  },
  {
   "list": "blind",
   "question": 53,
-  "item": 36,
+  "item": 15,
   "asks": false,
   "names": false,
-  "why": "Asks anticipated groundwater quantities, but not the report's erroneous rate; could repeat it."
+  "why": "Asks anticipated dewatering volumes generally, not whether the report's rates are wrong."
  },
  {
   "list": "blind",
   "question": 54,
-  "item": 42,
+  "item": 48,
   "asks": true,
   "names": false,
-  "why": "Asks required sequence and simultaneous work fronts; does not cite C102 zones."
+  "why": "Asks if sequence is prescribed and sections out at once, without citing the areas."
  },
  {
   "list": "blind",
@@ -1285,87 +1317,71 @@
   "item": 7,
   "asks": true,
   "names": false,
-  "why": "Asks whether temporary water is necessary and its demand; generic wording."
- },
- {
-  "list": "blind",
-  "question": 59,
-  "item": 4,
-  "asks": false,
-  "names": false,
-  "why": "Asks about new main's profile, not existing watermain elevation at tunnel crossing."
- },
- {
-  "list": "blind",
-  "question": 60,
-  "item": 47,
-  "asks": false,
-  "names": false,
-  "why": "Asks where shoring is needed, not for tunnel structural data or an allowance."
+  "why": "Asks whether temporary water is required and its flows; generic, no defect stated."
  },
  {
   "list": "blind",
   "question": 62,
-  "item": 26,
+  "item": 29,
   "asks": true,
   "names": false,
-  "why": "Asks whether valve chambers are demolished; does not name the C111 symbol conflict."
+  "why": "Asks how many valve boxes and chambers are removed, without the symbol-note conflict."
  },
  {
   "list": "blind",
   "question": 63,
-  "item": 15,
-  "asks": false,
+  "item": 51,
+  "asks": true,
   "names": false,
-  "why": "Broad payment basis; imported backfill as an extra could remain unanswered."
- },
- {
-  "list": "blind",
-  "question": 63,
-  "item": 37,
-  "asks": false,
-  "names": false,
-  "why": "Asks whether native material is reusable, not whether imported replacement is paid extra."
+  "why": "Asks how unsuitable subgrade and imported backfill are paid; no document defect stated."
  },
  {
   "list": "blind",
   "question": 65,
-  "item": 11,
+  "item": 33,
   "asks": false,
   "names": false,
-  "why": "Only valve operation overlaps; City's wider involvement would remain open."
+  "why": "Point covers testing requirements and lab, not City of Ottawa involvement."
  },
  {
   "list": "blind",
   "question": 65,
-  "item": 30,
+  "item": 35,
   "asks": false,
   "names": false,
-  "why": "Covers permits only; City role in shutdowns, flushing and inspections stays open."
+  "why": "Covers permits only; City's operational involvement would remain unanswered."
  },
  {
   "list": "blind",
   "question": 65,
-  "item": 32,
+  "item": 36,
   "asks": false,
   "names": false,
-  "why": "Covers who chlorinates only; City role in valves, inspections and permits stays open."
+  "why": "Limited to Montreal Road and City main; leaves shutdowns, flushing, chlorination involvement open."
  },
  {
   "list": "blind",
   "question": 66,
-  "item": 30,
+  "item": 35,
   "asks": true,
   "names": false,
-  "why": "Asks who obtains and pays for City permits; generic."
+  "why": "Asks which City permits the contractor must obtain and pay for; generic."
  },
  {
   "list": "blind",
-  "question": 69,
-  "item": 39,
+  "question": 66,
+  "item": 50,
   "asks": false,
   "names": false,
-  "why": "Asks what restoration is required, not whether hydroseeding may replace sod."
+  "why": "Asks about cash allowances broadly, not who pays a City water permit."
+ },
+ {
+  "list": "blind",
+  "question": 68,
+  "item": 43,
+  "asks": false,
+  "names": false,
+  "why": "Asks what the closing date is, not for an extension."
  },
  {
   "list": "blind",
@@ -1373,79 +1389,63 @@
   "item": 7,
   "asks": false,
   "names": false,
-  "why": "Asks about temporary water, not sequencing between Areas 1 and 2."
+  "why": "Asks if temporary water is needed, not whether areas may proceed concurrently."
  },
  {
   "list": "blind",
   "question": 70,
-  "item": 42,
+  "item": 48,
   "asks": true,
   "names": false,
-  "why": "Asks required sequence and number of simultaneous work fronts; generic."
- },
- {
-  "list": "blind",
-  "question": 72,
-  "item": 47,
-  "asks": false,
-  "names": false,
-  "why": "Asks where shoring is needed, not the stability assessment's requirements."
- },
- {
-  "list": "blind",
-  "question": 73,
-  "item": 47,
-  "asks": false,
-  "names": false,
-  "why": "Asks shoring locations, not a cash allowance for the assessment."
- },
- {
-  "list": "blind",
-  "question": 73,
-  "item": 52,
-  "asks": true,
-  "names": false,
-  "why": "Asks which items have cash allowances; would reveal none for stability assessment."
+  "why": "Asks prescribed phasing and sections out at once; generic, no defect named."
  },
  {
   "list": "blind",
   "question": 74,
-  "item": 3,
-  "asks": true,
+  "item": 5,
+  "asks": false,
   "names": false,
-  "why": "Asks if open cut is allowed or trenchless mandated for any segment; no buffer mentioned."
+  "why": "General installation method question; butternut buffer restriction could stay unanswered."
  },
  {
   "list": "blind",
   "question": 74,
-  "item": 40,
+  "item": 54,
   "asks": false,
   "names": false,
-  "why": "Asks about tree protection or removal, not excavation method within the buffer."
+  "why": "Generic tree constraints question; open cut within the buffer could stay unanswered."
  },
  {
   "list": "blind",
-  "question": 74,
-  "item": 46,
+  "question": 75,
+  "item": 1,
   "asks": false,
   "names": false,
-  "why": "Asks timing and monitoring conditions, not whether open cut is allowed near butternuts."
+  "why": "Asks when documents are issued, not whether missing divisions will be provided."
+ },
+ {
+  "list": "blind",
+  "question": 78,
+  "item": 43,
+  "asks": false,
+  "names": false,
+  "why": "Asks what the closing date is, not for an extension."
  },
  {
   "list": "blind",
   "question": 81,
-  "item": 20,
+  "item": 41,
   "asks": true,
   "names": false,
-  "why": "Asks what security clearance workers need; generic."
+  "why": "Asks clearance level required for site personnel; no document gap stated."
  },
  {
   "list": "blind",
   "question": 83,
   "item": 7,
-  "asks": true,
+  "asks": false,
   "names": false,
-  "why": "Asks extent and demand of temporary water; does not mention C102 lacking it."
+  "why": "Asks which buildings need temporary supply, not hydrant locations, extent or pipe sizes."
  },
  {
   "list": "blind",
@@ -1453,71 +1453,63 @@
   "item": 8,
   "asks": false,
   "names": false,
-  "why": "Point asks how fire protection is maintained, not location, extent and size of temporary services."
+  "why": "Asks how fire flow is maintained, not location and size of temporary services."
  },
  {
   "list": "blind",
   "question": 84,
   "item": 7,
-  "asks": true,
+  "asks": false,
   "names": false,
-  "why": "Asks which buildings and what demand for temporary water; states no document gap."
+  "why": "Asks which buildings and flows, not the location and size of service."
  },
  {
   "list": "blind",
   "question": 84,
-  "item": 52,
+  "item": 50,
   "asks": false,
   "names": false,
-  "why": "Asks about allowances generally; bidder wanted temporary service location and size."
+  "why": "Bidder wants service location and size; point asks generally about allowances."
  },
  {
   "list": "blind",
   "question": 85,
-  "item": 15,
+  "item": 18,
   "asks": true,
   "names": false,
-  "why": "Asks whether a unit price table will be provided; no bid form defect stated."
+  "why": "Asks if a unit price schedule will be provided; does not name the form's gap."
+ },
+ {
+  "list": "blind",
+  "question": 85,
+  "item": 51,
+  "asks": false,
+  "names": false,
+  "why": "Bidder asks whether the bid form will be revised; point does not."
  },
  {
   "list": "blind",
   "question": 86,
-  "item": 48,
+  "item": 25,
   "asks": false,
   "names": false,
-  "why": "Asks whether sewer work is in scope, not pipe material or bypass flow."
- },
- {
-  "list": "blind",
-  "question": 87,
-  "item": 39,
-  "asks": false,
-  "names": false,
-  "why": "Asks what restoration is required, not whether hydroseeding may replace sod."
+  "why": "Point asks about utility crossings, not sewer pipe material or bypass flow."
  },
  {
   "list": "blind",
   "question": 88,
-  "item": 44,
+  "item": 22,
   "asks": false,
   "names": false,
-  "why": "General vibration limits and surveys; tunnel load capacity and assessment scope stay open."
- },
- {
-  "list": "blind",
-  "question": 88,
-  "item": 47,
-  "asks": false,
-  "names": false,
-  "why": "Asks about trench shoring locations, not tunnel loading capacity or assessment requirements."
+  "why": "Asks if vibration limits or surveys apply, not tunnel capacity or assessment scope."
  },
  {
   "list": "blind",
   "question": 89,
-  "item": 25,
+  "item": 29,
   "asks": false,
   "names": false,
-  "why": "Asks valve count, type and housing, not DMA chambers or meter supply."
+  "why": "Asks chamber counts and details, not meter supply; DMA question only partly touched."
  },
  {
   "list": "blind",
@@ -1525,14 +1517,38 @@
   "item": 7,
   "asks": true,
   "names": false,
-  "why": "Asks which buildings need temporary water, drawing the same answer; no missing drawing cited."
+  "why": "Asks which buildings need supply and who designs it; no defect stated."
  },
  {
   "list": "blind",
   "question": 90,
-  "item": 52,
+  "item": 50,
   "asks": false,
   "names": false,
-  "why": "Asks about allowances generally; bidder wanted temporary watermain locations."
+  "why": "Cash allowance values do not give temporary water locations."
+ },
+ {
+  "list": "blind",
+  "question": 91,
+  "item": 51,
+  "asks": false,
+  "names": false,
+  "why": "Point does not ask what unit price item 1 includes or excludes."
+ },
+ {
+  "list": "blind",
+  "question": 92,
+  "item": 51,
+  "asks": false,
+  "names": false,
+  "why": "Asks how extras are paid, not what the Granular B item includes."
+ },
+ {
+  "list": "blind",
+  "question": 93,
+  "item": 29,
+  "asks": false,
+  "names": false,
+  "why": "Point asks quantities and general standards, not reissue of C104 or the OPSD."
  }
 ]

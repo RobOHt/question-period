@@ -1,35 +1,507 @@
 [
  {
   "list": "blind",
-  "item": 16,
-  "question": "What environmental characterization exists for soils and groundwater at the approaches and abutments, and how will contaminated material disposal be paid?",
+  "item": 12,
+  "question": "What quantities of diagonals, posts, lower chord members, gusset plates and bracing are to be strengthened or replaced, and are they paid by lump sum or unit price?",
+  "state": "answered",
+  "why": "The unit price table gives quantities for end posts, chords, diagonals, posts, gussets, connecting plates and lacing, all paid by unit price.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 30,
+    "quote": "2.1 End post reinforcement Unit 4",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 30,
+    "quote": "diagonals, posts and gussets Kg 1261",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 30,
+    "quote": "replacement Unit 53",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 5,
+  "question": "Three tightening methods are specified in Specification 05 12 33: turn-of-nut tightening (Article 3.03.5), the manufacturer's recommendations for tension-control bolts (Article 3.03.6), and verification by relative rotation (Article 3.03.20.1). Which method applies to exposed connections?",
+  "state": "answered",
+  "why": "Article 3.03.6 governs exposed connections specifically: tension control bolts, tightened to the manufacturer's recommendations.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 270,
+    "quote": "Round Head Bolts: Install “Tension Control Bolts” at all exposed connections",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 267,
+    "quote": "High Strength Bolts, Nuts, and Washers: Use Tension Control Bolts (TC Bolts) of grade ASTM",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 22,
+  "question": "Will item 1.6 be paid for all shelter needed to place concrete and mortar in cold weather? Please also confirm what the 70 m² measures and whether shelter for painting and curing is separate.",
+  "state": "answered",
+  "why": "Item 1.6 pays only shelter requested in writing, per m² of sheltered concrete and masonry surface. Painting enclosure and heating fall under item 1.7.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 28,
+    "quote": "Temporary shelter is payable only if requested, in writing, by the Ministry Representative.",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 28,
+    "quote": "The price in payment item 1.6 of the Bid Form is a price per square metre (m²) of sheltered",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 29,
+    "quote": "Heating the enclosures for painting in cold weather and maintaining a minimum air",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 37,
+  "question": "Is the span still operable or to be operated? Please state any weight, balancing, jacking, bearing adjustment, machinery protection and painting work, with the existing and new deck masses.",
   "state": "open",
-  "why": "No soil or groundwater characterization is included or referenced, and no pay item covers contaminated soil. The only test data is for paint.",
+  "why": "Nothing states whether the span is operable, gives existing or new deck masses, or addresses balancing, jacking or machinery protection.",
   "evidence": []
+ },
+ {
+  "list": "sonnet",
+  "item": 19,
+  "question": "Is one continuous closure acceptable? If not, what condition must the deck and sidewalks be in for reopening, and who pays for the temporary deck and extra mobilizations?",
+  "state": "answered",
+  "why": "The bridge may be closed for the whole work period. Shorter closures are to be prioritized only where no work is in progress.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 11,
+    "quote": "Des Seigneurs Bridge may be closed for the duration of the work, depending on the",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 137,
+    "quote": "A long-term complete closure of des Seigneurs Street (des Seigneurs bridge), between du",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 137,
+    "quote": "rather than a single, prolonged closure during which no work is being performed.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 7,
+  "question": "Drawing 23 requires the replacement of an S380x64 portal-frame beam and its connection angles. No separate item is provided for this work in the Bid Form. Under which item should this work be included?",
+  "state": "open",
+  "why": "No item names the S380 beam. Item 2.2 omits it, while the general rule sends unlisted work to unspecified relevant items or the lump sum.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 23,
+    "quote": "SUPPLY AND INSTALL A NEW S380x64",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 31,
+    "quote": "Item 2.2 – Repairs – Bottom and Upper Cords, Diagonals, Posts and Gusset",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 29,
+    "quote": "(a) Work included in the Lump Sum Amount represents all work not included in the unit price table.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 16,
+  "question": "Will the sculpture identified on Drawing 3 as being removed “by others” be removed before the Contractor mobilizes? What is the planned schedule?",
+  "state": "open",
+  "why": "Drawing 3 says only that others remove the sculpture. No date or link to mobilization is given, and the third-party work article is unused.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 3,
+    "quote": "SCULPTURE TO BE REMOVED (BY OTHERS)",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 26,
+  "question": "For the bicycle-path deck (p. 17), please confirm that the slope angles of the shims beneath the stringers do not need to be considered.",
+  "state": "open",
+  "why": "Drawing 17 requires single-thickness shims with thickness verified on site, but does not say whether they must be tapered for slope.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 17,
+    "quote": "THICKNESS OF NEW SHIMS SHALL BE VERIFIED ON SITE",
+    "state": "found"
+   }
+  ]
  },
  {
   "list": "blind",
   "item": 38,
-  "question": "What insurance types and limits are required, including builder's risk on the existing structure, wrap-up liability, pollution and marine coverage?",
+  "question": "What deck joint and waterproofing products are specified, and does the work include approach pavement, backwall or drainage modifications?",
+  "state": "open",
+  "why": "Drawing 13 refers to the specifications for the BEJS joint, but they name no joint product or requirements, only supplier pre-approval.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 13,
+    "quote": "BEJS JOINT SEE",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 48,
+    "quote": "A supplier's deck joints must be pre-approved by the Ministry Representative.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 72,
+  "question": "Is all pothole filling paid under item 9.7, including labour and quantities above 15 bags?",
   "state": "answered",
-  "why": "The Certificate of Insurance requires commercial general liability, with limits stated; umbrella may be used to reach them. No builder's risk, wrap-up, pollution or marine policy is listed.",
+  "why": "Item 9.7 is a unit price per 20 kg bag including materials and labour. The 15 bags are only an estimated quantity.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 51,
+    "quote": "The price listed in item 9.7 of the Bid Form is a unit price.",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 51,
+    "quote": "The supply of all materials and labour as well as any incidental expenses.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 31,
+    "quote": "9.7 Coldpatch Asphalt; 20kg bag Unit 15",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 48,
+  "question": "Has a designated substances survey identified asbestos or other hazards in joints, conduits or other bridge components?",
+  "state": "open",
+  "why": "Only a 2011 lead analysis of paint is supplied. No survey covers asbestos or other hazards in joints, conduits or components.",
+  "evidence": []
+ },
+ {
+  "list": "sonnet",
+  "item": 91,
+  "question": "Please provide any sediment and soil test results, and confirm that handling and disposal of contaminated material will be paid as extra work.",
+  "state": "open",
+  "why": "The package contains no sediment or soil test results and does not say how contaminated soil or sediment would be paid.",
+  "evidence": []
+ },
+ {
+  "list": "blind",
+  "item": 43,
+  "question": "May removed components be shop blasted and painted off site, and are any elements to be salvaged and returned to Parks Canada?",
+  "state": "answered",
+  "why": "Lead-painted components may be stripped at a confined off-site location. The platform access door goes back to Parks Canada; the ladder is reinstalled.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 99,
+    "quote": "Components containing lead-based paint must be disposed of at an accredited facility or stripped at a confined off-site",
+    "state": "found"
+   },
+   {
+    "file": 3,
+    "page": 26,
+    "quote": "ACCESS DOOR TO THE PLATFORM MUST BE RETURNED TO",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 36,
+    "quote": "Removal of the existing ladder and its reinstallation at the new guardrail;",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 75,
+  "question": "Is the English specification the sealed original? If not, please issue the governing version to bidders.",
+  "state": "open",
+  "why": "SC07 makes the originally authored language govern and translations reference only, but nothing identifies which language version is the sealed original.",
   "evidence": [
    {
     "file": 1,
-    "page": 48,
-    "quote": "(a) $5,000,000 Each Occurrence Limit;",
+    "page": 24,
+    "quote": "they must be in their originally authored language.",
     "state": "found"
    },
    {
     "file": 1,
-    "page": 48,
-    "quote": "(c) $5,000,000 Products/Completed Operations Aggregate Limit.",
+    "page": 19,
+    "quote": "The language of the contract documents is the language of the Bid and Acceptance Form submitted.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 17,
+  "question": "What percentages apply to the bid security (GI08 of Clause R2710T), the performance bond, and the labour and material payment bond (GC9.2 of Clause R2890D)",
+  "state": "open",
+  "why": "The clauses are only incorporated by reference. The amendments printed in the package cover bond form and verification, and state no percentages.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 10,
+    "quote": "Delete GI08.2 and replace with the following:",
     "state": "found"
    },
    {
     "file": 1,
-    "page": 20,
-    "quote": "The Contractor is responsible for deciding if additional insurance coverage",
+    "page": 24,
+    "quote": "Remove and Replace GC9.2.2. with the following",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 56,
+  "question": "Is the contractor responsible for snow removal, detour and pathway maintenance, fencing and security for the duration of the closure?",
+  "state": "answered",
+  "why": "The specifications assign snow removal, path and detour maintenance, fencing and site security to the Contractor for the duration of the work.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 144,
+    "quote": "The Contractor is responsible for maintaining the traffic lanes used by the public, including bike",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 144,
+    "quote": "To clear snow and ice and to spread road salt, grit, or any mixture that complies with",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 124,
+    "quote": "The Contractor is responsible for hiring reliable security personnel to monitor the construction",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 157,
+    "quote": "Erect a temporary perimeter fence to completely enclose the construction site.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 10,
+  "question": "Is archaeological monitoring planned for the project (Appendix A, Measure 1.7)? Has an advisory letter been issued by the Fish and Fish Habitat Protection Program (Measure 2.12)? If so, can the measures set out in that letter be provided?",
+  "state": "open",
+  "why": "Appendix A says monitoring may be required and refers to a DFO letter where applicable. Neither is confirmed, and no letter is included.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 95,
+    "quote": "measures to protect heritage and archaeological resources may be required by Parks Canada, including assessments,",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 96,
+    "quote": "and Fish Habitat Protection Program’s letter of advice.",
+    "state": "other page"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 86,
+  "question": "Please issue records of buried services, drains and canal works in the mobilization area and state any limits on excavation, anchoring and bearing pressure.",
+  "state": "open",
+  "why": "Drawing 2 shows only approximate conduits near the bridge. No mobilization-area service records or excavation, anchoring or bearing-pressure limits are given.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 2,
+    "quote": "ELECTRICAL CABLE",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 9,
+  "question": "Articles 1.17.1 and 1.17.2 of Specification 01 35 43 require equipment to be used only on dry land and prohibit temporary works from being installed in the canal without written authorization, whereas Articles 1.16.2.1 and 1.18.1 refer to the use of barges. Can you confirm that Articles 1.17.1 and 1.17.2 apply to all temporary works and equipment?",
+  "state": "open",
+  "why": "Article 1.17.2 confines equipment to dry land, while Articles 1.16 and 1.18.1 allow barges and working on the water. These conflict.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 85,
+    "quote": "Construction equipment must be used only on dry land.",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 85,
+    "quote": "Use barges or tarps to collect blasting abrasives, protective coatings, rust, and grease, and",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 86,
+    "quote": "Operate machinery on land (out of the water) or on the water (e.g., from a barge or vessel) in a",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 4,
+  "question": "Does the existing steel coating contain lead or other hazardous substances, and can Parks Canada provide the laboratory analysis results and concentrations?",
+  "state": "answered",
+  "why": "The specification says the paint contains lead, and Appendix A supplies the 2011 laboratory results: <0.005 to 0.008% for Bridge 3.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 201,
+    "quote": "P040069-0105-MC-0001-00), contains lead.",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 224,
+    "quote": "Pont 3 : <0,005 à 0,008",
+    "state": "picture only"
+   },
+   {
+    "file": 4,
+    "page": 225,
+    "quote": "#3-Bout Poutre Levage",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 1,
+  "question": "Specification 02 83 12 (Article 1.01.1) indicates that no leaching tests were performed. Can analytical results or a characterization report for the existing coating be provided to bidders?",
+  "state": "answered",
+  "why": "The coating's analytical results are already in Appendix A of Section 02 83 12. Leaching tests are the Contractor's to carry out and pay for.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 224,
+    "quote": "Pont 3 : <0,005 à 0,008",
+    "state": "picture only"
+   },
+   {
+    "file": 4,
+    "page": 219,
+    "quote": "leaching tests. The samples must be subjected to analysis by leaching test for lead by the",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 45,
+  "question": "According to the description of Item 6.3.2, repointing work is included under this item. Would it not be more logical to include this work under Item 6.4? Alternatively, does Item 6.4 cover the joints associated with Item 6.3.2?",
+  "state": "idle",
+  "why": "Item 6.3.2 does not include repointing. It covers cleaning and mortar removal, with joints left free; repointing is paid under item 6.4.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 39,
+    "quote": "formwork and overlay. These joints must be left free;",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 42,
+    "quote": "linear metre (lin. m.) of masonry repointing according to the drawings, specifications and",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 24,
+  "question": "BEJS joint (deck joint): Detail 13.3 indicates that the deck joint is to be a BEJS-type joint and refers to the specifications; however, aside from the payment method, no information is provided. Based on our research, this appears to be the system proposed by EMSEAL (SIKA). The manufacturer's data sheet requires both bearing surfaces (backwall and deck) to be parallel and level. Since reconstruction of the concrete backwall at the joint contact surface is not planned, can you confirm that the existing backwall will be suitable for installation of the product? See the attached data sheet.",
+  "state": "open",
+  "why": "The drawing refers to specifications that contain no BEJS requirements, and nothing confirms the existing backwall suits the joint's installation.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 13,
+    "quote": "BEJS JOINT SEE",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 48,
+    "quote": "A supplier's deck joints must be pre-approved by the Ministry Representative.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 13,
+  "question": "Traffic control plans must be submitted 15 working days before mobilization under Article 1.03.2.1 of Specification 01 55 26, and 15 days before mobilization under Article 3.02.2. Which notice period applies?",
+  "state": "open",
+  "why": "Section 01 55 26 gives two periods for the same plans: fifteen business days in 1.03.2.1 and fifteen days in 3.02.2.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 131,
+    "quote": "Representative for approval fifteen (15) business days before the road closures take effect;",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 138,
+    "quote": "(maintenance plans), lane closure plans, or detour route plans at least fifteen (15) days before",
     "state": "found"
    }
   ]
@@ -39,7 +511,7 @@
   "item": 15,
   "question": "Are laps permitted in the abutment repair reinforcement? If so, what lap length applies, and are laps included in the 280 kg of item 6.3.3?",
   "state": "answered",
-  "why": "Laps are prohibited unless indicated; bars joined between separate phases need 600 mm. Item 6.3.3 pays by kilogram placed in the formwork.",
+  "why": "Laps are prohibited unless indicated. Bars joined between work phases need 600 mm minimum, and item 6.3.3 pays the steel quantity placed.",
   "evidence": [
    {
     "file": 3,
@@ -62,22 +534,304 @@
   ]
  },
  {
-  "list": "blind",
-  "item": 47,
-  "question": "What deck system, waterproofing, asphalt and drainage work is required, and where do the approach paving limits end?",
-  "state": "answered",
-  "why": "The grating is replaced by an orthotropic steel deck with an anti-skid coating. No asphalt, membrane or approach paving is in the scope.",
+  "list": "bidder",
+  "item": 12,
+  "question": "The testing notice period is set at 24 hours in Article 1.04.3 of Specification 01 45 00 and at three working days in Article 1.06.1. Which notice period applies?",
+  "state": "open",
+  "why": "Section 01 45 00 gives two notice periods for tests, at least 24 hours and at least three business days, with no rule deciding between them.",
   "evidence": [
    {
     "file": 4,
-    "page": 9,
-    "quote": "strips, and its replacement with an orthotropic steel deck;",
+    "page": 115,
+    "quote": "Give reasonable notice, at least twenty-four (24) hours, to the Ministry’s Representative and to",
     "state": "found"
    },
    {
     "file": 4,
-    "page": 10,
-    "quote": "On-site application of an anti-skid product on the orthotropic deck;",
+    "page": 116,
+    "quote": "Notify the appropriate organization and the Ministry’s Representative at least three (3) business",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 28,
+  "question": "In Appendix 4 (PPA – Human Resources Plan), is it possible to specify what is meant by \"recognized certification,\" please? Is it only about obtaining the CCQ certificate of qualification, or are health and safety training offered by ASP Construction or OHS online also included?",
+  "state": "open",
+  "why": "Appendix 4 uses \"recognized certification\" without defining it or saying whether health and safety training qualifies.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 40,
+    "quote": "party authority and contribute toward the individual’s pursuit of a recognized certification.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 47,
+  "question": "Is any excavation expected, and if so are soil contamination data and archaeological monitoring requirements available?",
+  "state": "open",
+  "why": "No document says whether excavation is expected. No soil contamination data is supplied, and archaeological monitoring is only described as possible.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 95,
+    "quote": "analyses, archaeological monitoring, or restrictions on activities.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 16,
+  "question": "Is there a prescribed sequence and temporary shoring or load relief for replacing truss members and gusset plates, or must the contractor's engineer design it?",
+  "state": "answered",
+  "why": "The drawings prescribe partial sequences, such as one chord channel at a time. The Contractor's engineer must design temporary shoring and supports.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 16,
+    "quote": "The Contractor is responsible for the design, supply, installation and dismantling at",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 271,
+    "quote": "Before proceeding with the removal of structural elements, install all temporary shoring,",
+    "state": "found"
+   },
+   {
+    "file": 3,
+    "page": 19,
+    "quote": "ONLY ONE CHANNEL OF THE LOWER CHORD SHALL BE REINFORCED AT A TIME.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 39,
+  "question": "Regarding Item 8.3, the specifications require that the primer be applied in the shop and that the anti-skid coating be applied in the field. However, according to the manufacturer's specifications for the proposed primer (Acraprime LS), the anti-skid coating must be applied within 12 hours of primer application. Given that it is not possible to meet this requirement under the current approach due to transportation and erection time constraints, and in order to maintain the ability to provide the required 10-year warranty on the product and its installation, would Parks Canada accept either of the following alternatives: application of the entire anti-skid system in the field; or complete shop application of the anti-skid system, with field touch-ups performed at the welded joint locations after erection?",
+  "state": "open",
+  "why": "The specification requires shop primer and anti-skid coating after deck installation. It does not address the 12-hour recoat limit or accept either alternative.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 301,
+    "quote": "Apply the factory-applied anti-skid primer coat within four (4) hours of cleaning the",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 300,
+    "quote": "Once the orthotropic deck installation is complete, coat the steel plate of the driving surface",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 30,
+  "question": "Based on our understanding of the tender drawings, various steel repairs are to be carried out on the different bridge members. Among these, page 23 presents the work for the replacement of the portal frame beams at locations U4 and U5. However, we note that no separate item is provided in the bid schedule for this work. We therefore understand that the replacement of these beams is included under Item 5 of the bid schedule, namely Item 2.2 relating to repairs to the bottom chords, top chords, vertical members, and other members. Could you please confirm whether this interpretation is correct?",
+  "state": "open",
+  "why": "Item 2.2 names chords, diagonals, posts and gussets but not portal beams. Unlisted work goes to unspecified relevant items or the lump sum.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 23,
+    "quote": "SUPPLY AND INSTALL A NEW S380x64",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 31,
+    "quote": "Item 2.2 – Repairs – Bottom and Upper Cords, Diagonals, Posts and Gusset",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 29,
+    "quote": "(a) Work included in the Lump Sum Amount represents all work not included in the unit price table.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 44,
+  "question": "It appears that Items 6.3.1 and 6.5 both concern the concrete overlay. The 20 m2 under Item 6.3.1 represents approximately 1 m3 of concrete to be demolished, which appears to correspond to Item 6.5.",
+  "state": "open",
+  "why": "Both items describe demolishing North Abutment foundation concrete, one per m² and one per m³. Nothing separates their locations or rules out overlap.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 38,
+    "quote": "demolition of the North Abutment foundation;",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 43,
+    "quote": "Preparation, presentation and correction of the Work Plan for the demolition of the",
+    "state": "found"
+   },
+   {
+    "file": 3,
+    "page": 8,
+    "quote": "PARTIAL CONCRETE DEMOLITION",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 19,
+  "question": "Article 1.14.4 of Specification 01 52 00 states “three (3) signboard units: Two (2) times (4 ft × 8 ft).”",
+  "state": "open",
+  "why": "Article 1.14 asks for two signs, then three, and gives dimensions for only two. The third sign's size and purpose are missing.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 126,
+    "quote": "Within three (3) weeks of signing the contract, provide two (2) construction site signs and install",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 126,
+    "quote": "(3) signs: two (2) measuring 4’ × 8’, to be located as directed by the Ministry’s Representative.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 21,
+  "question": "Are as-built drawings of the existing structure available? If so, could they be issued by addendum?",
+  "state": "open",
+  "why": "The specification mentions original construction drawings as the source of dimensions, but does not include them or say whether bidders can obtain them.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 269,
+    "quote": "measurements shown on the drawing are taken from the original construction drawings and",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 59,
+  "question": "Which Tender Form items are lump sum and which are unit price, what estimated quantities apply, and is there a cash allowance for unforeseen repairs?",
+  "state": "answered",
+  "why": "Appendix 1 separates four lump sum entries from 33 unit price items with estimated quantities. It contains no cash allowance line.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 29,
+    "quote": "The Lump Sum Amount designates Work to which a Lump Sum Arrangement applies.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 29,
+    "quote": "The Unit Price Table designates Work to which a Unit Price Arrangement applies.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 31,
+    "quote": "TOTAL BID AMOUNT (LSA +TEA)",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 22,
+  "question": "Bicycle path: In Detail 17.2, could you clarify whether the new shims must be machined to match the longitudinal (1%) and transverse (2%) profile slopes?",
+  "state": "open",
+  "why": "Drawing 17 requires single-thickness shims verified on site, but does not say whether they must be machined to the deck slopes.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 17,
+    "quote": "THICKNESS OF NEW SHIMS SHALL BE VERIFIED ON SITE",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 29,
+  "question": "Is it possible to clarify whether we should understand that every mention of PWGSC in the text assumes that we are talking about the Parks Canada Agency, or whether we should delete and replace the reference to PWGSC on official documents when submitting the submission, please?",
+  "state": "answered",
+  "why": "SI01 itself makes the substitution: PWGSC references are deemed replaced by Parks Canada Agency. It does not ask bidders to edit documents.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 6,
+    "quote": "Canada Agency. All reference to the Department of Public Works and Government Services Canada Shall be",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 6,
+    "quote": "deleted and replaced with the Parks Canada Agency.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 8,
+  "question": "If a stone is displaced during drilling, Article 3.02.6.3 of Specification 03 10 00 provides for remedial work subject to written authorization, whereas Article 3.01.10.3 of Specification 03 30 00 presents stone replacement and shoring as automatic. Which provision applies, and how will this work be paid for?",
+  "state": "open",
+  "why": "Section 03 10 00 makes stone replacement depend on the Representative's assessment; Section 03 30 00 makes it mandatory. No payment item is named.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 229,
+    "quote": "assessment, the contractor may be required to replace the masonry",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 246,
+    "quote": "Contractor must replace the stone and shore up the structure.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 37,
+  "question": "For the orthotropic deck, could you please confirm whether the weld required for the connection between the ribs and the end plates is to be an 8 mm fillet weld?",
+  "state": "open",
+  "why": "Drawing 15 shows CJP at the end plate section and 8 mm fillets elsewhere, but no weld is clearly identified for the rib-to-end-plate connection.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 15,
+    "quote": "ENDPLATE",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 66,
+  "question": "Which federal approvals has Parks Canada obtained or applied for, which must the Contractor obtain, and what review period should be scheduled?",
+  "state": "open",
+  "why": "The Contractor must apply under the Canadian Navigable Waters Act for canal installations, but approvals held by Parks Canada and federal review periods are not stated.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 16,
+    "quote": "approval under the Canadian Navigable Waters Act.",
     "state": "found"
    }
   ]
@@ -87,18 +841,18 @@
   "item": 5,
   "question": "Are tension control (round head) bolts required at all exposed connections, or galvanized hex bolts as drawn? If TC bolts, please confirm the grade, coating and tightening method, and which connections they apply to.",
   "state": "answered",
-  "why": "The specification requires TC bolts at all exposed connections, new or replacement, and gives grade, zinc coating and tensioning per the manufacturer.",
+  "why": "TC bolts are required at all exposed connections, grade A325M or A490M, tightened per the manufacturer. Bolts get a 460 g/m² hot-dip zinc coating.",
   "evidence": [
    {
     "file": 4,
     "page": 270,
-    "quote": "Round Head Bolts: Install “Tension Control Bolts” at all exposed connections, whether replacing",
+    "quote": "Round Head Bolts: Install “Tension Control Bolts” at all exposed connections",
     "state": "found"
    },
    {
     "file": 4,
     "page": 267,
-    "quote": "High Strength Bolts, Nuts, and Washers: Use Tension Control Bolts (TC Bolts) of grade ASTM",
+    "quote": "A325M or ASTM A490M, manufactured by AMCAN Jumax, in exposed connections.",
     "state": "found"
    },
    {
@@ -110,358 +864,24 @@
   ]
  },
  {
-  "list": "sonnet",
-  "item": 22,
-  "question": "Will item 1.6 be paid for all shelter needed to place concrete and mortar in cold weather? Please also confirm what the 70 m² measures and whether shelter for painting and curing is separate.",
-  "state": "answered",
-  "why": "Shelter is paid only when requested in writing, per m² of sheltered concrete and masonry surface. Paint enclosure heating is in item 1.7; post-cure protection is unpaid.",
-  "evidence": [
-   {
-    "file": 4,
-    "page": 28,
-    "quote": "Temporary shelter is payable only if requested, in writing, by the Ministry Representative.",
-    "state": "found"
-   },
-   {
-    "file": 4,
-    "page": 28,
-    "quote": "The price in payment item 1.6 of the Bid Form is a price per square metre (m²) of sheltered",
-    "state": "found"
-   },
-   {
-    "file": 4,
-    "page": 29,
-    "quote": "Protection after the cure period is at the expense of the Contractor.",
-    "state": "found"
-   },
-   {
-    "file": 4,
-    "page": 29,
-    "quote": "Heating the enclosures for painting in cold weather and maintaining a minimum air",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 48,
-  "question": "Must railings and traffic barriers be restored or replaced, and what crash performance and heritage appearance requirements apply?",
-  "state": "answered",
-  "why": "Sidewalk and bike path guardrails and steel curbs are replaced with new ones, fully detailed on sheets 24 to 30, with colours specified.",
-  "evidence": [
-   {
-    "file": 3,
-    "page": 6,
-    "quote": "NEW GUARDRAILS",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 6,
-    "quote": "NEW STEEL CURB",
-    "state": "found"
-   },
-   {
-    "file": 4,
-    "page": 35,
-    "quote": "replacement of the sidewalk guardrail, in accordance with the requirements of the plans",
-    "state": "found"
-   },
-   {
-    "file": 4,
-    "page": 290,
-    "quote": "All guardrail components except flatbars: black, no.17038.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 91,
-  "question": "Please provide any sediment and soil test results, and confirm that handling and disposal of contaminated material will be paid as extra work.",
-  "state": "open",
-  "why": "The package contains no sediment or soil test results and does not say how contaminated soil or sediment would be paid.",
-  "evidence": []
- },
- {
-  "list": "blind",
-  "item": 4,
-  "question": "Will Parks Canada lower or drain the canal reach at the bridge, on what dates, and what residual water depth and flow should bidders assume?",
-  "state": "answered",
-  "why": "Lowering dates and water levels are given: about 13.15 m in autumn and 14.75 m in winter, with fluctuations expected. Work methods must be independent of level.",
-  "evidence": [
-   {
-    "file": 4,
-    "page": 11,
-    "quote": "The normal water level in the canal will be lowered between the last Friday in",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 8,
-    "quote": "DECREASING OF LEVEL START 7 TO 10 WORKING DAYS AFTER THE END OF NAVIGATION PERIOD.",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 8,
-    "quote": "±13.15m",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 8,
-    "quote": "±14.75m",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 56,
-  "question": "Which inspection and testing services are paid by the contractor and which by Parks Canada, including coating, welding, bolting and concrete?",
-  "state": "answered",
-  "why": "The Contractor performs and pays for all required tests on concrete, steel and paint. The Owner may hire independent agencies at its own expense.",
-  "evidence": [
-   {
-    "file": 4,
-    "page": 116,
-    "quote": "The Contractor is responsible for conducting all required tests to ensure compliance with",
-    "state": "found"
-   },
-   {
-    "file": 4,
-    "page": 116,
-    "quote": "The Owner may, at its own expense, retain the services of independent inspection and testing",
-    "state": "found"
-   },
-   {
-    "file": 4,
-    "page": 115,
-    "quote": "Arrange for and pay for the inspections and tests specified in the Contractor’s own quality",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 43,
-  "question": "What CSA W47.1 certification level is required for shop and field welding, and is welding to the existing steel permitted?",
-  "state": "answered",
-  "why": "W47.1 Division 1 is required. Welding is allowed only where indicated, and on site only if the drawings or the Representative authorize it.",
-  "evidence": [
-   {
-    "file": 4,
-    "page": 278,
-    "quote": "Canadian Welding Bureau in accordance with Standard W-47.1, Division 1;",
-    "state": "found"
-   },
-   {
-    "file": 4,
-    "page": 270,
-    "quote": "Perform welds only at the locations indicated.",
-    "state": "found"
-   },
-   {
-    "file": 4,
-    "page": 282,
-    "quote": "Temporary or permanent welds on structural steel members are not permitted unless indicated",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 19,
-  "question": "Is one continuous closure acceptable? If not, what condition must the deck and sidewalks be in for reopening, and who pays for the temporary deck and extra mobilizations?",
-  "state": "answered",
-  "why": "The bridge may stay closed for the whole work, depending on method and phasing. Prolonged closure while no work is happening must be minimized.",
-  "evidence": [
-   {
-    "file": 4,
-    "page": 11,
-    "quote": "Des Seigneurs Bridge may be closed for the duration of the work, depending on the",
-    "state": "found"
-   },
-   {
-    "file": 4,
-    "page": 137,
-    "quote": "A long-term complete closure of des Seigneurs Street (des Seigneurs bridge), between du",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 58,
-  "question": "Which removed bridge components must be salvaged, catalogued or returned to Parks Canada, and where must they be delivered?",
-  "state": "answered",
-  "why": "The platform access door is returned to Parks Canada through the Ministry Representative. The ladder is recovered, repainted and reinstalled; other removed parts are disposed of.",
-  "evidence": [
-   {
-    "file": 3,
-    "page": 26,
-    "quote": "ACCESS DOOR TO THE PLATFORM MUST BE RETURNED TO",
-    "state": "found"
-   },
-   {
-    "file": 4,
-    "page": 35,
-    "quote": "Removal of the access door and delivery of the door to the Ministry Representative;",
-    "state": "found"
-   },
-   {
-    "file": 4,
-    "page": 36,
-    "quote": "Removal of the existing ladder and its reinstallation at the new guardrail;",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 75,
-  "question": "Is the English specification the sealed original? If not, please issue the governing version to bidders.",
-  "state": "open",
-  "why": "SC07 excludes translations of sealed documents from the contract, but nothing says whether the English specification is the original or a translation.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 24,
-    "quote": "they must be in their originally authored language.",
-    "state": "found"
-   },
-   {
-    "file": 1,
-    "page": 19,
-    "quote": "The language of the contract documents is the language of the Bid and Acceptance Form submitted.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 12,
-  "question": "What estimated quantities of surface, deep and underwater concrete repair are to be priced, and will payment be based on measured actual quantities?",
-  "state": "answered",
-  "why": "The unit price table gives estimated quantities for each concrete repair item, with payment by unit on actual quantities. No underwater repair category exists.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 30,
-    "quote": "1 Concrete demolition Sq. m. 20 $ $",
-    "state": "found"
-   },
-   {
-    "file": 1,
-    "page": 30,
-    "quote": "the bearing seats Sq. m. 1 $ $",
-    "state": "found"
-   },
-   {
-    "file": 4,
-    "page": 41,
-    "quote": "type XIV-R concrete, the quantities are calculated according to the actual",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 72,
-  "question": "Is all pothole filling paid under item 9.7, including labour and quantities above 15 bags?",
-  "state": "answered",
-  "why": "Item 9.7 is a unit price per 20 kg coldpatch bag, including materials and labour. The 15 bags are only an estimated quantity.",
-  "evidence": [
-   {
-    "file": 4,
-    "page": 51,
-    "quote": "The supply of all materials and labour as well as any incidental expenses.",
-    "state": "found"
-   },
-   {
-    "file": 1,
-    "page": 31,
-    "quote": "9.7 Coldpatch Asphalt; 20kg bag Unit 15 $ $",
-    "state": "found"
-   },
-   {
-    "file": 4,
-    "page": 144,
-    "quote": "Filling potholes 25 mm deep or deeper on traffic lanes and shoulders as soon as the",
-    "state": "found"
-   }
-  ]
- },
- {
   "list": "blind",
   "item": 24,
-  "question": "Who coordinates and pays utility owners for temporary or permanent relocations, and have the required dates been agreed with them?",
-  "state": "answered",
-  "why": "The Contractor notifies utilities, obtains authorizations, protects or relocates active services, and carries these costs in its prices. Known conduits are to be protected.",
-  "evidence": [
-   {
-    "file": 4,
-    "page": 19,
-    "quote": "Protect, relocate or maintain operational status of existing utility services that are active.",
-    "state": "found"
-   },
-   {
-    "file": 4,
-    "page": 18,
-    "quote": "days in advance, as well as the utility companies concerned, and obtain the necessary",
-    "state": "found"
-   },
-   {
-    "file": 4,
-    "page": 22,
-    "quote": "All costs resulting from the special measures that the Contractor must take to coordinate,",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 66,
-  "question": "Which federal approvals has Parks Canada obtained or applied for, which must the Contractor obtain, and what review period should be scheduled?",
+  "question": "Where may cranes be positioned for removing and installing deck panels, and what load restrictions apply to the abutments, canal walls and adjacent streets?",
   "state": "open",
-  "why": "The Contractor must obtain permits and file the navigable waters notice, but approvals already held or sought by Parks Canada and federal review times are not stated.",
-  "evidence": [
-   {
-    "file": 4,
-    "page": 16,
-    "quote": "approval under the Canadian Navigable Waters Act.",
-    "state": "found"
-   },
-   {
-    "file": 4,
-    "page": 21,
-    "quote": "Obtaining all the permits required to carry out the work;",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 86,
-  "question": "Please issue records of buried services, drains and canal works in the mobilization area and state any limits on excavation, anchoring and bearing pressure.",
-  "state": "open",
-  "why": "Sheet 3 shows no buried services in the mobilization area, and no excavation, anchoring or bearing pressure limits are given.",
+  "why": "Heavy equipment near canal walls or the central island needs approval, but no crane positions or load limits for abutments, walls or streets are given.",
   "evidence": [
    {
     "file": 3,
-    "page": 3,
-    "quote": "PERMITTED MOBILIZATION AREA",
+    "page": 4,
+    "quote": "NO HEAVY EQUIPMENT SHALL BE INSTALLED OR OPERATED IN THE VICINITY OF THE CANAL WALLS OR THE CENTRAL ISLAND WITHOUT THE APPROVAL OF THE",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 124,
+    "quote": "Do not overload or allow any part of the structure, its approaches, or the central island to be",
     "state": "found"
    }
   ]
- },
- {
-  "list": "sonnet",
-  "item": 37,
-  "question": "Is the span still operable or to be operated? Please state any weight, balancing, jacking, bearing adjustment, machinery protection and painting work, with the existing and new deck masses.",
-  "state": "open",
-  "why": "Drawings show pivot and end-lift mechanisms, but nothing states whether the span operates, or gives deck masses, balancing, jacking or machinery protection requirements.",
-  "evidence": []
  }
 ]

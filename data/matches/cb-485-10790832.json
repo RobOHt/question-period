@@ -5,7 +5,7 @@
   "item": 60,
   "asks": true,
   "names": true,
-  "why": "Asks to name the required BAS contractor; notes the package does not say."
+  "why": "Asks to name the BAS contractor, one bidder item; no defect stated."
  },
  {
   "list": "sonnet",
@@ -13,7 +13,7 @@
   "item": 95,
   "asks": false,
   "names": false,
-  "why": "Concerns contractors reserved for chiller work, not controls or water treatment contacts."
+  "why": "Asks about mandatory incumbents for existing equipment, chiller-focused, not controls or water-treatment contacts."
  },
  {
   "list": "sonnet",
@@ -21,7 +21,7 @@
   "item": 3,
   "asks": true,
   "names": true,
-  "why": "Asks escort days, provider and payer; cites the five-day limit."
+  "why": "Asks who provides and pays for escorts, citing the five-day limit."
  },
  {
   "list": "sonnet",
@@ -29,7 +29,7 @@
   "item": 25,
   "asks": true,
   "names": true,
-  "why": "Asks when tower may be out of service; notes weekend-only limit is too short."
+  "why": "Asks tower outage dates and says the allowable outage is not stated."
  },
  {
   "list": "sonnet",
@@ -37,7 +37,7 @@
   "item": 60,
   "asks": true,
   "names": true,
-  "why": "Asks to name the BAS contractor; notes the package does not identify one."
+  "why": "Asks for the Metasys controls contractor's name; states no document gap."
  },
  {
   "list": "sonnet",
@@ -45,7 +45,7 @@
   "item": 95,
   "asks": false,
   "names": false,
-  "why": "Asks about chiller and reserved work, not the BAS platform or its provider."
+  "why": "Asks about mandatory incumbents, not the BAS manufacturer or platform."
  },
  {
   "list": "sonnet",
@@ -53,15 +53,15 @@
   "item": 60,
   "asks": true,
   "names": true,
-  "why": "Asks if a specific BAS contractor is required; says package is silent."
+  "why": "Asks if a specific BAS contractor is required; states no document defect."
  },
  {
   "list": "sonnet",
   "question": 13,
   "item": 95,
   "asks": true,
-  "names": true,
-  "why": "Asks whether any incumbent must be used and for what work; says package is silent."
+  "names": false,
+  "why": "Asks if incumbents must be used and their reserved work; no BAS gap stated."
  },
  {
   "list": "sonnet",
@@ -69,23 +69,23 @@
   "item": 9,
   "asks": true,
   "names": true,
-  "why": "Asks which fan sequence applies; cites E100 note 2 against Section 25 00 00."
+  "why": "Asks whether both fans run together or lead first, naming the unresolved sequence."
  },
  {
   "list": "sonnet",
   "question": 14,
   "item": 27,
-  "asks": false,
+  "asks": true,
   "names": false,
-  "why": "Asks which device controls speed, not for the sequence or both-fan operation."
+  "why": "Asks how fan speed is controlled, naming the VFD controller versus BAS ambiguity."
  },
  {
   "list": "sonnet",
-  "question": 15,
-  "item": 9,
-  "asks": false,
+  "question": 14,
+  "item": 58,
+  "asks": true,
   "names": false,
-  "why": "Asks which fan sequence and wiring scope, not interface type or capacity."
+  "why": "Asks which BAS points are required, stating the list omits points the sequences use."
  },
  {
   "list": "sonnet",
@@ -93,15 +93,7 @@
   "item": 40,
   "asks": true,
   "names": true,
-  "why": "Asks hardwired or network for VFDs; notes protocol is not stated."
- },
- {
-  "list": "sonnet",
-  "question": 15,
-  "item": 59,
-  "asks": false,
-  "names": false,
-  "why": "Asks about new panels, power and data, not VFD interface or capacity."
+  "why": "Same hardwired-or-network question, identifying the VFD connection method left open."
  },
  {
   "list": "sonnet",
@@ -109,7 +101,7 @@
   "item": 25,
   "asks": true,
   "names": true,
-  "why": "Asks outage dates and temporary cooling; says neither is stated."
+  "why": "Asks permitted outage and temporary cooling, and says both are not stated."
  },
  {
   "list": "sonnet",
@@ -117,7 +109,7 @@
   "item": 50,
   "asks": true,
   "names": true,
-  "why": "Asks if north tower must stay running; notes the package does not say."
+  "why": "Asks if north tower must stay operating, tied to the shared catwalk removal."
  },
  {
   "list": "sonnet",
@@ -125,7 +117,7 @@
   "item": 72,
   "asks": true,
   "names": true,
-  "why": "Asks permitted days and hours; notes only shutdown hours are given."
+  "why": "Asks permitted days and hours, saying they are not stated."
  },
  {
   "list": "sonnet",
@@ -133,7 +125,7 @@
   "item": 3,
   "asks": false,
   "names": false,
-  "why": "Asks escort days and cost, not clearance, crane or staging requirements."
+  "why": "Asks escort days and cost, not crane, staging or clearance requirements."
  },
  {
   "list": "sonnet",
@@ -141,7 +133,7 @@
   "item": 42,
   "asks": true,
   "names": true,
-  "why": "Asks what screening staff need; notes the level is missing and checklist blank."
+  "why": "Asks contractor security clearance needs; notes level not stated and checklist blank."
  },
  {
   "list": "sonnet",
@@ -149,7 +141,7 @@
   "item": 62,
   "asks": true,
   "names": true,
-  "why": "Asks crane position, access, laydown and load limits; notes no site plan shows them."
+  "why": "Asks crane position, access, laydown and restrictions, stating they are not identified."
  },
  {
   "list": "sonnet",
@@ -157,7 +149,7 @@
   "item": 79,
   "asks": true,
   "names": true,
-  "why": "Asks what storage space is available; notes the package does not say."
+  "why": "Asks for storage space, one of the bidder's items; generic."
  },
  {
   "list": "sonnet",
@@ -165,15 +157,15 @@
   "item": 70,
   "asks": false,
   "names": false,
-  "why": "Clarifies the closing time, does not request an extension."
+  "why": "Closing time clarification, not an extension request."
  },
  {
   "list": "sonnet",
-  "question": 21,
-  "item": 1,
+  "question": 20,
+  "item": 68,
   "asks": false,
   "names": false,
-  "why": "Point asks whether tower fits with the rails, not whether isolation is required."
+  "why": "Asks the type of one spare, not whether schedule or spec governs."
  },
  {
   "list": "haiku",
@@ -181,7 +173,7 @@
   "item": 80,
   "asks": true,
   "names": true,
-  "why": "Asks who provides and pays for escorts; cites the five-day limit."
+  "why": "Asks escort provision and cost for full duration, citing the five-day limit."
  },
  {
   "list": "haiku",
@@ -189,7 +181,7 @@
   "item": 74,
   "asks": true,
   "names": true,
-  "why": "Asks cooling season and shutdown dates; cites the weekend-only shutdown clause."
+  "why": "Asks season and shutdown dates, citing the weekend-only window against the completion date."
  },
  {
   "list": "haiku",
@@ -197,7 +189,7 @@
   "item": 88,
   "asks": true,
   "names": true,
-  "why": "Asks when tower removal may happen; cites the weekend shutdown clause conflict."
+  "why": "Asks when tower work is allowed, citing the mechanical spec's weekend-only shutdowns."
  },
  {
   "list": "haiku",
@@ -205,7 +197,7 @@
   "item": 74,
   "asks": false,
   "names": false,
-  "why": "Asks about seasonal shutdowns and winter work, not extension for tower lead time."
+  "why": "Asks about seasonal shutdowns and winter work, not a lead-time extension."
  },
  {
   "list": "haiku",
@@ -213,7 +205,7 @@
   "item": 10,
   "asks": true,
   "names": true,
-  "why": "Asks whether both fans run with a chiller; cites the conflicting electrical and controls notes."
+  "why": "Same question on both fans running with a chiller, naming the open staging choice."
  },
  {
   "list": "haiku",
@@ -221,7 +213,7 @@
   "item": 71,
   "asks": true,
   "names": true,
-  "why": "Asks for water level, heater and alarm BAS points; names those missing."
+  "why": "Asks about water-level points and alarms, and says they are missing from the list."
  },
  {
   "list": "haiku",
@@ -229,7 +221,7 @@
   "item": 10,
   "asks": false,
   "names": false,
-  "why": "Fan staging sequence, not VFD signal type or controller capacity."
+  "why": "Asks fan staging, not VFD interface type or controller capacity."
  },
  {
   "list": "haiku",
@@ -237,7 +229,7 @@
   "item": 118,
   "asks": true,
   "names": true,
-  "why": "Asks to confirm controller capacity; notes the spec only assumes it."
+  "why": "Asks if controller capacity is adequate, naming controllers and the unverified assumption."
  },
  {
   "list": "haiku",
@@ -245,7 +237,7 @@
   "item": 11,
   "asks": true,
   "names": true,
-  "why": "Asks which valves are removed or kept; cites demolition note against controls section."
+  "why": "Asks which valves go or stay, including basement mixing valves; identifies the removed-or-kept conflict."
  },
  {
   "list": "haiku",
@@ -253,7 +245,7 @@
   "item": 3,
   "asks": false,
   "names": false,
-  "why": "Asks how many towers are replaced, not dates, hours, operation or cooling."
+  "why": "Asks how many towers are replaced, not schedule, shutdown, work hours or temporary cooling."
  },
  {
   "list": "haiku",
@@ -261,7 +253,7 @@
   "item": 74,
   "asks": true,
   "names": true,
-  "why": "Asks shutdown dates and work outside weekends; cites completion date against shutdown windows."
+  "why": "Asks shutdown dates and weekend limits, citing the weekend-only window and completion date."
  },
  {
   "list": "haiku",
@@ -269,7 +261,7 @@
   "item": 88,
   "asks": true,
   "names": true,
-  "why": "Asks working hours and limits; cites conflicting electrical and mechanical specs."
+  "why": "Asks working hours and names the electrical versus mechanical spec conflict."
  },
  {
   "list": "haiku",
@@ -277,7 +269,7 @@
   "item": 98,
   "asks": true,
   "names": true,
-  "why": "Asks the longest permitted outage; notes no duration is given."
+  "why": "Asks permitted shutdown duration and states that the documents do not give it."
  },
  {
   "list": "haiku",
@@ -285,7 +277,7 @@
   "item": 99,
   "asks": true,
   "names": true,
-  "why": "Asks about temporary cooling during the swap; cites spec and drawing conflict."
+  "why": "Asks about temporary cooling during the outage, naming the spec versus drawings conflict."
  },
  {
   "list": "haiku",
@@ -293,15 +285,7 @@
   "item": 100,
   "asks": true,
   "names": true,
-  "why": "Asks for temporary cooling requirements during tower work; notes none is shown."
- },
- {
-  "list": "haiku",
-  "question": 17,
-  "item": 104,
-  "asks": false,
-  "names": false,
-  "why": "Asks small tower services and connections, not whether it must stay operational."
+  "why": "Asks about temporary cooling, stating no temporary provision is shown."
  },
  {
   "list": "haiku",
@@ -309,15 +293,7 @@
   "item": 72,
   "asks": true,
   "names": true,
-  "why": "Asks lift location and access width; notes no sheet shows them."
- },
- {
-  "list": "haiku",
-  "question": 18,
-  "item": 80,
-  "asks": false,
-  "names": false,
-  "why": "Asks escort supply and cost, not clearance, crane or staging requirements."
+  "why": "Asks lift location and access width; says lift route is not stated."
  },
  {
   "list": "haiku",
@@ -325,7 +301,7 @@
   "item": 108,
   "asks": true,
   "names": true,
-  "why": "Asks for laydown, storage and crane areas; notes site plans omit them."
+  "why": "Asks laydown, storage and crane areas, saying the site plan omits them."
  },
  {
   "list": "haiku",
@@ -333,23 +309,39 @@
   "item": 75,
   "asks": false,
   "names": false,
-  "why": "Asks which time zone applies, not for a deadline extension."
+  "why": "Time zone clarification, not a deadline extension."
  },
  {
   "list": "blind",
   "question": 1,
-  "item": 3,
+  "item": 2,
   "asks": false,
   "names": false,
-  "why": "General equals question; could be answered without addressing Marley."
+  "why": "Broad equivalents question; could be answered without settling Marley's acceptance."
  },
  {
   "list": "blind",
   "question": 2,
-  "item": 12,
+  "item": 3,
   "asks": false,
   "names": false,
-  "why": "Asks about support reuse, not why forced draft was chosen."
+  "why": "Asks which type is required, not why forced draft was chosen."
+ },
+ {
+  "list": "blind",
+  "question": 2,
+  "item": 10,
+  "asks": false,
+  "names": false,
+  "why": "Asks about reusing the support, not why forced draft was specified."
+ },
+ {
+  "list": "blind",
+  "question": 3,
+  "item": 2,
+  "asks": false,
+  "names": false,
+  "why": "Broad equivalents question; could be answered without settling induced draft."
  },
  {
   "list": "blind",
@@ -357,47 +349,39 @@
   "item": 3,
   "asks": false,
   "names": false,
-  "why": "Asks about manufacturers and equals, not an induced draft type."
+  "why": "Asks which type is required, not whether an induced draft alternative is acceptable."
  },
  {
   "list": "blind",
   "question": 3,
-  "item": 12,
+  "item": 10,
   "asks": false,
   "names": false,
-  "why": "Asks about support reuse, not acceptance of induced draft."
+  "why": "Asks about support reuse, not acceptance of an induced draft tower."
  },
  {
   "list": "blind",
   "question": 4,
-  "item": 24,
+  "item": 19,
   "asks": true,
   "names": false,
-  "why": "Asks about required controls contractor, drawing out Johnson Controls; no document defect stated."
+  "why": "Asks which BAS and vendor apply, drawing out the controls contractor; generic question."
  },
  {
   "list": "blind",
   "question": 4,
-  "item": 27,
+  "item": 21,
   "asks": false,
   "names": false,
-  "why": "Asks treatment scope and retention, not who the contractor is or contacts."
+  "why": "Asks treatment scope and vendor retention, not who the contractors are or contacts."
  },
  {
   "list": "blind",
-  "question": 5,
-  "item": 54,
-  "asks": false,
+  "question": 6,
+  "item": 56,
+  "asks": true,
   "names": false,
-  "why": "Asks qualifications and subcontractor listing, not whether a trade may bid as prime."
- },
- {
-  "list": "blind",
-  "question": 7,
-  "item": 44,
-  "asks": false,
-  "names": false,
-  "why": "General screening and escort question; leaves escort cost and duration open."
+  "why": "Asks the bid validity period but does not mention the 30 versus 60 day conflict."
  },
  {
   "list": "blind",
@@ -405,87 +389,87 @@
   "item": 5,
   "asks": true,
   "names": false,
-  "why": "Asks dates the cooling system can be out; no defect stated."
+  "why": "Asks when the tower can be out of service; generic."
  },
  {
   "list": "blind",
   "question": 8,
-  "item": 26,
-  "asks": false,
+  "item": 38,
+  "asks": true,
   "names": false,
-  "why": "Asks about winter operation and freeze protection, not work timing or seasonal shutdown."
+  "why": "Asks when work and shutdowns may occur; generic, no clause cited."
  },
  {
   "list": "blind",
   "question": 9,
-  "item": 4,
+  "item": 7,
+  "asks": false,
+  "names": false,
+  "why": "Asks what the date is, not whether it will be extended."
+ },
+ {
+  "list": "blind",
+  "question": 9,
+  "item": 8,
   "asks": true,
   "names": false,
-  "why": "Asks if completion date moves for tower lead time; no defect stated."
+  "why": "Same request for extension due to lead time; does not state the actual date conflict."
  },
  {
   "list": "blind",
   "question": 10,
-  "item": 4,
+  "item": 8,
   "asks": true,
   "names": false,
-  "why": "Asks if dates adjust for manufacturer lead time, the same relief; no defect stated."
+  "why": "Asks whether lead-time delay earns relief without penalty; generic."
  },
  {
   "list": "blind",
   "question": 11,
-  "item": 4,
-  "asks": false,
+  "item": 8,
+  "asks": true,
   "names": false,
-  "why": "Asks about date adjustment, not waiver of late completion damages."
+  "why": "Asks whether lead-time delay would be free of penalty; generic."
  },
  {
   "list": "blind",
   "question": 11,
-  "item": 60,
+  "item": 51,
   "asks": false,
   "names": false,
-  "why": "Asks whether damages exist, not whether they are waived for this delay."
+  "why": "Asks whether damages exist and the rate, not a waiver for this delay."
  },
  {
   "list": "blind",
   "question": 12,
-  "item": 24,
+  "item": 19,
   "asks": true,
   "names": false,
-  "why": "Asks what BAS is installed; states no document defect."
+  "why": "Asks what BAS is in place and the vendor; generic."
  },
  {
   "list": "blind",
   "question": 13,
-  "item": 24,
+  "item": 19,
   "asks": true,
   "names": false,
-  "why": "Asks if a specific controls contractor must be used; no defect stated."
+  "why": "Asks whether a specific controls vendor must be used; generic."
  },
  {
   "list": "blind",
   "question": 14,
-  "item": 25,
+  "item": 19,
   "asks": true,
   "names": false,
-  "why": "Asks for the same points list and sequence; no defect stated."
+  "why": "Asks which BAS points are required, one of the bidder's items; generic."
  },
  {
   "list": "blind",
   "question": 15,
-  "item": 25,
+  "item": 19,
   "asks": false,
   "names": false,
-  "why": "Asks for points and sequence, not VFD signal type or controller capacity."
- },
- {
-  "list": "blind",
-  "question": 17,
-  "item": 4,
-  "asks": true,
-  "names": false,
-  "why": "Asks for the required completion dates, which the bidder also requested; no defect stated."
+  "why": "Asks system, points and vendor, not signal type or controller capacity."
  },
  {
   "list": "blind",
@@ -493,7 +477,7 @@
   "item": 5,
   "asks": true,
   "names": false,
-  "why": "Asks maximum permitted outage duration, same as bidder's shutdown duration; no defect stated."
+  "why": "Asks permitted shutdown dates and duration; no defect stated."
  },
  {
   "list": "blind",
@@ -501,79 +485,79 @@
   "item": 6,
   "asks": true,
   "names": false,
-  "why": "Directly asks whether temporary cooling is required, as bidder did; no defect stated."
+  "why": "Asks whether temporary cooling is required; generic, with no document gap stated."
  },
  {
   "list": "blind",
   "question": 17,
-  "item": 43,
+  "item": 7,
   "asks": true,
   "names": false,
-  "why": "Asks permitted working hours including evenings and weekends, as bidder did; no defect stated."
+  "why": "Asks the required completion date directly; generic wording."
+ },
+ {
+  "list": "blind",
+  "question": 17,
+  "item": 38,
+  "asks": true,
+  "names": false,
+  "why": "Asks working hours and after-hours restrictions; generic."
  },
  {
   "list": "blind",
   "question": 18,
-  "item": 14,
+  "item": 13,
   "asks": true,
   "names": false,
-  "why": "Asks crane location, laydown areas and access restrictions, as bidder did; generic question."
+  "why": "Asks crane set-up and lift restrictions; generic question, no document gap stated."
  },
  {
   "list": "blind",
   "question": 18,
-  "item": 15,
+  "item": 40,
   "asks": true,
   "names": false,
-  "why": "Asks about restrictions on lifts over occupied areas, part of bidder's lifting restrictions; generic."
+  "why": "Asks what security clearance workers need; generic."
  },
  {
   "list": "blind",
   "question": 18,
-  "item": 44,
+  "item": 41,
   "asks": true,
   "names": false,
-  "why": "Asks security screening and escort requirements, one of the bidder's items; no defect stated."
- },
- {
-  "list": "blind",
-  "question": 18,
-  "item": 45,
-  "asks": true,
-  "names": false,
-  "why": "Asks whether storage and trailer space is provided, overlapping bidder's staging/storage request; generic."
+  "why": "Asks for laydown and storage areas; generic."
  },
  {
   "list": "blind",
   "question": 19,
-  "item": 55,
+  "item": 53,
   "asks": false,
   "names": false,
-  "why": "Asks to confirm closing time zone, not to extend the deadline."
+  "why": "Time zone confirmation, not an extension request."
  },
  {
   "list": "blind",
   "question": 20,
-  "item": 49,
+  "item": 46,
   "asks": false,
   "names": false,
-  "why": "Asks whether spare parts are included, not which of schedule or spec governs."
+  "why": "Asks if spare parts are included, not which conflicting list governs."
  },
  {
   "list": "blind",
   "question": 21,
-  "item": 34,
+  "item": 31,
   "asks": true,
   "names": false,
-  "why": "Explicitly asks whether vibration isolation is required; does not mention existing unit lacks it."
+  "why": "Directly asks whether vibration isolators are required; cites no document defect."
  },
  {
   "list": "blind",
-  "question": 22,
-  "item": 41,
+  "question": 23,
+  "item": 2,
   "asks": false,
   "names": false,
-  "why": "Asks about field performance testing, not FM approval or CTI certification of specified model."
+  "why": "General alternates question; could be answered fully without settling induced versus forced draft."
  },
  {
   "list": "blind",
@@ -581,22 +565,22 @@
   "item": 3,
   "asks": false,
   "names": false,
-  "why": "Asks generally about equals and process, not whether an induced draft crossflow type is acceptable."
+  "why": "Asks the required type, not whether the proposed alternative is acceptable."
  },
  {
   "list": "blind",
   "question": 23,
-  "item": 12,
+  "item": 10,
   "asks": false,
   "names": false,
-  "why": "Asks about reusing supports, not whether an alternative tower type is acceptable."
+  "why": "Asks about support reuse, not acceptance of the alternative tower."
  },
  {
   "list": "blind",
   "question": 23,
-  "item": 13,
+  "item": 11,
   "asks": false,
   "names": false,
-  "why": "Asks who pays for support redesign, not whether an induced draft tower is acceptable."
+  "why": "Point asks who carries structural engineering, not whether an induced draft tower is acceptable."
  }
 ]

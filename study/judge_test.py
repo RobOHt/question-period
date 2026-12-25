@@ -62,17 +62,14 @@ def main(count: int = 4, size: int = 60) -> None:
                         names.append({"ref": ref, "list": kind, "question": q["id"], "item": item["id"]})
     parts = [pairs[i : i + size] for i in range(0, len(pairs), size)]
     with ThreadPoolExecutor(8) as pool:
-        done = list(pool.map(lambda part: hold(part, model=LARGE, seed=5), parts))
+        done = list(pool.map(lambda part: hold(part, model=LARGE, seed=5, detail=False), parts))
     rows = [{**n, **v} for n, v in zip(names, [v for part, _ in done for v in part], strict=True)]
     save(DATA / "judge_test.json", rows)
     for kind in ("sonnet", "blind"):
         some = [r for r in rows if r["list"] == kind]
         gaps = {(r["ref"], r["question"]) for r in some}
-        for how in ("asks", "names"):
-            more = {(r["ref"], r["question"]) for r in some if r[how]}
-            print(
-                f"{kind}: {len(more)} of {len(gaps)} missed gaps have a near item that {how}, {len(some)} pairs"
-            )
+        more = {(r["ref"], r["question"]) for r in some if r["asks"]}
+        print(f"{kind}: {len(more)} of {len(gaps)} missed gaps have a near item that asks, {len(some)} pairs")
     print(f"${sum(c for _, c in done):.2f}", file=sys.stderr)
 
 

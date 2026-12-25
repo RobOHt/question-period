@@ -1,27 +1,30 @@
 {
  "1": {
-  "why": "No item asks whether S42000 locations need new guardrails or only new bumpers.",
+  "why": "Asks whether S42000 needs new guardrails or only bumpers; no item raises that conflict.",
   "items": []
  },
  "2": {
-  "why": "No item asks about site-measuring existing structure or whether structural steel design notes apply; sealing and design-party items ask different points.",
-  "items": []
+  "why": "Item 93 covers reliance on as-built or survey information for existing connections; item 42 draws out that structural steel requirements don't apply.",
+  "items": [
+   21,
+   32
+  ]
  },
  "3": {
-  "why": "Both items raise wrong detail-sheet references in the guardrail schedule, which the answer's corrections fix directly.",
+  "why": "Both items flag wrong detail and sheet references in the guardrail schedule, which the answer corrects.",
   "items": [
    15,
    16
   ]
  },
  "4": {
-  "why": "Item 88 asks who pays building permit fees; the answer that no permit is required resolves it.",
+  "why": "Item 88 asks who pays building permit fees; the answer says no permit is required.",
   "items": [
    48
   ]
  },
  "5": {
-  "why": "No item asks who pays for fire alarm bypass; item 52 concerns device locations and expected impairments.",
+  "why": "No item asks who pays for fire alarm bypass; item 52 concerns devices and whether impairment is expected.",
   "items": []
  },
  "6": {
@@ -29,7 +32,7 @@
   "items": []
  },
  "7": {
-  "why": "No item asks whether all guardrails must be painted; item 42 concerns missing specification sections.",
+  "why": "No item asks whether all guardrails must be painted; item 42 concerns which specification sections govern coating.",
   "items": []
  },
  "8": {
@@ -37,13 +40,14 @@
   "items": []
  },
  "9": {
-  "why": "Item 79 asks where the lead-painted tank platform is, one of the locations the bidder asks to have identified.",
+  "why": "Item 79 asks to locate the tank platform in the lead section; item 73 asks where designated substances are present.",
   "items": [
-   41
+   41,
+   23
   ]
  },
  "10": {
-  "why": "No item requests an extension of the tender closing date.",
+  "why": "No item asks for a tender closing extension.",
   "items": []
  }
 }

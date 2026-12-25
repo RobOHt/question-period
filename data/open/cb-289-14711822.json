@@ -1,10 +1,87 @@
 [
  {
+  "list": "bidder",
+  "item": 6,
+  "question": "Who is the FA contractor?",
+  "state": "open",
+  "why": "The package requires authorization for fire alarm shutdowns but never names the fire alarm contractor.",
+  "evidence": []
+ },
+ {
+  "list": "bidder",
+  "item": 2,
+  "question": "“As per the plan specifications: STRUCTURAL STEEL: To be submitted with shop drawings: deck plan, profile, dimensions, core thickness, connections to supports, required bearing supports, closures, and accessories. Submit drawings for review with all site details for all structural steel elements. All steel-to-steel connections must be designed and the drawings sealed by a professional engineer. Shop drawing submissions must include the connections of steel beams, columns, and steel joists, along with the design calculations. Joist calculations must be sealed by a professional engineer. Structural steel connections must be designed to resist the factored reactions of the elements as indicated by a professional engineer, who must also seal and sign the shop drawings. Does this mean that our engineer must go on site to take all dimensions of the existing structure (beams, columns, and joists) in order to provide drawings of the complete structure and determine the design calculations? If not, please confirm that our engineer may rely on the NRC construction drawings, as per the tender drawings, to provide plans limited only to the scope of work included in our mandate.”",
+  "state": "open",
+  "why": "Site verification of dimensions is required, but nothing says whether sealed drawings and calculations must cover the complete existing structure or only the new work.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 1,
+    "quote": "THE CONTRACTOR SHALL VERIFY ALL DIMENSIONS ON SITE BEFORE THE START OF FABRICATION.",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 1,
+    "quote": "SHOP DRAWING SUBMITTALS SHALL INCLUDE STEEL BEAM AND COLUMN CONNECTIONS AND STEEL JOIST DETAILS ALONG WITH DESIGN CALCULATIONS.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 60,
+  "question": "Are progress payments permitted, including for shop-fabricated material not yet installed, and what holdback applies?",
+  "state": "answered",
+  "why": "Monthly claims cover completed work and uninstalled material delivered to site. Payment is 95% with a labour and material payment bond, 90% without.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 107,
+    "quote": "any material that was delivered to the work site but not incorporated into the work during that payment period",
+    "state": "picture only"
+   },
+   {
+    "file": 1,
+    "page": 107,
+    "quote": "an amount that is equal to 95% of the value that is indicated in the progress report referred to in TP4.3.2 if a labour and material payment bond has been furnished by the Contractor",
+    "state": "picture only"
+   },
+   {
+    "file": 1,
+    "page": 107,
+    "quote": "an amount that is equal to 90% of the value that is indicated in the progress report referred to in TP4.3.2 if a labour and material payment bond has not been furnished by the Contractor.",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 4,
+  "question": "Is a building permit required? If so, Who pays?",
+  "state": "answered",
+  "why": "The contractor applies for and pays for required permits, and must tender building permit fees to the municipal authority within 30 days.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 59,
+    "quote": "Contractor shall apply for, obtain, and pay fees associated with permits, licenses, certificates, and approvals required by regulatory requirements and Contract Documents",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 116,
+    "quote": "The Contractor shall, within 30 days after the date of the contract, tender to a municipal authority an amount equal to all fees and charges that would be lawfully payable to that municipal authority in respect of building permits",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
   "list": "sonnet",
   "item": 75,
   "question": "Where drawings and specifications differ, should bidders price the specification or the more stringent requirement?",
   "state": "answered",
-  "why": "GC1.4.1 sets the order of precedence: specifications govern over plans. The more-stringent rule covers only conflicts with reference standards and codes.",
+  "why": "GC1.4.1 says the specifications govern over the plans. The more-stringent rule applies to conflicts with codes and reference standards.",
   "evidence": [
    {
     "file": 1,
@@ -15,16 +92,45 @@
   ]
  },
  {
+  "list": "blind",
+  "item": 34,
+  "question": "Will bidders have close-up access to the catwalk during the site visit to measure and photograph, and are photographs permitted?",
+  "state": "open",
+  "why": "The site visit clause gives dates, meeting place and attendance rules only. Close-up catwalk access and photography are not addressed.",
+  "evidence": []
+ },
+ {
+  "list": "sonnet",
+  "item": 1,
+  "question": "Which guardrail and toe board marks are exterior? Please provide the Fibergrate product series, member sizes, post spacing and connections to the existing steel, or confirm that they are to be steel.",
+  "state": "open",
+  "why": "Fibergrate is required for exterior guards and noted at G910, but product series, member sizes and connections are not given.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 1,
+    "quote": "CONTRACTOR TO USE FIBERGRATE COMPOSITE STRUCTURES FOR EXTERIOR GUARDRAILS AND TOEBOARDS.",
+    "state": "found"
+   },
+   {
+    "file": 3,
+    "page": 5,
+    "quote": "EXTERIOR GUARDRAILS TO MAKE USE OF FIBERGRATE COMPOSITE STRUCTURES.",
+    "state": "found"
+   }
+  ]
+ },
+ {
   "list": "sonnet",
   "item": 45,
   "question": "Is a project sign required for this interior repair work? If so, please provide its size, material, content and location.",
   "state": "answered",
-  "why": "Section 01 52 00 requires a project sign, at a location the Departmental Representative designates. Signs must be bilingual; size and material are not stated.",
+  "why": "A project sign is required within three weeks of signing, at a location the Departmental Representative designates, in both languages. Size and material are not specified.",
   "evidence": [
    {
     "file": 1,
     "page": 69,
-    "quote": "Provide and erect project sign, within three weeks of signing Contract, in a location",
+    "quote": "Provide and erect project sign, within three weeks of signing Contract, in a location designated by Departmental Representative.",
     "state": "found"
    },
    {
@@ -36,111 +142,108 @@
   ]
  },
  {
-  "list": "blind",
+  "list": "bidder",
   "item": 9,
-  "question": "Is the contractor required to retain an Ontario-licensed Professional Engineer to design the repairs, or will NRC provide the design?",
-  "state": "answered",
-  "why": "NRC's drawings give the repair design; the contractor's Ontario-licensed engineer must design and seal connections and guardrail shop drawings.",
+  "question": "As per section 02 83 00 clause 1.7 existing conditions where it identifies the location of lead containing material found, can you please advise exactly where those locations are located? such as the platform at the top of the tank, stairwell #1, Stairwell #2, catwalk, ladder and lower catwalk. Based on the drawings provided, we are unable to accurately identify these areas.",
+  "state": "open",
+  "why": "Section 02 83 00 names the painted items, but no drawing labels the tank platform, stairwells #1 and #2 or lower catwalk; the DSR report is not included.",
   "evidence": [
    {
-    "file": 2,
-    "page": 1,
-    "quote": "ALL STEEL-TO-STEEL CONNECTIONS SHALL BE DESIGNED BY AND THE DRAWINGS SEALED BY A",
+    "file": 1,
+    "page": 98,
+    "quote": "Grey paint applied to stairwell #1 contains 2,310 ppm lead.",
     "state": "found"
    },
    {
     "file": 2,
     "page": 1,
-    "quote": "A PROFESSIONAL ENGINEER REGISTERED IN AND LICENSED TO PRACTICE IN THE PROVINCE OF ONTARIO",
-    "state": "found"
-   },
-   {
-    "file": 2,
-    "page": 1,
-    "quote": "CONTRACTOR TO DESIGN WELD CONNECTION POINTS AT BASE OF GUARDRAIL PER TYPICAL GUARDRAIL",
+    "quote": "CONTRACTOR TO REFERENCE DSR REPORT FOR ADDITIONAL INFORMATION REGARDING DESIGNATED SUBSTANCES ON SITE.",
     "state": "found"
    }
   ]
  },
  {
-  "list": "sonnet",
-  "item": 90,
-  "question": "Are oxy-fuel or other gas cylinders permitted in M-6, where may they be stored, and must they be removed daily?",
-  "state": "open",
-  "why": "Documents cover hot work permits, flammable liquids and general authorization for flammable storage, but nothing on gas cylinder use, storage location or daily removal.",
-  "evidence": []
+  "list": "bidder",
+  "item": 3,
+  "question": "In Drawing 5874-S41000 guardrail schedule , many drawing references are missing such as for G415 gave drawing reference 26C/S32000 & 27C/S32000 however there is no drawing 26C or 27C in Drawing S32000.",
+  "state": "answered",
+  "why": "Details 26C and 27C are in the set, on sheet S33000. 26C is titled for G415 and G911, so the schedule's sheet number is a typo.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 4,
+    "quote": "G415, G911 GUARDRAIL SECTION - NEW CONSTRUCTION",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 55,
+  "question": "What warranty period applies to the repairs, coatings and materials?",
+  "state": "answered",
+  "why": "GC32 sets a 12-month period for defects in the work, with no separate period for coatings or materials.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 125,
+    "quote": "within 12 months from the date of the Interim Certificate of Completion",
+    "state": "picture only"
+   }
+  ]
  },
  {
   "list": "blind",
   "item": 18,
-  "question": "Where in or on M-6 are the catwalks, are they interior or exterior, and what is their height above the floor or grade?",
+  "question": "Are there certified fall-arrest anchors or lifelines on the catwalk that workers may use, or must the contractor provide temporary fall protection and rescue arrangements?",
+  "state": "open",
+  "why": "The package does not mention existing certified anchors or lifelines. It only makes the contractor generally responsible for site safety.",
+  "evidence": []
+ },
+ {
+  "list": "blind",
+  "item": 29,
+  "question": "Section 7.2 allows proof of Designated Organization Screening with the tender or before award. Must the bidder already hold a valid DOS at bid closing, or may an application be in progress?",
   "state": "answered",
-  "why": "Part plans locate the catwalks by grid, level and elevation. Work is mostly interior, with an exterior platform at Level 2.",
+  "why": "Proof of a valid DOS may follow the tender but must be provided before award. A pending application does not satisfy that.",
   "evidence": [
    {
-    "file": 2,
-    "page": 2,
-    "quote": "PART PLAN - GROUND - LEVEL 1 - NORTH - BUILDING M-6",
+    "file": 1,
+    "page": 9,
+    "quote": "Before contract award, the Bidder must provide proof of a valid Designated Organization Screening (DOS)",
     "state": "found"
    },
    {
-    "file": 2,
-    "page": 5,
-    "quote": "EL. 110896",
+    "file": 1,
+    "page": 9,
+    "quote": "TO BE INCLUDED WITH THEIR TENDER OR PROVIDED PRIOR TO CONTRACT AWARD.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 39,
+  "question": "What toe board height, thickness, clearance above the deck and fastening method are required, and are all existing toe boards to be replaced?",
+  "state": "answered",
+  "why": "Details give 6 mm plate, 125 mm minimum above deck, welded. The S42000 schedule lists each toe board and its detail.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 2,
+    "quote": "NEW PL125x6 CONT.",
     "state": "found"
    },
    {
     "file": 3,
-    "page": 3,
-    "quote": "PLAN DETAIL - LEVEL 2 EXTERIOR PLATFORM -",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 41,
-  "question": "What security screening or clearance level is required for the contractor and workers, and how long does processing take?",
-  "state": "answered",
-  "why": "The firm needs Designated Organization Screening and each worker Reliability Status. Processing time is not stated; a Security Officer contact is given.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 8,
-    "quote": "Designated Organization Screening (DOS), issued by the Canadian Industrial Security",
+    "page": 2,
+    "quote": "WELD NEW TOE BOARD TO FRONT OF GUARDRAIL POSTS",
     "state": "found"
    },
    {
-    "file": 1,
-    "page": 8,
-    "quote": "The Contractor personnel requiring access to sensitive work site(s) must EACH hold a valid",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 60,
-  "question": "What close-out documents are required, such as as-built drawings, engineer's certification, weld reports and material certificates?",
-  "state": "answered",
-  "why": "Section 01 78 00 lists as-builts, manuals, warranties, test records and certificates; S10001 adds inspection reports and mill certificates.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 93,
-    "quote": "Contractor shall provide as-built drawings and specifications to the Departmental",
-    "state": "found"
-   },
-   {
-    "file": 1,
-    "page": 91,
-    "quote": "Manuals to include operating and maintenance instructions, all guarantees and",
-    "state": "found"
-   },
-   {
-    "file": 2,
-    "page": 1,
-    "quote": "PROVIDE MILL CERTIFICATES FOR ALL STEEL.",
+    "file": 3,
+    "page": 2,
+    "quote": "REMOVE EXISTING TOE BOARDS AS REQUIRED.",
     "state": "found"
    }
   ]
@@ -150,13 +253,55 @@
   "item": 67,
   "question": "Please confirm the warranty start date and period, and whether any extended warranty applies to coatings or composite products.",
   "state": "answered",
-  "why": "GC32 sets 12 months from the Interim Certificate, or from the Final Certificate for outstanding items. No extended coating or composite warranty is specified.",
+  "why": "Twelve months from the Interim Certificate, or from the Final Certificate for items listed as outstanding. No extended warranty is specified.",
   "evidence": [
    {
     "file": 1,
     "page": 125,
-    "quote": "with the Interim Certificate of Completion referred to GC44.2 within 12 months from the date of the Interim Certificate of Completion;",
+    "quote": "within 12 months from the date of the Interim Certificate of Completion",
     "state": "picture only"
+   },
+   {
+    "file": 1,
+    "page": 125,
+    "quote": "within 12 months from the date of the Final Certificate of Completion referred to in GC44.1.",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 90,
+  "question": "Are oxy-fuel or other gas cylinders permitted in M-6, where may they be stored, and must they be removed daily?",
+  "state": "open",
+  "why": "Hot work permits and flammable storage authorization are covered, but gas cylinders, their storage location and daily removal are not.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 73,
+    "quote": "Do not store flammable or explosive materials on site without the authorization of Departmental Representative.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 41,
+  "question": "Do removed steel components become the contractor's property for disposal, or must any be salvaged and turned over to NRC?",
+  "state": "open",
+  "why": "One clause sends waste off site, another says to store salvageable demolition materials. Ownership and any turnover to NRC are not stated.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 80,
+    "quote": "Dispose of waste materials and debris off site.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 69,
+    "quote": "Store materials resulting from demolition activities that are salvageable.",
+    "state": "found"
    }
   ]
  },
@@ -165,18 +310,12 @@
   "item": 9,
   "question": "Please confirm the toe board section, length and mark at G914 and G915 by RM. 209, and correct the duplicate T914 and T915 tags.",
   "state": "open",
-  "why": "Detail 24a shows an L127x89x6.4 toe board, but tags T914 and T915 there are reused elsewhere and scheduled with different sections and lengths.",
+  "why": "S22002 tags T914 and T915 at RM. 209, but the schedule describes other toe boards, S24001 reuses T915, and detail 24a shows an angle.",
   "evidence": [
    {
     "file": 3,
     "page": 3,
-    "quote": "NEW L127x89x6.4 LLV TOE BOARD",
-    "state": "found"
-   },
-   {
-    "file": 2,
-    "page": 4,
-    "quote": "T914*",
+    "quote": "NEW L127x89x6.4 LLV TOE BOARD WELDED TO FACE OF GUARDRAIL.",
     "state": "found"
    },
    {
@@ -190,32 +329,11 @@
     "page": 1,
     "quote": "T915",
     "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 55,
-  "question": "Are any municipal permits or regulatory notifications required on this federal site, and who obtains and pays for them?",
-  "state": "answered",
-  "why": "The contractor obtains and pays for permits, tenders municipal permit fees under GC14, and files the Notice of Project.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 59,
-    "quote": "obtain, and pay fees associated with permits, licenses, certificates, and approvals",
-    "state": "found"
    },
    {
-    "file": 1,
-    "page": 116,
-    "quote": "The Contractor shall, within 30 days after the date of the contract, tender to a municipal authority",
-    "state": "picture only"
-   },
-   {
-    "file": 1,
-    "page": 55,
-    "quote": "File Notice of Project with Provincial authorities prior to beginning of Work.",
+    "file": 2,
+    "page": 4,
+    "quote": "T915",
     "state": "found"
    }
   ]
@@ -225,108 +343,12 @@
   "item": 59,
   "question": "Please state the inspection frequency, the percentage of welds needing non-destructive testing and any anchor or guard load tests to be carried.",
   "state": "open",
-  "why": "Welds are inspected visually, with non-destructive testing only where deemed necessary. No frequency, percentage or anchor or guard load test is stated.",
+  "why": "Weld inspection is visual, with non-destructive testing only where deemed necessary. No frequency, percentage or anchor or guard load test is stated.",
   "evidence": [
    {
     "file": 2,
     "page": 1,
-    "quote": "WELDING INSPECTIONS TO BE VISUAL, EXCEPT WHERE NON-DESTRUCTIVE TESTING IS DEEMED",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 29,
-  "question": "What surface preparation, primer and finish coat system and colour are required for new and repaired steel?",
-  "state": "answered",
-  "why": "S10001 specifies one shop coat of CGSB 1-40-97 alkyd primer and one alkyd coat, yellow to match existing. No surface preparation grade is given.",
-  "evidence": [
-   {
-    "file": 2,
-    "page": 1,
-    "quote": "STRUCTURAL STEEL SHALL RECEIVE ONE SHOP COAT OF PRIMER CONFORMING TO CAN/CGSB 1-40-97,",
-    "state": "found"
-   },
-   {
-    "file": 2,
-    "page": 1,
-    "quote": "STRUCTURAL STEEL SHALL BE PAINTED YELLOW TO MATCH EXISTING.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 39,
-  "question": "Does the schedule allow for field measurement, shop drawing review and fabrication before site work, and what is NRC's review turnaround?",
-  "state": "answered",
-  "why": "The contractor must schedule submittals and fabrication before mobilization, and allow 15 working days for shop drawing review.",
-  "evidence": [
-   {
-    "file": 2,
-    "page": 1,
-    "quote": "ALLOW 15 WORKING DAYS FOR SHOP DRAWING REVIEW.",
-    "state": "found"
-   },
-   {
-    "file": 2,
-    "page": 1,
-    "quote": "CONTRACTOR TO ALLOW ADQUATE TIME IN THEIR SCHEDULE FOR ALL SUBMITTALS TO BE REVIEWED AND",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 34,
-  "question": "What temporary guardrails or barricades are required where existing protection is removed, and may NRC staff use the catwalks during construction?",
-  "state": "answered",
-  "why": "Section 01 56 00 requires secure, rigid guardrails at open edges. NRC occupies the building and operations stay fully active throughout.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 71,
-    "quote": "Provide secure, rigid guard rails and barricades around deep excavations, open shafts,",
-    "state": "found"
-   },
-   {
-    "file": 1,
-    "page": 37,
-    "quote": "Owner will occupy premises during entire construction period for execution of normal",
-    "state": "found"
-   },
-   {
-    "file": 2,
-    "page": 1,
-    "quote": "THE EXISTING BUILDING OPERATIONS ARE TO REMAIN FULLY ACTIVE AND UNIMPEDED DURING ALL",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 1,
-  "question": "Which guardrail and toe board marks are exterior? Please provide the Fibergrate product series, member sizes, post spacing and connections to the existing steel, or confirm that they are to be steel.",
-  "state": "open",
-  "why": "Only G910 is noted as exterior Fibergrate. Series, sizes and connections are not given, and its referenced detail 22C shows a welded post.",
-  "evidence": [
-   {
-    "file": 3,
-    "page": 5,
-    "quote": "EXTERIOR GUARDRAILS",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 3,
-    "quote": "WELD NEW GUARDRAIL",
-    "state": "found"
-   },
-   {
-    "file": 2,
-    "page": 1,
-    "quote": "CONTRACTOR TO USE FIBERGRATE COMPOSITE STRUCTURES FOR EXTERIOR GUARDRAILS AND",
+    "quote": "WELDING INSPECTIONS TO BE VISUAL, EXCEPT WHERE NON-DESTRUCTIVE TESTING IS DEEMED NECESSARY BY THE TESTING AGENCY OR ENGINEER.",
     "state": "found"
    }
   ]
@@ -334,20 +356,20 @@
  {
   "list": "blind",
   "item": 25,
-  "question": "Who provides and pays for the fire watch and any fire protection system shutdowns during hot work?",
+  "question": "The work must be complete by May 4, 2026. Is this date fixed even if award, security clearances or shop drawing review are delayed, or will it be extended accordingly?",
   "state": "answered",
-  "why": "The contractor provides the fire watch for at least one hour after hot work. Shutdowns need Departmental Representative authorization and alternative protection measures.",
+  "why": "No automatic extension. The Departmental Representative may extend on application for causes beyond the contractor's control; clearance delays from contractor non-compliance are the contractor's risk.",
   "evidence": [
    {
     "file": 1,
-    "page": 45,
-    "quote": "Provide a fire watch for a minimum of one hour after the termination of any hot work",
-    "state": "found"
+    "page": 127,
+    "quote": "extend the time for its completion by fixing a new date if, in the opinion of the Departmental Representative, causes beyond the control of the Contractor have delayed its completion.",
+    "state": "picture only"
    },
    {
     "file": 1,
-    "page": 44,
-    "quote": "Do not obstruct or shut off fire protection equipment or systems, including but not limited",
+    "page": 9,
+    "quote": "The Crown will not be held liable or accountable for any delays or additional costs associated with the contractor’s non-compliance to the mandatory security requirement.",
     "state": "found"
    }
   ]
@@ -357,15 +379,37 @@
   "item": 84,
   "question": "What plant orientation, training certificates and monitoring or protective equipment does NRC require in M-6, and how long does orientation take?",
   "state": "open",
-  "why": "Only general contractor orientation, WHMIS and lead training and protective equipment are specified. No M-6 plant orientation, its duration or plant-specific monitoring is given.",
-  "evidence": []
+  "why": "The contractor must orient its own workers, but no NRC plant orientation for M-6, its duration, or plant-specific monitoring equipment is described.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 56,
+    "quote": "The Contractor shall provide safety orientation to all its employees as well as those of any sub-contractors under its jurisdiction.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 5,
+  "question": "Who is responsible for paying FA bypass?",
+  "state": "open",
+  "why": "Shutting off fire alarm systems needs authorization, but nothing says who performs or pays for the bypass.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 44,
+    "quote": "Do not obstruct or shut off fire protection equipment or systems",
+    "state": "found"
+   }
+  ]
  },
  {
   "list": "sonnet",
   "item": 23,
   "question": "Will sections be issued for metal fabrications, gratings, composite guards and painting? If not, please confirm that the drawing notes are the complete product requirements.",
   "state": "open",
-  "why": "The table of contents ends at Section 02 83 00, with no metals, grating, composite or painting sections. Nothing says the drawing notes are complete.",
+  "why": "The table of contents ends at Section 02 83 00. Nothing says whether metal, grating, composite or painting sections will follow or the notes are complete.",
   "evidence": [
    {
     "file": 1,
@@ -380,7 +424,7 @@
   "item": 14,
   "question": "Which governs, May 4, 2026 or 12 weeks, and from what date is the duration counted, given that review and fabrication must precede mobilization?",
   "state": "open",
-  "why": "The notice fixes May 4, 2026; Section 00 21 13 says 12 weeks and cites Section 01 11 00, which states no time or start date.",
+  "why": "The notice fixes May 4, 2026 while Section 00 21 13 gives 12 weeks, citing Section 01 11 00, which states no time or start date.",
   "evidence": [
    {
     "file": 1,
@@ -398,15 +442,75 @@
  },
  {
   "list": "blind",
-  "item": 19,
-  "question": "Can scissor lifts, boom lifts or scaffolding be used beneath the catwalks, and what are the floor load limits and door and clearance restrictions?",
+  "item": 9,
+  "question": "Is a Professional Engineer's inspection, load testing or letter of certification required for guardrails, ladders and anchors on completion, and who pays for it?",
+  "state": "answered",
+  "why": "The design engineer must inspect guardrail and metal work and issue reports. The contractor carries testing costs. No load test or certification letter is called for.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 1,
+    "quote": "ALL ELEMENTS ARE TO BE INSPECTED BY THE DESIGN ENGINEER WITH REPORTS FORWARDED TO THE PROJECT CONSULTANTS.",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 1,
+    "quote": "TESTING COSTS TO BE CARRIED BY THE CONTRACTOR.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 1,
+  "question": "On page S42000, all locations indicate “new guardrail,” such as T408 and others. However, it refers to the 3C and 3D cuts, which only demonstrate the installation of a new bumper. Please confirm whether the guardrails need to be replaced, as “new guardrail” suggests, or if only new bumpers are to be installed.",
   "state": "open",
-  "why": "Scaffolding is covered by CSA S269.2, but lift use, floor load limits, and door or clearance restrictions are not stated anywhere.",
+  "why": "T408 lists a new guardrail as connected material, but detail 3C shows an existing post and no guardrail mark is scheduled at T408.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 6,
+    "quote": "NEW GUARDRAIL ROUND HSS48x4.8 PHOTO 62",
+    "state": "found"
+   },
+   {
+    "file": 3,
+    "page": 2,
+    "quote": "EXISTING POST. SEE SCHEDULE.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 19,
+  "question": "Will Building M-6 and the areas below the catwalk remain occupied and operating during the work, and what overhead protection, barricading or exclusion zones are required?",
+  "state": "answered",
+  "why": "The building stays occupied and fully operating. The contractor provides barricades, dust screens and overhead warnings, plus 6 m barriers around lead abatement.",
   "evidence": [
    {
     "file": 1,
-    "page": 68,
-    "quote": "Scaffolding in accordance with CAN/CSA-S269.2.",
+    "page": 37,
+    "quote": "Owner will occupy premises during entire construction period for execution of normal operations.",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 1,
+    "quote": "THE EXISTING BUILDING OPERATIONS ARE TO REMAIN FULLY ACTIVE AND UNIMPEDED DURING ALL CONTRACTOR WORK.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 71,
+    "quote": "Provide secure, rigid guard rails and barricades around deep excavations, open shafts, open stair wells, open edges of floors and roofs to protect personnel and the public from injury during construction.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 100,
+    "quote": "Barriers for lead-containing work areas are to prevent staff who are not equipped with PPE from working within 6 metres of lead-abatement work areas.",
     "state": "found"
    }
   ]

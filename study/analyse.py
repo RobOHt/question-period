@@ -27,8 +27,8 @@ def load(path: Path):
     return json.loads(path.read_text())
 
 
-def final_labels(ref: str) -> dict[int, dict]:
-    """The label both models gave, or the decision where they differ."""
+def labelled(ref: str) -> dict[int, dict]:
+    """The label both models gave from the question and the answer, or the decision where they differ."""
     questions = load(DATA / "questions" / f"{ref}.json")
     one, two = (load(DATA / "labels" / m / f"{ref}.json") for m in ("claude-sonnet-5-6", "claude-opus-5-6"))
     path = DATA / "labels" / "decided" / f"{ref}.json"
@@ -47,6 +47,18 @@ def final_labels(ref: str) -> dict[int, dict]:
     return out
 
 
+def final_labels(ref: str) -> dict[int, dict]:
+    """The labels after a look into the package. A gap that the first files already settle is none."""
+    out = labelled(ref)
+    path = DATA / "settled" / f"{ref}.json"
+    for q, verdict in (load(path) if path.exists() else {}).items():
+        label = out[int(q)]
+        # A decision that was made with this verdict in view stands.
+        if verdict["same"] and label["about"] == "gap" and not label.get("after_package"):
+            out[int(q)] = {**out[int(q)], "about": "settled", "kind": "none", "by": "package"}
+    return out
+
+
 def raised(ref: str, how: str = "asks") -> dict[str, dict[int, list[int]]]:
     """For each list and question the items that raise it, after the second look.
 
@@ -57,6 +69,23 @@ def raised(ref: str, how: str = "asks") -> dict[str, dict[int, list[int]]]:
     for pair in load(DATA / "matches" / f"{ref}.json"):
         if pair[how]:
             out[pair["list"]].setdefault(pair["question"], []).append(pair["item"])
+    return out
+
+
+def quotes(ref: str, data: dict) -> Counter:
+    """What became of every citation. Letters that are drawn as lines were read with a text recognition."""
+    path = DATA / "ocr.json"
+    seen = {
+        (r["file"], r["page"], r["quote"]): "recognized" if r["read"] >= 0.9 else "other page"
+        for r in (load(path) if path.exists() else {}).get(ref, [])
+        if r["read"] >= 0.9 or "elsewhere" in r
+    }
+    out = Counter()
+    for cite in (e for item in data["items"] for e in item["evidence"]):
+        state = cite["state"]
+        if state == "picture only":
+            state = seen.get((data["files"][cite["file"] - 1], cite["page"], cite["quote"]), state)
+        out[state] += 1
     return out
 
 
@@ -105,7 +134,7 @@ def tender(row: dict) -> dict:
         "items": {k: len(lists[k]["items"]) for k in LISTS},
         "cost": {k: lists[k]["cost_usd"] for k in LISTS},
         "seconds": {k: lists[k].get("seconds", 0) for k in LISTS},
-        "quotes": Counter(e["state"] for i in items for e in i["evidence"]),
+        "quotes": quotes(ref, lists["sonnet"]),
         "buckets": [
             (int(rated[i["id"]]["bucket"]), any(i["id"] in hits["sonnet"][q] for q in found)) for i in items
         ],
@@ -136,6 +165,15 @@ def interval(tenders: list[dict], measure, times: int = 4000, seed: int = 11) ->
     dice = random.Random(seed)
     drawn = sorted(measure([dice.choice(tenders) for _ in tenders]) for _ in range(times))
     return drawn[int(0.025 * times)], drawn[int(0.975 * times) - 1]
+
+
+def later(tenders: list[dict], kind: str) -> float:
+    """How much larger the share of raised gaps is among those answered after the reader's training data ends."""
+    share = {}
+    for late in (True, False):
+        some = [bool(t["hits"][kind][q]) for t in tenders for q in t["gaps"] if (q in t["late"]) == late]
+        share[late] = sum(some) / len(some) if some else 0.0
+    return share[True] - share[False]
 
 
 def coverage(tenders: list[dict]) -> dict:
@@ -181,6 +219,10 @@ def coverage(tenders: list[dict]) -> dict:
         "dates": {
             "before": table([(t, q) for t, q in pairs if q not in t["late"]]),
             "after": table([(t, q) for t, q in pairs if q in t["late"]]),
+        },
+        "change_after_training": {
+            k: {"points": later(tenders, k), "interval": interval(tenders, lambda ts, k=k: later(ts, k))}
+            for k in ("sonnet", "blind")
         },
         "intervals": {
             f"{how} {k}": interval(
@@ -228,9 +270,12 @@ def orders(tenders: list[dict]) -> dict:
         }
         for a, b in (
             ("payer", "severity"),
+            ("passes", "severity"),
+            ("payer", "passes"),
             ("dollars", "severity"),
             ("asked", "severity"),
             ("asked", "payer"),
+            ("severity", "written"),
             ("asked", "written"),
         )
     }
@@ -243,7 +288,7 @@ def noise() -> dict | None:
     if not rows:
         return None
     out = {}
-    for kind in ("sonnet", "blind"):
+    for kind in ("sonnet", "blind", "bidder"):
         some = [r for r in rows if r["list"] == kind]
         states = Counter(r["state"] for r in some)
         out[kind] = {"drawn": len(some), **{s: states[s] for s in ("open", "answered", "idle")}}

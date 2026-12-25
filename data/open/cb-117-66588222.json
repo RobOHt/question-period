@@ -1,39 +1,31 @@
 [
  {
-  "list": "blind",
-  "item": 28,
-  "question": "Is there a condition assessment of the existing mast, and is it safe to lift in one piece or climb, or has it already been taken down or temporarily stabilized?",
-  "state": "open",
-  "why": "No condition assessment, lifting or climbing guidance, or stabilization status appears anywhere. The drawings only say the mast is to be removed and replaced.",
-  "evidence": []
- },
- {
-  "list": "sonnet",
-  "item": 27,
-  "question": "Please provide the allowable loads for the Level 1 roof, the floors below and the parapets, or existing structural drawings, so temporary works and hoisting can be priced.",
-  "state": "open",
-  "why": "Notes limit construction loads to design loads shown on drawings, but none are shown. Appendix A has only architectural roof drawings without load capacities.",
+  "list": "bidder",
+  "item": 22,
+  "question": "Given the exposed location and potential winter weather conditions, how will weather-related delays be addressed if they affect safe lifting operations or installation?",
+  "state": "answered",
+  "why": "Section 01 32 16.19 says weather delays and their remedial measures are discussed and negotiated at the regular site meetings.",
   "evidence": [
    {
-    "file": 3,
-    "page": 2,
-    "quote": "CONSTRUCTION LOADS ON COMPLETED ELEMENTS MUST NOT EXCEED DESIGN LOADS SHOWN ON DRAWINGS.",
+    "file": 1,
+    "page": 17,
+    "quote": "Weather related delays with their remedial measures will be discussed and negotiated.",
     "state": "found"
    }
   ]
  },
  {
-  "list": "sonnet",
-  "item": 63,
-  "question": "Please identify any operating antennas or third-party equipment on the roof or mast, the permitted outage periods, any temporary service required and any radio frequency safety restrictions.",
+  "list": "blind",
+  "item": 8,
+  "question": "What are the anticipated contract award date and the earliest date the Contractor may start on site?",
   "state": "open",
-  "why": "The 2015 plan shows an antenna and conduits, but nothing gives current operators, outage periods, temporary service or radio frequency restrictions.",
+  "why": "No award date or earliest site start is given; the specification says timing is still to be confirmed by Parks Canada.",
   "evidence": [
    {
     "file": 1,
-    "page": 89,
-    "quote": "EXISTING ANTENNAE TO BE TEMPORARILY REMOVED AND REINSTALLED",
-    "state": "picture only"
+    "page": 4,
+    "quote": "Timing of work is yet to be confirmed but will be done in the off season when the tower is closed. Parks Canada to confirm start time and completion date.",
+    "state": "found"
    }
   ]
  },
@@ -42,7 +34,7 @@
   "item": 54,
   "question": "Are pavers to be reinstated with new silicone and ballast collars as on Sheet A5, and what is the actual paver size for any replacements or cuts?",
   "state": "open",
-  "why": "S02 says reinstate pavers but is silent on new silicone and ballast collars. The existing drawings give two tile sizes, 605 and 610 mm.",
+  "why": "S02 only says reinstate pavers, silent on silicone and ballast. Existing drawings give two tile sizes, 605 mm and 610 mm.",
   "evidence": [
    {
     "file": 3,
@@ -66,27 +58,153 @@
  },
  {
   "list": "blind",
-  "item": 17,
-  "question": "What roofing and flashing work is required at the mast penetration, who is the existing roofing warrantor, and must a particular roofer be used to maintain the warranty?",
+  "item": 7,
+  "question": "If the specified mast timber or fabrication lead time cannot meet March 31, 2027, will the completion date be extended?",
+  "state": "open",
+  "why": "The form fixes March 31, 2027, but the specification leaves completion to be confirmed. Nothing says whether mast lead time earns an extension.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 20,
+    "quote": "The Contractor must perform and complete the Work by March 31, 2027.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 4,
+    "quote": "Parks Canada to confirm start time and completion date.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 33,
+  "question": "Are there restrictions on Signal Hill Road for delivering a long mast and large crane, such as turning limits, weight limits, escorts or delivery times?",
+  "state": "open",
+  "why": "Only off-peak delivery is stated. No turning limits, weight limits or escort requirements for Signal Hill Road appear anywhere.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 6,
+    "quote": "Deliver materials outside of peak traffic hours unless otherwise approved by the Departmental Representative.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 13,
+  "question": "Are there any specific testing or final inspection requirements before the completed work will be accepted?",
   "state": "answered",
-  "why": "Detail 1/S02 and its notes define the flashing, membrane and roofing reinstatement, which is the main part. No warrantor or mandatory roofer is named.",
+  "why": "Section 01 77 00 sets the acceptance steps: contractor inspection, Departmental Representative inspection, completion certificates, then final inspection.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 48,
+    "quote": "When completion tasks are done, request final inspection of Work by the Departmental Representative, and Contractor..",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 48,
+    "quote": "Contractor's Inspection: conduct inspection of Work, identify deficiencies and defects, and repair as required to conform to Contract Documents.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 57,
+  "question": "Are liquidated damages or other charges applied if completion is after March 31, 2027?",
+  "state": "open",
+  "why": "The issued text sets the completion date but states no late-completion charge; payment and delay conditions are only incorporated by reference.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 20,
+    "quote": "The Contractor must perform and complete the Work by March 31, 2027.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 21,
+  "question": "Please provide a site plan showing permitted crane position, laydown and parking areas, access route limits and any ground bearing or buried service restrictions.",
+  "state": "open",
+  "why": "No site plan, permitted crane position, ground bearing or buried service information is issued; parking and barricade locations are left for later.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 37,
+    "quote": "Parking will be permitted on site at locations designated by the Departmental Representative provided it does not disrupt performance of Work.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 39,
+    "quote": "Exact location of barricades to be coordinated with the Departmental Representative.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 27,
+  "question": "Please provide the allowable loads for the Level 1 roof, the floors below and the parapets, or existing structural drawings, so temporary works and hoisting can be priced.",
+  "state": "open",
+  "why": "Notes refer to design loads shown on drawings, but none are shown for roof, floors or parapets. Appendix A is architectural only.",
   "evidence": [
    {
     "file": 3,
-    "page": 3,
-    "quote": "CONTRACTOR TO REPLACE ALL COMPONENTS OF THE EXISTING WOODEN SIGNAL MASTS WATER PROOFING COLLAR/GASKET SYSTEM AND ANCHOR BOLTS WITH NEW AND INSTALL AS PER THE ABOVE DETAIL WITH NEW MATCHING MATERIALS.",
+    "page": 2,
+    "quote": "CONSTRUCTION LOADS ON COMPLETED ELEMENTS MUST NOT EXCEED DESIGN LOADS SHOWN ON DRAWINGS.",
     "state": "found"
-   },
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 9,
+  "question": "Are the existing anchors to be load tested or certified before the new guys are tensioned? If so, give the test load and who performs and pays for it, and how replacement of a failed anchor will be paid.",
+  "state": "open",
+  "why": "Anchor work is limited to rust removal and coating. No load test, test load, certification or payment for failed anchors is mentioned.",
+  "evidence": [
    {
     "file": 3,
-    "page": 3,
-    "quote": "REMOVE ONLY ENOUGH ROOFING MATERIALS TO COMPLETE THE WORK.",
+    "page": 2,
+    "quote": "EYE-BOLT/PAD EYE AND RING ANCHORS TO HAVE RUST REMOVED",
     "state": "found"
-   },
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 21,
+  "question": "Are there restrictions on working hours, weekends or weather-related scheduling?",
+  "state": "open",
+  "why": "A Monday to Friday week is defined for scheduling only. Permitted site hours and weekend work are not stated.",
+  "evidence": [
    {
-    "file": 3,
-    "page": 3,
-    "quote": "REINSTATE IN ACCORDANCE WITH THE ROOF MATERIALS MANUFACTURER.",
+    "file": 1,
+    "page": 15,
+    "quote": "Construction Work Week: Monday to Friday, inclusive, will provide five day work week and define schedule calendar working days as part of Bar (GANTT) Chart submission.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 10,
+  "question": "What working days and hours are permitted, and are evening or weekend hours allowed to take advantage of weather windows?",
+  "state": "open",
+  "why": "No permitted daily hours are given, and nothing says whether evening or weekend work is allowed for weather windows.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 15,
+    "quote": "Construction Work Week: Monday to Friday, inclusive, will provide five day work week and define schedule calendar working days as part of Bar (GANTT) Chart submission.",
     "state": "found"
    }
   ]
@@ -96,7 +214,7 @@
   "item": 5,
   "question": "Please confirm the earliest site start, the dates the tower is closed and whether March 31, 2027 is binding. How are weather days (wind, temperature) and pole delivery lead time to be treated?",
   "state": "open",
-  "why": "The specification leaves start and completion to be confirmed, while the bid form fixes March 31, 2027. No start or tower closure dates are given.",
+  "why": "Site start and closure dates are not given, and the unconfirmed completion date in the specification conflicts with the form's March 31, 2027.",
   "evidence": [
    {
     "file": 1,
@@ -114,10 +232,82 @@
  },
  {
   "list": "sonnet",
+  "item": 61,
+  "question": "Is any bond or bonded warranty company required? If not, please delete the word \"bonded\" from Section 01 78 00, 1.2.3.",
+  "state": "answered",
+  "why": "The ITT says bid and contract security are not required. Section 01 78 00 separately asks for a bonded, licensed warranty contact company.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 2,
+    "quote": "Bidders are advised that the requirement for the submission of bid and contract security has been revised and is not required for this project. All references to bid or contract security shall be removed.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 50,
+    "quote": "Contact information for bonded and licensed company for warranty work action",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 16,
+  "question": "Will Parks Canada permit temporary closure of surrounding public areas during lifting operations?",
+  "state": "answered",
+  "why": "Barricading around the crane and work area is required during mast lifts; closing walks or streets needs permission from Parks Canada and authorities.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 39,
+    "quote": "Provide secure, rigid guard rails and barricades around crane and Work area throughout the removal and reinstallation of the mast.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 58,
+    "quote": "Do not close or obstruct streets, walks, walkways, or other adjacent occupied or used facilities without permission from Parks Canada and authorities having jurisdiction.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 19,
+  "question": "Can you confirm the anticipated project start date?",
+  "state": "open",
+  "why": "The specification says start timing is not yet confirmed and Parks Canada will confirm it; no date appears elsewhere.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 4,
+    "quote": "Timing of work is yet to be confirmed but will be done in the off season when the tower is closed. Parks Canada to confirm start time and completion date.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 63,
+  "question": "Please identify any operating antennas or third-party equipment on the roof or mast, the permitted outage periods, any temporary service required and any radio frequency safety restrictions.",
+  "state": "open",
+  "why": "Only 2015 drawings show a roof antenna and conduits. Current equipment, owners, outage periods and radio frequency restrictions are not given.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 89,
+    "quote": "EXISTING ANTENNAE TO BE TEMPORARILY REMOVED AND REINSTALLED",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
   "item": 73,
   "question": "Are there heritage conservation restrictions on drilling, anchoring, tying off or bearing on the tower, and is a conservation review needed for temporary works or the new mast?",
   "state": "open",
-  "why": "Only a generic historical resources protection plan is required. No heritage limits on drilling, anchoring or bearing, and no conservation review process, are stated.",
+  "why": "Only a general plan for protecting historical resources is required. No heritage limits on anchoring or bearing, nor any conservation review, are stated.",
   "evidence": [
    {
     "file": 1,
@@ -128,16 +318,264 @@
   ]
  },
  {
+  "list": "bidder",
+  "item": 17,
+  "question": "Are there any restrictions on scaffolding, elevated work platforms or other temporary access arrangements?",
+  "state": "answered",
+  "why": "Access must be independent of finished surfaces, scaffolding must meet CSA S269.2, and access equipment needs engineer-stamped shop drawings.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 6,
+    "quote": "including stairs, runways, ramps or ladders and scaffolding, as applicable, independent of finished surfaces and in accordance with relevant municipal, provincial and other regulations.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 36,
+    "quote": "Provide scaffolding in accordance with CAN/CSA-S269.2.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 24,
+    "quote": "Submit shop drawings including safe work procedure (stamped by professional engineer licensed in NL for all access equipment such as scaffolding).",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 26,
+  "question": "Is a new or reconnected lightning protection and grounding system part of the work, and to what standard must it be certified?",
+  "state": "open",
+  "why": "Lightning protection and grounding are not mentioned anywhere in the specifications or drawings, for either existing or new work.",
+  "evidence": []
+ },
+ {
+  "list": "blind",
+  "item": 17,
+  "question": "Is there a condition assessment of the existing mast and its supports, and can it be issued to bidders?",
+  "state": "open",
+  "why": "No condition assessment is included or mentioned; the package only says the base support will be exposed and reviewed during the work.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 2,
+    "quote": "EXISTING MAST BASE SUPPORT STRUCTURE TO BE EXPOSED ON SITE AND REVIEWED BY STRUCTURAL ENGINEER PRIOR TO INSTALLATION OF NEW WOODEN SIGNAL MAST.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 14,
+  "question": "Are there restrictions on crane size, crane positioning or the use of lifting equipment around Cabot Tower?",
+  "state": "open",
+  "why": "Contractor supplies cranes, qualified operators and barricades, but no limits on crane size or position around the tower are given.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 36,
+    "quote": "Provide, operate, and maintain hoists and/or cranes required for moving of workers, materials and equipment.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 3,
+  "question": "Since the existing mast must be removed and measured before the replacement is fabricated, how will unforeseen dimensional differences or additional fabrication requirements be addressed?",
+  "state": "answered",
+  "why": "S01 sets a bidding assumption of a 30 ft Class 1 pole, cut to suit, with a shop drawing after field measurement.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 2,
+    "quote": "FOR BIDDING PURPOSES, THE CONTRACTOR IS TO ASSUME A 30ft LONG CLASS 1 POLE PER CSA O15 2024 THAT IS THE BE CUT TO LENGTH AND TAPER TO SUIT. THE CONTRACTOR IS TO PROVIDE A SHOP DRAWING OF THE POLE ONCE THE EXISTING IS REMOVED AND FIELD DIMENSIONS HAVE BEEN OBTAINED.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 10,
+  "question": "Are contractors required to retain their own professional engineer for temporary works, lifting arrangements and structural supports?",
+  "state": "answered",
+  "why": "S01 General Note 6 requires temporary works to be designed and reviewed by an NL-licensed engineer retained by the contractor.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 2,
+    "quote": "CONTRACTOR SHALL BE RESPONSIBLE FOR ALL TEMPORARY WORKS (BRACING, STRUCTURE SHORING, GUYS, TIE-DOWNS, EXCAVATION SHORING, ETC.), DESIGNED AND REVIEWED BY A PROFESSIONAL ENGINEER LICENSED IN NEWFOUNDLAND AND LABRADOR RETAINED BY THE CONTRACTOR.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 18,
+  "question": "Will Parks Canada provide any assistance with site access, barricades or public safety arrangements, or are these entirely the contractor's responsibility?",
+  "state": "answered",
+  "why": "The contractor is solely responsible for site delineation and access control, and provides barricades; only their location is coordinated with Parks Canada.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 24,
+    "quote": "Contractor is solely responsible for delineating the work site and controlling access to the site.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 39,
+    "quote": "Provide secure, rigid guard rails and barricades around crane and Work area throughout the removal and reinstallation of the mast. Exact location of barricades to be coordinated with the Departmental Representative.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 26,
+  "question": "If unforeseen structural repairs are discovered after removing the existing mast, what process should the contractor follow for approval of additional work?",
+  "state": "answered",
+  "why": "Notify the Departmental Representative, investigate and submit a written report; the Representative then issues instructions or revised drawings.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 62,
+    "quote": "Investigate and measure the nature and extent of conflict and submit a written report to Departmental Representative.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 63,
+    "quote": "Departmental Representative will issue additional instructions or revise drawings as required to correct conflict.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 54,
+  "question": "What warranty period applies to the mast, coatings, rigging and roof repairs, and are extended warranties against checking or rot required?",
+  "state": "open",
+  "why": "The package says when the warranty starts but gives no length, and no extended warranty for the mast, coatings, rigging or roofing.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 48,
+    "quote": "Commencement of Warranty Periods: date of Owner's acceptance of submitted declaration of Substantial Performance to be date for commencement for warranty period.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 59,
+  "question": "Will the bid closing date be extended to allow time to price the mast supplier and crane quotations after site visit answers are issued?",
+  "state": "open",
+  "why": "Closing is set at October 22, 2026. Nothing says whether it will be extended after the October 14 site visit; only the owner can decide.",
+  "evidence": [
+   {
+    "file": 4,
+    "page": 1,
+    "quote": "October 22, 2026",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 7,
+    "quote": "Any clarifications or changes to the bid solicitation resulting from the site visit will be included as an amendment to the bid solicitation.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 25,
+  "question": "Can materials purchased or fabrication completed off-site be included in progress payment applications, or must materials first be delivered to the site?",
+  "state": "answered",
+  "why": "Payment is for products delivered to site; off-site storage is paid only in extraordinary circumstances, on written request, at the Owner's sole discretion.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 9,
+    "quote": "Owner may, due to extraordinary circumstances and at the Owner’s sole discretion, make payments for Products delivered to and stored at a location other than Place of the Work",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 16,
+    "quote": "any Material that was delivered to the Work site but not incorporated into the Work, during that payment period",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 15,
+  "question": "Is there a curb or framed and flashed base around the mast? If so, is it to be removed and rebuilt, and please provide its construction detail.",
+  "state": "open",
+  "why": "Plans on A1 and S01 show a square framed base at the mast, but S02 and A5 details show none; no construction detail exists.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 89,
+    "quote": "EXISTING FLAG POLE TO REMAIN. REMOVE EXISTING BASE FLASHINGS AND FRAMING AND INSTALL NEW.",
+    "state": "picture only"
+   },
+   {
+    "file": 3,
+    "page": 2,
+    "quote": "EXISTING ROOF PLAN",
+    "state": "found"
+   },
+   {
+    "file": 3,
+    "page": 3,
+    "quote": "METAL COLLAR REPLACEMENT DETAIL",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 93,
+    "quote": "DETAIL @ FLAG POLE",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 15,
+  "question": "Are designated crane setup areas available, and is any information available regarding ground-bearing capacity or underground services",
+  "state": "open",
+  "why": "No designated crane area, ground-bearing capacity or buried service information is issued; the contractor is only told to locate service lines.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 4,
+    "quote": "Establish location and extent of service lines in area of work before starting Work. Notify Departmental Representative of findings.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 39,
+    "quote": "Exact location of barricades to be coordinated with the Departmental Representative.",
+    "state": "found"
+   }
+  ]
+ },
+ {
   "list": "sonnet",
   "item": 43,
   "question": "Which permits must the contractor obtain (including any from the City of St. John's), and are heritage or environmental approvals being obtained by Parks Canada before site work?",
   "state": "answered",
-  "why": "The contractor must obtain and pay for all required permits and approvals, including demolition permits. Parks Canada undertakes only easements and servitudes.",
+  "why": "The contractor obtains and pays for all required permits and approvals, including demolition permits. No approval is reserved to Parks Canada except easements.",
   "evidence": [
    {
     "file": 1,
     "page": 31,
-    "quote": "Regulatory Requirements: Except as otherwise specified, apply for, obtain, and pay fees associated with, permits, licenses, certificates, and approvals required by regulatory requirements and Contract Documents",
+    "quote": "Except as otherwise specified, apply for, obtain, and pay fees associated with, permits, licenses, certificates, and approvals required by regulatory requirements and Contract Documents",
     "state": "found"
    },
    {
@@ -155,206 +593,11 @@
   ]
  },
  {
-  "list": "sonnet",
-  "item": 21,
-  "question": "Please provide a site plan showing permitted crane position, laydown and parking areas, access route limits and any ground bearing or buried service restrictions.",
-  "state": "open",
-  "why": "The contractor proposes a site plan, but permitted crane position, laydown location, access limits, ground bearing and buried service restrictions are not given.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 37,
-    "quote": "Parking will be permitted on site at locations designated by the Departmental Representative provided it does not disrupt performance of Work.",
-    "state": "found"
-   },
-   {
-    "file": 1,
-    "page": 37,
-    "quote": "Due to limited space on Site, a laydown/staging area will only be permitted during removal and reinstallation of mast.",
-    "state": "found"
-   }
-  ]
- },
- {
   "list": "blind",
-  "item": 33,
-  "question": "Which site events or blackout dates, such as national holidays or the Signal Hill visitor programs, would stop or restrict work?",
+  "item": 28,
+  "question": "What wind, ice and fatigue design criteria and code editions apply to the new mast, rigging and anchorages?",
   "state": "open",
-  "why": "No events, holidays or blackout dates are listed. The package says only that work occurs in the off season when the tower is closed.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 4,
-    "quote": "Timing of work is yet to be confirmed but will be done in the off season when the tower is closed.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 8,
-  "question": "What are the overall height, above-roof height, embedded length, diameters, taper and approximate weight of the new mast, and must it replicate the existing one exactly?",
-  "state": "answered",
-  "why": "S01 gives the bidding basis: 30 ft Class 1 pole, cut and tapered to suit, replaced in kind from field measurements. S02 shows 6 m height.",
-  "evidence": [
-   {
-    "file": 3,
-    "page": 2,
-    "quote": "FOR BIDDING PURPOSES, THE CONTRACTOR IS TO ASSUME A 30ft LONG CLASS 1 POLE PER CSA O15 2024 THAT IS THE BE CUT TO LENGTH AND TAPER TO SUIT.",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 2,
-    "quote": "EXISTING WOODEN SIGNAL MAST TO HAVE ALL DIMENSIONS MEASURED TO ALLOW FOR THE EXISTING WOODEN SIGNAL MAST TO BE REPLACED IN KIND WITH A NEW WOODEN SIGNAL MAST.",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 3,
-    "quote": "NEW 6m HIGH SIGNAL MAST",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 54,
-  "question": "What warranty period applies to the mast, coatings and roof penetration, and are natural checking and weathering of timber excluded?",
-  "state": "open",
-  "why": "The package states when the warranty starts but not its length, and says nothing about excluding timber checking or weathering.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 48,
-    "quote": "Commencement of Warranty Periods: date of Owner's acceptance of submitted declaration of Substantial Performance to be date for commencement for warranty period.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 26,
-  "question": "Has a designated substances or hazardous materials survey been done on the existing mast, coatings, sealants, flashing and adjacent surfaces, and will the report be issued to bidders?",
-  "state": "open",
-  "why": "No hazardous materials survey is included or mentioned. The demolition section only excludes hazardous material removal from its scope.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 59,
-    "quote": "Removal of hazardous materials or asbestos abatement.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 58,
-  "question": "Will other contractors be working on Cabot Tower or the Signal Hill site at the same time, and who is responsible for coordination and prime contractor duties under provincial safety law?",
-  "state": "open",
-  "why": "The package does not say whether other contractors will be on site concurrently. It only makes the contractor responsible for safety on its own site.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 24,
-    "quote": "Contractor is solely responsible for delineating the work site and controlling access to the site.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 61,
-  "question": "Is any bond or bonded warranty company required? If not, please delete the word \"bonded\" from Section 01 78 00, 1.2.3.",
-  "state": "answered",
-  "why": "The tender states bid and contract security are not required. Section 01 78 00 separately asks for contact details of a bonded warranty company.",
-  "evidence": [
-   {
-    "file": 4,
-    "page": 2,
-    "quote": "Bidders are advised that the requirement for the submission of bid and contract security has been revised and is not required for this project. All references to bid or contract security shall be removed.",
-    "state": "found"
-   },
-   {
-    "file": 1,
-    "page": 50,
-    "quote": "Contact information for bonded and licensed company for warranty work action: provide name, telephone number and address of company authorized for construction warranty work action.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 60,
-  "question": "Must the contractor document the tower's condition before work, including any vibration or crack monitoring, and who decides liability for pre-existing damage?",
-  "state": "answered",
-  "why": "Pre-demolition photographs of existing conditions are required, including finishes that could be mistaken for damage. No vibration or crack monitoring is specified.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 61,
-    "quote": "Pre demolition Photographs: Submit photographs indicating existing conditions of adjoining construction and site improvements prior to starting Work. Include finish surfaces that may be misconstrued as damage caused by selective demolition operations.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 10,
-  "question": "Are helicopter lifts, gin poles or roof-mounted hoisting devices permitted if crane reach or access is not adequate?",
-  "state": "open",
-  "why": "The contractor supplies hoists and cranes, but nothing says whether helicopter lifts, gin poles or roof-mounted devices are allowed.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 36,
-    "quote": "Provide, operate, and maintain hoists and/or cranes required for moving of workers, materials and equipment.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 15,
-  "question": "Is there a curb or framed and flashed base around the mast? If so, is it to be removed and rebuilt, and please provide its construction detail.",
-  "state": "open",
-  "why": "Drawings conflict: A1 and the S01 plan show a framed, flashed base around the mast, but S02 detail 1 shows only a collar with pavers.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 89,
-    "quote": "EXISTING FLAG POLE TO REMAIN. REMOVE EXISTING BASE FLASHINGS AND FRAMING AND INSTALL NEW.",
-    "state": "picture only"
-   },
-   {
-    "file": 3,
-    "page": 3,
-    "quote": "METAL COLLAR REPLACEMENT DETAIL",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 9,
-  "question": "Are the existing anchors to be load tested or certified before the new guys are tensioned? If so, give the test load and who performs and pays for it, and how replacement of a failed anchor will be paid.",
-  "state": "open",
-  "why": "S01 requires only rust removal and recoating of the anchors. No load test, certification, test load or payment for replacing a failed anchor is given.",
-  "evidence": [
-   {
-    "file": 3,
-    "page": 2,
-    "quote": "EYE-BOLT/PAD EYE AND RING ANCHORS TO HAVE RUST REMOVED AS PER THE NACE INTERNATIONAL/SOCIETY FOR PROTECTIVE COATINGS (SSPC) JOINT PREPARATION STANDARDS, SSPC-SP-11 POWER TOOL CLEAN TO BARE METAL.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 7,
-  "question": "What design wind speed, gust factor, ice accretion and flag or signal loading must the mast, rigging and anchorage meet?",
-  "state": "open",
-  "why": "No wind, gust, ice or flag loads are given. Only general code conformance is stated, and the code edition differs between drawings and specification.",
+  "why": "No wind, ice or fatigue criteria are given, and code editions conflict: S01 cites NBC 2025, the specification cites NBC 2020.",
   "evidence": [
    {
     "file": 3,
@@ -366,6 +609,27 @@
     "file": 1,
     "page": 67,
     "quote": "NBCC-2020, National Building Code of Canada.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 7,
+  "question": "If deterioration or additional structural repairs are identified after removal, would these be addressed through a change order?",
+  "state": "open",
+  "why": "Reporting and instructions are covered, but nothing says whether such repairs are extra; S01 tells the contractor to do local repairs as directed.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 2,
+    "quote": "CARRY OUT LOCAL REPAIRS TO THE EXISTING WORK AS NECESSARY AND AS DIRECTED BY THE ENGINEER.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 63,
+    "quote": "Departmental Representative will issue additional instructions or revise drawings as required to correct conflict.",
     "state": "found"
    }
   ]

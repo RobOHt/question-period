@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import random
+from concurrent.futures import ThreadPoolExecutor
 
 from .claude import ask, text
 from .review import prompt
@@ -31,19 +32,19 @@ MATCH = {
 
 
 def match(
-    questions: list[dict], items: list[dict], *, model: str, seed: int = 1
+    questions: list[dict], items: list[dict], *, model: str, seed: int = 1, detail: bool = True
 ) -> tuple[dict[int, dict], float]:
     """Returns, for every question id, the ids of the items that raise it.
 
     The list is shuffled and renumbered first, so that its order says nothing about which items matter.
+    Without `detail` the judge sees only the title and the question of an item, so that a list written by
+    a tool that explains itself looks the same as one that does not.
     """
     order = list(items)
     random.Random(seed).shuffle(order)
-    rows = [
-        {"id": n, "title": i["title"], "detail": i.get("detail", ""), "question": i.get("question", "")}
-        for n, i in enumerate(order, 1)
-    ]
-    asked = [{"id": q["id"], "question": q["question"], "answer": q["answer"]} for q in questions]
+    fields = ("title", "detail", "question") if detail else ("title", "question")
+    rows = [{"id": n, **{k: i.get(k) or "" for k in fields}} for n, i in enumerate(order, 1)]
+    asked = [{"id": q["id"], "question": q["question"], "answer": q.get("answer") or ""} for q in questions]
     body = (
         f"<list>\n{json.dumps(rows, ensure_ascii=False, indent=0)}\n</list>\n"
         f"<bidder_questions>\n{json.dumps(asked, ensure_ascii=False, indent=0)}\n</bidder_questions>"
@@ -84,32 +85,43 @@ HOLD = {
 }
 
 
-def hold(pairs: list[tuple[dict, dict]], *, model: str, seed: int = 3) -> tuple[list[dict], float]:
+def hold(
+    pairs: list[tuple[dict, dict]], *, model: str, seed: int = 3, detail: bool = True, size: int = 60
+) -> tuple[list[dict], float]:
     """Looks at every match again, one pair at a time, without saying which list the point is from."""
     order = list(range(len(pairs)))
     random.Random(seed).shuffle(order)
-    rows = [
-        {
-            "id": n,
-            "bidder": pairs[i][0]["question"],
-            "owner": pairs[i][0]["answer"],
-            "point": " ".join(pairs[i][1].get(k) or "" for k in ("title", "detail", "question")).strip(),
-        }
-        for n, i in enumerate(order, 1)
+    fields = ("title", "detail", "question") if detail else ("title", "question")
+    parts = [order[start : start + size] for start in range(0, len(order), size)]
+
+    def one(part: list[int]) -> tuple[dict[int, dict], float]:
+        rows = [
+            {
+                "id": n,
+                "bidder": pairs[i][0]["question"],
+                "owner": pairs[i][0].get("answer") or "",
+                "point": " ".join(pairs[i][1].get(k) or "" for k in fields).strip(),
+            }
+            for n, i in enumerate(part, 1)
+        ]
+        turn = ask(
+            [[text(json.dumps(rows, ensure_ascii=False, indent=0))]],
+            model=model,
+            system=prompt("hold"),
+            schema=HOLD,
+            effort="medium",
+        )[0]
+        said = {part[r["id"] - 1]: r for r in turn.structured["pairs"] if 1 <= r["id"] <= len(part)}
+        missing = [i for i in part if i not in said]
+        if missing:
+            raise ValueError(f"no word on {len(missing)} pairs")
+        return said, turn.cost_usd
+
+    with ThreadPoolExecutor(4) as pool:
+        done = list(pool.map(one, parts))
+    said = {i: row for rows, _ in done for i, row in rows.items()}
+    verdicts = [
+        {"asks": said[i]["asks"], "names": said[i]["asks"] and said[i]["names"], "why": said[i]["why"]}
+        for i in range(len(pairs))
     ]
-    turn = ask(
-        [[text(json.dumps(rows, ensure_ascii=False, indent=0))]],
-        model=model,
-        system=prompt("hold"),
-        schema=HOLD,
-        effort="medium",
-    )[0]
-    said = {r["id"]: r for r in turn.structured["pairs"]}
-    missing = [n for n in range(1, len(pairs) + 1) if n not in said]
-    if missing:
-        raise ValueError(f"no word on {len(missing)} pairs")
-    verdicts: list[dict] = [{}] * len(pairs)
-    for n, i in enumerate(order, 1):
-        row = said[n]
-        verdicts[i] = {"asks": row["asks"], "names": row["asks"] and row["names"], "why": row["why"]}
-    return verdicts, turn.cost_usd
+    return verdicts, sum(cost for _, cost in done)

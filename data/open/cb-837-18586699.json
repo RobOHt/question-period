@@ -1,10 +1,52 @@
 [
  {
   "list": "blind",
-  "item": 28,
-  "question": "What mechanical and electrical work is included, such as perimeter heating units, louvres, exhaust penetrations, exterior lighting, conduit and devices on the walls being replaced?",
+  "item": 20,
+  "question": "Is existing stone or brick to be salvaged and reinstated, and what matching requirements and approved sources apply to new masonry units and mortar?",
+  "state": "idle",
+  "why": "No stone or brick facing is salvaged. Existing stucco on masonry stays in place and is covered by new EIFS.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 9,
+    "quote": "E1 EXISTING STUCCO FINISH, TO REMAIN.",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 9,
+    "quote": "E3 EXISTING EXTERIOR MASONRY WALL, TO REMAIN.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 37,
+  "question": "Where are the areas for laydown, site trailer, waste bins, crane or lift setup and contractor parking, and are there any fees?",
+  "state": "open",
+  "why": "Documents refer to designated areas and to parking where directed, but no drawing or section locates them or states fees.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 12,
+    "quote": "Locate all temporary structures, equipment, storage, etc. to the designated areas.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 45,
+    "quote": "Parking will be permitted on site where directed by Departmental Representative.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 27,
+  "question": "What mechanical and electrical work is included, such as relocating radiators, conduits, exterior lighting, louvres, exhausts and services mounted on the envelope?",
   "state": "answered",
-  "why": "M002 and E002 itemize the fans, louvres, vents, hose bibbs, lights, conduits and devices to be removed, extended and reinstated.",
+  "why": "M002 and E002 to E004 itemize fans, louvres, hose bibbs, vents, lights, devices and conduits to remove, extend and reinstate.",
   "evidence": [
    {
     "file": 2,
@@ -22,36 +64,15 @@
  },
  {
   "list": "sonnet",
-  "item": 73,
-  "question": "Please list the operations restricted to evenings or weekends, any vibration or noise limits for laboratories, and any blackout periods.",
-  "state": "answered",
-  "why": "Service interruptions must be after hours, preferably weekends; normal hours are stated. No numeric noise or vibration limits or blackout periods are specified.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 15,
-    "quote": "Carry out \ninterruptions after normal working hours of occupants, preferably on weekends.",
-    "state": "found"
-   },
-   {
-    "file": 1,
-    "page": 16,
-    "quote": "Normal working hours on the NRC property are from 8:00 to 16:30 hours, Monday to \nFriday inclusive, except statutory holidays.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 72,
-  "question": "What is the escort hourly rate, how many escorts are needed per shift and area, and do exterior work and weekend shutdowns require them?",
+  "item": 86,
+  "question": "What Ministry of Labour approval document is expected, or is an Ontario engineer's design and inspection certificate sufficient?",
   "state": "open",
-  "why": "Contractor pays for after-hours escorts, but no hourly rate or number of escorts per shift or area is given.",
+  "why": "Ministry approval and documentation are required, but the document is not identified, nor whether an engineer's certificate suffices.",
   "evidence": [
    {
     "file": 1,
-    "page": 16,
-    "quote": "Calculation of costs will be based on average hourly rate of security officer for \nminimum of 8 hours per day for late service request and of 4 hours for late \ncancellations.",
+    "page": 87,
+    "quote": "Provide scaffold approval through the Ontario Ministry of Labour to ensure compliance",
     "state": "found"
    }
   ]
@@ -59,20 +80,83 @@
  {
   "list": "blind",
   "item": 51,
-  "question": "Is attendance at only one of the June 16 or June 17, 2026 mandatory site visits sufficient, and must subcontractors attend or is the general contractor's attendance enough?",
+  "question": "What mock-ups, water penetration, air leakage, anchor pull-out and thermographic tests are required, and who hires and pays the testing agency?",
   "state": "answered",
-  "why": "Attending one visit is enough. Only the Bidder's representative must sign; subcontractor attendance is not required.",
+  "why": "The EIFS mock-up is defined, and the Contractor retains and pays testing agencies unless noted otherwise. Owner pays for concrete tests.",
   "evidence": [
    {
-    "file": 4,
-    "page": 1,
-    "quote": "Interested bidders must attend one of the mandatory site visits held on June 16, 2026 at 10:00 AM ET and June 17,\n2026 at 10:00 AM ET.",
+    "file": 1,
+    "page": 140,
+    "quote": "Construct mock up of complete EIFS system on typical exterior wall 5000mm",
     "state": "found"
    },
    {
+    "file": 1,
+    "page": 41,
+    "quote": "Contractor will retain and pay for independent inspection and testing agencies to inspect,",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 123,
+    "quote": "Owner will pay for costs of tests.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 1,
+  "question": "Is the building permit to be paid for by the contractor?",
+  "state": "answered",
+  "why": "The Contractor obtains the permits and pays the building permit fees.",
+  "evidence": [
+   {
     "file": 3,
-    "page": 5,
-    "quote": "The representative of the Bidder must sign the Site Visit\nAttendance Sheet at the site visit.",
+    "page": 25,
+    "quote": "Prior to the commencement of the Work at the site, the Contractor shall tender to a municipal authority an amount",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 35,
+    "quote": "obtain, and pay fees associated with permits, licenses, certificates, and approvals",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 40,
+  "question": "Please specify these three products, including spray foam type, any thermal barrier required and fire performance.",
+  "state": "open",
+  "why": "Drawings call only for 75mm spray foam. No section gives its type, thermal barrier or fire performance.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 13,
+    "quote": "N8 NEW 75mm THICK SPRAY FOAM INSULATION CONTINUOUS COVER.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 34,
+  "question": "If commissionaire or escort services are needed, who pays for them and at what hourly rate?",
+  "state": "answered",
+  "why": "The Contractor pays for escorts. Cost is based on the security officer's average hourly rate, though no dollar figure is given.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 16,
+    "quote": "Costs of security escort will be paid for by the",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 16,
+    "quote": "Calculation of costs will be based on average hourly rate of security officer for",
     "state": "found"
    }
   ]
@@ -82,66 +166,60 @@
   "item": 65,
   "question": "Please give the soffit closure trim material, gauge and finish, the access panel size, type and any rating, and the trades that supply and install them.",
   "state": "open",
-  "why": "Drawings only say pre-finished metal trim and new access panel. No metal type, gauge, colour, panel size, type or rating is specified.",
+  "why": "Notes give only pre-finished metal trim and a ceiling access panel. Metal type, gauge, panel size, type and rating are missing.",
   "evidence": [
    {
     "file": 2,
     "page": 13,
-    "quote": "NEW CONTINUOUS PRE-FINISHED METAL CLOSURE TRIM TO SUPPORT CUT-EDGE OF EXISTING SOFFIT.",
+    "quote": "N9 NEW CONTINUOUS PRE-FINISHED METAL CLOSURE TRIM TO SUPPORT CUT-EDGE OF EXISTING SOFFIT.",
     "state": "found"
    },
    {
     "file": 2,
     "page": 13,
-    "quote": "NEW CEILING ACCESS PANEL FOR ACCESS TO THE DOOR JUNCTION BOX. REFER TO ELECTRICAL.",
+    "quote": "N26 NEW CEILING ACCESS PANEL FOR ACCESS TO THE DOOR JUNCTION BOX. REFER TO ELECTRICAL.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 72,
+  "question": "What is the escort hourly rate, how many escorts are needed per shift and area, and do exterior work and weekend shutdowns require them?",
+  "state": "open",
+  "why": "Escorts are required after hours, but no dollar rate or number of escorts per shift or area is stated.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 16,
+    "quote": "Personnel must be escorted in all areas after normal working hours.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 16,
+    "quote": "Calculation of costs will be based on average hourly rate of security officer for",
     "state": "found"
    }
   ]
  },
  {
   "list": "blind",
-  "item": 34,
-  "question": "Is blast-resistant, forced-entry-resistant or laminated security glazing required at the entrance or any elevation?",
-  "state": "idle",
-  "why": "Nothing calls for security glazing. Existing windows remain, and entrance glass is fully specified as ordinary GL-1 and GL-2 units.",
+  "item": 28,
+  "question": "Who supplies, installs and programs card readers, intercom, cameras, intrusion alarms and electrified door hardware at the new entrance, and is there a mandated NRC vendor?",
+  "state": "open",
+  "why": "E003 gives door security hardware to an unnamed security contractor, while Section 08 71 00 puts strikes and request-to-exit in the hardware supply.",
   "evidence": [
-   {
-    "file": 1,
-    "page": 163,
-    "quote": "Non Insulating Glass Units (GL-2): 6mm clear tempered",
-    "state": "found"
-   },
    {
     "file": 2,
-    "page": 4,
-    "quote": "EXISTING EXTERIOR WINDOW, TO REMAIN.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 8,
-  "question": "Is abatement of asbestos, lead, PCB-containing sealants and mould included in the base price, and if so what quantities and abatement classification are to be carried? How will newly discovered materials be paid?",
-  "state": "answered",
-  "why": "Abatement is a listed division of the bid; the survey gives materials and risk classes, excluding PCBs and mould. Unknown contamination is paid under GC6.4.",
-  "evidence": [
-   {
-    "file": 3,
-    "page": 74,
-    "quote": "1 Abatement",
-    "state": "found"
+    "page": 33,
+    "quote": "PROVIDE BACK BOX AND 21mmC UP TO CEILING SPACE FOR NEW DOOR SECURITY HARDWARE SUPPLIED AND INSTALLED BY SECURITY CONTRACTOR.",
+    "state": "picture only"
    },
    {
     "file": 1,
-    "page": 301,
-    "quote": "Should demolition, \ndisturbance, or repair be required of more than one (1) square metre of friable ACM, High-Risk \nabatement procedures are required.",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 38,
-    "quote": "Except as may be otherwise provided for in the Contract, the provisions of GC6.4, \"Determination of Price\", shall\napply to any additional work made necessary because of a contaminated site condition.",
+    "page": 160,
+    "quote": "Electric Strike: HES 1006",
     "state": "found"
    }
   ]
@@ -151,60 +229,18 @@
   "item": 1,
   "question": "Please issue an abatement specification for work on the asbestos stucco. State the required risk level for paint removal, anchor drilling and cutting, the permitted paint removal method, the elevations or areas that count as 1950s stucco, and whether air monitoring and clearance are by the Contractor or NRC.",
   "state": "open",
-  "why": "There is no abatement section. Paint removal method, risk level for drilling the stucco, and air monitoring and clearance responsibility are not stated.",
+  "why": "No abatement section exists. The survey gives general risk levels but no paint removal method or responsibility for air monitoring and clearance.",
   "evidence": [
-   {
-    "file": 2,
-    "page": 7,
-    "quote": "CAREFULLY REMOVE EXISTING EXTERIOR PAINTED FINISH, ONLY, TO EXPOSE EXISTING STUCCO FINISH ON CEMENTITIOUS BASE-COAT. REFER TO DESIGNATED SUBSTANCES REPORT.",
-    "state": "found"
-   },
    {
     "file": 1,
     "page": 297,
-    "quote": "Friable (when disturbed) stucco finish on the walls of the 1950s structure was confirmed \nto contain 1-3% Chrysotile asbestos",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 37,
-  "question": "Is building envelope commissioning required, and what contractor participation and documentation must be included?",
-  "state": "idle",
-  "why": "No envelope commissioning is called for. The only integrated testing covers the fire alarm and CHEXIT door; EIFS quality is controlled by mock-up.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 276,
-    "quote": "Removal and reinstatement of one (1) CHEXIT delayed \negress system on the inner vestibule door at the main entrance.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 20,
-  "question": "What requirements apply to temporary interior partitions and weather-tight closures at openings, including maximum time an opening may remain exposed and required thermal and security performance?",
-  "state": "answered",
-  "why": "Sections 01 56 00 and 02 41 19 require continuous weather-tight, lockable enclosures designed for wind and snow, insulated where heating is needed.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 51,
-    "quote": "Maintain weather protection for the full duration of the work.",
+    "quote": "Friable (when disturbed) stucco finish on the walls of the 1950s structure was confirmed",
     "state": "found"
    },
    {
-    "file": 1,
-    "page": 52,
-    "quote": "Provide weather tight closures to unfinished door and window openings, tops of shafts \nand other openings in floors and roofs.",
-    "state": "found"
-   },
-   {
-    "file": 1,
-    "page": 94,
-    "quote": "Where heating or cooling is needed and permanent enclosure is not complete, \nprovide insulated temporary enclosures.",
+    "file": 2,
+    "page": 7,
+    "quote": "X1 CAREFULLY REMOVE EXISTING EXTERIOR PAINTED FINISH, ONLY, TO EXPOSE EXISTING STUCCO FINISH ON CEMENTITIOUS BASE-COAT. REFER TO DESIGNATED SUBSTANCES REPORT.",
     "state": "found"
    }
   ]
@@ -214,12 +250,12 @@
   "item": 48,
   "question": "Is balancing by a certified agency required for the reinstated fans? If so, which systems, and what are the design flows or must pre-demolition readings be taken?",
   "state": "answered",
-  "why": "Section 23 05 93 requires each system balanced by an AABC and NEBB certified company. Design flows are not listed.",
+  "why": "Section 23 05 93 requires an AABC and NEBB certified company to test and balance each system. Design flows are not listed.",
   "evidence": [
    {
     "file": 1,
     "page": 203,
-    "quote": "Agency Qualifications: Company certified by AABC and certified by NEBB specializing in the \ntesting, adjusting, and balancing of systems specified in this Section.",
+    "quote": "Agency Qualifications: Company certified by AABC and certified by NEBB specializing in the",
     "state": "found"
    },
    {
@@ -231,52 +267,103 @@
   ]
  },
  {
-  "list": "sonnet",
-  "item": 86,
-  "question": "What Ministry of Labour approval document is expected, or is an Ontario engineer's design and inspection certificate sufficient?",
-  "state": "open",
-  "why": "The specification demands Ministry of Labour scaffold approval and documentation, but never says which document, or whether an engineer's certificate suffices.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 87,
-    "quote": "Provide scaffold approval through the Ontario Ministry of Labour to ensure compliance \nand provide documentation to the Departmental Representative of said compliance.",
-    "state": "found"
-   }
-  ]
- },
- {
   "list": "blind",
-  "item": 27,
-  "question": "Does Building M-10 have a FHBRO or other heritage designation that imposes restrictions, mock-up approvals or specialist trade qualifications on the envelope and entrance work?",
-  "state": "idle",
-  "why": "No heritage designation, restriction, approval or specialist qualification appears anywhere; the documents treat this as ordinary re-cladding.",
+  "item": 8,
+  "question": "What temporary exit, barrier-free access, covered walkway and wayfinding provisions must the contractor supply while the main entrance is under construction?",
+  "state": "answered",
+  "why": "Contractor supplies covered, signed and lit walkways, protected entrances and alternative routes. Exits stay clear unless the Departmental Representative permits otherwise.",
   "evidence": [
    {
     "file": 1,
-    "page": 12,
-    "quote": "Work of this Contract comprises the exterior envelope and main entrance renewal of \nNRC building M-10",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 40,
-  "question": "Please specify these three products, including spray foam type, any thermal barrier required and fire performance.",
-  "state": "open",
-  "why": "Spray foam, semi-rigid insulation and non-paper-faced sheathing appear only as drawing notes; no section gives type, thermal barrier or fire performance.",
-  "evidence": [
-   {
-    "file": 2,
-    "page": 13,
-    "quote": "NEW 75mm THICK SPRAY FOAM INSULATION CONTINUOUS COVER.",
+    "page": 51,
+    "quote": "Erect and maintain pedestrian walkways including roof and side covers, complete with",
     "state": "found"
    },
    {
+    "file": 1,
+    "page": 51,
+    "quote": "Provide temporary protective enclosures over building entrances and exits to protect",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 13,
+    "quote": "Provide alternative routes for personnel and vehicular traffic.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 21,
+    "quote": "Building exit routes must not be obstructed in any way without special permission from",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 3,
+  "question": "Are security devices, conduit, and wiring to be removed and reinstalled by the contractor, or by the owner",
+  "state": "open",
+  "why": "Drawings assign relocation to a \"security contractor\" but never say whether NRC or the bidder engages that contractor.",
+  "evidence": [
+   {
     "file": 2,
+    "page": 32,
+    "quote": "SECURITY CAMERAS ARE SHOWN FOR REFERENCE ONLY TO BE RELOCATED BY SECURITY CONTRACTOR.",
+    "state": "picture only"
+   },
+   {
+    "file": 2,
+    "page": 32,
+    "quote": "COIL WIRING SAFELY IN CEILING SPACE FOR RELOCATION BY SECURITY CONTRACTOR.",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 2,
+  "question": "Are any permits required for encroachment of roads and driveways? Are any temporary roads required?",
+  "state": "answered",
+  "why": "Lane closures need written approval from the Departmental Representative and AHJ. Contractor obtains permits and builds any access roads necessary.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 48,
+    "quote": "Close lanes of road only after receipt of written approval from Departmental",
+    "state": "found"
+   },
+   {
+    "file": 3,
+    "page": 25,
+    "quote": "Unless stipulated otherwise in the Contract, the Contractor shall obtain and maintain all permits, certificates,",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 46,
+    "quote": "Construct access and haul roads necessary.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 73,
+  "question": "Please list the operations restricted to evenings or weekends, any vibration or noise limits for laboratories, and any blackout periods.",
+  "state": "answered",
+  "why": "Mechanical and electrical service interruptions go after hours, preferably weekends; normal hours are 8:00 to 16:30. No vibration limits or blackouts are listed.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 15,
+    "quote": "interruptions after normal working hours of occupants, preferably on weekends.",
+    "state": "found"
+   },
+   {
+    "file": 1,
     "page": 16,
-    "quote": "NEW SEMI-RIGID INSULATION TO FILL VOID WHERE BLOCK MASONRY/STUCCO WAS REMOVED.",
+    "quote": "Normal working hours on the NRC property are from 8:00 to 16:30 hours, Monday to",
     "state": "found"
    }
   ]
@@ -284,20 +371,41 @@
  {
   "list": "blind",
   "item": 53,
-  "question": "Under the Policy on Reciprocal Procurement, what proof of Canadian Supplier status is required, and does the restriction extend to subcontractors, manufacturers and materials such as curtain wall components?",
-  "state": "answered",
-  "why": "Proof is the Appendix 4 declaration with place-of-business address. The test applies to the bidder and joint venture members, not subcontractors or materials.",
+  "question": "What are the review times for shop drawings and submittals from NRC and its consultants, especially given the short schedule?",
+  "state": "open",
+  "why": "Only structural shop drawings have a review time, 5 working days. No time is given for architectural, mechanical, electrical or NRC review.",
   "evidence": [
    {
-    "file": 3,
-    "page": 75,
-    "quote": "For the purpose of determining the location of a BIDDER’S place of business for eligibility under the Policy on\nReciprocal Procurement, Canada will only use the address(es) provided in this declaration.",
+    "file": 2,
+    "page": 20,
+    "quote": "CONTRACTOR SHALL ALLOW FOR A 5 WORKING DAY TURN AROUND TIME FOR STRUCTURAL CONSULTANT TO REVIEW THE SHOP DRAWINGS.",
     "state": "found"
    },
    {
-    "file": 3,
-    "page": 8,
-    "quote": "\"Canadian Contractor\" means a contractor that has a place of business in Canada where it conducts activities on a\npermanent basis",
+    "file": 1,
+    "page": 27,
+    "quote": "Do not proceed with Work affected by submittal until review is complete.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 9,
+  "question": "Could you provide the asphalt structure and specifications?",
+  "state": "open",
+  "why": "Drawings show only new asphalt on granular base. Thicknesses and mix are missing, and the asphalt section cited in Traffic Control is not included.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 12,
+    "quote": "NEW ASPHALT PATH ON NEW",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 48,
+    "quote": "Place and compact asphalt concrete pavement in accordance with Section 32 12",
     "state": "found"
    }
   ]
@@ -307,7 +415,7 @@
   "item": 13,
   "question": "Are all three ladders FRP, and which have cages? Who supplies the brackets, knife plates and fasteners, and are these stainless or galvanized steel?",
   "state": "answered",
-  "why": "Ladders are FRP; A601 shows a cage only on ladder #2. Section 05 50 00 covers brackets in 316 stainless, and specifications govern over drawings.",
+  "why": "Section 06 61 02 makes the ladders FRP; A601 shows a cage only on Ladder #2. Steel plates are Grade 316 stainless.",
   "evidence": [
    {
     "file": 1,
@@ -318,7 +426,7 @@
    {
     "file": 2,
     "page": 16,
-    "quote": "NEW LADDER CAGE.",
+    "quote": "N11 NEW LADDER CAGE.",
     "state": "found"
    },
    {
@@ -326,32 +434,26 @@
     "page": 126,
     "quote": "Steel angles, plates, pipes: Grade 316, stainless steel per ASTM A276.",
     "state": "found"
-   },
-   {
-    "file": 1,
-    "page": 132,
-    "quote": "All fasteners used in the ladder system are to be 316 SS.",
-    "state": "found"
    }
   ]
  },
  {
   "list": "blind",
   "item": 15,
-  "question": "Is there a named basis-of-design curtain wall, window and entrance system, and will equivalents be accepted? What is the deadline and process for requesting approval of alternates?",
-  "state": "answered",
-  "why": "Kawneer doors are named with approved equals allowed; alternates need technical data ten days before closing. There is no curtain wall or new window.",
+  "question": "How will repairs to concealed deterioration of masonry, concrete, steel framing, sheathing or lintels be measured and paid: unit prices, cash allowance or change order?",
+  "state": "open",
+  "why": "Concrete restoration is measured in square metres, yet the bid form takes one total with no unit prices or allowance.",
   "evidence": [
    {
     "file": 1,
-    "page": 152,
-    "quote": "Acceptable product or approved equal: Kawneer Insulclad 560",
+    "page": 103,
+    "quote": "Concrete restoration and coating will be measured in square metres.",
     "state": "found"
    },
    {
     "file": 3,
-    "page": 17,
-    "quote": "alternative materials may be considered provided full\ntechnical data is received in writing by the Contracting Officer at least ten (10) calendar days prior to the solicitation\nclosing date.",
+    "page": 71,
+    "quote": "The Bidder offers to Canada to perform and complete the Work for the above named project in accordance with the Bid",
     "state": "found"
    }
   ]
@@ -359,20 +461,26 @@
  {
   "list": "blind",
   "item": 50,
-  "question": "What insurance types and limits are required, including builder's risk, pollution or asbestos liability, and wrap-up liability?",
+  "question": "What mandatory experience, certifications or manufacturer approvals are required of the bidder and key subcontractors, such as heritage masonry, curtain wall or abatement, and must evidence be submitted with the bid?",
   "state": "answered",
-  "why": "Annex C sets commercial general liability limits and builder's risk at contract value. Pollution, asbestos liability and wrap-up policies are not required.",
+  "why": "Trade sections set qualifications, including certified EIFS applicators and concrete repair experience. Evidence is due before contract signing or work, not with the bid.",
   "evidence": [
    {
-    "file": 3,
-    "page": 82,
-    "quote": "(a) $5,000,000 Each Occurrence Limit;\n(b) $10,000,000 General Aggregate Limit per policy year if the policy contains a General Aggregate; and\n(c) $5,000,000 Products/Completed Operations Aggregate Limit.",
+    "file": 1,
+    "page": 140,
+    "quote": "Installation of exterior insulation and finish wall system by applicators certified",
     "state": "found"
    },
    {
-    "file": 3,
-    "page": 82,
-    "quote": "The policy must have a limit that is not less than the sum of the contract value plus the declared value (if any)",
+    "file": 1,
+    "page": 104,
+    "quote": "Minimum three (3) years documented experience and approved by the",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 103,
+    "quote": "Submit a list of 3 jobs of a similar nature that the Contractor has completed within the",
     "state": "found"
    }
   ]
@@ -382,19 +490,28 @@
   "item": 34,
   "question": "Please specify the power transfer model and quantity for each door, and who supplies and wires them.",
   "state": "open",
-  "why": "A1000 shows electrical power transfers, but Section 08 71 00's hardware lists omit them; no model is given and supply responsibility is unclear.",
+  "why": "A1000 shows and schedules power transfers, but no model is given and Section 08 71 00 omits them from both door sets.",
   "evidence": [
    {
     "file": 2,
     "page": 19,
     "quote": "ELECTRICAL POWER TRANSFER (EPT)",
     "state": "found"
-   },
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 6,
+  "question": "Who is the contractor that currently provides fire alarm services to the building, and who is the contractor who currently provides security services to the building?",
+  "state": "open",
+  "why": "The package names the existing fire alarm system as Edwards EST-3 but not the current fire alarm or security service contractors.",
+  "evidence": [
    {
-    "file": 2,
-    "page": 33,
-    "quote": "ALL DEVICES AND WIRING BY SECURITY CONTRACTOR.",
-    "state": "picture only"
+    "file": 1,
+    "page": 259,
+    "quote": "Existing system is Edwards EST-3.",
+    "state": "found"
    }
   ]
  },
@@ -408,13 +525,13 @@
    {
     "file": 1,
     "page": 142,
-    "quote": "Self-tapping masonry anchors, stainless steel 6mm diameter, minimum 25 mm \npenetration into substrate, 38 mm washers, nylon sheath.",
+    "quote": "Self-tapping masonry anchors, stainless steel 6mm diameter, minimum 25 mm",
     "state": "found"
    },
    {
     "file": 1,
     "page": 145,
-    "quote": "install insulation anchors to spacing and pattern recommended by \nEIFS manufacturer.",
+    "quote": "Insulation anchors: install insulation anchors to spacing and pattern recommended by",
     "state": "found"
    }
   ]

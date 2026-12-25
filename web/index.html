@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Question Period</title>
-<meta name="description" content="A test for AI that reviews construction drawings and specifications. The answer key is what bidders really asked on 28 closed Canadian tenders.">
+<meta name="description" content="A test for AI that reviews construction drawings and specifications. The answer key is what bidders really asked on 32 closed Canadian tenders.">
 <meta property="og:title" content="Question Period">
-<meta property="og:description" content="An AI read 28 closed Canadian tenders as they were first issued. The answer key is what bidders really asked.">
+<meta property="og:description" content="An AI read 32 closed Canadian tenders as they were first issued. The answer key is what bidders really asked.">
 <meta property="og:image" content="https://roboht.github.io/question-period/card.png">
 <meta property="og:url" content="https://roboht.github.io/question-period/">
 <meta name="twitter:card" content="summary_large_image">
@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<p class="came" id="came" hidden>You followed a link to an earlier page of mine that ranked 738 conflicts. They were made up, and the ranking read the answer off the question, so I took it down on December 25, 2026. This page replaces it. <a href="https://github.com/RobOHt/rfi-triage-lab#readme">What was wrong</a></p>
+<p class="came" id="came" hidden>You followed a link to an earlier page of mine that ranked 738 conflicts. A script of mine had made them up, and the ranking read the answer off the question, so I took it down on December 25, 2026. This page replaces it. <a href="https://github.com/RobOHt/rfi-triage-lab#readme">What was wrong</a></p>
 <header class="band top">
   <div class="wide">
     <nav aria-label="Sections">
@@ -26,8 +26,8 @@
       <a href="#method">Method</a>
       <a href="https://github.com/RobOHt/question-period">Code and data</a>
     </nav>
-    <h1>Every closed tender comes with an answer key</h1>
-    <p class="lede">Before a public tender closes, bidders send in questions and the owner publishes the answers. So I gave a model the drawings and specifications of 28 closed Canadian tenders as they were first issued, had it list what a bidder would need to ask, and checked the list against what bidders went on to ask.</p>
+    <h1>Closed tenders come with an answer key</h1>
+    <p class="lede">Before a public tender closes, bidders send in questions and the owner publishes the answers. So I gave a model the drawings and specifications of 32 closed Canadian tenders as they were first issued, had it list what a bidder would need to ask, and compared the list with what bidders went on to ask.</p>
   </div>
 </header>
 
@@ -40,6 +40,7 @@
 <section class="band" id="findings">
   <div class="wide">
     <h2 data-n="headline"></h2>
+    <p class="lede" id="marking"></p>
     <p id="problem" class="note" role="alert" hidden></p>
     <div class="figures" id="figures"></div>
   </div>
@@ -66,15 +67,15 @@
 
 <section class="band" id="tender">
   <div class="wide">
-    <h2>Look through any of the 28</h2>
+    <h2>Look through any of the 32</h2>
     <div class="pick">
       <label for="which">Tender, with the questions about gaps that the list raised<select id="which"></select></label>
       <label for="sort">Sort the list by<select id="sort"></select></label>
     </div>
     <p class="note" id="facts"></p>
     <div class="sheet">
-      <div><h3 id="list-title"></h3><ol class="rows" id="list"></ol></div>
-      <div><h3 id="asked-title"></h3><ol class="rows" id="asked"></ol></div>
+      <div><h3 id="list-title"></h3><ol class="rows" id="list"></ol><button class="more" id="list-more" hidden></button></div>
+      <div><h3 id="asked-title"></h3><ol class="rows" id="asked"></ol><button class="more" id="asked-more" hidden></button></div>
     </div>
   </div>
 </section>
@@ -85,22 +86,27 @@
     <div class="columns">
       <div>
         <h3>The tenders</h3>
-        <p>Federal construction jobs on CanadaBuys that were published and closed in 2026, with 3 to 50 drawing sheets, 60 to 450 other pages and at least eight questions answered in public. That left 28, of which 16 are building jobs and 12 are civil work such as a weir, a bridge and a watermain. Defence, police and prison work was left out. The files of the first day are the package, and everything that came later is the answer key.</p>
+        <p>Federal construction jobs on CanadaBuys that were published and closed in 2026, with 3 to 50 drawing sheets, 60 to 450 other pages and at least eight questions answered in public. That gave 32, of which 16 are building jobs and 16 are civil work such as a weir, a bridge and a watermain. Defence, police and prison work was left out. The files of the first day are the package, and everything that came later is the answer key.</p>
         <h3>The lists</h3>
-        <p>Claude Sonnet 5.6 got every page as text and every drawing sheet as a picture, cut in four when a large sheet holds little text. In five turns it listed what a bidder would have to ask. Every item quotes the page it comes from, and code looked every quote up. The other list was written by the same model from the title and the notice alone.</p>
+        <p>Claude Sonnet 5.6 got every page as text and every drawing sheet as a picture, cut in four when a large sheet holds little text. In five turns it listed what a bidder would have to ask. The other list was written by the same model from the title and the notice alone.</p>
+        <h3>The marking</h3>
+        <p id="key"></p>
+        <p>A judge compared each list with the questions twice, and Claude Opus 5.6 then looked at every match again. Both saw only the title and the question of an item, because there the two kinds of list look alike.</p>
+        <h3>The evidence</h3>
+        <p id="evidence"></p>
         <h3>Could it have known the answers?</h3>
         <p id="dates"></p>
-        <h3>The marking</h3>
-        <p>Two models labelled each question as a gap in the documents, as answered by the documents, or as something else, and agreed on 705 of 751. A judge compared each list with the questions twice, and Claude Opus 5.6 then looked at every match again without knowing which list it came from. The sample, the prompts and the measures were <a href="https://github.com/RobOHt/question-period/blob/main/PROTOCOL.md">written down first</a>, with later changes listed there.</p>
+        <h3>What was planned and what came later</h3>
+        <p>The sample, the prompts and the main measures were <a href="https://github.com/RobOHt/question-period/blob/main/PROTOCOL.md">written down before any model saw a package</a>. The table by topic, the check of what still has to be asked, the two passes and the split by date were added after the first lists were in. A review of the first version then found mistakes, so the marking was done again. Everything that changed is listed there.</p>
       </div>
       <div>
         <h3>What it cannot tell you</h3>
         <ul>
           <li>No estimator has checked any of this. The labels, the matches and the ratings all come from models.</li>
           <li>Bidders ask about what worries them and keep quiet about what gives them an edge. A point that nobody raised can still be right, and expensive.</li>
-          <li>The sort by who pays follows the four buckets of <a href="https://provision.com/blog/how-to-triage-700-ai-flagged-conflicts">a post by Provision</a>. The post says that the answer depends on how you package the trades and on your scope letters, and the model that filled the buckets knew neither. I also put missing sizes and products into the third bucket, which the post does not mention.</li>
+          <li>The two sorts by who pays follow <a href="https://provision.com/blog/how-to-triage-700-ai-flagged-conflicts">a post by Provision</a> that leaves the money to an estimator, because it depends on how the trades are packaged and on the scope letters. The model that filled the buckets knew neither. I also put missing sizes and products into the third bucket, which the post does not mention.</li>
           <li>Some of the bidders' questions read as if a model had helped to write them, so a match is not always two minds arriving at the same point.</li>
-          <li>All 28 are federal jobs, most of them repairs and replacements, and the largest package has 45 drawing sheets.</li>
+          <li>All 32 are federal jobs, most of them repairs and replacements, and the largest package has 45 drawing sheets.</li>
         </ul>
         <h3>Mark your own list</h3>
         <p>Export the findings of any tool for one of these tenders as a CSV with a column called title, detail or question, best first. This says how many of the bidders' questions it raised and how far down they are. The RFI log of a closed private job works as the answer key too, as a CSV with the columns question and answer.</p>

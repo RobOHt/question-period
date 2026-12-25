@@ -1,10 +1,234 @@
 [
  {
+  "list": "blind",
+  "item": 11,
+  "question": "Does plumbing replacement stop at the fixture rough-ins, or does it include supply, drain and vent piping back to the risers or mains?",
+  "state": "answered",
+  "why": "M02 note 3 requires new supply, drain and vent piping, not only rough-ins; the riser details show sizes and connections to existing risers.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 8,
+    "quote": "PROVIDE NEW FIXTURES AND DOMESTIC COLD, HOT, SANITARY DRAIN, AND VENT PIPING TO EXISTING WASHROOMS 1102 AND 1062 AS REQUIRED AND AS INDICATED ON DRAWING 6962-M01.",
+    "state": "picture only"
+   },
+   {
+    "file": 1,
+    "page": 7,
+    "quote": "REFER TO RISER DIAGRAMS ON DETAILS 2-M02, 3-M02 FOR PIPING SIZES AND CONNECTIONS.",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 49,
+  "question": "Are any municipal building or plumbing permits or fees required on this federal property, and who pays for them?",
+  "state": "answered",
+  "why": "GC1.8 makes the Contractor obtain all permits and tender municipal building permit fees as if the owner were not Canada.",
+  "evidence": [
+   {
+    "file": 5,
+    "page": 19,
+    "quote": "Unless stipulated otherwise in the Contract, the Contractor shall obtain and maintain all permits, certificates, licences, registrations and authorizations required for the lawful performance of the Work.",
+    "state": "found"
+   },
+   {
+    "file": 5,
+    "page": 19,
+    "quote": "the Contractor shall tender to a municipal authority an amount equal to all fees and charges that would be lawfully payable to that municipal authority in respect of building permits",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 8,
+  "question": "Do we need a performance bond for this project? There is no details regarding bonding.",
+  "state": "open",
+  "why": "No document states whether a performance bond is required. SI11 mentions securities at bid closing but none are identified, and GC9 is absent.",
+  "evidence": [
+   {
+    "file": 5,
+    "page": 7,
+    "quote": "That certifications and securities required at bid closing are included.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 10,
+  "question": "Where can I find the requirement for a bid bond?",
+  "state": "open",
+  "why": "No bid bond requirement or waiver appears anywhere, yet SI11 refers to securities required at bid closing without defining them.",
+  "evidence": [
+   {
+    "file": 5,
+    "page": 7,
+    "quote": "That certifications and securities required at bid closing are included.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 24,
+  "question": "What is the new floor finish, and how is existing floor removal and substrate levelling or sloping to drains to be priced?",
+  "state": "open",
+  "why": "Drawings keep and refinish the existing terrazzo; the demolition specification says demolish it ready for a new finish, which is never specified.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 2,
+    "quote": "EXISTING TERRAZZO FLOOR TO REMAIN. EXISTING SURFACE TO BE CLEANED AND REFINISHED PER TTMAC GENERAL CLEANING AND MAINTENANCE GUIDELINES.",
+    "state": "picture only"
+   },
+   {
+    "file": 2,
+    "page": 38,
+    "quote": "Demolish existing terrazzo floor finishes. Remove existing terrazzo finish to the greatest extent possible using mechanical scraping tools",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 3,
+  "question": "In regards to the renovations, what is the preferred schedule to renovate each bathroom? Can two be done at the same time?",
+  "state": "answered",
+  "why": "The work is phased: basement first, then 1062, then 1102 only after 1062 is substantially complete. The two are not done together.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 6,
+    "quote": "Tasks will be Substantially complete to the satisfaction of the Departmental Representative in the areas of 1062, prior to beginning any Construction in this Phase.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 7,
+  "question": "Who is the FA contractor?",
+  "state": "open",
+  "why": "No fire alarm contractor is named in the drawings, the specifications or the tender terms.",
+  "evidence": []
+ },
+ {
+  "list": "sonnet",
+  "item": 59,
+  "question": "Confirm whether bid security or performance and labour and material payment bonds are required, and if so their form and amount.",
+  "state": "open",
+  "why": "The package neither requires nor waives bid security or bonds, and gives no form or amount. SI11 only mentions unspecified securities.",
+  "evidence": [
+   {
+    "file": 5,
+    "page": 7,
+    "quote": "That certifications and securities required at bid closing are included.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 60,
+  "question": "What site-specific safety plan, COR or WSIB documentation and training certificates must be submitted before mobilization, and is a full-time site superintendent required?",
+  "state": "answered",
+  "why": "A site-specific safety plan, workers' compensation evidence before starting and a superintendent on site during working hours are required. COR is not requested.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 17,
+    "quote": "Following a project and site hazard assessment, the Contractor shall develop a Site Specific Safety Plan based on the following minimum requirements.",
+    "state": "found"
+   },
+   {
+    "file": 5,
+    "page": 20,
+    "quote": "Prior to commencement of Work, at the time of Substantial Performance of the Work, and prior to issuance of the Certificate of Completion, the Contractor shall provide evidence of compliance with workers' compensation legislation",
+    "state": "found"
+   },
+   {
+    "file": 5,
+    "page": 25,
+    "quote": "The Contractor shall keep the Superintendent at the Work site during working hours until the Work has reached completion.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 46,
+  "question": "Are all branch drains, vents and water lines to be replaced back to the risers, including those in the basement ceiling? Mark the tie-in points and say whether the branch isolation valves are existing and working or new.",
+  "state": "open",
+  "why": "Piping is only \"as required\"; basement-ceiling replacement limits and tie-in points are not marked, and the isolation valves' status and condition are not stated.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 8,
+    "quote": "PROVIDE NEW FIXTURES AND DOMESTIC COLD, HOT, SANITARY DRAIN, AND VENT PIPING TO EXISTING WASHROOMS 1102 AND 1062 AS REQUIRED AND AS INDICATED ON DRAWING 6962-M01.",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 30,
+  "question": "Are thermostatic mixing valves required at lavatories, and is existing hot water supply and recirculation adequate and to remain?",
+  "state": "answered",
+  "why": "The fixture schedule requires a thermostatic mixing valve with each LS1 faucet; existing hot water and recirculation risers are shown as existing.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 7,
+    "quote": "TOTO MODEL T28S11ET#CP: STANDARD-R TOUCHLESS FAUCET, WITH ECOPOWER CONTROLLER AND THERMOSTATIC MIXING VALVE (OR APPROVED EQUIVALENT)",
+    "state": "picture only"
+   },
+   {
+    "file": 1,
+    "page": 7,
+    "quote": "EXISTING DOMESTIC COLD, HOT, RECIRCULATION, SANITARY WASTE, VENT, AND STORM WATER RISER PIPING UP TO FLOOR ABOVE.",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 6,
+  "question": "Who is responsible for paying the FA bypass?",
+  "state": "open",
+  "why": "The fire safety section requires authorization for fire alarm shutdowns but never says who performs or pays for a bypass.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 19,
+    "quote": "DO NOT OBSTRUCT OR SHUT OFF FIRE PROTECTION EQUIPMENT OR SYSTEMS",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 39,
+  "question": "Are sprinkler heads to be added or relocated, and what are the drain-down procedures and costs?",
+  "state": "idle",
+  "why": "No sprinkler heads or sprinkler work are shown on any drawing, and the specifications have no fire suppression section.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 2,
+    "quote": "Division 22 – PLUMBING",
+    "state": "found"
+   }
+  ]
+ },
+ {
   "list": "sonnet",
   "item": 14,
   "question": "Confirm the mirror sizes, including whether the mirror over the vanity shelf differs from those over the lavatories.",
-  "state": "answered",
-  "why": "A02 dimensions the shelf mirror and lavatory mirrors alike, 551 x 1028 typical. A04's 575 x 1052 is the overall size including the edge frame.",
+  "state": "open",
+  "why": "The vanity shelf mirror is 551 x 1028 typical on A02 but 575 x 1052 on A04, and no frame is specified to explain it.",
   "evidence": [
    {
     "file": 1,
@@ -17,272 +241,17 @@
     "page": 3,
     "quote": "1028 TYP.",
     "state": "picture only"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 30,
-  "question": "How should concealed damage to substrates, framing or slab be priced: by unit rate, cash allowance or change order?",
-  "state": "answered",
-  "why": "No unit rates or allowances are requested. Extra work is ordered as a change and priced under GC6.4.",
-  "evidence": [
-   {
-    "file": 5,
-    "page": 39,
-    "quote": "If anything done or omitted by the Contractor pursuant to an order increases or decreases the cost of the Work to\nthe Contractor, payment for the work shall be made in accordance with GC6.4, \"Determination of Price\".",
-    "state": "found"
-   },
-   {
-    "file": 5,
-    "page": 40,
-    "quote": "If a Lump Sum Arrangement applies to the Contract or a part thereof, the price of any change shall be the\naggregate estimated cost of labour, Plant and Material that is required for the change as agreed upon in writing by\nthe Contractor and Canada plus an allowance",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 8,
-  "question": "Is Ainsworth's work to be carried in the bid price (as a subcontractor or cash allowance) or paid directly by NRC? Are new radiator control valves, actuators, controllers and EMCS programming required, and by whom?",
-  "state": "open",
-  "why": "Thermostats and wiring are assigned to Ainsworth, but nothing says who pays Ainsworth or who supplies valves, controllers and programming.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 7,
-    "quote": "NEW DDC-CONTROLLED THERMOSTAT, BY AINSWORTH, TO CONNECT TO EXISTING HOT WATER RADIATORS IN ROOMS 1102 AND 1062, TYPICAL OF 2.",
-    "state": "picture only"
-   },
-   {
-    "file": 2,
-    "page": 211,
-    "quote": "Associated existing hot water radiator control valve \nto open via MCU.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 59,
-  "question": "Confirm whether bid security or performance and labour and material payment bonds are required, and if so their form and amount.",
-  "state": "open",
-  "why": "SI11 mentions securities required at bid closing, but no clause states whether bonds are needed, or their form or amount.",
-  "evidence": [
-   {
-    "file": 5,
-    "page": 7,
-    "quote": "That certifications and securities required at bid closing are included.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 48,
-  "question": "Is there on-site space for material storage and a site office, and how large is it?",
-  "state": "open",
-  "why": "Contractor must erect a site office and store in designated areas, but no location, availability or size is given.",
-  "evidence": [
-   {
-    "file": 2,
-    "page": 9,
-    "quote": "Contractor to erect a temporary site office at his own\nexpense.",
-    "state": "found"
-   },
-   {
-    "file": 2,
-    "page": 9,
-    "quote": "Locate all temporary structures, equipment, storage, etc., to\nthe designated areas.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 79,
-  "question": "Is other work, including on 1067C or Room 62, planned during the contract period, and does it share access, shutdowns or safety responsibility?",
-  "state": "open",
-  "why": "The substances report says 62 and 1067C will also be refitted, but the tender covers only 1062 and 1102. Timing and interfaces are not stated.",
-  "evidence": [
-   {
-    "file": 3,
-    "page": 7,
-    "quote": "The Project Area included Washrooms #62, #1062, #1067C, and #1102.",
-    "state": "found"
-   },
-   {
-    "file": 2,
-    "page": 3,
-    "quote": "Work under this contract covers the refurbishment of two\nwashrooms in the Council's Building S-77",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 46,
-  "question": "Are all branch drains, vents and water lines to be replaced back to the risers, including those in the basement ceiling? Mark the tie-in points and say whether the branch isolation valves are existing and working or new.",
-  "state": "open",
-  "why": "Piping is only \"as required and as indicated\". Replacement limits, tie-in points and the status of the isolation valves are not stated.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 8,
-    "quote": "PROVIDE NEW FIXTURES AND DOMESTIC COLD, HOT, SANITARY DRAIN, AND VENT PIPING TO EXISTING WASHROOMS 1102 AND 1062 AS REQUIRED AND AS INDICATED ON DRAWING 6962-M01.",
-    "state": "picture only"
-   },
-   {
-    "file": 1,
-    "page": 7,
-    "quote": "PROVIDE SANITARY DRAIN AND DOMESTIC WATER PIPING AS REQUIRED AND AS SPECIFIED.",
-    "state": "picture only"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 60,
-  "question": "Is the warranty the standard 12 months from substantial completion, or are extended warranties required for any products or assemblies?",
-  "state": "answered",
-  "why": "GC3.13 sets 12 months from Substantial Performance, or from completion for outstanding items. No product section sets a longer warranty; any extended ones are assigned to Canada.",
-  "evidence": [
-   {
-    "file": 5,
-    "page": 31,
-    "quote": "rectify and make good any defect or fault that appears in the Work or comes to the attention of Canada\nwith respect to those parts of the Work accepted in connection with the Certificate of Substantial\nPerformance within 12 months from the date of Substantial Performance",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 26,
-  "question": "What toilet partition material and mounting style are required (e.g. solid phenolic, stainless steel; floor or ceiling mounted)?",
-  "state": "answered",
-  "why": "The new partition is compact laminate with headrail, on floor posts and flanges. Existing marble partitions remain, with new birch doors.",
-  "evidence": [
-   {
-    "file": 2,
-    "page": 75,
-    "quote": "CGS for partition panels, pilasters and headrails:",
-    "state": "found"
    },
    {
     "file": 1,
     "page": 5,
-    "quote": "NEW LAMINATE STALL SUPPORT POSTS AND FLANGES. TO MATCH EXISTING.",
+    "quote": "575",
     "state": "picture only"
    },
    {
     "file": 1,
     "page": 5,
-    "quote": "EXITING MARBLE STALL PARTITIONS TO REMAIN.",
-    "state": "picture only"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 53,
-  "question": "Are the posts and flanges for the new 1062 stall new or reused, and of what material and finish? What bracing is required?",
-  "state": "open",
-  "why": "A04 note 10 calls for new posts matching existing, but elevation 2 tags the new stall's post with note 3, restore in place.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 5,
-    "quote": "NEW LAMINATE STALL SUPPORT POSTS AND FLANGES. TO MATCH EXISTING.",
-    "state": "picture only"
-   },
-   {
-    "file": 1,
-    "page": 5,
-    "quote": "STALL SUPPORT POSTS AND FLANGES. POSTS AND FLANGES TO BE CLEANED AND RESTORED IN PLACE.",
-    "state": "picture only"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 11,
-  "question": "Where existing heritage finishes must be restored or matched, what are the specified materials and is a qualified heritage conservation subcontractor required?",
-  "state": "answered",
-  "why": "Repairs use materials identical to existing, or the closest visual match. Trades must be proficient in Federal Heritage Building work; no conservation subcontractor is specified.",
-  "evidence": [
-   {
-    "file": 2,
-    "page": 36,
-    "quote": "Use repair materials identical to existing materials:",
-    "state": "found"
-   },
-   {
-    "file": 2,
-    "page": 10,
-    "quote": "Contractor to ensure that they have obtained all required\ntrades proficient in performing the tasks that are required\nfor this work and performing the required tasks within a\nFederal Heritage Building",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 49,
-  "question": "Where may a waste bin and contractor vehicles be parked, and are there fees?",
-  "state": "open",
-  "why": "Parking is limited to undefined \"designated areas\" and bin location is left to later consultation. Fees are not mentioned.",
-  "evidence": [
-   {
-    "file": 2,
-    "page": 9,
-    "quote": "Restrict parking to the designated areas.",
-    "state": "found"
-   },
-   {
-    "file": 2,
-    "page": 21,
-    "quote": "Consult with the Departmental Representative to\ndetermine an acceptable safe location for any\ncontainers",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 24,
-  "question": "What is the deadline and procedure for submitting equivalent products for approval before bid closing?",
-  "state": "open",
-  "why": "Deadlines and recipients conflict: ten working days to the Departmental Representative, or ten calendar days to the Contracting Officer.",
-  "evidence": [
-   {
-    "file": 2,
-    "page": 4,
-    "quote": "make a written application to the\nDepartmental Representative during the tender period, not\nlater than ten (10) working days before tender closing.",
-    "state": "found"
-   },
-   {
-    "file": 5,
-    "page": 13,
-    "quote": "technical data is received in writing by the Contracting Officer at least ten (10) calendar days prior to the solicitation\nclosing date.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 39,
-  "question": "Are fire alarm devices to be added or relocated, and must a specific vendor do the connection and verification?",
-  "state": "idle",
-  "why": "No fire alarm devices are shown to be added or relocated. The only electrical sheet covers lighting and sensor switches; fire alarm text is generic.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 1,
-    "quote": "6962-E01: ELECTRICAL - LIGHTING",
-    "state": "found"
-   },
-   {
-    "file": 1,
-    "page": 6,
-    "quote": "REPLACE EXISTING SENSOR SWITCH WITH 0~10V DIMMING DUAL TECHNOLOGY SENSOR SWITCH TO NEW LIGHTS",
+    "quote": "1052",
     "state": "picture only"
    }
   ]
@@ -292,7 +261,7 @@
   "item": 40,
   "question": "Is balancing limited to the new grilles in 1102 and 1062, or must the whole riser, including other floors, be measured before and after? Are existing airflow readings available?",
   "state": "answered",
-  "why": "Balancing notes apply only to 1102, at 150 CFM, and 1062, at 200 CFM. No balancing is called for on other floors.",
+  "why": "The notes limit balancing to the four new grilles, totalling 150 CFM in 1102 and 200 CFM in 1062. No other floors are assigned.",
   "evidence": [
    {
     "file": 1,
@@ -305,6 +274,138 @@
     "page": 8,
     "quote": "EXISTING WASHROOM 1062. BALANCE TOTAL EXHAUST AIRFLOW TO 200 CFM AS INDICATED.",
     "state": "picture only"
+   },
+   {
+    "file": 1,
+    "page": 7,
+    "quote": "BALANCE EXHAUST AIR FLOWS AS PER SCHEDULE.",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 26,
+  "question": "Is wall tile full height or wainscot only, and are existing walls to be stripped to studs or masonry or tiled over prepared substrate?",
+  "state": "answered",
+  "why": "Tile is wainscot only, 1219 mm high. Existing tile is removed, with wall removal coordinated for blocking, so it is not tiled over.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 2,
+    "quote": "DENOTES APPROXIMATE EXTENT OF WALL TILE TO BE REMOVED. TILE TO APPROX. 1219 A.F.F.",
+    "state": "picture only"
+   },
+   {
+    "file": 1,
+    "page": 4,
+    "quote": "1219 TYP.",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 79,
+  "question": "Is other work, including on 1067C or Room 62, planned during the contract period, and does it share access, shutdowns or safety responsibility?",
+  "state": "open",
+  "why": "The hazardous materials report says 62 and 1067C will also be refitted, but the tender covers only 1062 and 1102 and gives no timing.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 7,
+    "quote": "The Project Area included Washrooms #62, #1062, #1067C, and #1102.",
+    "state": "found"
+   },
+   {
+    "file": 4,
+    "page": 1,
+    "quote": "all work required for renovation of washrooms 1062 and 1102 at S77",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 48,
+  "question": "Will NRC provide temporary power and water at no charge, and from where?",
+  "state": "answered",
+  "why": "NRC makes power available in the area and water if required; the Contractor pays for connections and distribution.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 9,
+    "quote": "A source of temporary power will be made available in the area. Bear all costs to make connections to the power source and perform distribution on site.",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 10,
+    "quote": "A source of temporary water will be made available if required.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 1,
+  "question": "Drawing 6962-A01 Note 10 makes reference to Drawing 6962-A05 regarding the new wood stall doors. The drawings online only go up to A04.",
+  "state": "answered",
+  "why": "The drawing list ends at A04, so A05 is a wrong reference. A01 note 1 and sheet A04 give the stall door details.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 3,
+    "quote": "6962-A04: Elevations & Details.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 2,
+    "quote": "RETAIN EXISTING HARDWARE FOR RE-USE ON NEW STALL DOORS. REFER TO SHEET 6962-A04 FOR MORE INFORMATION.",
+    "state": "picture only"
+   },
+   {
+    "file": 1,
+    "page": 5,
+    "quote": "NEW SOLID BIRCH PANEL STALL DOORS. DOORS TO BE HUNG IN LOCATIONS OF REMOVED DOORS USING EXISTING MOUNTING HARDWARE AND FASTENINGS.",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 53,
+  "question": "Are the posts and flanges for the new 1062 stall new or reused, and of what material and finish? What bracing is required?",
+  "state": "open",
+  "why": "The 1062 elevation tags all posts note 3, restore in place, while untagged note 10 calls for new posts. Material and bracing are not given.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 5,
+    "quote": "STALL SUPPORT POSTS AND FLANGES. POSTS AND FLANGES TO BE CLEANED AND RESTORED IN PLACE.",
+    "state": "picture only"
+   },
+   {
+    "file": 1,
+    "page": 5,
+    "quote": "NEW LAMINATE STALL SUPPORT POSTS AND FLANGES. TO MATCH EXISTING.",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 8,
+  "question": "Is Ainsworth's work to be carried in the bid price (as a subcontractor or cash allowance) or paid directly by NRC? Are new radiator control valves, actuators, controllers and EMCS programming required, and by whom?",
+  "state": "open",
+  "why": "M01 assigns thermostats and wiring to Ainsworth but does not say who pays, or who supplies valves, controllers and programming.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 7,
+    "quote": "NEW DDC-CONTROLLED THERMOSTAT, BY AINSWORTH, TO CONNECT TO EXISTING HOT WATER RADIATORS IN ROOMS 1102 AND 1062, TYPICAL OF 2.",
+    "state": "picture only"
    }
   ]
  },
@@ -313,7 +414,7 @@
   "item": 78,
   "question": "List every contractor that must be used, the scope reserved to each, their contacts, and whether their costs go in the bid.",
   "state": "open",
-  "why": "Ainsworth and the NRC locksmith are named, and locksmith costs are the contractor's. Ainsworth's cost responsibility, full scope and all contacts are missing.",
+  "why": "Ainsworth and Lister Lock are named, and keying is at Contractor's cost, but Ainsworth's payment, contacts and a complete list are missing.",
   "evidence": [
    {
     "file": 1,
@@ -323,8 +424,14 @@
    },
    {
     "file": 2,
+    "page": 93,
+    "quote": "Cylinders: Medeco, keyed to NRC key plan M19CA5 by Lister Lock.",
+    "state": "found"
+   },
+   {
+    "file": 2,
     "page": 92,
-    "quote": "Contractor will be responsible to carry all associated costs\nfor cylinders and keying of same with NRC bonded standing\noffer locksmith.",
+    "quote": "Contractor will be responsible to carry all associated costs for cylinders and keying of same with NRC bonded standing offer locksmith.",
     "state": "found"
    }
   ]
@@ -332,21 +439,27 @@
  {
   "list": "blind",
   "item": 35,
-  "question": "Are existing radiators or heaters in these rooms to be retained, refinished, relocated or replaced, and does this require draining the heating system?",
+  "question": "Which electrical panel serves the washrooms, does it have spare breaker capacity, and is any panel work required?",
   "state": "answered",
-  "why": "Existing hot water radiators stay and are connected to new thermostats. No relocation, replacement or refinishing is shown.",
+  "why": "E01 labels circuits LP14-4 for 1102 and LP27-4 for 1062. New lights reuse the existing circuits, so no new breaker or panel work is shown.",
   "evidence": [
    {
     "file": 1,
-    "page": 7,
-    "quote": "NEW DDC-CONTROLLED THERMOSTAT, BY AINSWORTH, TO CONNECT TO EXISTING HOT WATER RADIATORS IN ROOMS 1102 AND 1062, TYPICAL OF 2.",
+    "page": 6,
+    "quote": "LP14-4",
     "state": "picture only"
    },
    {
-    "file": 2,
-    "page": 211,
-    "quote": "Existing hot water radiators, rooms 1062 and 1102, in heating \nseason:",
-    "state": "found"
+    "file": 1,
+    "page": 6,
+    "quote": "LP27-4",
+    "state": "picture only"
+   },
+   {
+    "file": 1,
+    "page": 6,
+    "quote": "PROVIDE WIRING AND CONNECTION TO EXISTING LIGHTING CIRCUIT.",
+    "state": "picture only"
    }
   ]
  },
@@ -355,7 +468,7 @@
   "item": 24,
   "question": "Confirm that M02 details 2 and 3 apply to Rooms 1102 and 1062 and that 6952-E01 is the correct electrical sheet for this project.",
   "state": "answered",
-  "why": "Details 2 and 3 box the work as 1102 and 1062, and note 3 confirms it. The E01 title block names this project; the odd numbers are typos.",
+  "why": "The work boxes in details 2 and 3 are labelled 1102 and 1062, and E01's title block names this project. The wrong titles are clerical.",
   "evidence": [
    {
     "file": 1,
@@ -382,7 +495,7 @@
   "item": 36,
   "question": "How many soap dispensers are to be installed in 1062 and in 1102?",
   "state": "open",
-  "why": "The specification gives one per two basins, so one in 1062, but A03 shows two there. For 1102's three basins, A02 shows two.",
+  "why": "The specification gives one per two washbasins, so one for the two basins in 1062, but A01 and A03 show two there.",
   "evidence": [
    {
     "file": 2,
@@ -395,39 +508,48 @@
     "page": 4,
     "quote": "NEW WALL MOUNTED SOAP DISPENSER, SUPPLIED BY CLIENT, INSTALLED AS PART OF THIS CONTRACT.",
     "state": "picture only"
-   },
-   {
-    "file": 1,
-    "page": 3,
-    "quote": "NEW WALL MOUNTED SOAP DISPENSER, SUPPLIED BY CLIENT, INSTALLED AS PART OF THIS CONTRACT.",
-    "state": "picture only"
    }
   ]
  },
  {
   "list": "blind",
   "item": 28,
-  "question": "What is the extent and height of new wall tile or panels, and what tile size and allowance apply?",
+  "question": "How will concealed conditions such as deteriorated substrates, rotted framing or unforeseen services be compensated: change orders or unit prices?",
   "state": "answered",
-  "why": "Elevations show tile extent to 1219 mm high. Field and accent tile is 75 x 150 x 8 mm, Olympia standard; no cash allowance is set.",
+  "why": "Changes are made by written order and priced under GC6.4 as agreed cost plus allowance. Minor interferences are at no extra cost.",
   "evidence": [
    {
-    "file": 2,
-    "page": 107,
-    "quote": "WT1 General Field: to CAN/CGSB-75.1, Type 5, 75 x 150\nx 8mm size, glazed surface, solid white colour",
+    "file": 5,
+    "page": 39,
+    "quote": "If anything done or omitted by the Contractor pursuant to an order increases or decreases the cost of the Work to the Contractor, payment for the work shall be made in accordance with GC6.4, \"Determination of Price\".",
     "state": "found"
    },
    {
-    "file": 1,
-    "page": 4,
-    "quote": "1219 TYP.",
-    "state": "picture only"
+    "file": 5,
+    "page": 40,
+    "quote": "the price of any change shall be the aggregate estimated cost of labour, Plant and Material that is required for the change as agreed upon in writing by the Contractor and Canada plus an allowance",
+    "state": "found"
    },
    {
-    "file": 1,
-    "page": 3,
-    "quote": "NEW SUBWAY TILE. REFER TO SPECIFICATIONS.",
-    "state": "picture only"
+    "file": 2,
+    "page": 12,
+    "quote": "provide offsets, bends or reroute the services to suit job conditions at no extra cost.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 5,
+  "question": "Is a building permit required? If so, who pays for it?",
+  "state": "answered",
+  "why": "GC1.8 has the Contractor obtain all required permits and tender building permit fees to the municipality before starting work.",
+  "evidence": [
+   {
+    "file": 5,
+    "page": 19,
+    "quote": "Prior to the commencement of the Work at the site, the Contractor shall tender to a municipal authority an amount equal to all fees and charges that would be lawfully payable to that municipal authority in respect of building permits as if the Work were being performed for an owner other than Canada.",
+    "state": "found"
    }
   ]
  }

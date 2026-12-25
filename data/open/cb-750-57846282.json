@@ -1,10 +1,130 @@
 [
  {
+  "list": "blind",
+  "item": 6,
+  "question": "If bedrock is sloping, irregular or higher than shown, is any rock removal required, and how will it and any change in mattress thickness or crib height be paid?",
+  "state": "answered",
+  "why": "Dredging stops at bedrock, with no Class A/B distinction. Mattress and cribwork are paid by measured cubic metre, so thickness and height changes are covered.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 2,
+    "quote": "AREA TO BE DREDGED 1 TO 1.5m TO BEDROCK",
+    "state": "picture only"
+   },
+   {
+    "file": 3,
+    "page": 293,
+    "quote": "There will be no distinction between Class “A” and Class “B” dredging in this contract.",
+    "state": "found"
+   },
+   {
+    "file": 3,
+    "page": 228,
+    "quote": "The supply and placement of rock mattress material will be measured by cubic metre (m3).",
+    "state": "found"
+   },
+   {
+    "file": 3,
+    "page": 235,
+    "quote": "Measure timber cribwork in cubic metres determined by product. Use following dimensions measured in place:",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 42,
+  "question": "How many shore power pedestals are required, of what make, receptacle ratings and metering, and are approved equivalents permitted?",
+  "state": "answered",
+  "why": "E3 shows three contractor-fabricated pedestals with every receptacle rating. No pedestal metering is shown, and the specification sets the procedure for equivalents.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 16,
+    "quote": "ELECTRICAL PEDESTAL #1, #2 & #3",
+    "state": "picture only"
+   },
+   {
+    "file": 1,
+    "page": 16,
+    "quote": "30 AMP, 120 VOLT MARINE GRADE TWISTLOCK SINGLE RECEPTACLE C/W YELLOW FIBERGLASS TYPE FD BOX, WEATHERPROOF COVER, MATCHING YELLOW PLUG & YELLOW RUBBER BOOT (2 SUCH).",
+    "state": "picture only"
+   },
+   {
+    "file": 1,
+    "page": 16,
+    "quote": "15 AMP, 120 VOLT MARINE GRADE STRAIGHT BLADE DUPLEX RECEPTACLE",
+    "state": "picture only"
+   },
+   {
+    "file": 3,
+    "page": 163,
+    "quote": "Where substitutions are to be submitted for materials bearing the clause \"or approved equal\", approval of the substitute item must be submitted to the Departmental Representative at least TEN DAYS PRIOR to the closing date of the tender.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 44,
+  "question": "How many catch basins and outlet pipes are required, what are their sizes, materials and inverts, and do the outlets penetrate the cribwork?",
+  "state": "answered",
+  "why": "Three 1200 mm precast basins with 200 mm DR 35 PVC outlets. Inverts are on C4 and C6, and C11 details the cribwork penetration.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 76,
+    "quote": "Catch Basin Structures Unit 3",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 5,
+    "quote": "NEW CATCH BASIN TOP ELEV. +2.71m OUTLET INV. ELEV. +1.58m",
+    "state": "picture only"
+   },
+   {
+    "file": 1,
+    "page": 7,
+    "quote": "NEW OUTLET PIPE INVERT ELEV. +1.200m",
+    "state": "picture only"
+   },
+   {
+    "file": 1,
+    "page": 12,
+    "quote": "DETAIL - TYPICAL OUTLET PIPE ENTRY/EXIT AT CRIBWORK",
+    "state": "picture only"
+   },
+   {
+    "file": 3,
+    "page": 283,
+    "quote": "Pipe to be DR 35 Pipe and shall be certified to CSA B182.2.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 30,
+  "question": "Is a winter shutdown expected or permitted, and what protection of incomplete work is required during it?",
+  "state": "open",
+  "why": "The documents mention a short construction season and continuous work, but never say whether a winter shutdown is allowed or what protection it needs.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 20,
+    "quote": "Project Work on site is to commence as soon as possible with a continuous reasonable workforce unless otherwise agreed by Departmental Representative.",
+    "state": "found"
+   }
+  ]
+ },
+ {
   "list": "sonnet",
   "item": 66,
   "question": "Is a site visit a condition of bidding? If one is expected, how is access arranged?",
   "state": "answered",
-  "why": "SI03 says no site visit is required. Annex B only recommends one, after reviewing Section 01 35 28.",
+  "why": "SI03 states no site visit is required. The statement of work only recommends one, subject to reviewing the health and safety section first.",
   "evidence": [
    {
     "file": 2,
@@ -22,21 +142,57 @@
  },
  {
   "list": "sonnet",
-  "item": 6,
-  "question": "Is any jib crane foundation part of this contract? If so, please provide its location, dimensions, reinforcing and anchors, and say where it is to be priced.",
+  "item": 22,
+  "question": "Is 2600 kg/m3 meant as the density of the stone itself rather than the in-place density of the ballast? Please restate the requirement.",
   "state": "open",
-  "why": "Section 03 30 00 includes jib crane foundations, but drawings show only an existing crane, with no foundation detail, location or pay item.",
+  "why": "The specification calls 2600 kg/m3 an in-place dry density, which graded 250-400 mm stone with voids cannot reach. Nothing clarifies the intent.",
   "evidence": [
    {
     "file": 3,
-    "page": 129,
-    "quote": "reinforced concrete wharf deck, jib crane foundations and the reinforced concrete slab on grade.",
+    "page": 239,
+    "quote": "Dry density in place: minimum 2600 kg per cubic meter.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 56,
+  "question": "What bid security, performance bond, labour and material payment bond and insurance amounts are required?",
+  "state": "answered",
+  "why": "Bid security is 10 percent, performance and payment bonds 50 percent each (or 20 percent deposit), and insurance limits are in Annex A.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 12,
+    "quote": "in an amount that is equal to not less than 10 percent of the bid amount",
     "state": "found"
    },
    {
+    "file": 2,
+    "page": 67,
+    "quote": "A performance bond and a labour and material payment bond each in an amount that is equal to not less than 50 percent of the Contract Amount (excluding applicable tax(es)).",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 81,
+    "quote": "$5,000,000 Each Occurrence Limit;",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 7,
+  "question": "Is any additional information available regarding the depth of the soil beneath the existing cribwork?",
+  "state": "open",
+  "why": "Drawings say the crib bottom elevation is unknown and may not be on bedrock. The 1983 boreholes do not give soil depth beneath the cribs.",
+  "evidence": [
+   {
     "file": 1,
-    "page": 15,
-    "quote": "EXISTING JIB CRANE",
+    "page": 3,
+    "quote": "BOTTOM ELEVATION OF EXISTING CRIBWORK IS UNKNOWN. IT MAY NOT BE FOUNDED ON BEDROCK AND CARE SHALL BE TAKEN SO AS TO NOT UNDERMINE AS PART OF DREDGING WORK.",
     "state": "picture only"
    }
   ]
@@ -44,27 +200,75 @@
  {
   "list": "blind",
   "item": 34,
-  "question": "What are the asphalt area, thickness, lift and mix type, and is a minimum tonnage or distant plant mobilization acceptable within the schedule?",
+  "question": "Are there seasonal restrictions on placing and curing concrete or asphalt, and are cold weather protection costs included in the unit rates?",
   "state": "answered",
-  "why": "Area is 2100 m2, 80 mm thick in two 40 mm lifts. Section 32 12 16 gives the lower and surface course mix requirements.",
+  "why": "Limits are by temperature, not season: concrete protection at or below 5°C, asphalt only above 5°C. Cold weather costs are in the unit prices.",
   "evidence": [
    {
-    "file": 2,
-    "page": 75,
-    "quote": "3 32 12 16 Asphalt Pavement m2 2100",
+    "file": 3,
+    "page": 140,
+    "quote": "When air temperature is at or below 5°C or when there is a probability of its falling to that limit within 24 hours of placing",
+    "state": "found"
+   },
+   {
+    "file": 3,
+    "page": 272,
+    "quote": "Place asphalt mixtures only when air temperature is above 5 degrees C.",
+    "state": "found"
+   },
+   {
+    "file": 3,
+    "page": 132,
+    "quote": "all factors, including cold weather placement, reinforcing steel, anchor bolts, joint filler for joints, cement, plant, and labour will be considered as being included in the unit price",
+    "state": "found"
+   },
+   {
+    "file": 3,
+    "page": 261,
+    "quote": "asphalt bituminous tack coat, compaction, cold weather, asphalt, aggregates, saw cutting, and all plant, labour and materials is inclusive in the above price.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 9,
+  "question": "Which berths and areas must stay operational for fishing vessels during construction, especially in the fishing season, and are there periods when work must stop or be restricted?",
+  "state": "open",
+  "why": "Documents only require non-interference and coordination with the Harbour Authority. No berths to stay open or restricted periods are identified.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 298,
+    "quote": "Plan and execute Work in manner that will not interfere with fishing operations, marine operations, or construction activities at wharf site, or access to wharves by land or water.",
+    "state": "found"
+   },
+   {
+    "file": 3,
+    "page": 304,
+    "quote": "during periods when no dredging is permitted. Contractor should contact the Harbour Authority to determine schedules of operations.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 13,
+  "question": "Section 2.1.5 of Specification 26 24 02 references Owner's metering; however, the single-line diagram does not identify any Owner's metering equipment. Please confirm whether Owner's metering is required for this project. If not, should the reference in Section 2.1.5 be interpreted as Utility metering?",
+  "state": "open",
+  "why": "The specification calls for Owner's metering separately from utility metering, but the E5 single line shows only new utility metering.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 183,
+    "quote": "Owners metering with all required CT’s.",
     "state": "found"
    },
    {
     "file": 1,
-    "page": 6,
-    "quote": "80mm ASPHALT (2-40mm COURSES)",
+    "page": 18,
+    "quote": "NEW UTILITY METERING",
     "state": "picture only"
-   },
-   {
-    "file": 3,
-    "page": 262,
-    "quote": "Performance graded asphalt cement: to AASHTO M320, grade PG 58 - 28",
-    "state": "found"
    }
   ]
  },
@@ -73,7 +277,7 @@
   "item": 10,
   "question": "Please give the sizes, number and as-built routing of the existing conduits from the shed to the Phase I deck end, and confirm they can take the conductors scheduled on E4.",
   "state": "answered",
-  "why": "Drawings give five conduits and approximate routing, and expressly make the contractor establish exact existing conduit sizes on site and supply adapters.",
+  "why": "E1 gives five conduits and approximate routing. E3 expressly makes the contractor confirm exact existing sizes on site and supply adapters.",
   "evidence": [
    {
     "file": 1,
@@ -83,117 +287,15 @@
    },
    {
     "file": 1,
+    "page": 14,
+    "quote": "APPROXIMATE ROUTING OF EXISTING CONDUIT TO REMAIN FOR RE-USE IN NEW LAYOUT.",
+    "state": "picture only"
+   },
+   {
+    "file": 1,
     "page": 16,
     "quote": "COORDINATE EXACT EXISTING CONDUIT SIZES ON SITE PRIOR TO ORDERING MATERIALS.",
     "state": "picture only"
-   },
-   {
-    "file": 1,
-    "page": 15,
-    "quote": "APPROXIMATE ROUTING OF EXISTING CONDUIT FROM PREVIOUS PHASE.",
-    "state": "picture only"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 30,
-  "question": "Is there an acceptable ready-mix supplier within haul time of the site, or are on-site batching and extended haul with retarders permitted?",
-  "state": "answered",
-  "why": "The contractor may use a certified ready-mix supplier or mix on site with tested trial mixes. Retarders are allowed to ASTM C494, subject to approval.",
-  "evidence": [
-   {
-    "file": 3,
-    "page": 134,
-    "quote": "When the Contractor wishes to mix concrete on site, identify the source of aggregates and submit samples",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 134,
-    "quote": "When the Contractor wishes to purchase concrete from a ready mix concrete supplier, submit a letter from the supplier",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 133,
-    "quote": "Concrete retarders: to ASTM C494/C494M.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 56,
-  "question": "Is there any price adjustment for fuel, timber, steel or asphalt cement if the work extends into a second season?",
-  "state": "answered",
-  "why": "GC5.3 rules out adjustment for labour, plant or material cost changes. Only tax and duty changes adjust the Contract Amount.",
-  "evidence": [
-   {
-    "file": 2,
-    "page": 42,
-    "quote": "The Contract Amount shall not be increased nor decreased by reason of any increase or decrease in the cost of the Work",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 44,
-  "question": "What diving inspections or hold points are required, and must the departmental representative witness mattress, crib seating and scour placement before work continues?",
-  "state": "answered",
-  "why": "Specifications require witnessed soundings, bottom approval before mattress, crib seat confirmation, and a narrated dive video of completed scour protection.",
-  "evidence": [
-   {
-    "file": 3,
-    "page": 231,
-    "quote": "Do not place mattress material until bottom area has been approved by Departmental Representative.",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 231,
-    "quote": "Sound area in presence of Departmental Representative before placing rock mattress material",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 240,
-    "quote": "Contractor to confirm with Departmental Representative that crib seat elevation is adequate for cribwork placement.",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 229,
-    "quote": "the contractor will provide a narrated diving video of the completed scour protection",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 9,
-  "question": "May existing ballast stone and excavated fill be reused as ballast or backfill, and must any items (cleats, fenders, light poles, hardware) be salvaged for DFO?",
-  "state": "answered",
-  "why": "Fill and ballast meeting specification may be reused. Removed electrical equipment goes to the owner; other demolished material becomes the contractor's.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 3,
-    "quote": "EXISTING FILL AND BALLAST STONE WHICH MEET THE CONTRACT SPECIFICATIONS MAY BE SALVAGED FOR REUSE.",
-    "state": "picture only"
-   },
-   {
-    "file": 1,
-    "page": 14,
-    "quote": "ALL EXISTING ELECTRICAL EQUIPMENT REMOVED TO BE TURNED OVER TO OWNER.",
-    "state": "picture only"
-   },
-   {
-    "file": 3,
-    "page": 116,
-    "quote": "All demolished materials, except materials designated to be reused, will become property of contractor",
-    "state": "found"
    }
   ]
  },
@@ -202,17 +304,11 @@
   "item": 76,
   "question": "Is the existing catch basin and its outlet serviceable, where does it discharge, and is any adjustment, repair or cleaning in the contract?",
   "state": "open",
-  "why": "Drawings only label the existing catch basin and grade new asphalt to it. Its condition, outlet, discharge point and any repair scope are not given.",
+  "why": "The basin is only labelled existing, with new pavement draining to it. Condition, outlet, discharge point and any adjustment or cleaning are not stated.",
   "evidence": [
    {
     "file": 1,
     "page": 4,
-    "quote": "EXISTING CATCH BASIN",
-    "state": "picture only"
-   },
-   {
-    "file": 1,
-    "page": 5,
     "quote": "EXISTING CATCH BASIN",
     "state": "picture only"
    }
@@ -223,7 +319,7 @@
   "item": 28,
   "question": "Are expansion joints required in the deck or slab on grade, including against existing concrete? If so, please give locations, detail and filler type.",
   "state": "open",
-  "why": "Specification calls for expansion joints and filler as indicated, but drawings detail only construction and control joints, with nothing at existing concrete.",
+  "why": "The specification requires expansion joints \"as indicated\" with filler, but drawings show only construction and control joints and nothing against existing concrete.",
   "evidence": [
    {
     "file": 3,
@@ -240,77 +336,59 @@
   ]
  },
  {
-  "list": "sonnet",
-  "item": 22,
-  "question": "Is 2600 kg/m3 meant as the density of the stone itself rather than the in-place density of the ballast? Please restate the requirement.",
-  "state": "open",
-  "why": "The specification sets 2600 kg/m3 as in-place dry density, unrealistic for 250-400 mm stone with voids. Nothing clarifies whether stone density is meant.",
-  "evidence": [
-   {
-    "file": 3,
-    "page": 239,
-    "quote": "Dry density in place: minimum 2600 kg per cubic meter.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 6,
-  "question": "Where can the demolished creosote or treated timber, ballast rock, concrete and asphalt be disposed of, what is the haul distance, and who pays tipping fees?",
-  "state": "answered",
-  "why": "Demolished material goes to provincially approved landfill sites. The contractor confirms site acceptance and pays permits and disposal fees; the owner tests treated wood.",
-  "evidence": [
-   {
-    "file": 3,
-    "page": 117,
-    "quote": "Contractor shall obtain and pay for all necessary permits and disposal fees for use of an approved waste disposal site.",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 117,
-    "quote": "dispose of all demolished materials at provincially approved landfill sites.",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 317,
-    "quote": "has approved the disposal of the creosote timber at an approved landfill",
-    "state": "found"
-   }
-  ]
- },
- {
   "list": "blind",
   "item": 38,
-  "question": "How many shore power pedestals are required, with what receptacle types, ampacities and metering, and are approved manufacturers or equivalents specified?",
-  "state": "answered",
-  "why": "E3 shows three pedestals, each with one 50A and one 30A 120/240V, two 30A 120V and one 15A duplex receptacle; Crouse Hinds or equal fittings.",
+  "question": "Who pays to replace precast blocks that are already damaged or unfit for reuse, and will a pre-removal condition survey be accepted as the record?",
+  "state": "open",
+  "why": "The specification says to replace damaged materials, but does not address blocks already unfit before removal or a condition survey.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 290,
+    "quote": "Replace damaged materials.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 6,
+  "question": "Is any jib crane foundation part of this contract? If so, please provide its location, dimensions, reinforcing and anchors, and say where it is to be priced.",
+  "state": "open",
+  "why": "The concrete specification includes jib crane foundations, but drawings show only an existing Phase I crane, with no new foundation detail or price item.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 129,
+    "quote": "reinforced concrete wharf deck, jib crane foundations and the reinforced concrete slab on grade.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 15,
+    "quote": "EXISTING JIB CRANE",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 3,
+  "question": "Plan E4, Detail “Service Elevation Detail”, includes a note regarding 1 bare #6 conductor extending below the low tide elevation. Please confirm how this conductor is to be routed from the electrical shed to the water. Is it to be installed in the existing conduit and exit through the existing pull box, or is it to be direct-buried in a separate trench to the water?",
+  "state": "open",
+  "why": "The conductor must run in conduit from the service to the seabed, but no route, conduit or trench is shown for it.",
   "evidence": [
    {
     "file": 1,
-    "page": 16,
-    "quote": "ELECTRICAL PEDESTAL #1, #2 & #3",
+    "page": 17,
+    "quote": "1 #6 BARE GROUND WIRE TO RUN TO A POINT 2.0M BELOW THE NORMAL LOW TIDE ELEVATION.",
     "state": "picture only"
    },
    {
-    "file": 1,
-    "page": 16,
-    "quote": "30 AMP, 120 VOLT MARINE GRADE TWISTLOCK SINGLE RECEPTACLE",
-    "state": "picture only"
-   },
-   {
-    "file": 1,
-    "page": 16,
-    "quote": "15 AMP, 120 VOLT MARINE GRADE STRAIGHT BLADE DUPLEX RECEPTACLE",
-    "state": "picture only"
-   },
-   {
-    "file": 1,
-    "page": 16,
-    "quote": "CAST \"CROUSE HINDS\" OR EQUAL",
-    "state": "picture only"
+    "file": 3,
+    "page": 171,
+    "quote": "Install copper grounding conductor run in conduit from electrical service to seabed.",
+    "state": "found"
    }
   ]
  },
@@ -319,7 +397,7 @@
   "item": 16,
   "question": "Are owner's metering and a surge suppressor required in DP-1? If so, please give their type and rating and show them on the single line diagram.",
   "state": "open",
-  "why": "Specification calls for owner's metering and checking a surge suppressor, but gives no type or rating. The single line shows only utility metering.",
+  "why": "The specification refers to Owner's metering and a surge suppressor without type or rating, and the E5 single line shows neither.",
   "evidence": [
    {
     "file": 3,
@@ -336,61 +414,34 @@
    {
     "file": 1,
     "page": 18,
-    "quote": "NEW UTILITY METERING",
+    "quote": "NEW SINGLE LINE DIAGRAM",
     "state": "picture only"
    }
   ]
  },
  {
   "list": "blind",
-  "item": 42,
-  "question": "What buried water, sewer, fuel, electrical or fish plant intake and outfall lines cross the work area, and who pays to protect or relocate them?",
-  "state": "answered",
-  "why": "Section 01 10 10 expressly makes the contractor locate service lines in the work area before starting, and protect, relocate or maintain active ones.",
-  "evidence": [
-   {
-    "file": 3,
-    "page": 15,
-    "quote": "Before commencing Work, establish location and extent of service lines in area of Work and notify Departmental Representative of findings.",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 16,
-    "quote": "Protect, relocate, or maintain existing active services as required.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
   "item": 29,
-  "question": "What are the concrete strength, CSA A23.1 exposure class, air content and any supplementary cementing material or corrosion inhibitor requirements for the deck and slab?",
+  "question": "Is any wave, storm surge or ice data available, and who carries the risk of storm or ice damage to partially completed cribs and fill?",
   "state": "answered",
-  "why": "Section 03 30 00 gives 35 MPa, class C1 without the chloride permeability requirement, 5-8% air and Type GU cement. No inhibitor is specified.",
+  "why": "The contractor must inform itself of sea conditions, protect the work from any cause, and repair environmentally damaged cribs at no extra cost.",
   "evidence": [
    {
     "file": 3,
-    "page": 134,
-    "quote": "Minimum compressive strength: 35 MPa at 28 days.",
+    "page": 300,
+    "quote": "Take necessary steps to become fully familiar with potential inclement weather and sea conditions in this area.",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 40,
+    "quote": "The Contractor shall protect the Work and its site against loss or damage from any cause",
     "state": "found"
    },
    {
     "file": 3,
-    "page": 134,
-    "quote": "Class of exposure: Cl with exception of requirementS for chloride ion permeability.",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 134,
-    "quote": "Air content: 5% to 8%.",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 134,
-    "quote": "Cement shall be Type GU.",
+    "page": 246,
+    "quote": "Repair or replace portion or entire crib at no additional cost if damaged by Work.",
     "state": "found"
    }
   ]
@@ -400,7 +451,7 @@
   "item": 39,
   "question": "Which floating plant eligibility rule applies? If a certificate is needed with the bid, please issue the referenced form PWGSC-TPSGC 2843.",
   "state": "open",
-  "why": "GI06 accepts EU and UK plant, but Section 35 20 23 accepts only Canadian or certified plant. The referenced form is not attached.",
+  "why": "GI06 accepts EU or UK registry with a licence; the dredging section accepts only Canadian plant or a certificate. The referenced form is not included.",
   "evidence": [
    {
     "file": 2,
@@ -411,13 +462,7 @@
    {
     "file": 3,
     "page": 299,
-    "quote": "to be of Canadian registry, make, or manufacture, or must receive certificate of qualification from Industry Canada",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 299,
-    "quote": "format of form PWGSC-TPSGC 2843 (06/2007) attached to the Bid and Acceptance Form",
+    "quote": "Requests for certification in format of form PWGSC-TPSGC 2843 (06/2007) attached to the Bid and Acceptance Form",
     "state": "found"
    }
   ]
@@ -427,24 +472,18 @@
   "item": 31,
   "question": "Please confirm the bedding thickness under the catch basins and the maximum mortar bed thickness.",
   "state": "answered",
-  "why": "C11 shows 300 mm bedding and 250 mm mortar, but specifications govern over drawings: 150 mm minimum bedding and 150 mm maximum mortar.",
+  "why": "C11 shows 300 mm bedding and 250 mm mortar; the specification says 150 mm minimum and 150 mm maximum. GC1.2.2 makes specifications govern.",
   "evidence": [
    {
     "file": 3,
     "page": 283,
-    "quote": "Set precast concrete base on 150 mm minimum of granular bedding",
+    "quote": "Set precast concrete base on 150 mm minimum of granular bedding compacted to",
     "state": "found"
    },
    {
     "file": 3,
     "page": 284,
-    "quote": "at least 25 millimetres but not more than 150 millimetres below the bottom of the frame and grate",
-    "state": "found"
-   },
-   {
-    "file": 2,
-    "page": 25,
-    "quote": "specifications shall govern over drawings",
+    "quote": "at least 25 millimetres but not more than 150 millimetres below the bottom of the frame and grate.",
     "state": "found"
    },
    {
@@ -452,6 +491,27 @@
     "page": 12,
     "quote": "CAST IN PLACE MORTAR BED (25mm MIN. TO 250mm MAX.)",
     "state": "picture only"
+   },
+   {
+    "file": 2,
+    "page": 25,
+    "quote": "specifications shall govern over drawings;",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 11,
+  "question": "The Government of Newfoundland and Labrador Permit to Alter a Body of Water included with the tender documents is dated January 18, 2023, and is valid for two years from the date of issuance. Please confirm that a valid permit will be in place for the Work.",
+  "state": "open",
+  "why": "The package records that the permit was issued, but nothing shows a renewal or extension covering work through March 2029.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 317,
+    "quote": "NLDECCM WRMD issued a Permit to Alter a Body of Water for dredging and infilling components of the project (Appendix B).",
+    "state": "found"
    }
   ]
  },
@@ -460,24 +520,18 @@
   "item": 11,
   "question": "Please confirm the feed conduit size for each of pedestals #1, #2 and #3 and the junction box entry to suit.",
   "state": "open",
-  "why": "E3's typical junction box shows a 53 mm feed for all pedestals, but E4 and E6 schedule 63 mm for pedestals #2 and #3.",
+  "why": "E4 and E6 give 53 mm for pedestal #1 and 63 mm for #2 and #3, but E3's typical junction box shows 53 mm.",
   "evidence": [
+   {
+    "file": 1,
+    "page": 17,
+    "quote": "5 #4 RW90 + 3 #3 RW90 + 4 #2 RW90 + 1 #2 TW GROUND IN 63mm RIGID PVC CONDUIT (PHASE II - NEW PEDESTAL #2)",
+    "state": "picture only"
+   },
    {
     "file": 1,
     "page": 16,
     "quote": "53mmØ CONDUIT FROM ELECTRICAL SHED.",
-    "state": "picture only"
-   },
-   {
-    "file": 1,
-    "page": 17,
-    "quote": "1 #2 TW GROUND IN 63mm RIGID PVC CONDUIT (PHASE II - NEW PEDESTAL #2)",
-    "state": "picture only"
-   },
-   {
-    "file": 1,
-    "page": 17,
-    "quote": "+ 1 #1 TW GROUND IN 63mm RIGID PVC CONDUIT (PHASE II - NEW PEDESTAL #3)",
     "state": "picture only"
    }
   ]
@@ -485,32 +539,95 @@
  {
   "list": "blind",
   "item": 28,
-  "question": "What survey control monuments and baseline will the owner provide, and what pre-construction and post-dredge surveys must the contractor perform?",
+  "question": "Can a current hydrographic survey, tidal datum and design water depths along the berth be provided?",
   "state": "answered",
-  "why": "C1 and C3 list monuments and control points. The contractor lays out from them and sounds after dredging and before and after mattress placement.",
+  "why": "C1 plots the August 2022 soundings, which the specification calls the most recent survey, and the datum is defined against CHS BM 2-1981.",
   "evidence": [
+   {
+    "file": 3,
+    "page": 299,
+    "quote": "Results of most recent soundings Survey are included on the drawings.",
+    "state": "found"
+   },
    {
     "file": 1,
     "page": 2,
-    "quote": "ALL SOUNDINGS & ELEVATIONS REFERRED TO CHS BM 2-1981 ELEV. +4.512m",
+    "quote": "SOUNDINGS TAKEN USING NAVISOUND 210 ECHO SOUNDER AND POSITIONED BY TRIMBLE R7 GNSS DIFFERENTIAL GPS POSITIONING SYSTEM ON AUGUST 9, 2022 BY PWGSC SURVEY CREW.",
     "state": "picture only"
    },
    {
     "file": 3,
-    "page": 306,
-    "quote": "Lay out Work from control points and baselines established by Departmental Representative.",
+    "page": 8,
+    "quote": "The datum used for this project is chart datum which is assumed to be 4.512m below CHS BM 2-1981",
     "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 5,
+  "question": "Drawing E1 indicates that existing Pedestals P#1 and P#2 are to be removed back to the source. However, the panel schedule on Drawing E6 shows the circuit serving Receptacle #1 on Existing Pedestal #1 connected to positions 30/32.\nPlease confirm the intended scope for these existing pedestals:\n1. Are P#1 and P#2 to be removed entirely?\n2. Are they to be retained and re-used?\n3. If retained, are they to be re-fed from Panel A to Panel B?\n4. Or should the circuit shown on the panel schedule be disregarded?\nPlease clarify to ensure the work is priced correctly.",
+  "state": "answered",
+  "why": "E1's two old-wharf pedestals are removed. E6 circuit 30/32 serves a different, Phase 1 pedestal, relocated from Panel A to Panel B.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 14,
+    "quote": "EXISTING PEDESTAL #1 TO BE REMOVED. REMOVE ALL ELECTRICAL DEVICES, WIRING AND CONDUIT BACK TO SOURCE.",
+    "state": "picture only"
+   },
+   {
+    "file": 1,
+    "page": 14,
+    "quote": "EXISTING PEDESTAL #2 TO BE REMOVED.",
+    "state": "picture only"
+   },
+   {
+    "file": 1,
+    "page": 19,
+    "quote": "PH-1 EX.PEDESTAL #1 (RECEPT. #1)",
+    "state": "picture only"
+   },
+   {
+    "file": 1,
+    "page": 19,
+    "quote": "INDICATES CONTRACTOR TO RELOCATE EXISTING CIRCUIT WITHIN PANEL 'A' TO NEW PANEL 'B'. CONNECT TO NEW CIRCUIT BREAKER.",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 1,
+  "question": "Can you advise on the existing condition of the conduits between the electrical shed and the existing pull box on the wharf? Are the conduits stubbed up above grade and capped outside, or do they already enter the electrical shed through LB-type conduit bodies? Any photographs of the existing site would also be appreciated, as we are unfortunately unable to attend a site visit at this time.",
+  "state": "open",
+  "why": "Drawings show only approximate conduit routing for re-use. Condition, termination at the shed and site photographs of it are not provided.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 14,
+    "quote": "APPROXIMATE ROUTING OF EXISTING CONDUIT TO REMAIN FOR RE-USE IN NEW LAYOUT.",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 4,
+  "question": "Please confirm whether a housekeeping pad is required for DP-1, or whether the panel may be wall-mounted (if feasible).",
+  "state": "answered",
+  "why": "E5 shows DP-1 standing on a 75 mm concrete pad. The specification allows wall-mounted or free-standing cubicles, and the drawing indicates the pad.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 18,
+    "quote": "75mm CONCRETE PAD",
+    "state": "picture only"
    },
    {
     "file": 3,
-    "page": 300,
-    "quote": "to sound areas immediately after dredging to verify grade depths have been attained.",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 228,
-    "quote": "sounding survey within the footprint specified for the rock mattress both before and after the placement of the rock mattress.",
+    "page": 183,
+    "quote": "Cubicles: wall-mounted, or free standing, dead front, size as indicated.",
     "state": "found"
    }
   ]

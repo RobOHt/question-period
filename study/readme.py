@@ -8,6 +8,7 @@ import subprocess
 import sys
 
 from .analyse import DATA, DEPTHS, load
+from .publish import key_facts
 
 ROOT = DATA.parent
 TOPICS = {
@@ -22,9 +23,10 @@ TOPICS = {
 NAMES = {
     "asked": "Chance that a bidder asks",
     "dollars": "Dollars at stake",
-    "written": "As the model wrote it",
+    "written": "The model's own order",
     "severity": "Severity",
-    "payer": "Who pays",
+    "passes": "Who pays, cleanup last and the rest by dollars, added later",
+    "payer": "Who pays, the four buckets one after the other",
 }
 
 
@@ -53,16 +55,7 @@ def values(results: dict) -> dict:
     c, o, noise = results["coverage"]["all"], results["orders"]["all"], results["noise"]
     gaps, tenders = c["gaps"], results["tenders"]["all"]
     n = gaps["questions"]
-    quotes = c["quotes"]
-    agree = sum(
-        a["about"] == b["about"]
-        for t in load(DATA / "tenders.json")
-        for a, b in zip(
-            load(DATA / "labels" / "claude-sonnet-5-6" / f"{t['ref']}.json"),
-            load(DATA / "labels" / "claude-opus-5-6" / f"{t['ref']}.json"),
-            strict=True,
-        )
-    )
+    facts = key_facts(results)
     ranked = sorted(NAMES, key=lambda k: -o[k]["20"]["share"])
     rows = [
         f"| {NAMES[k]} | " + " | ".join(percent(o[k][str(d)]["share"]) for d in DEPTHS) + " |" for k in ranked
@@ -77,21 +70,20 @@ def values(results: dict) -> dict:
             for long in ("conflict", "missing", "unclear")
         },
         "noise_drawn": noise["sonnet"]["drawn"],
-        "noise_read_open": percent(noise["sonnet"]["open"] / noise["sonnet"]["drawn"]),
-        "noise_blind_open": percent(noise["blind"]["open"] / noise["blind"]["drawn"]),
-        "quotes_found": quotes.get("found", 0) + quotes.get("in pieces", 0),
-        "quotes_missing": quotes.get("not found", 0) + quotes.get("no such page", 0),
-        "quotes_picture": quotes.get("picture only", 0),
-        "labels_agree": agree,
+        "noise_bidder_drawn": noise["bidder"]["drawn"],
+        "matched": round(c["items_matched"] / tenders),
+        "labels_agree": facts["agreed"],
         "read_minutes": round(c["minutes"]["sonnet"]),
         "orders_table": "\n".join(rows),
         "largest": max(t["sheets"] for t in load(DATA / "tenders.json")),
         "tests": tests(),
     }
-    out["quotes_checked"] = sum(
-        quotes.get(k, 0) for k in ("found", "in pieces", "other page", "not found", "no such page")
-    )
-    out["quotes_elsewhere"] = quotes.get("other page", 0)
+    for short, name in (("read", "sonnet"), ("blind", "blind"), ("bidder", "bidder")):
+        for state in ("open", "answered", "idle"):
+            out[f"noise_{short}_{state}"] = percent(noise[name][state] / noise[name]["drawn"])
+    out["settled"] = facts["settled"]
+    out["cites"] = facts["cites"]
+    out |= {f"cites_{k}": facts[k] for k in ("text", "recognized", "elsewhere", "unread", "missing", "seen")}
     out["topics_table"] = "\n".join(
         f"| {TOPICS[k]} | {row['questions']} | {percent(row['hits']['sonnet'] / row['questions'])}"
         f" | {percent(row['hits']['blind'] / row['questions'])} |"
@@ -100,6 +92,7 @@ def values(results: dict) -> dict:
     for name, part in (("late", "after"), ("early", "before")):
         row = c["dates"][part]
         out[name], out[f"{name}_pct"] = row["questions"], percent(row["hits"]["sonnet"] / row["questions"])
+        out[f"{name}_blind_pct"] = percent(row["hits"]["blind"] / row["questions"])
     for name in NAMES:
         out |= {f"{name}_{d}": percent(o[name][str(d)]["share"]) for d in DEPTHS}
     out |= {f"random_{d}": percent(o["random"][str(d)]) for d in DEPTHS}
@@ -107,10 +100,10 @@ def values(results: dict) -> dict:
         gap = results["orders"][part]["differences"]["payer - severity"]["20"]
         low, high = sorted(abs(round(100 * x)) for x in gap["interval"])
         out |= {f"gap_{part}": abs(round(100 * gap["points"])), f"low_{part}": low, f"high_{part}": high}
-    for b in "13":
-        bucket = o["buckets"][b]
-        out[f"bucket_{b}_items"] = round(bucket["items"] / tenders)
-        out[f"bucket_{b}_asked"] = percent(bucket["asked"] / bucket["items"])
+    buckets = o["buckets"]
+    out |= {f"bucket_{b}_asked": percent(buckets[b]["asked"] / buckets[b]["items"]) for b in "1234"}
+    rest = [buckets[b] for b in "123"]
+    out["bucket_rest_asked"] = percent(sum(b["asked"] for b in rest) / sum(b["items"] for b in rest))
     again = load(DATA / "judge_test.json")
     for short, name in (("read", "sonnet"), ("blind", "blind")):
         out[f"{short}_missed"] = n - gaps["hits"][name]
@@ -119,16 +112,17 @@ def values(results: dict) -> dict:
     for short, name in (("read", "sonnet"), ("blind", "blind"), ("small", "haiku")):
         out[f"{short}_hits_pct"] = percent(gaps["hits"][name] / n)
         out[f"{short}_named_pct"] = percent(gaps["named"][name] / n)
+        low, high = c["intervals"][f"hits {name}"]
+        out[f"{short}_hits_range"] = f"{percent(low)} to {percent(high)}"
         out[f"{short}_items"] = round(c["items"][name] / tenders)
         out[f"{short}_cost"] = f"{c['cost_usd'][name] / tenders:.2f}"
     return out
 
 
 def text() -> str:
-    results = load(DATA / "results.json")
-    known = values(results)
-    said = {f"{k}_words": v.format(**known) for k, v in words()["readme"].items()}
+    known = values(load(DATA / "results.json"))
     shown = {k: f"{v:,}" if isinstance(v, int) else v for k, v in known.items()}
+    said = {f"{k}_words": v.format(**shown) for k, v in words()["readme"].items()}
     return (ROOT / "study" / "README.template.md").read_text().format(**shown, **said)
 
 

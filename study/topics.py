@@ -66,20 +66,19 @@ def main(size: int = 84) -> None:
                 rows.append({"ref": t["ref"], "id": q["id"], "gap": labels[q["id"]]["gap"], **known})
     for name, model in (("topics", LARGE), ("topics_second", MAIN)):
         path = DATA / f"{name}.json"
-        if path.exists():
-            continue
-        order = random.Random(name).sample(rows, len(rows))
-        parts = [order[i : i + size] for i in range(0, len(order), size)]
+        out = load(path) if path.exists() else {}
+        fresh = [r for r in rows if str(r["id"]) not in out.get(r["ref"], {})]
+        random.Random(name).shuffle(fresh)
+        parts = [fresh[i : i + size] for i in range(0, len(fresh), size)]
         with ThreadPoolExecutor(6) as pool:
             done = list(pool.map(lambda part, model=model: sort(part, model), parts))
-        out: dict[str, dict[int, str]] = {}
         for part, (topics, _) in zip(parts, done, strict=True):
             for row, topic in zip(part, topics, strict=True):
-                out.setdefault(row["ref"], {})[row["id"]] = topic
-        save(path, {ref: dict(sorted(out[ref].items())) for ref in sorted(out)})
-        print(f"{model}: {len(rows)} gaps, ${sum(c for _, c in done):.2f}", file=sys.stderr)
+                out.setdefault(row["ref"], {})[str(row["id"])] = topic
+        save(path, {ref: dict(sorted(out[ref].items(), key=lambda x: int(x[0]))) for ref in sorted(out)})
+        print(f"{model}: {len(fresh)} gaps, ${sum(c for _, c in done):.2f}", file=sys.stderr)
     one, two = (load(DATA / f"{name}.json") for name in ("topics", "topics_second"))
-    same = sum(two[ref][q] == topic for ref, each in one.items() for q, topic in each.items())
+    same = sum(two[r["ref"]][str(r["id"])] == one[r["ref"]][str(r["id"])] for r in rows)
     print(f"both models chose the same topic for {same} of {len(rows)}")
 
 

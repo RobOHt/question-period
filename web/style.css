@@ -448,6 +448,12 @@ th.n {
 }
 
 /* One tender */
+.rows.short > li:nth-child(n + 21) {
+  display: none;
+}
+.more {
+  margin-top: 16px;
+}
 .pick {
   display: flex;
   flex-wrap: wrap;

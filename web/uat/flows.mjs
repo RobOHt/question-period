@@ -59,6 +59,9 @@ check(
     headline.includes(`${Math.round((all.hits.blind / all.questions) * 100)}%`),
   headline,
 );
+const range = all.questions && front.coverage.all.intervals["hits sonnet"].map((v) => Math.round(v * 100)).join(" and ");
+const marking = await page.locator("#marking").textContent();
+check("beside it stands who did the marking, and the range", marking.includes("no estimator") && marking.includes(range), range);
 check("nothing is wider than the screen", (await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0);
 await shot("1-open");
 for (let i = 0; i < pairs.length; i += 1) {
@@ -76,7 +79,7 @@ check("after the last pair comes the first", (await page.locator("#pair h2").tex
 
 // The orders
 await page.locator("#orders").scrollIntoViewIfNeeded();
-for (const [n, order] of ["written", "severity", "payer", "dollars", "asked"].entries()) {
+for (const [n, order] of ["written", "severity", "passes", "payer", "asked"].entries()) {
   await press(page.locator("#choice button").nth(n));
   const counts = (await texts(".strip > span")).join("|");
   const expected = front.tenders
@@ -117,12 +120,24 @@ check(
   (await page.locator("#asked > li").count()) === full.questions.length,
   `${full.items.length} items, ${full.questions.length} questions`,
 );
+const seen = (list) => page.locator(`#${list} > li`).evaluateAll((rows) => rows.filter((r) => r.offsetParent).length);
+check("a long list shows 20 rows first", (await seen("list")) === Math.min(20, full.items.length), `${await seen("list")}`);
+await press(page.locator("#list-more"));
+check(
+  "and all of them after a press",
+  (await seen("list")) === full.items.length && (await page.locator("#list-more").isHidden()),
+);
 for (const order of ["severity", "asked", "written"]) {
   await page.locator("#sort").selectOption(order);
   const first = full.items.find((i) => i.rank[order] === 1).title;
   check(`the list sorts by ${order}`, (await page.locator("#list .words").first().textContent()) === first, first);
 }
-const found = full.questions.find((q) => q.about === "gap" && q.read.length);
+const rank = (id) => full.items.find((i) => i.id === id).rank.written;
+const best = (q) => Math.min(...q.read.map(rank));
+const raised = full.questions.filter((q) => q.about === "gap" && q.read.length).sort((a, b) => best(a) - best(b));
+// one whose item stands below the fold, so that the link has to open the list
+const found = raised.slice(0, 20).find((q) => best(q) > 20) ?? raised[0];
+check("the list is folded again", (await seen("list")) === Math.min(20, full.items.length));
 await press(page.locator(`#question-${found.id} summary`));
 await press(page.locator(`#question-${found.id} .link`).first());
 await page.waitForTimeout(300);
@@ -132,9 +147,7 @@ const there = await page.evaluate(
     const box = row.getBoundingClientRect();
     return row.open && box.top < innerHeight && box.bottom > 0;
   },
-  [...found.read].sort(
-    (a, b) => full.items.find((i) => i.id === a).rank.written - full.items.find((i) => i.id === b).rank.written,
-  )[0],
+  [...found.read].sort((a, b) => rank(a) - rank(b))[0],
 );
 check("a question leads to the item that raised it", there);
 await shot("3-tender");

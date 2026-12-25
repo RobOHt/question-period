@@ -1,143 +1,147 @@
 {
  "1": {
-  "why": "Asks whether another manufacturer is acceptable.",
+  "why": "Asks whether another manufacturer is acceptable; answer adds it to the acceptable list.",
   "items": [
-   3
+   2
   ]
  },
  "2": {
-  "why": "Answer says forced draft was chosen so existing support and foundation can be reused.",
+  "why": "Explains the forced draft choice, which rests on reusing the existing support and foundation.",
   "items": [
-   12
+   3,
+   10
   ]
  },
  "3": {
-  "why": "Asks whether an alternative to the basis-of-design tower will be accepted.",
+  "why": "Induced draft alternative accepted, conditional on fitting the existing foundation and support.",
   "items": [
-   3
+   3,
+   2,
+   10
   ]
  },
  "4": {
-  "why": "Identifies the base building controls and water treatment contractors.",
+  "why": "Identifies the BAS controls vendor and the water treatment vendor.",
   "items": [
-   24,
-   27
+   19,
+   21
   ]
  },
  "5": {
-  "why": "No item asks whether a mechanical or electrical contractor may bid as prime.",
+  "why": "Who may bid as prime contractor is not raised by any item.",
   "items": []
  },
  "6": {
-  "why": "No item asks about the bid validity period.",
-  "items": []
- },
- "7": {
-  "why": "Concerns escort requirements and provision.",
+  "why": "Confirms the bid validity period.",
   "items": [
-   44
+   56
   ]
  },
+ "7": {
+  "why": "Concerns who provides and pays for escorts; no item asks this, and clearance requirements are not addressed.",
+  "items": []
+ },
  "8": {
-  "why": "Asks when the system can be shut down and replaced; answer also covers seasonal tower operation.",
+  "why": "Covers when the tower may be shut down and replaced, including weekend switchover hours.",
   "items": [
    5,
-   26
+   38
   ]
  },
  "9": {
-  "why": "Asks whether completion date moves for tower lead time.",
+  "why": "Asks whether the completion date will be extended because of equipment lead time.",
   "items": [
-   4
+   8,
+   7
   ]
  },
  "10": {
-  "why": "Asks whether manufacturer lead time delays justify schedule relief.",
+  "why": "Asks whether manufacturer lead-time delay entitles the contractor to relief on schedule.",
   "items": [
-   4
+   8
   ]
  },
  "11": {
-  "why": "Asks about late completion damages arising from lead time delay.",
+  "why": "Late-completion damages apply to delay caused by lead time.",
   "items": [
-   60,
-   4
+   51,
+   8
   ]
  },
  "12": {
-  "why": "Asks what BAS is installed and who the incumbent controls contractor is.",
+  "why": "Identifies the existing BAS and controls contractor.",
   "items": [
-   24
+   19
   ]
  },
  "13": {
-  "why": "Asks whether the incumbent controls contractor must be used.",
+  "why": "Requires the incumbent controls vendor for BAS work.",
   "items": [
-   24
+   19
   ]
  },
  "14": {
-  "why": "Asks for sequence of operation and points list.",
+  "why": "Asks for the BAS points list and control sequence.",
   "items": [
-   25
+   19
   ]
  },
  "15": {
-  "why": "Answer sets out the fan control sequence; no item asks about VFD communication interface or controller capacity.",
+  "why": "VFD-to-BAS interface and controller capacity fall under BAS integration.",
   "items": [
-   25
+   19
   ]
  },
  "16": {
-  "why": "No item covers the condenser water control valves being removed or retained.",
+  "why": "Control valve removal and arrangement is not raised; the piping item concerns isolation valves.",
   "items": []
  },
  "17": {
-  "why": "Covers completion date, shutdown duration, working hours and temporary cooling.",
+  "why": "Covers completion date, working hours, temporary cooling and shutdown restrictions.",
   "items": [
-   4,
-   5,
-   43,
-   6
+   7,
+   38,
+   6,
+   5
   ]
  },
  "18": {
-  "why": "Asks about crane access, laydown and security clearance.",
+  "why": "Asks about crane access and lifting, staging areas and security clearance.",
   "items": [
-   14,
-   44
+   13,
+   41,
+   40
   ]
  },
  "19": {
-  "why": "Answer restates the closing date and time with time zone.",
+  "why": "Answer restates the closing time as 2:00 pm CST, which settles the time zone item.",
   "items": [
-   55
+   53
   ]
  },
  "20": {
-  "why": "Concerns supply of spare parts.",
+  "why": "Confirms the spare parts to be provided.",
   "items": [
-   49
+   46
   ]
  },
  "21": {
   "why": "Asks whether vibration isolation is required.",
   "items": [
-   34
+   31
   ]
  },
  "22": {
-  "why": "Answer states whether CTI certification of thermal performance is required.",
-  "items": [
-   41
-  ]
+  "why": "FM Approval and CTI certification of the tower are not asked by any item.",
+  "items": []
  },
  "23": {
-  "why": "Alternative tower acceptance, with contractor bearing structural redesign and upgrade costs.",
+  "why": "Induced draft alternative, with structural upgrades and engineering at the contractor's cost.",
   "items": [
+   2,
    3,
-   13,
-   12
+   11,
+   10
   ]
  }
 }

@@ -1,21 +1,176 @@
 [
  {
   "list": "blind",
+  "item": 53,
+  "question": "Will the completion date be extended if dewatering is delayed, water levels are abnormally high or weather prevents work?",
+  "state": "open",
+  "why": "Winter costs are the bidder's risk, but nothing in the package says whether time is extended for weather, high water or dewatering delay.",
+  "evidence": []
+ },
+ {
+  "list": "blind",
   "item": 25,
-  "question": "What concrete exposure class, strength, air content and durability testing are required for the new wall elements?",
-  "state": "idle",
-  "why": "The new wall is treated-timber cribwork with stone ballast. No concrete wall elements are designed, so concrete exposure class and strength do not apply.",
+  "question": "What access route may be used to reach the downstream left bank, and what are its load, width and height limits for trucks and cranes?",
+  "state": "answered",
+  "why": "Access is via Migneault Street. The Contractor is expressly told to verify road adequacy and allowable load limits.",
   "evidence": [
    {
-    "file": 1,
-    "page": 5,
-    "quote": "TREATED-TIMBER RETAINING WALL",
+    "file": 2,
+    "page": 134,
+    "quote": "Access to the structure will be via Migneault Street, which runs",
     "state": "found"
    },
    {
     "file": 2,
-    "page": 130,
-    "quote": "Species: Douglas Fir treated.",
+    "page": 90,
+    "quote": "Verify adequacy of existing roads and allowable load limit on these roads.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 10,
+  "question": "Turfing: Section 01 29 00, Article 1.4.6, mentions sod, whereas Article 1.4.6 of the schedule of price mentions “turfing, including the supply, transportation, and installation of topsoil.” Should sod be provided, or should the area be seeded?",
+  "state": "answered",
+  "why": "Drawing S05 requires sod laid over 150 mm of topsoil, and the English price form also says sodding. Seeding is not called for.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 6,
+    "quote": "PROVIDE AND INSTALL SOD OVER 150 MM OF TOPSOIL WHEREVER THE EXISTING GRASSED",
+    "state": "found"
+   },
+   {
+    "file": 3,
+    "page": 23,
+    "quote": "Sodding, including supply, transport and placement of topsoil",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 54,
+  "question": "May final surface restoration and planting be completed in spring after the completion date?",
+  "state": "answered",
+  "why": "Section 01 35 43 tells the Contractor to stabilize areas and vegetate the following spring when the growing season is too short.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 79,
+    "quote": "When there is insufficient time remaining in the current growing season, stabilize such areas",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 138,
+    "quote": "too far along, stabilize the soil to prevent erosion and revegetate the following spring.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 7,
+  "question": "Dredging: Section 31 53 13, Art. 3.1.1, requires “dredging the site,” whereas Section 01 11 01, Art. 1.8.1, prohibits any dredging. Can you confirm that no dredging is required?",
+  "state": "open",
+  "why": "One section bans dredging and excavation of the waterbed; the cribwork section orders dredging of the crib base. Nothing reconciles them.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 9,
+    "quote": "No dredging or excavation of the waterbed is permitted.",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 131,
+    "quote": "Dredge area of crib base to elevations indicated on Drawings.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 51,
+  "question": "Are special insurance coverages required, such as marine, pollution liability or builder's risk, and in what amounts?",
+  "state": "answered",
+  "why": "The insurance certificate requires commercial general liability with stated limits and builder's risk at contract value. It lists no marine or pollution policy.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 40,
+    "quote": "$5,000,000 Each Occurrence Limit;",
+    "state": "found"
+   },
+   {
+    "file": 3,
+    "page": 40,
+    "quote": "The policy must have a limit that is not less than the sum of the contract value plus the declared value (if any) set forth in the contract",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 8,
+  "question": "Ballast stone: Section 31 53 13, Art. 3.1.3, requires that all ballast be stockpiled at the job site prior to construction, whereas Section 01 11 01, Art. 1.9.7, prohibits any stockpiling of stone at the job site. Which of these two requirements applies?",
+  "state": "open",
+  "why": "Two specification sections conflict: one bans stone stockpiles on site, the other requires stockpiling enough ballast to fill the cribs beforehand.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 10,
+    "quote": "No stockpiles of stone may be stored on-site.",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 131,
+    "quote": "Before construction, stockpile sufficient ballast to completely fill cribs.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 9,
+  "question": "Payment for ballast: Section 01 29 00, Art. 1.3.2 (reconstruction of the caisson wall), includes ballast stone, which is also paid for under Article 1.4.3 of the pricing schedule. Under which article should the ballast be included?",
+  "state": "open",
+  "why": "Ballast is included in the wall reconstruction lump sum and also has its own lump-sum item. Nothing says which one governs.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 19,
+    "quote": "All costs necessary to complete and supply this item, such as timber members, their",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 20,
+    "quote": "Supply, transport, and placement of ballast stone",
+    "state": "found"
+   },
+   {
+    "file": 3,
+    "page": 23,
+    "quote": "Supply, transport and placement of ballast stone",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 2,
+  "question": "What are the existing conditions of the canal when the water level is lowered ?",
+  "state": "answered",
+  "why": "Section 01 11 00 says the level is lowered but water always remains at the canal bottom and must be managed.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 9,
+    "quote": "During this period, the water level is lowered. Water is always present",
     "state": "found"
    }
   ]
@@ -25,189 +180,26 @@
   "item": 70,
   "question": "Please issue the geotechnical report and borehole logs, including groundwater level, on which the soil description on S03 is based, or confirm that none exists.",
   "state": "open",
-  "why": "S03 gives only a soil description for tender purposes. No geotechnical report, borehole log or groundwater level is included, nor any statement that none exists.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 4,
-    "quote": "POUR FIN DE SOUMISSION, PRÉVOIR / FOR TENDER PURPOSES, ALLOW FOR :",
-    "state": "found"
-   }
-  ]
+  "why": "S03 gives only a soil description for tender purposes. No report, borehole logs or groundwater level is included, nor any statement that none exists.",
+  "evidence": []
  },
  {
-  "list": "blind",
-  "item": 10,
-  "question": "What are the exact chainage limits and total length of wall to be rehabilitated?",
-  "state": "answered",
-  "why": "Drawings fix the extent without chainage: about 22.4 m, from the cut-stone structure to the existing gabion, with new cribwork called up at 22450 mm.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 5,
-    "quote": "NEW 3355 × 3660 × 22450 TREATED-TIMBER CRIBWORK",
-    "state": "found"
-   },
-   {
-    "file": 1,
-    "page": 3,
-    "quote": "± 22400",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 63,
-  "question": "Is the English specification the original authored version? If not, please issue the original.",
+  "list": "bidder",
+  "item": 14,
+  "question": "Box bottom: Section 31 53 13, Art. 3.2.5, specifies a , 3-row bottom, which does not appear in drawings S01 through S06. Is this bottom required?",
   "state": "open",
-  "why": "SC07 makes translations of sealed documents reference-only, but nothing states whether the English specification is the original or a translation.",
-  "evidence": [
-   {
-    "file": 3,
-    "page": 20,
-    "quote": "they must be in their originally authored language.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 54,
-  "question": "What insurance coverages and limits are required, including builder's risk for work exposed to flooding and pollution liability?",
-  "state": "answered",
-  "why": "Annex B sets the required policies and limits: CGL and builder's risk at contract value on IBC forms. Pollution liability is not among them.",
-  "evidence": [
-   {
-    "file": 3,
-    "page": 40,
-    "quote": "(a) $5,000,000 Each Occurrence Limit;",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 40,
-    "quote": "The insurance coverage provided must not be less than that provided by the latest edition of IBC Forms 4042 and 4047.",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 40,
-    "quote": "The policy must have a limit that is not less than the sum of the contract value plus the declared value (if any)",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 69,
-  "question": "Is a project or site sign to be supplied? If so, provide its size, content and location.",
-  "state": "answered",
-  "why": "No project sign is to be supplied. Contractor signs are prohibited and only warning signs are permitted on site.",
+  "why": "The specification requires a three-course bottom, while S05 shows longitudinals and cross ties only every two courses. No document reconciles this.",
   "evidence": [
    {
     "file": 2,
-    "page": 90,
-    "quote": "No other signs or advertisements, other than warning signs, are permitted on site.",
+    "page": 131,
+    "quote": "Place bottom timbers lengthwise and crosswise to form bottom three courses of cribs.",
     "state": "found"
    },
-   {
-    "file": 2,
-    "page": 90,
-    "quote": "No signs belonging to the Contractor or its subcontractors are permitted on the construction",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 53,
-  "question": "What performance and labour and material payment bond percentages are required?",
-  "state": "answered",
-  "why": "Percentages are set by GC9.2 of standard clause R2890D, incorporated by reference and publicly available. SC06 replaces only GC9.2.2, on bond form.",
-  "evidence": [
-   {
-    "file": 3,
-    "page": 15,
-    "quote": "GC9 Contract Security R2890D (2022-12-01);",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 20,
-    "quote": "referred to in subparagraph 1)(a) of GC9.2 shall be in a form and be issued by a bonding or surety",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 19,
-  "question": "What is the expected elevation and quality of bedrock along the wall, and how will additional excavation below the design founding level be paid?",
-  "state": "idle",
-  "why": "The wall is not founded on bedrock. It bears on a stone bed over undisturbed native soil, and the soil description shows till at depth.",
-  "evidence": [
    {
     "file": 1,
     "page": 6,
-    "quote": "UNDISTURBED",
-    "state": "found"
-   },
-   {
-    "file": 1,
-    "page": 4,
-    "quote": "TILL: SAND AND SILT WITH GRAVEL AND CLAY, MOIST, DENSE.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "sonnet",
-  "item": 80,
-  "question": "Please key each S07 photo to the plan with its date and viewpoint, and confirm which show the current condition of the bank and wall.",
-  "state": "open",
-  "why": "S07 shows photos without captions, dates, viewpoints or a key to the plan, and nothing says which show the current condition.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 8,
-    "quote": "EXISTING CONDITIONS - PHOTOS",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 9,
-  "question": "Can Parks Canada provide the latest condition inspection report, with photos and mapping of deteriorated areas, for the wall?",
-  "state": "open",
-  "why": "Appendix A cites 2023 and 2026 inspections, but no inspection report or deterioration mapping is included in the package.",
-  "evidence": [
-   {
-    "file": 2,
-    "page": 134,
-    "quote": "in 2023 by SNC-Lavalin and again in 2026 during a visual inspection carried out by CIMA+.",
-    "state": "found"
-   }
-  ]
- },
- {
-  "list": "blind",
-  "item": 17,
-  "question": "May machinery operate from the canal bed once dewatered, and what access ramp and bed protection are permitted?",
-  "state": "answered",
-  "why": "Equipment must work from land only. Any movement within the Canal needs prior authorization from the Departmental Representative.",
-  "evidence": [
-   {
-    "file": 2,
-    "page": 78,
-    "quote": "Operate construction equipment on land only.",
-    "state": "found"
-   },
-   {
-    "file": 2,
-    "page": 79,
-    "quote": "No movement of machinery and/or equipment is permitted directly within the Canal without",
+    "quote": "LONGITUDINAL EVERY 2 COURSES",
     "state": "found"
    }
   ]
@@ -217,43 +209,23 @@
   "item": 40,
   "question": "Where are these noise limits measured, do they apply to demolition and drift pin driving, and who monitors them?",
   "state": "open",
-  "why": "Section 01 35 43 gives dB limits and durations for repetitive impact noise, but no measuring point or party responsible for monitoring.",
-  "evidence": [
-   {
-    "file": 2,
-    "page": 78,
-    "quote": "Repetitive impact noise on the work site shall not exceed the following dB limitations:",
-    "state": "found"
-   }
-  ]
+  "why": "Section 01 35 43 sets decibel limits for impact noise but gives no measuring point, no monitoring party and no mention of these operations.",
+  "evidence": []
  },
  {
   "list": "sonnet",
-  "item": 12,
-  "question": "Provide the bent plate dimensions, height, steel grade and fastening, and state whether drilling or anchoring into the cut stone is permitted.",
+  "item": 80,
+  "question": "Please key each S07 photo to the plan with its date and viewpoint, and confirm which show the current condition of the bank and wall.",
   "state": "open",
-  "why": "Thickness, galvanizing, 300 mm legs and plate grade 300W are given. Height, fastening and permission to anchor into the cut stone are not.",
-  "evidence": [
-   {
-    "file": 1,
-    "page": 7,
-    "quote": "6.4mm THICK BENT PLATE GALV.",
-    "state": "found"
-   },
-   {
-    "file": 2,
-    "page": 130,
-    "quote": "Steel straps and plates: To CSA G40.20/G40.21, Grade 300W.",
-    "state": "found"
-   }
-  ]
+  "why": "S07 shows the photos without dates, captions or viewpoints, and no plan keys them.",
+  "evidence": []
  },
  {
   "list": "sonnet",
   "item": 29,
   "question": "Confirm who retains and pays the laboratory for compaction tests, aggregate conformity tests and environmental monitoring of the excavation.",
   "state": "answered",
-  "why": "The Departmental Representative retains and pays for quality-control testing unless indicated otherwise. The Contractor provides the independent laboratory for environmental monitoring of excavation.",
+  "why": "The Departmental Representative retains and pays testing agencies unless indicated otherwise; S03 makes the Contractor provide the independent laboratory for environmental monitoring.",
   "evidence": [
    {
     "file": 2,
@@ -270,32 +242,120 @@
   ]
  },
  {
-  "list": "blind",
-  "item": 51,
-  "question": "Will award be based on lowest compliant price or on a combined technical and price evaluation?",
+  "list": "sonnet",
+  "item": 12,
+  "question": "Provide the bent plate dimensions, height, steel grade and fastening, and state whether drilling or anchoring into the cut stone is permitted.",
+  "state": "open",
+  "why": "S06 gives thickness and leg dimensions, and the specification gives grade 300W. Height, fastening and permission to anchor into the stone are missing.",
+  "evidence": []
+ },
+ {
+  "list": "bidder",
+  "item": 11,
+  "question": "Contaminated soils: The schedule of price provides for surcharges for zones A-B, B-C, and C-RESC (Articles 1.4.2.1 through 1.4.2.3), but no provision is made for soils above the RESC level (Section 01 35 13.43). How will these soils be paid for, if applicable?",
+  "state": "open",
+  "why": "Soils at or above RESC must be managed, but the surcharge items stop at the C-RESC range and no payment method is given.",
+  "evidence": []
+ },
+ {
+  "list": "sonnet",
+  "item": 69,
+  "question": "Is a project or site sign to be supplied? If so, provide its size, content and location.",
   "state": "answered",
-  "why": "Award goes to the highest combined rating: 90% price and 10% Indigenous Participation Plan. There is no lowest-price award or technical score.",
+  "why": "No project sign is to be supplied: only warning signs are allowed on site.",
   "evidence": [
    {
-    "file": 3,
-    "page": 11,
-    "quote": "The Contractor selection will be based on the highest responsive combined rating of IPP and price.",
-    "state": "found"
-   },
-   {
-    "file": 3,
-    "page": 9,
-    "quote": "The highest point rated compliant bid will be recommended for contract award.",
+    "file": 2,
+    "page": 90,
+    "quote": "No other signs or advertisements, other than warning signs, are permitted on site.",
     "state": "found"
    }
   ]
+ },
+ {
+  "list": "blind",
+  "item": 19,
+  "question": "Will transport and disposal of contaminated soils be paid by unit price per tonne for each contamination category?",
+  "state": "answered",
+  "why": "Yes. The unit price table has per-tonne surcharges for A-B, B-C and C-RESC, and Section 01 29 00 describes them.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 19,
+    "quote": "concentrations falling within the A-B range (paid per t)",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 19,
+    "quote": "concentrations falling within the B-C range (paid per t)",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 19,
+    "quote": "concentrations falling within the C-RESC range (paid per t)",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 9,
+  "question": "Is a geotechnical report with boreholes near the wall available to bidders, including soil stratigraphy, groundwater level and bedrock depth?",
+  "state": "open",
+  "why": "S03 gives assumed stratigraphy only. The package has no geotechnical report, boreholes, groundwater level or bedrock depth, and does not say whether one is available.",
+  "evidence": []
+ },
+ {
+  "list": "blind",
+  "item": 17,
+  "question": "Will a Parks Canada archaeologist monitor excavation, and how will stoppages for discoveries be compensated in time and cost?",
+  "state": "answered",
+  "why": "Section 01 14 00 provides an archaeologist paid by the Departmental Representative, sets included stoppage allowances and compensates delays beyond them.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 13,
+    "quote": "During excavation work, an archaeologist hired and paid by the Departmental Representative",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 13,
+    "quote": "contract, at their own expense, work stoppages of thirty (30) minutes per half-day of excavation",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 13,
+    "quote": "using the bank of unused hours. If this bank of hours is exhausted, the Contractor shall be",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 10,
+  "question": "At what elevation is bedrock expected under the new wall, and how will rock excavation or foundation surface preparation be measured and paid?",
+  "state": "open",
+  "why": "No bedrock elevation appears anywhere. Rock excavation is defined, but no price item or measurement rule covers it.",
+  "evidence": []
+ },
+ {
+  "list": "sonnet",
+  "item": 63,
+  "question": "Is the English specification the original authored version? If not, please issue the original.",
+  "state": "open",
+  "why": "SC07 gives translated sealed documents no contractual force, but nothing states whether the English specification is the original or a translation.",
+  "evidence": []
  },
  {
   "list": "sonnet",
   "item": 14,
   "question": "Confirm that all backfill is imported material as shown on S05, and that appendix measures 56 and 86 do not require topsoil backfill or reuse of excavated soil.",
   "state": "answered",
-  "why": "S03 says to assume excavated soil is not reused and S05 calls for new fill. Plans take precedence over specifications, which include Appendix A.",
+  "why": "S03 says excavated soils will not be reused and S05 calls for new Class B fill. Plans take precedence over specifications.",
   "evidence": [
    {
     "file": 1,
@@ -318,81 +378,118 @@
   ]
  },
  {
+  "list": "bidder",
+  "item": 15,
+  "question": "Milestones: Section 01 32 16.19 mentions milestones for formwork, rebar, concrete placement, and electrical work, but none of these tasks appear on the schedule of work. Can you confirm that these milestones do not apply?",
+  "state": "open",
+  "why": "The schedule section requires these activities at a minimum, though the timber wall scope shows no such work. Nothing in the package waives them.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 27,
+    "quote": "Detailed project schedule: Includes at a minimum, the following milestone and activity types:",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 7,
+    "quote": "Demolition and reconstruction of the timber crib retaining wall",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 6,
+  "question": "Work completion date: The notice published on Canada Procurement states “no later than January 15, 2026, the IS SA06 specifies January 15, 2027, while section 01 32 16.19, Art. 1.5, specifies April 30, 2027 (deficiencies included), and Section 01 11 01, Art. 1.8, specifies a non-navigation period from October 26, 2026, to April 30, 2027. Which end date takes precedence?",
+  "state": "open",
+  "why": "The bid form requires completion by January 15, 2027, but the specification sets April 30, 2027. No clause clearly settles which governs.",
+  "evidence": [
+   {
+    "file": 3,
+    "page": 22,
+    "quote": "The Contractor must perform and complete the Work by January 15, 2027.",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 27,
+    "quote": "Completion of work, including rectification of deficiencies: April 30, 2027.",
+    "state": "found"
+   }
+  ]
+ },
+ {
   "list": "sonnet",
   "item": 72,
   "question": "Please issue the 2023 SNC-Lavalin and 2026 CIMA+ inspection reports.",
   "state": "open",
-  "why": "Appendix A refers to both inspections, but neither report is included in the package.",
-  "evidence": [
-   {
-    "file": 2,
-    "page": 134,
-    "quote": "in 2023 by SNC-Lavalin and again in 2026 during a visual inspection carried out by CIMA+.",
-    "state": "found"
-   }
-  ]
+  "why": "Appendix A mentions both inspections, but neither report is in the package.",
+  "evidence": []
  },
  {
   "list": "sonnet",
   "item": 27,
   "question": "What sampling frequency or stockpile lot size is required for characterization, and can any existing environmental characterization results for this site be issued?",
   "state": "open",
-  "why": "Parameters are listed, but no sampling frequency or lot size. No existing results are issued, though the price form estimates contaminated tonnages.",
-  "evidence": [
-   {
-    "file": 2,
-    "page": 36,
-    "quote": "The following parameters must be minimally analyzed in the laboratory on the samples:",
-    "state": "found"
-   },
-   {
-    "file": 1,
-    "page": 4,
-    "quote": "THE CONTRACTOR SHALL PROVIDE FOR STOCKPILING OF THE EXCAVATED MATERIALS FOR",
-    "state": "found"
-   }
-  ]
+  "why": "Section 01 35 13.43 lists parameters to analyze but gives no sampling frequency or lot size. No existing characterization results are included.",
+  "evidence": []
  },
  {
   "list": "blind",
   "item": 32,
-  "question": "Has a designated substances or hazardous materials survey been done on the wall and any components to be removed?",
-  "state": "open",
-  "why": "The package only says what to do if hazardous substances are found. It never says whether a survey or timber preservative testing was done.",
+  "question": "Must the multi-use path or public access along the canal stay open, or may it be closed with a detour for the duration of the work?",
+  "state": "answered",
+  "why": "Pedestrian traffic must be maintained safely at all times; the work site itself is closed off, with detours to be considered as needed.",
   "evidence": [
    {
     "file": 2,
-    "page": 113,
-    "quote": "Discovery of Hazardous Substances: Immediately notify Departmental Representative if",
+    "page": 7,
+    "quote": "Maintain safe vehicular and pedestrian traffic at all times.",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 138,
+    "quote": "Consider temporary detours or alternate routes, as needed.",
     "state": "found"
    }
   ]
  },
  {
-  "list": "blind",
-  "item": 39,
-  "question": "What buried or overhead utilities, lock controls or cables run near the wall, and who pays to protect or relocate them?",
+  "list": "bidder",
+  "item": 13,
+  "question": "Splices: Sheet S06 shows 1,200 mm wooden splices, whereas Section 31 53 13, Article 3.2.7.1, specifies 1.5 m joint plates. Which of these two requirements applies?",
   "state": "answered",
-  "why": "S01 and S02 show gas, sewers, water main, hydrant and overhead line. Contractor protects them, though pages 121 and 122 differ on relocation costs.",
+  "why": "S06 shows 1200 mm and the specification says 1.5 m. Section 01 11 00 gives plans precedence, so 1200 mm applies.",
   "evidence": [
    {
-    "file": 1,
-    "page": 2,
-    "quote": "EXIST. H.P. GAS LINE 168mm DIA. STEEL",
+    "file": 2,
+    "page": 8,
+    "quote": "Plans take precedence over specifications.",
     "state": "found"
    },
    {
     "file": 1,
-    "page": 3,
-    "quote": "EXIST. WATER LINE",
+    "page": 7,
+    "quote": "1200",
     "state": "found"
    },
    {
     "file": 2,
-    "page": 9,
-    "quote": "utilities and must protect, temporarily support, or relocate any utilities that are to remain.",
+    "page": 132,
+    "quote": "Butt join exterior and interior longitudinals in centre of 1.5 m block.",
     "state": "found"
-   },
+   }
+  ]
+ },
+ {
+  "list": "bidder",
+  "item": 12,
+  "question": "Relocation of utilities: Section 31 23 33.01, Article 1.6.2.2, assigns the costs to the contractor, whereas Article 1.6.2.7 assigns them to the PCA. Could you clarify this?",
+  "state": "open",
+  "why": "The same article tells the Contractor to pay relocation costs, then says the Departmental Representative pays for removing or re-routing utilities.",
+  "evidence": [
    {
     "file": 2,
     "page": 121,
@@ -403,6 +500,33 @@
     "file": 2,
     "page": 122,
     "quote": "Departmental Representative before removing or re-routing. Costs for such Work to",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 39,
+  "question": "Must railings, mooring hardware, ladders, coping stones or other fixtures be removed, restored or replaced?",
+  "state": "answered",
+  "why": "S02 lists the items: tables and garbage bin are relocated and reinstalled, cut-stone structure and signs protected. No railings, ladders or mooring hardware are shown.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 3,
+    "quote": "RELOCATE, PRESERVE AND REINSTALL",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 3,
+    "quote": "PROTECT AND PRESERVE THE \nEXISTING CUT-STONE STRUCTURE",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 21,
+    "quote": "(tables, shed, trash cans, etc.) in accordance with the requirements and indications in",
     "state": "found"
    }
   ]

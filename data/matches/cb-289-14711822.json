@@ -2,26 +2,18 @@
  {
   "list": "sonnet",
   "question": 1,
-  "item": 47,
-  "asks": false,
-  "names": false,
-  "why": "Asks about overall scope limits, not guardrail notes conflicting with toe board details."
- },
- {
-  "list": "sonnet",
-  "question": 1,
-  "item": 48,
-  "asks": false,
-  "names": false,
-  "why": "Asks about a missing guardrail mark at T506, not guardrail notes citing toe board details."
- },
- {
-  "list": "sonnet",
-  "question": 1,
   "item": 53,
-  "asks": true,
-  "names": true,
-  "why": "Asks what plan 'new guardrail' notes mean against the schedule; identifies that ambiguity."
+  "asks": false,
+  "names": false,
+  "why": "Asks about marks and lengths, not whether guardrails or only bumpers are installed."
+ },
+ {
+  "list": "sonnet",
+  "question": 2,
+  "item": 20,
+  "asks": false,
+  "names": false,
+  "why": "Asks who designs guards and connections, not whether the whole existing structure must be measured."
  },
  {
   "list": "sonnet",
@@ -29,7 +21,7 @@
   "item": 11,
   "asks": true,
   "names": true,
-  "why": "Requests corrected schedule references, naming G415 and other wrong or missing details."
+  "why": "Asks for corrected schedule references, stating that cited details are missing or on other sheets."
  },
  {
   "list": "sonnet",
@@ -37,7 +29,7 @@
   "item": 66,
   "asks": true,
   "names": true,
-  "why": "Asks whether permit or fee applies; notes GC14 and 01 41 00 do not say."
+  "why": "Asks directly whether a permit or fee applies; no document defect stated."
  },
  {
   "list": "sonnet",
@@ -45,15 +37,7 @@
   "item": 65,
   "asks": true,
   "names": true,
-  "why": "Asks who isolates detection and pays; says documents leave the responsible party unstated."
- },
- {
-  "list": "sonnet",
-  "question": 6,
-  "item": 65,
-  "asks": true,
-  "names": true,
-  "why": "Asks who performs detection isolation, drawing the same NRC answer; notes this is unstated."
+  "why": "Asks who performs and pays for detection isolation; no document gap identified."
  },
  {
   "list": "sonnet",
@@ -61,7 +45,7 @@
   "item": 78,
   "asks": true,
   "names": true,
-  "why": "Asks for the named fire alarm contractor and says the package omits it."
+  "why": "Asks for the named fire alarm contractor, but as a generic question."
  },
  {
   "list": "sonnet",
@@ -69,7 +53,7 @@
   "item": 16,
   "asks": true,
   "names": true,
-  "why": "Asks extent of painting existing steel; states documents leave this open."
+  "why": "Asks extent of painting, including existing steel, and says that extent is unclear."
  },
  {
   "list": "sonnet",
@@ -77,7 +61,23 @@
   "item": 24,
   "asks": true,
   "names": true,
-  "why": "Requests lead sample locations and notes Section 02 83 00 gives none."
+  "why": "Asks for lead locations and which items count, noting results do not match work items."
+ },
+ {
+  "list": "haiku",
+  "question": 2,
+  "item": 21,
+  "asks": false,
+  "names": false,
+  "why": "Concerns differing-condition costs and as-built information, not the engineer's shop drawing scope."
+ },
+ {
+  "list": "haiku",
+  "question": 2,
+  "item": 32,
+  "asks": false,
+  "names": false,
+  "why": "Requests missing coating and steel specification sections, not engineer's survey or drawing scope."
  },
  {
   "list": "haiku",
@@ -85,7 +85,7 @@
   "item": 15,
   "asks": true,
   "names": true,
-  "why": "Same wrong reference, 26C/S32000 for G415, with the correct sheet identified."
+  "why": "Same wrong 26C/S32000 reference for G415, with the correct sheet identified."
  },
  {
   "list": "haiku",
@@ -93,7 +93,7 @@
   "item": 16,
   "asks": false,
   "names": false,
-  "why": "Covers only G817; the bidder's G415 and 26C/27C references would stay open."
+  "why": "Covers only G817's reference; G415 and the other wrong references stay open."
  },
  {
   "list": "haiku",
@@ -101,86 +101,86 @@
   "item": 48,
   "asks": true,
   "names": true,
-  "why": "Asks who pays permit fees, citing conflict between Section 01 41 00 and GC14."
+  "why": "Asks who pays for the permit and cites the specification versus GC14 conflict."
+ },
+ {
+  "list": "haiku",
+  "question": 9,
+  "item": 23,
+  "asks": false,
+  "names": false,
+  "why": "Requests the report and other substances, not where the listed lead locations are."
  },
  {
   "list": "haiku",
   "question": 9,
   "item": 41,
-  "asks": false,
+  "asks": true,
   "names": false,
-  "why": "Covers only the tank platform; stairwell, catwalk and ladder locations would stay open."
+  "why": "Asks to locate the listed tank platform, noting it is not on the drawings."
+ },
+ {
+  "list": "blind",
+  "question": 1,
+  "item": 5,
+  "asks": true,
+  "names": false,
+  "why": "Asks whether guardrails and toe boards are replaced or repaired; no drawing conflict cited."
  },
  {
   "list": "blind",
   "question": 2,
-  "item": 9,
+  "item": 8,
   "asks": false,
   "names": false,
-  "why": "Asks who designs repairs, not whether engineer must survey the structure or rely on drawings."
+  "why": "Asks general design responsibility; leaves surveying the existing structure and note's scope open."
  },
  {
   "list": "blind",
   "question": 2,
-  "item": 10,
+  "item": 53,
   "asks": false,
   "names": false,
-  "why": "Asks about stamped guardrail drawings, not site measurement or reliance on NRC drawings."
+  "why": "Asks for submittal list and review time, not engineer's survey or design scope."
  },
  {
   "list": "blind",
   "question": 4,
-  "item": 55,
+  "item": 47,
   "asks": true,
   "names": false,
-  "why": "Asks whether permits are required and who pays; no document defect stated."
+  "why": "Asks whether a permit is needed and who pays; generic question."
  },
  {
   "list": "blind",
   "question": 5,
-  "item": 24,
+  "item": 14,
   "asks": false,
   "names": false,
-  "why": "Asks what isolation requirements apply, not who pays for the bypass."
- },
- {
-  "list": "blind",
-  "question": 5,
-  "item": 25,
-  "asks": true,
-  "names": false,
-  "why": "Asks who provides and pays for fire system shutdowns; no document defect stated."
+  "why": "Asks isolation requirements for hot work, not who pays for the bypass."
  },
  {
   "list": "blind",
   "question": 6,
-  "item": 25,
-  "asks": true,
+  "item": 14,
+  "asks": false,
   "names": false,
-  "why": "Asks who provides fire system shutdowns, drawing the same NRC answer; no defect stated."
+  "why": "Hot work rules; does not ask who the fire alarm contractor is."
  },
  {
   "list": "blind",
   "question": 7,
-  "item": 30,
+  "item": 11,
   "asks": true,
   "names": false,
-  "why": "Asks whether entire guardrails are repainted; generic, cites no document gap."
+  "why": "Asks finish for new and repaired components and existing repainting; no document defect stated."
  },
  {
   "list": "blind",
   "question": 9,
-  "item": 26,
+  "item": 12,
   "asks": false,
   "names": false,
-  "why": "Asks whether a survey will be provided, not where the listed lead paint is."
- },
- {
-  "list": "blind",
-  "question": 9,
-  "item": 27,
-  "asks": false,
-  "names": false,
-  "why": "Asks whether lead exists and abatement applies, not where the listed locations are."
+  "why": "Asks whether a survey exists; the listed lead locations could remain unclear."
  }
 ]

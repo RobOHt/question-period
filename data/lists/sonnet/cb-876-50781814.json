@@ -1,0 +1,1498 @@
+{
+ "model": "claude-sonnet-5-6",
+ "files": [
+  "5P468-26-0146A - Appendix 2 - Integrity form.pdf",
+  "5P468-26-0146A - Dessin-C-0002-0A_0.pdf",
+  "5P468-26-0146A - Drawing-C-0001-0A.pdf",
+  "5P468-26-0146A - Drawings-C-0003-0A.pdf",
+  "5P468-26-0146A - Environmental Protection.pdf",
+  "5P468-26-0146A - Health and Safety.pdf",
+  "5P468-26-0146A - ITT.pdf",
+  "5P468-26-0146A-Cote_Dinan_technical_specifications.pdf"
+ ],
+ "cost_usd": 0.924,
+ "seconds": 248,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Sector 2 mesh opening: 50 mm in specification, 45 mm in price form",
+   "detail": "Specification 4.5.1.5 sets a 50 mm maximum opening for Sector 2 mesh. Price form item 7 and bill description item 3.4 call for 45 mm mesh.",
+   "question": "Which mesh opening is required in Sector 2: 45 mm, or a maximum of 50 mm? Please also confirm that the 80 kN/m tensile resistance applies to that product.",
+   "kind": "conflict",
+   "trade": "rock stabilization",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 19,
+     "quote": "mesh with a maximum internal diameter of 50 mm, made of galvanized steel wire, with",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 23,
+     "quote": "Flexible chain-link wire mesh \n(45 mm",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 28,
+     "quote": "The Contractor shall provide a unit price for the supply and installation of 45-mm flexible chain-link wire mesh",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Mesh anchor length: 1,000 mm minimum on C-0003, 1,500 mm in specification",
+   "detail": "Typical Detail 2 shows mesh anchors 1 000 mm minimum, while specification 4.5.2.7 requires 1,500 mm. This changes drilling length and material for every anchor.",
+   "question": "What length are the mesh anchors in Sectors 1 and 2: 1,000 mm or 1,500 mm?",
+   "kind": "conflict",
+   "trade": "rock stabilization",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "1 000 mm MIN.",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 20,
+     "quote": "The mesh anchors shall be 1,500 mm long.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Mesh anchor bond: polyester resin on C-0003, cement grout in specification",
+   "detail": "Typical Detail 2 shows the anchor bar installed in fast-setting polyester resin cartridges. Specification 4.5.1.6 requires the anchors to be sealed with cement grout.",
+   "question": "Are mesh anchors to be set in polyester resin cartridges or in cement grout?",
+   "kind": "conflict",
+   "trade": "rock stabilization",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "INSTALLED IN FAST-SETTING POLYESTER RESIN CARTRIDGES",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 19,
+     "quote": "sealed with cement grout. The cement grout specifications are the same as those for",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "No mesh anchor spacing or quantity, although anchors are in the m² rate",
+   "detail": "Anchors must be included in the mesh unit prices (items 2.5 and 3.4), but no drawing or specification clause gives a pattern, spacing or estimated number. Their number and location are only validated by Parks Canada before installation.",
+   "question": "Please give the mesh anchor spacing or pattern, or an estimated number per sector, on which the mesh unit prices are to be based.",
+   "kind": "missing",
+   "trade": "rock stabilization",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 19,
+     "quote": "The quantity and location of the mesh anchors to be installed by the Contractor shall",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 26,
+     "quote": "fastening devices, mesh anchors (including nuts and washers), and the bottom",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Item 3.3 described as lump sum but paid and tendered per m³",
+   "detail": "The description of item 3.3 asks for a lump-sum price, but its basis of payment is the measured bulked volume in m³. The price form carries it as a unit rate on 60 m³.",
+   "question": "Is item 3.3 (Sector 2 scaling, excavation and disposal) a unit price per m³ or a lump sum? If per m³, please confirm that the manual scaling labour is to be included in that rate.",
+   "kind": "conflict",
+   "trade": "rock scaling",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 27,
+     "quote": "The Contractor shall provide a lump-sum price including all equipment, machinery, and labour",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 28,
+     "quote": "The payable quantity under Item 3.3 shall be the actual excavated and bulked volume, expressed",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 22,
+     "quote": "Manual scaling, excavation \nand disposal of debris",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Debris removal behind mesh: 21 panels or the 18 listed panels",
+   "detail": "Specification 1.2.2.2 c lists panels 4 to 7, 11 to 13 and 15 to 25, which is 18 panels. The description of item 2.2 says 21 panels.",
+   "question": "Behind which mesh panels in Sector 1 must debris be removed and additional scaling done? Please list the panel numbers and reconcile 18 with 21.",
+   "kind": "conflict",
+   "trade": "rock scaling",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 5,
+     "quote": "localized and targeted removal of rock debris behind mesh panels 4 to 7, 11 to 13,",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 25,
+     "quote": "comprising 21 mesh panels (see Drawing C-0002)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Rock bolts in Sector 2: stated in scope, but none detailed or priced",
+   "detail": "Specification 1.2.3.1 says Sector 2 is stabilized with mesh combined with rock bolts and mesh anchors. The bolt detail is for Sector 1 only, and bolt items 2.4 and 2.6 are limited to Sector 1.",
+   "question": "Are any rock bolts required in Sector 2? If so, please give the estimated quantity, length and detail, and the price item that pays for them.",
+   "kind": "conflict",
+   "trade": "rock stabilization",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 6,
+     "quote": "flexible chain-link wire mesh combined with rock bolts and mesh anchors, and the",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "TYPICAL DETAIL 1 - ROCK BOLT (SECTOR 1)",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 26,
+     "quote": "Sector \n1 where cleaning work is required.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "No details for wire ropes, rope end anchors or mesh joints",
+   "detail": "C-0002 shows new perimeter cables and the specification requires lateral, top and bottom ropes. C-0003 gives no detail of rope anchorage, rope-to-mesh connection, mesh overlaps or the joint between new toe mesh and existing mesh.",
+   "question": "Please provide details for the wire ropes (end and intermediate anchors, spacing, clips), the mesh overlaps and the connection of new toe mesh to the existing mesh.",
+   "kind": "missing",
+   "trade": "rock stabilization",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "NOUVEAU CÂBLE PÉRIPHÉRIQUE À LA BASE DES TREILLIS DES SECTEURS 1 ET 2",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 19,
+     "quote": "Lateral wire ropes, top support wire rope and bottom support wire rope shall have a",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Sector 2 top anchorage beside rampart, masonry wall and existing shotcrete",
+   "detail": "C-0002 runs a new perimeter cable along the top of the Sector 2 mesh, which follows the masonry wall and the existing shotcrete at the rampart toe. No intervention is allowed on the walls, and no detail shows where the top anchors may be drilled.",
+   "question": "Where are the Sector 2 top cable anchors to be installed, and may they be drilled through the existing shotcrete at the toe of the rampart? Please provide a detail showing the setback from the rampart and masonry wall.",
+   "kind": "unclear",
+   "trade": "rock stabilization",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "NOUVEAU CÂBLE PÉRIPHÉRIQUE SECTEUR 2",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "NO INTERVENTION SHALL BE PERFORMED ON THE RAMPART OR THE MASONRY WALL.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Panels 8 to 10 replacement: top support rope and anchorage not defined",
+   "detail": "Panels 8, 9 and 10 are to be replaced completely up to the masonry wall. Item 2.5 for Sector 1 includes only the bottom support rope, and no detail says whether the existing top rope and anchors are reused or replaced.",
+   "question": "For the full replacement of panels 8, 9 and 10, are the existing top support rope and crest anchors reused or replaced? If replaced, under which item are they paid?",
+   "kind": "unclear",
+   "trade": "rock stabilization",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 5,
+     "quote": "complete replacement of wire mesh panels 8, 9 and 10;",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 26,
+     "quote": "fastening devices, mesh anchors (including nuts and washers), and the bottom",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "À DÉMENTELER JUSQU'À LA BASE DU MUR DE MAÇONNERIE ET REMPLACER PAR DE NOUVELLES LAIZES",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Shotcrete fill depth: 25 mm minimum, but detail shows filling an undercut",
+   "detail": "Item 3.2 is a lump sum for about 4 m² at 25 mm minimum thickness. Typical Detail 3 shows a much deeper wedge filling an undercut and refers to the specification for thickness, so the volume cannot be determined.",
+   "question": "What average and maximum shotcrete thickness, or what volume, is to be allowed for the undercut at about station 0+040? Is any reinforcement or dowelling required?",
+   "kind": "unclear",
+   "trade": "shotcrete",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "(SEE TECHNICAL SPECIFICATIONS FOR REQUIRED THICKNESS)",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 18,
+     "quote": "Shotcrete shall be applied to a minimum thickness of 25 mm",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 27,
+     "quote": "shotcrete of a 25 mm minimum thickness over an\narea of approximately 4 m².",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Repair of oxidized bolts and damaged existing hardware not defined",
+   "detail": "Sector 1 repair is justified partly by oxidized bolts, and existing nuts must be removed and reinstalled. Nothing says whether corroded bolts, nuts or plates are to be replaced, how many, or under which item.",
+   "question": "Are oxidized existing bolts, mesh anchors, nuts or plates in Sector 1 to be repaired or replaced? If so, please give the quantities, the method and the pay item, including for hardware that breaks on unscrewing.",
+   "kind": "unclear",
+   "trade": "rock stabilization",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 5,
+     "quote": "mesh, oxidized bolts, etc.).",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 25,
+     "quote": "The hourly rate for this item shall include the removal of nuts from the existing mesh anchors and",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Drawing language: C-0002 only in French, C-0001 and C-0003 only English",
+   "detail": "The English package includes C-0002, the main proposed-work drawing, only in French. C-0001 and C-0003 are issued in English, and SC06 says translations of sealed documents do not form part of the contract.",
+   "question": "Please issue an English C-0002, and confirm which language version of each drawing and of the specification is the contract document, issuing any missing originals.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "VUE EN ÉLÉVATION CONDITIONS PROPOSÉES",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "CROSS-SECTIONS AND TYPICAL DETAILS PROPOSED CONDITIONS",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 19,
+     "quote": "they must be in their originally authored language.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Bolt details referred to C-0002 are on C-0003; C-0002 sections blank",
+   "detail": "Specification 4.3.4.9 says bolt installation details are on C-0002, but they are on C-0003. C-0002 also carries a cross-section title with no sections drawn above it.",
+   "question": "Please confirm that C-0003 holds all cross-sections and typical details, and that nothing is missing from C-0002 under the title \"COUPES TRANSVERSALES\".",
+   "kind": "conflict",
+   "trade": "rock stabilization",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 16,
+     "quote": "Typical rock bolt installation details are shown on Drawing C-0002.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "COUPES TRANSVERSALES",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "TYPICAL DETAIL 1 - ROCK BOLT (SECTOR 1)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Tender must show extra occupied areas, but bid forms do not ask",
+   "detail": "Specification 1.9.4 requires a graphic and estimate of extra areas with the Tender. The instructions list only the Indigenous plan, the Bid and Acceptance Form and the price form as submissions.",
+   "question": "Must the plan and estimate of additional occupied areas be submitted with the bid? If so, in which submission, and is its cost part of the lump sum?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 8,
+     "quote": "The Contractor shall provide, as part of its Tender, a graphical representation and an",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 8,
+     "quote": "In Submission 2, bidders must provide:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "City occupancy, parking and permit fees: who pays is not stated",
+   "detail": "The Contractor must obtain City authorizations to occupy the roadway and public parking area. The package does not say whether occupancy fees or lost parking revenue are paid by the Contractor or by Parks Canada.",
+   "question": "Are the Ville de Québec occupancy fees, permit fees and parking revenue compensation to be included in the Contractor's lump sum? Has any arrangement already been made with the City?",
+   "kind": "unclear",
+   "trade": "traffic control",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 8,
+     "quote": "The Contractor shall be responsible for obtaining all required authorizations from the",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 1,
+     "quote": "TEMPORARY REMOVAL OF THE PARKING AREA TO MAINTAIN ONE TRAFFIC LANE IN EACH DIRECTION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Cutting height for woody vegetation: 150 mm or flush with ground",
+   "detail": "Specification 2.5.2 allows stumps to a maximum of 150 mm above ground. The descriptions of items 2.1 and 3.1 require cutting flush with the ground.",
+   "question": "Are trees and shrubs to be cut flush with the ground or to a maximum height of 150 mm?",
+   "kind": "conflict",
+   "trade": "clearing",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 11,
+     "quote": "All woody vegetation shall be cut to a maximum height of 150 mm above the existing",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 25,
+     "quote": "and shrubs by cutting them flush with the ground",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 2,
+   "title": "Debris cleaning: one area at a time or two mesh panels",
+   "detail": "Note 6 on the drawings requires areas to be cleaned one at a time. Specification 3.3.2 allows groups of up to two mesh panels, which affects productivity and access planning.",
+   "question": "May two adjacent mesh panels be opened and cleaned at once, or only one area at a time?",
+   "kind": "conflict",
+   "trade": "rock scaling",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "AREAS TO BE CLEANED SHALL BE WORKED ON ONE AT A TIME",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 12,
+     "quote": "shall be carried out in groups of no",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 12,
+     "quote": "more than two mesh panels at a time",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 2,
+   "title": "Item 2.2 hour not defined: crew-hour or worker-hour",
+   "detail": "Item 2.2 is an hourly rate covering all equipment and labour, with 175 estimated hours. No crew size or equipment spread is stated.",
+   "question": "Is one hour under item 2.2 a crew-hour or a worker-hour? If a crew-hour, what crew and access equipment should the rate assume, and are standby hours paid?",
+   "kind": "unclear",
+   "trade": "rock scaling",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 22,
+     "quote": "Manual scaling and cleaning \nof debris behind the wire \nmesh",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 25,
+     "quote": "The Contractor shall provide an hourly rate that includes all equipment, machinery, and labour",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 2,
+   "title": "Existing mesh at toe: remove it or keep it under new mesh",
+   "detail": "Specification 3.3.5 requires the existing mesh to be removed and its anchor bars cut where new toe mesh goes. The drawings label the existing mesh to be maintained and show new sections at the toe, with no removal limit.",
+   "question": "Where new toe mesh is installed in panels 1 to 7 and 11 to 25, is the existing mesh removed? If so, over what height, and which item pays for removal, anchor cutting and disposal?",
+   "kind": "conflict",
+   "trade": "rock stabilization",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 13,
+     "quote": "existing mesh and cut the existing anchor bars flush with the rock surface.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "EXISTING WIRE MESH TO MAINTAIN IN PLACE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 2,
+   "title": "Clearing limit in Sector 1 overlaps the area not to be disturbed",
+   "detail": "Item 2.1 covers clearing within the mesh-covered area of Sector 1. C-0002 shows the wooded zone over the upper part of the mesh panels, which must not be disturbed, and no boundary line or elevation is given.",
+   "question": "Please mark the upper clearing limit in Sector 1 by elevation or on the elevation view. Is any clearing required on mesh-covered areas inside the wooded zone?",
+   "kind": "unclear",
+   "trade": "clearing",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 25,
+     "quote": "cleanup of all debris within the mesh-covered area of Sector 1, as indicated on Drawing C-0002.",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 11,
+     "quote": "No clearing is permitted in the upper area of the Sector 1 rock face",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "ZONE BOISÉE (VOIR NOTE 8)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 2,
+   "title": "Size of oxidized mesh sections to replace is not given",
+   "detail": "Panels 18, 20, 21, 23 and 24 need localized replacement of oxidized mesh. The drawings mark them only with symbols, with no dimensions or area.",
+   "question": "What area of mesh is to be replaced in each of panels 18, 20, 21, 23 and 24, and is it included in the 220 m² of item 2.5?",
+   "kind": "missing",
+   "trade": "rock stabilization",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 5,
+     "quote": "localized and targeted replacement of oxidized wire mesh sections (panels 18, 20,",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 1,
+     "quote": "SECTION OF OXIDIZED WIRE MESH TO BE REMOVED AND REPLACED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 2,
+   "title": "Drainage pipe: no detail for protecting it or meshing around it",
+   "detail": "Panels 8 to 10 are replaced where an operating municipal drainage pipe stands above ground. No detail shows how the mesh passes the pipe and base, or whether the pipe or its supports may be moved.",
+   "question": "Please provide the pipe diameter, material and supports, and a detail for installing mesh around it. May it be temporarily detached, and are there City requirements or inspections?",
+   "kind": "missing",
+   "trade": "rock stabilization",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 5,
+     "quote": "An above-ground vertical drainage pipe, which is still",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 1,
+     "quote": "EXISTING DRAINAGE PIPE TO BE PROTECTED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 2,
+   "title": "Mesh anchor bar: Grade 400R versus fully threaded bar",
+   "detail": "Specification 4.5.1.6 requires CSA G30.18 Grade 400R steel, 16 mm or larger. Detail 2 requires a fully threaded galvanized bar, and 400R is ordinary deformed reinforcing steel.",
+   "question": "What mesh anchor bar is required: CSA G30.18 400R with a threaded end, or a fully threaded bar? If fully threaded, what standard and grade apply?",
+   "kind": "unclear",
+   "trade": "rock stabilization",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 19,
+     "quote": "All mesh anchors shall be made of steel complying with CSA G30.18, Grade 400R.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "FULLY THREADED GALVANIZED BAR",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 2,
+   "title": "Zinc coating class for mesh and wire ropes not specified",
+   "detail": "The mesh must comply with ASTM A392, but no coating class or wire diameter is given. Wire ropes are sent to A123, A153 and A767, which are standards for steel products, hardware and reinforcing bars.",
+   "question": "What ASTM A392 coating class is required for the mesh, and what galvanizing standard and class apply to the wire ropes?",
+   "kind": "missing",
+   "trade": "rock stabilization",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 19,
+     "quote": "shall comply with the requirements of ASTM A392.",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 19,
+     "quote": "The mesh anchors and their accessories, including wire ropes, shall be hot-dip",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Single lump sum line cannot support separate lump sum payment terms",
+   "detail": "The description sets separate lump sums for items 1.1, 1.2, 2.1, 3.1 and 3.2, with different payment rules. The price form has only one combined lump sum amount.",
+   "question": "Is a breakdown of the lump sum into items 1.1, 1.2, 2.1, 3.1 and 3.2 required with the bid or after award? If not, how will the different payment rules be applied?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 22,
+     "quote": "Work included in the Lump Sum Amount represents all work not included in the unit price table.",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 23,
+     "quote": "The Contractor shall provide a lump-sum price covering all materials and work required for the",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 25,
+     "quote": "100% of the total lump-sum amount shall be paid upon final acceptance of the work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "No start date, working hours or winter conditions for December 31 completion",
+   "detail": "Completion is fixed at December 31, 2026, but no award or start date and no permitted working days or hours are stated. Grouting is barred below 0 °C rock temperature and shotcrete below -5 °C.",
+   "question": "What award or site start date should bidders assume, and what working days and hours are allowed on Côte Dinan? Is heating and weather protection for late-season grouting and shotcrete included in the lump sum?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 21,
+     "quote": "The Contractor must perform and complete the Work by December 31, 2026.",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 17,
+     "quote": "No rock bolt grouting shall be carried out when the rock temperature is below 0",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 18,
+     "quote": "Shotcrete shall not be applied when the temperature is below -5 degrees Celsius",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Shotcrete and grout quality control tests and frequency not specified",
+   "detail": "The Contractor is responsible for quality control testing, and strengths are set for shotcrete and grout. No sampling method, frequency or laboratory requirement is given, and the quality table lists only the pull-out test.",
+   "question": "What tests and frequencies are required for shotcrete and grout (cores, test panels, cubes), and must an independent accredited laboratory be retained by the Contractor?",
+   "kind": "missing",
+   "trade": "testing laboratory",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 8,
+     "quote": "for carrying out quality control testing.",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 18,
+     "quote": "minimum 7-day compressive strength of 25 MPa",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 21,
+     "quote": "Pull-out-test",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Masonry joint and mortar removal mentioned, but masonry work is excluded",
+   "detail": "The environmental requirements refer to dust extraction for removing masonry joints and mortar. The specification excludes consolidation of the masonry walls, and the drawings forbid any intervention on them.",
+   "question": "Is there any masonry joint or mortar work in this contract? If so, please give the locations, quantities and specification; if not, please confirm that requirement does not apply.",
+   "kind": "conflict",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "equipment for masonry work (removal of joints/mortar)",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 6,
+     "quote": "consolidation of the masonry walls present in Sectors 1 and 2.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "NO INTERVENTION SHALL BE PERFORMED ON THE RAMPART OR THE MASONRY WALL.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "C-0002 is marked for comments and predates the other documents",
+   "detail": "C-0002 carries a \"for comments\" mark and is dated July 23, although its revision line says for tender. C-0003 (July 29) also carries comment and not-for-construction marks, and the specification was reissued on July 31.",
+   "question": "Please confirm that C-0002 and C-0003 revision 0A are the current tender drawings and include all review comments, or issue the revised drawings.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "POUR COMMENTAIRES",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "NE PAS UTILISER POUR CONSTRUCTION",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 2,
+     "quote": "Issued for tender",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 3,
+   "title": "Debris cleanup paid in both clearing and scaling items",
+   "detail": "Items 2.1 and 3.1 (clearing, lump sums) include cleanup of all debris in each sector. Items 2.2, 2.3 and 3.3 also pay for removing debris in the same areas.",
+   "question": "Which debris belongs to clearing items 2.1 and 3.1? Please confirm that rock debris and waste are paid only under items 2.2, 2.3 and 3.3.",
+   "kind": "conflict",
+   "trade": "clearing and rock scaling",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 25,
+     "quote": "cleanup of all debris within the mesh-covered area of Sector 1",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 27,
+     "quote": "cleanup of all debris within the limits of Sector 2 to be stabilized.",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 27,
+     "quote": "This price shall also include the removal and disposal of all waste materials, and debris currently",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 3,
+   "title": "No performance criteria for temporary rockfall protection of the street",
+   "detail": "The Contractor must retain stones or small blocks mobilized beyond the work area. No block size, impact energy, height or length is given, and no price item is named.",
+   "question": "What block size, impact energy, height and length must the temporary rockfall protection be designed for, must the design be sealed by an engineer, and is it paid under item 1.2?",
+   "kind": "missing",
+   "trade": "temporary works",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 8,
+     "quote": "The protection method used shall be capable of retaining any stones or small blocks",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 3,
+   "title": "Traffic control requirements and temporary barriers are not defined",
+   "detail": "Two-way traffic must be kept and the owner's barriers are removed before stabilization. No lane width, pedestrian arrangement, signage plan, permitted duration or supplier of replacement barriers is given.",
+   "question": "Please give the required lane widths, pedestrian routing, City traffic standards and permitted duration. Must the Contractor supply its own temporary barriers, or may the existing ones be used first?",
+   "kind": "missing",
+   "trade": "traffic control",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 7,
+     "quote": "Alternating one-way traffic is not permitted.",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 24,
+     "quote": "control devices and public protection measures required to identify the work, secure the site and",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 1,
+     "quote": "TEMPORARY JERSEY BARRIER WITH FENCE TO BE REMOVED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 3,
+   "title": "Barrier and fence quantity, type and weight not given",
+   "detail": "The barrier and fence must be dismantled and hauled to 280 Saint-Dominique Street. No length, number of units or unit weight is given, and C-0003 calls it a flexible concrete barrier while C-0001 calls it a Jersey barrier.",
+   "question": "How many barrier units and how many metres of fence are to be removed, of what type and weight?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 6,
+     "quote": "dismantling and returning to the owner the concrete barrier and fence.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "FLEXIBLE CONCRETE BARRIER WITH FENCE TO BE REMOVED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 3,
+   "title": "Debris contamination status and disposal classification unknown",
+   "detail": "Scaling debris and accumulated material, including domestic waste, must go off site. No soil or debris characterization is provided, and nothing says who tests it or pays if it is contaminated.",
+   "question": "Has the accumulated debris been characterized for contamination? If not, who samples and tests it, and how is contaminated material paid?",
+   "kind": "missing",
+   "trade": "earthworks and disposal",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 13,
+     "quote": "Excavated materials shall be removed from the site.",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 6,
+     "quote": "cleaning and disposal of domestic waste accumulated behind the barrier;",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 3,
+   "title": "No condition survey or vibration limit for rampart and walls",
+   "detail": "Scaling, drilling and shotcrete take place against the rampart and masonry walls, and the Contractor bears repairs to the wall caused by shotcrete work. No pre-work survey, vibration limit or monitoring is specified.",
+   "question": "Is a pre-construction condition survey or vibration monitoring of the rampart and masonry walls required? If so, who performs and pays for it, and what limits apply?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 13,
+     "quote": "The Contractor shall avoid undermining the rampart wall during scaling activities.",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 18,
+     "quote": "because of the works shall be carried out at the Contractor’s expense",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 3,
+   "title": "Shotcrete drainage not shown",
+   "detail": "Shotcrete stabilizes an undercut beneath the rampart wall, but Typical Detail 3 and the specification show no weep holes or drainage behind it.",
+   "question": "Are weep holes or drainage strips required behind the new shotcrete? If so, please give their size and spacing.",
+   "kind": "missing",
+   "trade": "shotcrete",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "TYPICAL DETAIL 3",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 18,
+     "quote": "section of the Sector 2 rock face beneath the rampart wall.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 3,
+   "title": "Shotcrete colour and finish next to rampart not specified",
+   "detail": "The shotcrete is placed directly below the heritage rampart wall. No colour, surface finish or trial panel is specified.",
+   "question": "Is standard grey as-sprayed shotcrete acceptable, or is a coloured, sculpted or trowelled finish or a trial panel required?",
+   "kind": "missing",
+   "trade": "shotcrete",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 18,
+     "quote": "The shotcrete shall be wet-mix shotcrete",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 3,
+   "title": "Design responsibility for mesh system and crest load transfer",
+   "detail": "Crest loads are to be transferred by wire rope according to the mesh supplier's recommendations. The package does not say whether the Contractor must provide an engineered, sealed design and shop drawings for ropes and anchorages.",
+   "question": "Who designs the crest ropes and anchorages? Must the Contractor submit shop drawings and calculations sealed by a Quebec engineer?",
+   "kind": "unclear",
+   "trade": "rock stabilization",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 19,
+     "quote": "the mesh anchors by means of a wire rope, in accordance with the recommendations",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 23,
+     "quote": "costs associated with required submittals, including material certificates of compliance, shop",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 3,
+   "title": "Grout return tube and centralizers missing from rock bolt detail",
+   "detail": "The specification requires grout to return through a return tube, and item 2.4 includes centralizers. Typical Detail 1 labels only an injection tube and shows no centralizers.",
+   "question": "Please update Detail 1 to show the grout return tube and the type and spacing of centralizers, or confirm they are not required.",
+   "kind": "conflict",
+   "trade": "drilling and grouting",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 17,
+     "quote": "escape through the return tube to ensure complete filling of the borehole.",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 26,
+     "quote": "bars, bearing plates, nuts and washers, grout materials, centralizers, grout tubes",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "GROUT INJECTION TUBE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 3,
+   "title": "Unlabelled 200 mm minimum dimension at bolt end",
+   "detail": "Typical Detail 1 dimensions 200 mm minimum at the far end of the borehole without saying what it measures.",
+   "question": "What does the 200 mm minimum at the bottom of the hole in Detail 1 represent (overdrill, resin end anchor or bar offset)?",
+   "kind": "unclear",
+   "trade": "drilling and grouting",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "200 mm MIN",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 3,
+   "title": "Rock bolt test equipment mobilization included in two items",
+   "detail": "The descriptions of both item 2.4 (supply and install bolts) and item 2.6 (proof testing) include mobilization, use and demobilization of testing equipment.",
+   "question": "Under which item should testing equipment be priced, item 2.4 or item 2.6?",
+   "kind": "unclear",
+   "trade": "drilling and grouting",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 26,
+     "quote": "use, and demobilization of the drilling and quality control testing equipment.",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 26,
+     "quote": "The Contractor shall provide a unit price covering the mobilization, use, and demobilization of all",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 3,
+   "title": "Access to 11 Côte Dinan and wood stairs not addressed",
+   "detail": "Panel 1 work is beside building #11 and its wooden stairs. The package does not say whether access must be kept or what protection the building and stairs need.",
+   "question": "Must access to building #11 and the wood stairs be kept open during the work, and what protection is required for them?",
+   "kind": "unclear",
+   "trade": "temporary works",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 1,
+     "quote": "WOOD STAIRS",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 1,
+     "quote": "BUILDING #11",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 3,
+   "title": "Parks Canada turnaround for bolt and anchor layout not stated",
+   "detail": "Bolt numbers and locations are set only after scaling, and mesh anchor locations must be validated before installation. No response time is given, which affects crew and drill standby.",
+   "question": "How long will Parks Canada take after scaling to set bolt locations and validate anchor layout, and how is waiting time paid?",
+   "kind": "unclear",
+   "trade": "drilling and grouting",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "APRÈS LA RÉALISATION DE L'ÉCAILLAGE MANUEL.",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 19,
+     "quote": "be validated by Parks Canada or its representative before their final installation.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 4,
+   "title": "No geotechnical or rock face assessment provided",
+   "detail": "Scaling hours, debris volume, bolt numbers and drilling all depend on rock quality. The package contains no geological mapping, inspection report or rock mass description, and its site conditions clause covers only vegetation and waste.",
+   "question": "Please issue the geotechnical or rock face inspection report behind this design, including rock type, block sizes, observed instabilities and estimated debris volumes.",
+   "kind": "missing",
+   "trade": "rock stabilization",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 8,
+     "quote": "1.13 Site Conditions",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 16,
+     "quote": "Any anomaly observed during drilling shall be reported immediately",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 4,
+   "title": "No records of the existing Sector 1 mesh, anchors and bolts",
+   "detail": "Sector 1 work requires unscrewing, reusing and connecting to an existing system. No as-built drawing, product data, installation date or anchor count is provided.",
+   "question": "Please provide the as-built records of the existing Sector 1 stabilization: mesh product, ropes, anchor and bolt sizes, spacing, quantities and installation year.",
+   "kind": "missing",
+   "trade": "rock stabilization",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 5,
+     "quote": "This sector has already been stabilized using galvanized flexible wire mesh and rock",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 25,
+     "quote": "rock bolts, as well as their reinstallation upon completion of the work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 4,
+   "title": "No information on services behind the rock face or overhead",
+   "detail": "Bolts 3 m long are drilled toward Rue des Remparts, and access equipment works beside street lighting. No buried or overhead utility information is given beyond the drainage pipe and surface features.",
+   "question": "Please provide utility records for buried services under Rue des Remparts and Côte Dinan and for any overhead lines. Are there drilling exclusion zones?",
+   "kind": "missing",
+   "trade": "drilling and grouting",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 1,
+     "quote": "THE CONTRACTOR SHALL CHECK AND VERIFY ALL DIMENSIONS AND UTILITY LOCATIONS",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 23,
+     "quote": "protection of all existing utilities within the work area, with any damaged elements to be",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 4,
+   "title": "Heritage, environmental and neighbouring-owner approvals not stated",
+   "detail": "The specification makes the Contractor obtain City occupancy and traffic permits. It does not say whether heritage or environmental approvals for work beside the rampart, or consent from adjacent owners, have been obtained.",
+   "question": "Which heritage, environmental and adjacent-property approvals has Parks Canada already obtained, and which must the Contractor obtain? Please state any conditions that affect methods or timing.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 21,
+     "quote": "Parks Canada, owner of lot 1,212,705, wishes to carry out rock face stabilization works",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 8,
+     "quote": "The Contractor shall also be responsible for obtaining all permits and authorizations related",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 4,
+   "title": "Price form \"Specification Reference\" numbers do not match the specification",
+   "detail": "The form says each item is described in the referenced specification section, but the numbers match the bill descriptions in Annex A. For example, 2.5 is the mesh item, while specification section 2.5 is clearing and grubbing.",
+   "question": "Please confirm that the price form references are to the item descriptions in Annex A, and that Annex A governs the content of each item.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 22,
+     "quote": "Work included in each item is as described in the referenced specification section.",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 11,
+     "quote": "2.5 Clearing and grubbing",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 26,
+     "quote": "Item 2.5 – Flexible chain-link wire mesh",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 4,
+   "title": "Payment holdback in Annex A differs from contract payment terms",
+   "detail": "Annex A holds 25% of items 1.1 and 1.2, and all of the clearing items, until final acceptance. The supplementary conditions provide progress payments of 90% of the value of work completed.",
+   "question": "Which payment terms govern the lump sum items: the Annex A retention until final acceptance, or the 90% progress payment under GC5.4? Is final acceptance the Certificate of Completion?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 24,
+     "quote": "the remaining 25% of the total lump-sum amount shall be paid upon final acceptance of the",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 17,
+     "quote": "amount that is equal to 90 percent of the value that is indicated in Canada's progress report.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 4,
+   "title": "Shotcrete lump sum on an approximate area with no adjustment",
+   "detail": "Item 3.2 is a lump sum for approximately 4 m², while its description also refers to a unit price. No rule says how a larger area directed on site would be paid.",
+   "question": "If the shotcrete area or volume differs from what is stated, is item 3.2 adjusted, and on what unit basis?",
+   "kind": "unclear",
+   "trade": "shotcrete",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 27,
+     "quote": "The unit price shall also include all rebound and waste associated with the application of",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 27,
+     "quote": "Payment for Item 3.2 shall be made on a lump-sum basis",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 4,
+   "title": "Which submission takes the integrity and reciprocal procurement forms",
+   "detail": "Appendices 2 and 3 are requested by closing, but the two-submission instructions assign only the Indigenous plan, the Bid and Acceptance Form and the price form. The Indigenous plan is also headed Appendix 3 in one place and Appendix 4 elsewhere.",
+   "question": "In which submission file should the Appendix 2 integrity form and the Appendix 3 reciprocal procurement declaration go? Please also confirm the Indigenous Participation Plan is Appendix 4.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 7,
+     "quote": "shall be labelled “Submission 2”.",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 25,
+     "quote": "APPENDIX 3 - RECIPROCAL PROCUREMENT DECLARATION (Requested for solicitation",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 26,
+     "quote": "APPENDIX 3 – OPTIONAL INDIGENOUS PARTICIPATION PLAN CRITERIA",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 4,
+   "title": "Indigenous plan \"Applicable Multiplier\" is never defined",
+   "detail": "The scoring examples value subcontracts and training as dollar value times an applicable multiplier. No multiplier values or conditions are given anywhere.",
+   "question": "What multipliers apply to Indigenous subcontracting, supply and training values, and when does each apply?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 30,
+     "quote": "Applicable Multiplier",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 31,
+     "quote": "x Applicable Multiplier(s)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 4,
+   "title": "Principal contractor role under Quebec and federal safety rules",
+   "detail": "The health and safety document requires compliance with both the Canada Labour Code and CNESST rules. It does not say whether the Contractor is the principal contractor responsible for site notices and the prevention program.",
+   "question": "Is the Contractor designated as principal contractor (maître d'œuvre) for this site, with the related CNESST notices and prevention program?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 6,
+     "page": 1,
+     "quote": "Commission des normes, de l’équité, de la santé et de la sécurité du travail of Quebec (CNESST).",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 39,
+     "quote": "Parks Canada recognizes that federal OHS legislation places certain specific responsibilities upon Parks Canada as",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 5,
+   "title": "Rope access and tie-off points at the crest",
+   "detail": "The wooded crest must remain undisturbed and no intervention is allowed on the rampart. Nothing says whether workers may set ropes or temporary anchors there, or reach the face from Rue des Remparts, which decides between rope access and lifts.",
+   "question": "May the Contractor access the crest from Rue des Remparts and install temporary rope-access anchors or protect ropes over the rampart or through the wooded area? If so, where and under what conditions?",
+   "kind": "unclear",
+   "trade": "rock stabilization",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "DENSELY WOODED AREA AT THE TOP OF THE ROCK FACE TO REMAIN UNDISTURBED BY THE WORKS.",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 8,
+     "quote": "If the Contractor considers it necessary to occupy areas within Rue des Remparts",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 5,
+   "title": "Notices to residents, hospital and businesses not assigned",
+   "detail": "Lump sum item 1.1 covers communications with Parks Canada and the City only. The site is beside heavily used public areas including a hospital, and nobody is named to notify occupants.",
+   "question": "Who prepares and distributes notices to residents, the hospital and businesses, and are there access or emergency-route requirements the Contractor must maintain for them?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 24,
+     "quote": "all communications required with Parks Canada and the Ville de Québec when traffic",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 18,
+     "quote": "public areas (sidewalks, parking areas, hospital, traffic lanes, etc.) surrounding the site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 5,
+   "title": "Noise limits for drilling and scaling beside a hospital",
+   "detail": "The health and safety document requires equipment with above-normal noise to be repaired or modified, but no noise limit, quiet period or monitoring requirement is given.",
+   "question": "Are there noise limits, quiet periods or monitoring requirements for drilling, scaling and shotcreting, including any set by the hospital or the City?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 6,
+     "page": 2,
+     "quote": "Equipment emitting above-normal noise or exhaust levels shall be repaired or modified to acceptable.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 5,
+   "title": "Other works and events on Côte Dinan during the contract",
+   "detail": "The work occupies a lane and parking area in a busy part of the city. The package names no other contracts, City works or events that could limit occupancy during the same period.",
+   "question": "Are other Parks Canada or City works, or events, planned on Côte Dinan, Rue des Remparts or the rampart during the contract that would restrict access or require coordination?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 8,
+     "quote": "within this heavily trafficked area",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 5,
+   "title": "No qualification requirements for specialty rock work or shotcrete",
+   "detail": "Names and qualifications of bolt installers must be submitted and scaling needs experienced personnel, but no minimum experience or certification is set, and no required specialty firm or supplier is named.",
+   "question": "Are there minimum qualifications for scalers, rope-access technicians, bolt installers and shotcrete nozzlemen, and must any particular specialty contractor or supplier be used?",
+   "kind": "unclear",
+   "trade": "rock stabilization",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 16,
+     "quote": "and the names and qualifications of the personnel assigned to the rock",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 12,
+     "quote": "bar, by experienced personnel, including off-site disposal.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 5,
+   "title": "Barrier delivery: receiving hours, unloading and condition on handover",
+   "detail": "The barriers and fence go to 280 Saint-Dominique Street, but it is not said who unloads and stacks them there, when the site receives, or how existing damage is recorded.",
+   "question": "At 280 Saint-Dominique Street, who unloads and stores the barriers and fence, during what hours, and will their condition be recorded jointly before removal?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 8,
+     "page": 6,
+     "quote": "materials shall be transported to 280 Saint-Dominique Street before stabilization",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 5,
+   "title": "As-built and close-out deliverables not specified",
+   "detail": "The documents ask for material certificates and submittals, and require files in PDF, but do not say what as-built drawings, bolt and anchor logs or test reports are due at completion.",
+   "question": "What close-out documents are required (as-built drawings, drilling and grouting logs, certificates, test reports), in which language, and must any be sealed by an engineer?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 6,
+     "page": 2,
+     "quote": "The Contractor must ensure that all files produced are sent in PDF format.",
+     "state": "found"
+    },
+    {
+     "file": 8,
+     "page": 23,
+     "quote": "costs associated with required submittals, including material certificates of compliance, shop",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}
