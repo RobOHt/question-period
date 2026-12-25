@@ -53,7 +53,12 @@ await second_visit.close();
 // The top
 const all = front.coverage.all.gaps;
 const headline = await page.locator('[data-n="headline"]').textContent();
-check("the headline has both shares", headline.includes(`${Math.round((all.hits.sonnet / all.questions) * 100)}%`) && headline.includes(`${Math.round((all.hits.blind / all.questions) * 100)}%`), headline);
+check(
+  "the headline has both shares",
+  headline.includes(`${Math.round((all.hits.sonnet / all.questions) * 100)}%`) &&
+    headline.includes(`${Math.round((all.hits.blind / all.questions) * 100)}%`),
+  headline,
+);
 check("nothing is wider than the screen", (await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0);
 await shot("1-open");
 for (let i = 0; i < pairs.length; i += 1) {
@@ -74,18 +79,30 @@ await page.locator("#orders").scrollIntoViewIfNeeded();
 for (const [n, order] of ["written", "severity", "payer", "dollars", "asked"].entries()) {
   await press(page.locator("#choice button").nth(n));
   const counts = (await texts(".strip > span")).join("|");
-  const expected = front.tenders.map((t) => `${t.marks[order].filter((p) => p <= 20).length} of ${t.marks[order].length}`).join("|");
+  const expected = front.tenders
+    .map((t) => `${t.marks[order].filter((p) => p <= 20).length} of ${t.marks[order].length}`)
+    .join("|");
   const share = Math.round(front.orders.all[order]["20"].share * 100);
-  check(`sorted by ${order}`, counts === expected && (await page.locator("#reading").textContent()).includes(`${share}%`), `${share}%`);
+  check(
+    `sorted by ${order}`,
+    counts === expected && (await page.locator("#reading").textContent()).includes(`${share}%`),
+    `${share}%`,
+  );
 }
 await page.waitForTimeout(900);
 const placed = await page.evaluate((marks) => {
   const run = document.querySelector(".strip .run").getBoundingClientRect();
-  const got = [...document.querySelectorAll(".strip:first-of-type .run i, .group + .strip .run i")].slice(0, marks.length).map((m) => (m.getBoundingClientRect().left - run.left) / run.width);
+  const got = [...document.querySelectorAll(".strip:first-of-type .run i, .group + .strip .run i")]
+    .slice(0, marks.length)
+    .map((m) => (m.getBoundingClientRect().left - run.left) / run.width);
   return got.map((g) => Math.round(g * 1000));
 }, front.tenders[0].marks.asked);
 const wanted = front.tenders[0].marks.asked.map((p) => Math.round(((p - 1) / front.tenders[0].items) * 1000));
-check("the marks stand where the data puts them", placed.every((p, i) => Math.abs(p - wanted[i]) <= 3), placed.slice(0, 5).join(" "));
+check(
+  "the marks stand where the data puts them",
+  placed.every((p, i) => Math.abs(p - wanted[i]) <= 3),
+  placed.slice(0, 5).join(" "),
+);
 await page.locator("#orders").scrollIntoViewIfNeeded();
 await shot("2-orders");
 
@@ -95,7 +112,11 @@ await press(page.locator(`.strip[data-ref="${second.ref}"] a`));
 await page.waitForFunction((t) => document.querySelector("#list").childElementCount === t, second.items);
 check("a row opens its tender", (await page.locator("#which").inputValue()) === second.ref);
 const full = await page.evaluate((ref) => fetch(`data/${ref}.json`).then((r) => r.json()), second.ref);
-check("every item and question is there", (await page.locator("#asked > li").count()) === full.questions.length, `${full.items.length} items, ${full.questions.length} questions`);
+check(
+  "every item and question is there",
+  (await page.locator("#asked > li").count()) === full.questions.length,
+  `${full.items.length} items, ${full.questions.length} questions`,
+);
 for (const order of ["severity", "asked", "written"]) {
   await page.locator("#sort").selectOption(order);
   const first = full.items.find((i) => i.rank[order] === 1).title;
@@ -105,20 +126,37 @@ const found = full.questions.find((q) => q.about === "gap" && q.read.length);
 await press(page.locator(`#question-${found.id} summary`));
 await press(page.locator(`#question-${found.id} .link`).first());
 await page.waitForTimeout(300);
-const there = await page.evaluate((id) => {
-  const row = document.querySelector(`#item-${id}`);
-  const box = row.getBoundingClientRect();
-  return row.open && box.top < innerHeight && box.bottom > 0;
-}, [...found.read].sort((a, b) => full.items.find((i) => i.id === a).rank.written - full.items.find((i) => i.id === b).rank.written)[0]);
+const there = await page.evaluate(
+  (id) => {
+    const row = document.querySelector(`#item-${id}`);
+    const box = row.getBoundingClientRect();
+    return row.open && box.top < innerHeight && box.bottom > 0;
+  },
+  [...found.read].sort(
+    (a, b) => full.items.find((i) => i.id === a).rank.written - full.items.find((i) => i.id === b).rank.written,
+  )[0],
+);
 check("a question leads to the item that raised it", there);
 await shot("3-tender");
-const links = await page.evaluate(() => [...document.querySelectorAll("main a")].map((a) => a.href).filter((h) => !h.includes("#tender") && !h.startsWith(location.origin)));
-check("every outside link goes to CanadaBuys or a named source", links.every((h) => /^https:\/\/(canadabuys\.canada\.ca|github\.com|provision\.com)\//.test(h)), `${links.length} links`);
-check("no empty link", links.every((h) => !h.includes("null") && !h.includes("undefined")));
+const links = await page.evaluate(() =>
+  [...document.querySelectorAll("main a")]
+    .map((a) => a.href)
+    .filter((h) => !h.includes("#tender") && !h.startsWith(location.origin)),
+);
+check(
+  "every outside link goes to CanadaBuys or a named source",
+  links.every((h) => /^https:\/\/(canadabuys\.canada\.ca|github\.com|provision\.com)\//.test(h)),
+  `${links.length} links`,
+);
+check(
+  "no empty link",
+  links.every((h) => !h.includes("null") && !h.includes("undefined")),
+);
 
 // By keyboard
 await page.locator("#choice button").first().focus();
-await page.keyboard.press("Tab");
+// Safari only goes from button to button when Option is held down
+await page.keyboard.press(engine === "webkit" ? "Alt+Tab" : "Tab");
 await page.keyboard.press("Enter");
 check("the orders work from the keyboard", (await page.locator("#choice button").nth(1).getAttribute("aria-pressed")) === "true");
 check("still nothing wider than the screen", (await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0);

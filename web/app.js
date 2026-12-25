@@ -1,7 +1,12 @@
 const ORDERS = [
   ["written", "As written", "the order in which the model listed them"],
   ["severity", "Severity", "how bad the defect is as a defect in the documents"],
-  ["payer", "Who pays", "work nobody priced first, then work between two trades, then contradictions, then cleanup"],
+  [
+    "payer",
+    "Who pays",
+    "work nobody priced first, then work between two trades, then contradictions, then cleanup",
+    "The post by Provision that these four come from says they depend on how you package the trades, which the model did not know.",
+  ],
   ["dollars", "Dollars", "the money at stake if it is noticed after signing"],
   ["asked", "Chance of being asked", "how likely a bidder is to send the question"],
 ];
@@ -21,8 +26,7 @@ function el(tag, props = {}, ...children) {
   return node;
 }
 
-const day = (iso) =>
-  new Date(`${iso}T12:00:00`).toLocaleDateString("en-CA", { month: "long", day: "numeric", year: "numeric" });
+const day = (iso) => new Date(`${iso}T12:00:00`).toLocaleDateString("en-CA", { month: "long", day: "numeric", year: "numeric" });
 const percent = (share) => `${Math.round(share * 100)}%`;
 const load = (name) =>
   fetch(`data/${name}.json`).then((reply) => {
@@ -57,27 +61,26 @@ function showPair(pairs, index) {
     el(
       "div",
       { class: "right" },
-      el("p", { class: "when" }, el("b", {}, "Asked by a bidder"), el("span", {}, `answered ${day(pair.answered)}`)),
-      el(
-        "dl",
-        { class: "said" },
-        el("dt", {}, "Q."),
-        el("dd", {}, pair.question),
-        el("dt", {}, "A."),
-        el("dd", { class: "answer" }, pair.answer),
-      ),
-      el(
-        "p",
-        { class: "note" },
-        `${pair.tender}, ${pair.owner}. `,
-        el("a", { href: pair.source }, "Read the addendum"),
-      ),
       el(
         "div",
-        { class: "turn" },
-        el("button", { onclick: () => showPair(pairs, (index + pairs.length - 1) % pairs.length) }, "Back"),
-        el("button", { id: "next", onclick: () => showPair(pairs, (index + 1) % pairs.length) }, "Next pair"),
-        el("span", { "aria-live": "polite" }, `${index + 1} of ${pairs.length}`),
+        { class: "stays" },
+        el("p", { class: "when" }, el("b", {}, "Asked by a bidder"), el("span", {}, `answered ${day(pair.answered)}`)),
+        el(
+          "dl",
+          { class: "said" },
+          el("dt", {}, "Q."),
+          el("dd", {}, pair.question),
+          el("dt", {}, "A."),
+          el("dd", { class: "answer" }, pair.answer),
+        ),
+        el("p", { class: "note" }, `${pair.tender}, ${pair.owner}. `, el("a", { href: pair.source }, "Read the addendum")),
+        el(
+          "div",
+          { class: "turn" },
+          el("button", { onclick: () => showPair(pairs, (index + pairs.length - 1) % pairs.length) }, "Back"),
+          el("button", { id: "next", onclick: () => showPair(pairs, (index + 1) % pairs.length) }, "Next pair"),
+          el("span", { "aria-live": "polite" }, `${index + 1} of ${pairs.length}`),
+        ),
       ),
     ),
   );
@@ -108,22 +111,38 @@ function table(head, rows) {
     el(
       "table",
       {},
-      el("thead", {}, el("tr", {}, head.map((h, i) => el("th", { scope: "col", class: i ? "n" : "" }, h)))),
+      el(
+        "thead",
+        {},
+        el(
+          "tr",
+          {},
+          head.map((h, i) => el("th", { scope: "col", class: i ? "n" : "" }, h)),
+        ),
+      ),
       el(
         "tbody",
         {},
         rows.map((row) =>
-          el("tr", {}, row.map((cell, i) => (i ? el("td", { class: "n" }, cell) : el("th", { scope: "row" }, cell)))),
+          el(
+            "tr",
+            {},
+            row.map((cell, i) => (i ? el("td", { class: "n" }, cell) : el("th", { scope: "row" }, cell))),
+          ),
         ),
       ),
     ),
   );
 }
 
-const KINDS = [
-  ["conflict", "Two places disagree"],
-  ["missing", "Something is missing"],
-  ["unclear", "Can be read two ways"],
+const TOPICS = [
+  ["site", "Access, hours, site"],
+  ["who", "Who does it or pays"],
+  ["papers", "Permits, bonds, rules"],
+  ["extent", "Part of the job or not"],
+  ["product", "Product or material"],
+  ["size", "Size or quantity"],
+  ["pay", "Pay items"],
 ];
 
 function findings(front) {
@@ -136,11 +155,11 @@ function findings(front) {
     el(
       "div",
       {},
-      el("h3", {}, "An old list of questions flatters any tool"),
+      el("h3", {}, "A list of old questions flatters any tool"),
       el(
         "p",
         {},
-        `Bidders asked ${c.questions} questions, and ${n} of them were about gaps in the documents. The same model wrote a second list from the title and the notice alone. Many questions come up on every job, such as when the power can be off and who pays for the permit, so it did well without reading anything. It was also the shorter list. Cut at random to the same length, the list from reading would raise ${percent(hits.read_cut / n)}.`,
+        `Bidders asked ${c.questions} questions, and ${n} of them were about gaps in the documents. The same model also wrote a list from the title and the notice alone, and that one raised more than a third of them without reading anything. It was the shorter list, too. Cut at random to the same length, the list from reading would raise ${percent(hits.read_cut / n)}.`,
       ),
       bar([
         ["both", hits.both, "raised by both lists"],
@@ -152,21 +171,18 @@ function findings(front) {
     el(
       "div",
       {},
-      el("h3", {}, "Reading pays off where the documents are wrong"),
+      el("h3", {}, "Reading pays off on products, sizes and pay items"),
       el(
         "p",
         {},
-        "An item can ask the right question without knowing that anything is wrong. Counting only the items that also say what is wrong, such as which two sheets disagree, the lists come apart.",
+        `Questions about access and who pays come up on every job, so a list from experience has most of them. It has far fewer of the others, and it never says what is wrong in the documents. Counting only the items that do, such as which two sheets disagree, the list from reading keeps ${percent(named.sonnet / n)} and the other one has none.`,
       ),
       table(
-        ["Kind of gap", "Asked", "Read", "Not read"],
-        [
-          ...KINDS.map(([kind, words]) => {
-            const row = c.kinds[kind];
-            return [words, row.questions, percent(row.named.sonnet / row.questions), percent(row.named.blind / row.questions)];
-          }),
-          ["All", n, percent(named.sonnet / n), percent(named.blind / n)],
-        ],
+        ["The question is about", "Asked", "Read", "Not read"],
+        TOPICS.map(([topic, words]) => {
+          const row = c.topics[topic];
+          return [words, row.questions, percent(row.hits.sonnet / row.questions), percent(row.hits.blind / row.questions)];
+        }),
       ),
     ),
     noise
@@ -182,8 +198,16 @@ function findings(front) {
           table(
             ["", "Read", "Not read"],
             [
-              ["Still has to be asked", percent(noise.sonnet.open / noise.sonnet.drawn), percent(noise.blind.open / noise.blind.drawn)],
-              ["The package answers it", percent(noise.sonnet.answered / noise.sonnet.drawn), percent(noise.blind.answered / noise.blind.drawn)],
+              [
+                "Still has to be asked",
+                percent(noise.sonnet.open / noise.sonnet.drawn),
+                percent(noise.blind.open / noise.blind.drawn),
+              ],
+              [
+                "The package answers it",
+                percent(noise.sonnet.answered / noise.sonnet.drawn),
+                percent(noise.blind.answered / noise.blind.drawn),
+              ],
               ["Does not apply", percent(noise.sonnet.idle / noise.sonnet.drawn), percent(noise.blind.idle / noise.blind.drawn)],
             ],
           ),
@@ -222,7 +246,12 @@ function strips(front, order) {
             "div",
             { class: "strip", "data-ref": t.ref },
             el("a", { href: "#tender", title: t.title, onclick: () => pickTender(t.ref) }, t.title),
-            el("div", { class: "run", "aria-hidden": "true" }, t.marks.written.map(() => el("i")), el("u")),
+            el(
+              "div",
+              { class: "run", "aria-hidden": "true" },
+              t.marks.written.map(() => el("i")),
+              el("u"),
+            ),
             el("span", {}),
           ),
         );
@@ -271,13 +300,16 @@ function curve(front, order) {
   const label = ORDERS.find(([name]) => name === order)[1];
   const at = front.curves[order][26];
   draw("text", { class: "name", x: x(26) - 6, y: y(at) - 12, "text-anchor": "end" }, label);
+  if (order !== "payer") draw("text", { x: x(26), y: y(front.curves.payer[26]) - 9, "text-anchor": "end" }, "who pays");
   const low = front.curves.random[44];
   draw("text", { x: x(44) + 4, y: y(low) + 22 }, "random");
   $("curve").replaceChildren(svg);
   const some = all[order];
+  const [, , rule, note] = ORDERS.find(([name]) => name === order);
   $("reading").replaceChildren(
-    `Sorted by ${label.toLowerCase()}, that is ${ORDERS.find(([name]) => name === order)[2]}. `,
+    `Sorted by ${label.toLowerCase()}, that is ${rule}. `,
     `The first 20 items hold ${percent(some[20].share)} of the questions the list raised. A shuffled list would hold ${percent(all.random[20])}.`,
+    note ? ` ${note}` : "",
   );
 }
 
@@ -294,13 +326,15 @@ function orders(front, first = "written") {
 }
 
 function ordersWords(front) {
-  const all = front.orders.all;
-  const ranked = ORDERS.map(([name, label]) => [name, label, all[name][20].share]).sort((a, b) => b[2] - a[2]);
+  const { coverage, orders } = front;
+  const known = {
+    items: Math.round(coverage.all.items.sonnet / front.tenders.length),
+    matched: Math.round(coverage.all.items_matched / front.tenders.length),
+    random: percent(orders.all.random[20]),
+    ...Object.fromEntries(ORDERS.map(([name]) => [name, percent(orders.all[name][20].share)])),
+  };
   document.querySelector('[data-n="orders-headline"]').textContent = front.words.orders;
-  $("orders-lede").textContent = front.words.ordersLede
-    .replace("{items}", Math.round(front.coverage.all.items.sonnet / front.tenders.length))
-    .replace("{best}", percent(ranked[0][2]))
-    .replace("{random}", percent(all.random[20]));
+  $("orders-lede").textContent = front.words.ordersLede.replace(/\{(\w+)\}/g, (_, name) => known[name]);
 }
 
 /* One tender */
@@ -426,7 +460,14 @@ function questionRow(t, q) {
       el(
         "div",
         { class: "inside" },
-        el("dl", { class: "said" }, el("dt", {}, "Q."), el("dd", {}, q.question), el("dt", {}, "A."), el("dd", { class: "answer" }, q.answer)),
+        el(
+          "dl",
+          { class: "said" },
+          el("dt", {}, "Q."),
+          el("dd", {}, q.question),
+          el("dt", {}, "A."),
+          el("dd", { class: "answer" }, q.answer),
+        ),
         best.length
           ? el(
               "p",
@@ -466,7 +507,9 @@ async function start() {
       el(
         "optgroup",
         { label: name },
-        front.tenders.filter((t) => t.round === round).map((t) => el("option", { value: t.ref }, `${t.title} (${t.read} of ${t.gaps})`)),
+        front.tenders
+          .filter((t) => t.round === round)
+          .map((t) => el("option", { value: t.ref }, `${t.title} (${t.read} of ${t.gaps})`)),
       ),
     ),
   );

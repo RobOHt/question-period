@@ -1,9 +1,10 @@
 {
- "orders": "Sorting decides how much of the list anyone reads",
- "ordersLede": "The model listed about {items} points for every tender and bidders asked about a few of them. Sorted well, the first 20 hold {best} of the ones that bidders asked about. In random order they would hold {random}.",
+ "orders": "Severity reaches the bidders' questions sooner than who pays",
+ "ordersLede": "The model listed about {items} points for every tender, and bidders asked about {matched} of them. Sorted by severity, the first 20 hold {severity} of the questions it raised. Sorted by who would end up paying they hold {payer}, not far from the {random} of a random order. The yardstick is what bidders asked, which is not the same as what costs the most.",
+ "dates": "Claude Sonnet 5.6 has training data up to October 2026, and most of these questions had been answered by then. It raised {after} of the {late} gaps that were answered in November and December and {before} of the {early} from before, so it was not repeating answers it had seen.",
  "readme": {
-  "orders": "PENDING",
-  "rounds": "PENDING",
-  "judge": "PENDING"
+  "orders": "Sorted by severity, the first 20 hold {severity_20} of the questions the list raised. Sorted by who would end up paying they hold {payer_20}, not far from the {random_20} of a random order.",
+  "rounds": "The protocol lets me call one order better than another only when the difference is clear in the first round and points the same way in the second. Severity beats who pays on that rule, by {gap_building} points on the buildings, with an interval from {low_building} to {high_building}, and by {gap_civil} points on the civil jobs. The chance of being asked beats the model's own order within the first 40 items and not before. The other differences near the top of the table are too small to call.\n\nThe buckets explain it. The first one, work that nobody priced, holds {bucket_1_items} items in an average tender, and bidders asked about {bucket_1_asked} of them. In the third one, contradictions on something priced, it was {bucket_3_asked}. The yardstick is what bidders asked in public, which is not the same as what costs the most, and a bidder who spots work that nobody priced has a reason to keep quiet about it.",
+  "judge": "- The judge can overlook a match. For the {read_missed} gaps that the list from reading missed, the second look also got the four items with the closest wording, and {read_overlooked} of the gaps turned out to be raised after all. For the list from the notice it was {blind_overlooked} of {blind_missed}."
  }
 }

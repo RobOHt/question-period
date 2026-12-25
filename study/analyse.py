@@ -17,6 +17,7 @@ from qp.order import ORDERS, expected_at_random, reached, share_within
 DATA = Path(__file__).resolve().parent.parent / "data"
 LISTS = ("sonnet", "haiku", "blind")
 KINDS = ("conflict", "missing", "unclear")
+TOPICS = ("site", "who", "papers", "extent", "product", "size", "pay")
 DEPTHS = (10, 20, 40)
 # The reader, Claude Sonnet 5.6, has training data up to October 2026.
 AFTER_TRAINING = "2026-11-01"
@@ -82,6 +83,7 @@ def tender(row: dict) -> dict:
     ref = row["ref"]
     labels, hits, named = final_labels(ref), raised(ref), raised(ref, "names")
     gaps = [q for q, label in labels.items() if label["about"] == "gap"]
+    topics = load(DATA / "topics.json")[ref]
     lists = {k: load(DATA / "lists" / k / f"{ref}.json") for k in LISTS}
     items = lists["sonnet"]["items"]
     rated = scores(ref, items)
@@ -96,6 +98,7 @@ def tender(row: dict) -> dict:
         "title": row["title"],
         "labels": Counter(label["about"] for label in labels.values()),
         "gaps": {q: labels[q]["kind"] for q in gaps},
+        "topics": {q: topics[str(q)] for q in gaps},
         "late": {q["id"] for q in load(DATA / "questions" / f"{ref}.json") if q["date"] >= AFTER_TRAINING},
         "hits": {k: {q: hits[k].get(q, []) for q in gaps} for k in LISTS},
         "named": {k: {q: named[k].get(q, []) for q in gaps} for k in LISTS},
@@ -103,6 +106,9 @@ def tender(row: dict) -> dict:
         "cost": {k: lists[k]["cost_usd"] for k in LISTS},
         "seconds": {k: lists[k].get("seconds", 0) for k in LISTS},
         "quotes": Counter(e["state"] for i in items for e in i["evidence"]),
+        "buckets": [
+            (int(rated[i["id"]]["bucket"]), any(i["id"] in hits["sonnet"][q] for q in found)) for i in items
+        ],
         "rankings": rankings,
         "places": {
             name: dict(zip(found, reached(order, [hits["sonnet"][q] for q in found]), strict=True))
@@ -171,6 +177,7 @@ def coverage(tenders: list[dict]) -> dict:
         "labels": dict(sum((t["labels"] for t in tenders), Counter())),
         "gaps": table(pairs),
         "kinds": {kind: table([(t, q) for t, q in pairs if t["gaps"][q] == kind]) for kind in KINDS},
+        "topics": {topic: table([(t, q) for t, q in pairs if t["topics"][q] == topic]) for topic in TOPICS},
         "dates": {
             "before": table([(t, q) for t, q in pairs if q not in t["late"]]),
             "after": table([(t, q) for t, q in pairs if q in t["late"]]),
@@ -206,6 +213,11 @@ def orders(tenders: list[dict]) -> dict:
             }
             for k in DEPTHS
         }
+    marks = [mark for t in tenders for mark in t["buckets"]]
+    out["buckets"] = {
+        b: {"items": sum(k == b for k, _ in marks), "asked": sum(k == b and asked for k, asked in marks)}
+        for b in (1, 2, 3, 4)
+    }
     out["differences"] = {
         f"{a} - {b}": {
             k: {
@@ -269,7 +281,7 @@ def main() -> None:
     (DATA / "results.json").write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n")
     for name, c in result["coverage"].items():
         print(f"\n{name}: {result['tenders'][name]} tenders, {c['questions']} questions {c['labels']}")
-        for part, row in [("all", c["gaps"]), *c["kinds"].items(), *c["dates"].items()]:
+        for part, row in [("all", c["gaps"]), *c["kinds"].items(), *c["topics"].items(), *c["dates"].items()]:
             for how in ("hits", "named"):
                 x, n = row[how], row["questions"] or 1
                 print(

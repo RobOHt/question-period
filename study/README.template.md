@@ -19,13 +19,21 @@ Bidders asked {questions} questions, and {gaps} of them were about gaps in the d
 | Items on the list, per tender | {read_items} | {blind_items} | {small_items} |
 | Cost per tender at list price | ${read_cost} | ${blind_cost} | ${small_cost} |
 
-**A list of old questions flatters any tool.** A model that never opened a document raised {blind_hits_pct} of what bidders asked, because many questions come up on every job, such as when the power can be off and who pays for the permit. Anyone who tests a review tool on a closed job should count a hit only when the finding says what is wrong and where. On that count the list from reading keeps {read_named_pct}, and the other one cannot have any.
+**A list of old questions flatters any tool.** A model that never opened a document raised {blind_hits_pct} of what bidders asked, because many questions come up on every job, such as when the power can be off and who pays for the permit. The documents make the difference where a question is about a product, a size or a pay item.
+
+| What the question is about | Asked | Read | Only the notice |
+|---|---|---|---|
+{topics_table}
+
+So anyone who tests a review tool on a closed job should count a hit only when the finding says what is wrong and where. On that count the list from reading keeps {read_named_pct}, and the other one has none.
 
 **Most of a list written blind has been answered already.** I drew {noise_drawn} questions from each list and had a larger model look for the answers with the whole package in hand. {noise_read_open} of the questions from reading still had to be asked, against {noise_blind_open} of the others.
 
-**The model does not make up its evidence.** Of the {quotes_checked} quotes that can be looked up in the text of a file, {quotes_found} stand where the model says, and {quotes_missing} are nowhere on the page. Another {quotes_picture} come from drawings whose letters are only lines, so code cannot check them.
+**The model does not make up its evidence.** Of the {quotes_checked} quotes that can be looked up in the text of a file, {quotes_found} stand on the page the model named, {quotes_elsewhere} stand on another page of the same file, and none is missing. Another {quotes_picture} come from drawings whose letters are only lines, and code cannot check those.
 
-**Sorting decides how much of it anyone reads.** The list has about {read_items} items. {orders_words}
+**It was not repeating answers it had seen.** Claude Sonnet 5.6 has [training data up to October 2026](https://platform.claude.com/docs/en/models/overview). It raised {late_pct} of the {late} gaps that were answered after that, and {early_pct} of the {early} that were answered before.
+
+**Severity reaches the bidders' questions sooner than who pays.** The list has about {read_items} items for each tender, so what comes first decides how much of it anyone reads. {orders_words}
 
 | Sorted by | First 10 | First 20 | First 40 |
 |---|---|---|---|
@@ -53,7 +61,7 @@ uv run qp review package/ -o list.json       # reads a folder of PDFs and writes
 uv run qp key addenda/ -o key.json           # copies the bidders' questions out of the addenda
 ```
 
-All of them call Claude through [Claude Code](https://claude.com/claude-code), so `claude` has to be installed and signed in. A package of 300 pages and 20 sheets costs about $2 to read at list price.
+All of them call Claude through [Claude Code](https://claude.com/claude-code), so `claude` has to be installed and signed in. Reading a package in this study cost ${read_cost} on average at list price and took about {read_minutes} minutes.
 
 ## How it works
 
@@ -89,7 +97,7 @@ The unit tests cover the reading of packages, the quote check, the answer key, t
 
 The packages are not in this repository, because the drawings and specifications belong to their owners and designers. [`data/tenders.json`](data/tenders.json) lists every file with its address and checksum. CanadaBuys asks automated tools to stay out, so nothing here downloads from it, and the notice pages have to be opened by hand.
 
-The questions and answers are copies of the versions published on [CanadaBuys](https://canadabuys.canada.ca/) by the owners named in that file, as the [terms of the Government of Canada](https://www.canada.ca/en/transparency/terms.html) allow for work that is not commercial. Names, phone numbers and email addresses in the answers have been left out. None of the owners, designers or bidders has anything to do with this project.
+The questions and answers are copies of the versions published on [CanadaBuys](https://canadabuys.canada.ca/) by the owners named in that file, as the [terms of the Government of Canada](https://www.canada.ca/en/transparency/terms.html) allow for work that is not commercial. Names of people, their phone numbers and their email addresses have been left out, in the lists as well. None of the owners, designers or bidders has anything to do with this project.
 
 The code is under the [MIT licence](LICENSE).
 

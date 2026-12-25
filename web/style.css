@@ -167,6 +167,10 @@ h2 + .lede {
   background: var(--wash);
   border-left: 1px solid var(--line);
 }
+.stays {
+  position: sticky;
+  top: 24px;
+}
 .when {
   display: flex;
   justify-content: space-between;
@@ -283,6 +287,9 @@ th {
 }
 thead th {
   border-bottom: 2px solid var(--ink);
+}
+tbody th {
+  font-weight: 500;
 }
 td.n,
 th.n {
@@ -567,7 +574,12 @@ pre {
   color: #eef7f2;
   padding: 16px 18px;
   overflow-x: auto;
-  font: 0.92rem/1.6 ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font:
+    0.92rem/1.6 ui-monospace,
+    "SF Mono",
+    Menlo,
+    Consolas,
+    monospace;
   border-radius: 3px;
 }
 .washed {
@@ -591,6 +603,9 @@ footer p:last-child {
   .pair .right {
     border-left: 0;
     border-top: 1px solid var(--line);
+  }
+  .stays {
+    position: static;
   }
   .curve {
     position: static;

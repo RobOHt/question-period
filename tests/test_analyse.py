@@ -54,6 +54,8 @@ def study(tmp_path, monkeypatch):
                 },
             )
 
+    write(tmp_path / "topics.json", {"a": {"1": "size", "2": "site", "3": "site"}, "b": {"1": "pay"}})
+
     def pair(kind, question, item, asks, names):
         return {"list": kind, "question": question, "item": item, "asks": asks, "names": names, "why": ""}
 
@@ -87,6 +89,11 @@ def test_coverage(study):
     assert {k: v["questions"] for k, v in c["kinds"].items()} == {"conflict": 2, "missing": 2, "unclear": 0}
     assert c["items"] == {"sonnet": 8, "haiku": 6, "blind": 4}
     assert c["items_matched"] == 3
+    assert {
+        k: (v["questions"], v["hits"]["sonnet"], v["hits"]["blind"])
+        for k, v in c["topics"].items()
+        if v["questions"]
+    } == {"size": (1, 1, 0), "site": (2, 0, 1), "pay": (1, 1, 1)}
     assert c["cost_usd"]["sonnet"] == 3.0
     # The first question of each tender was answered in October and the others later.
     assert {k: (v["questions"], v["hits"]["sonnet"]) for k, v in c["dates"].items()} == {
