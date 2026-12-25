@@ -59,3 +59,55 @@ def match(
     if missing:
         raise ValueError(f"no verdict for {missing}")
     return found, turn.cost_usd
+
+
+HOLD = {
+    "type": "object",
+    "properties": {
+        "pairs": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "id": {"type": "integer"},
+                    "why": {"type": "string"},
+                    "holds": {"type": "boolean"},
+                },
+                "required": ["id", "why", "holds"],
+                "additionalProperties": False,
+            },
+        }
+    },
+    "required": ["pairs"],
+    "additionalProperties": False,
+}
+
+
+def hold(pairs: list[tuple[dict, dict]], *, model: str, seed: int = 3) -> tuple[list[dict], float]:
+    """Looks at every match again, one pair at a time, without saying which list the point is from."""
+    order = list(range(len(pairs)))
+    random.Random(seed).shuffle(order)
+    rows = [
+        {
+            "id": n,
+            "bidder": pairs[i][0]["question"],
+            "owner": pairs[i][0]["answer"],
+            "point": " ".join(pairs[i][1].get(k) or "" for k in ("title", "detail", "question")).strip(),
+        }
+        for n, i in enumerate(order, 1)
+    ]
+    turn = ask(
+        [[text(json.dumps(rows, ensure_ascii=False, indent=0))]],
+        model=model,
+        system=prompt("hold"),
+        schema=HOLD,
+        effort="medium",
+    )[0]
+    said = {r["id"]: r for r in turn.structured["pairs"]}
+    missing = [n for n in range(1, len(pairs) + 1) if n not in said]
+    if missing:
+        raise ValueError(f"no word on {len(missing)} pairs")
+    verdicts: list[dict] = [{}] * len(pairs)
+    for n, i in enumerate(order, 1):
+        verdicts[i] = {"holds": said[n]["holds"], "why": said[n]["why"]}
+    return verdicts, turn.cost_usd

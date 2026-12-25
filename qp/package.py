@@ -182,8 +182,10 @@ def blocks(package: Package) -> Iterator[tuple[str, Page | None, tuple | None]]:
                 " Shown below in four overlapping quarters, top left, top right, bottom left, bottom right."
             )
             yield (
-                (f'<{kind} n="{page.number}" size="{page.width:g} x {page.height:g} in">\n'
-                f"{page.text}\n</{kind}>{note if len(cut) > 1 else ''}"),
+                (
+                    f'<{kind} n="{page.number}" size="{page.width:g} x {page.height:g} in">\n'
+                    f"{page.text}\n</{kind}>{note if len(cut) > 1 else ''}"
+                ),
                 None,
                 None,
             )

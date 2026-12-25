@@ -17,7 +17,7 @@ from pathlib import Path
 
 from qp.blind import blind
 from qp.key import label
-from qp.match import match
+from qp.match import hold, match
 from qp.order import SHAPES, score
 from qp.package import read
 from qp.review import review
@@ -85,6 +85,28 @@ def step_judge(t: dict, name: str) -> float:
     return cost
 
 
+def step_hold(t: dict, _: str) -> float:
+    """Collects what either judge run matched on any list and has a larger model look at every pair."""
+    questions = {q["id"]: q for q in load(DATA / "questions" / f"{t['ref']}.json")}
+    pairs = []
+    for kind in ("sonnet", "haiku", "blind"):
+        items = {i["id"]: i for i in load(DATA / "lists" / kind / f"{t['ref']}.json")["items"]}
+        runs = [load(DATA / "judge" / kind / f"{t['ref']}.{seed}.json") for seed in (1, 2)]
+        for q in questions:
+            for item in sorted({i for run in runs for i in run[str(q)]["items"]}):
+                pairs.append((kind, q, item, items[item]))
+    out, spent, size = [], 0.0, 60
+    for start in range(0, len(pairs), size):
+        part = pairs[start : start + size]
+        verdicts, cost = hold([(questions[q], item) for _, q, _, item in part], model=LARGE)
+        spent += cost
+        out += [
+            {"list": k, "question": q, "item": i, **v} for (k, q, i, _), v in zip(part, verdicts, strict=True)
+        ]
+    save(DATA / "matches" / f"{t['ref']}.json", out)
+    return spent
+
+
 def step_score(t: dict, name: str) -> float:
     kind, seed = name.split(":")
     items = load(DATA / "lists" / "sonnet" / f"{t['ref']}.json")["items"]
@@ -104,6 +126,7 @@ STEPS = {
         lambda t, n: DATA / "judge" / n.split(":")[0] / f"{t['ref']}.{n.split(':')[1]}.json",
         8,
     ),
+    "hold": (step_hold, ["all"], lambda t, n: DATA / "matches" / f"{t['ref']}.json", 8),
     "score": (
         step_score,
         [f"{k}:{s}" for k in SHAPES for s in (1, 2, 3)],
