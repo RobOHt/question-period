@@ -5,6 +5,7 @@ python study/analyse.py            # writes data/results.json
 
 from __future__ import annotations
 
+import itertools
 import json
 import math
 import random
@@ -282,6 +283,71 @@ def orders(tenders: list[dict]) -> dict:
     return out
 
 
+def comparisons(groups: dict[str, list[dict]]) -> list[dict]:
+    """Every pair of orders at every depth, by the rule of the protocol.
+
+    One order is better than another when the interval of the difference leaves out zero in the first round and the
+    difference has the same sign in the second.
+    """
+    out = []
+    for a, b in itertools.combinations(ORDERS, 2):
+        for k in DEPTHS:
+
+            def gap(tenders: list[dict], a=a, b=b, k=k) -> float:
+                return share(tenders, a, k) - share(tenders, b, k)
+
+            first, second = gap(groups["building"]), gap(groups["civil"])
+            low, high = interval(groups["building"], gap)
+            if low <= 0 <= high or first * second <= 0:
+                continue
+            row = {
+                "better": a,
+                "than": b,
+                "within": k,
+                "points": first,
+                "interval": (low, high),
+                "civil": second,
+            }
+            if first < 0:
+                row |= {"better": b, "than": a, "points": -first, "interval": (-high, -low), "civil": -second}
+            out.append(row)
+    return out
+
+
+def checks(tenders: list[dict]) -> dict:
+    """What a reader needs to weigh the main numbers."""
+    gaps = sum(len(t["gaps"]) for t in tenders)
+    before = {"gaps": 0, **dict.fromkeys(LISTS, 0)}
+    kept = {k: Counter() for k in LISTS}
+    early = answered = settled = 0
+    for t in tenders:
+        ref = t["ref"]
+        hits = raised(ref)
+        for q, label in labelled(ref).items():
+            if label["about"] == "gap":
+                before["gaps"] += 1
+                for k in LISTS:
+                    before[k] += bool(hits[k].get(q))
+        for pair in load(DATA / "matches" / f"{ref}.json"):
+            kept[pair["list"]][pair["asks"]] += 1
+        turn = {i["id"]: i["turn"] for i in load(DATA / "lists" / "sonnet" / f"{ref}.json")["items"]}
+        last = max(turn.values())
+        early += sum(any(turn[i] < last for i in items) for items in t["hits"]["sonnet"].values())
+        rows = load(DATA / "open" / f"{ref}.json")
+        answered += sum(r["list"] == "bidder" and r["state"] != "open" for r in rows)
+        settled += sum(label["by"] == "package" for label in final_labels(ref).values())
+    return {
+        "before_the_cut": before,
+        "without_last_turn": early / gaps,
+        "second_look_kept": {k: c[True] / c.total() for k, c in kept.items()},
+        "said_to_be_answered": answered,
+        "taken_out": settled,
+        "first_20_of_all_gaps": {
+            name: sum(p <= 20 for t in tenders for p in t["places"][name].values()) / gaps for name in ORDERS
+        },
+    }
+
+
 def noise() -> dict | None:
     """How many of the questions drawn from each list were still open with the whole package in hand."""
     rows = [r for path in sorted((DATA / "open").glob("*.json")) for r in load(path)]
@@ -312,6 +378,8 @@ def main() -> None:
         "tenders": {k: len(v) for k, v in groups.items()},
         "coverage": {k: coverage(v) for k, v in groups.items()},
         "orders": {k: orders(v) for k, v in groups.items()},
+        "comparisons": comparisons(groups),
+        "checks": checks(done),
         "noise": noise(),
         "each": [
             {k: t[k] for k in ("ref", "round", "title", "labels", "items", "rankings")}

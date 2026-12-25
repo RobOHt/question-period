@@ -114,7 +114,7 @@ def key_facts(results: dict) -> dict:
     return {
         "questions": c["questions"],
         "agreed": sum(a["about"] == b["about"] for one, two in pairs for a, b in zip(one, two, strict=True)),
-        "settled": sum(v["by"] == "package" for ref in refs for v in final_labels(ref).values()),
+        "settled": results["checks"]["taken_out"],
         "cites": sum(quotes.values()),
         "text": text,
         "recognized": quotes["recognized"],
@@ -163,7 +163,7 @@ def main() -> None:
             {
                 "tenders": front,
                 "curves": curves,
-                **{k: results[k] for k in ("coverage", "orders", "noise")},
+                **{k: results[k] for k in ("coverage", "orders", "comparisons", "checks", "noise")},
                 "lists": LISTS,
                 "key": key_facts(results),
                 "words": load(DATA / "words.json"),

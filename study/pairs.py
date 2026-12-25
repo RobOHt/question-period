@@ -43,7 +43,7 @@ def build(entry: dict) -> dict:
     answers = {f["name"]: f["url"] for f in row["answers"]}
     return {
         "ref": ref,
-        "tender": row["title"],
+        "tender": row["title"].replace(" ,", ",").rstrip("."),
         "owner": row["owner"],
         "issued": row["issued"],
         "answered": question["date"],

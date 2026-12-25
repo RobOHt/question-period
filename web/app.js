@@ -3,19 +3,20 @@ const ORDERS = [
   ["severity", "Severity", "Sorted by how bad each point is as a defect in the documents, "],
   [
     "passes",
-    "Who pays",
-    "With the cleanup last and the rest by the money at stake, which are the two passes of a post by Provision, ",
-    "The post leaves the money to an estimator who knows the trade packages. The model did not know them.",
+    "Dollars, cleanup last",
+    "With the cleanup last and the rest by the money at stake, ",
+    "This is the way a post by Provision suggests, except that the post leaves the money to an estimator who knows the trade packages. Here a model guessed it.",
   ],
   [
     "payer",
-    "Bucket by bucket",
-    "With the four buckets of the same post one after the other, work that nobody priced first, ",
-    "The post names the buckets in this order and then sorts in two passes, which is the button before this one.",
+    "Four buckets in turn",
+    "With the four buckets of the same post in turn, work that nobody priced first, ",
+    "The post names the buckets in this order and then sorts by dollars, as the button before this one does.",
   ],
   ["asked", "Chance of being asked", "Sorted by how likely a bidder is to send the question, "],
 ];
 const SHOWN = 20;
+const REPOSITORY = "https://github.com/RobOHt/question-period";
 const $ = (id) => document.getElementById(id);
 
 /** Builds an element. Strings always become text, never markup. */
@@ -157,8 +158,11 @@ function findings(front) {
   const range = (key) => c.intervals[key].map((v) => Math.round(v * 100)).join(" and ");
   document.querySelector('[data-n="headline"]').textContent =
     `A model that read the documents raised ${percent(hits.sonnet / n)} of the gaps that bidders asked about. With only the notice it raised ${percent(hits.blind / n)}.`;
-  $("marking").textContent =
-    `Models did the marking and no estimator has checked it. Drawing the tenders again at random moves the first number between ${range("hits sonnet")} and the second between ${range("hits blind")}.`;
+  $("marking").replaceChildren(
+    "Models did the marking and no estimator has checked it. If you are one, ",
+    el("a", { href: `${REPOSITORY}/blob/main/data/for_an_estimator.csv` }, "50 pairs are ready for you to mark"),
+    `. In 95 of 100 random redraws of the tenders the first number stays between ${range("hits sonnet")} and the second between ${range("hits blind")}.`,
+  );
   const figures = [
     el(
       "div",
@@ -167,7 +171,7 @@ function findings(front) {
       el(
         "p",
         {},
-        `Bidders asked ${c.questions} questions, and ${n} of them were about gaps in the documents. The same model wrote a second list from the title and the notice alone. ${front.words.blind} It was the shorter list, too. Cut at random to the same length, the list from reading would raise ${percent(hits.read_cut / n)}.`,
+        `Bidders asked ${c.questions} questions, and ${n} of them were about gaps in the documents. The same model wrote a second list from the title and the notice alone. ${front.words.blind} It was the shorter list, too. Cut at random to the same length, the list from reading would raise ${percent(hits.read_cut / n)}. ${front.words.turn.replace("{early}", percent(front.checks.without_last_turn))}`,
       ),
       bar([
         ["both", hits.both, "raised by both lists"],
@@ -193,12 +197,12 @@ function findings(front) {
       "div",
       {},
       el("h3", {}, front.words.open),
-      el("p", {}, front.words.openText.replace("{drawn}", noise.sonnet.drawn).replace("{bidder}", noise.bidder.drawn)),
+      el("p", { id: "open" }),
       table(
         ["", "Documents", "Notice", "Bidders"],
         [
           ["Still has to be asked", "open"],
-          ["The package answers it", "answered"],
+          ["The model finds an answer", "answered"],
           ["Does not apply", "idle"],
         ].map(([words, state]) => [
           words,
@@ -208,6 +212,8 @@ function findings(front) {
     ),
   ];
   $("figures").replaceChildren(...figures);
+  const { said_to_be_answered: checked, taken_out: settled } = front.checks;
+  say("openText", { drawn: noise.sonnet.drawn, bidder: noise.bidder.drawn, checked, settled }, front, "open");
 }
 
 /** The reader has training data up to October 2026, so answers that came later cannot have been in it. */
@@ -225,8 +231,8 @@ function datesKnown(front) {
 }
 
 /** Puts the numbers into one of the written sentences. */
-function say(id, known, front) {
-  $(id).textContent = front.words[id].replace(/\{(\w+)\}/g, (_, name) => known[name].toLocaleString("en-CA"));
+function say(words, known, front, id = words) {
+  $(id).textContent = front.words[words].replace(/\{(\w+)\}/g, (_, name) => known[name].toLocaleString("en-CA"));
 }
 
 /* The orders */
@@ -305,7 +311,7 @@ function curve(front, order) {
     // The lowest line gets its name in the empty corner below it
     const from = y(front.curves.payer[27]) + 3;
     draw("line", { x1: x(27), x2: x(27), y1: from, y2: y(0.2), stroke: "rgb(191 227 210 / 0.55)" });
-    draw("text", { x: x(27) + 6, y: y(0.2) + 4 }, "bucket by bucket");
+    draw("text", { x: x(27) + 6, y: y(0.2) + 4 }, "four buckets in turn");
   }
   const low = front.curves.random[44];
   draw("text", { x: x(44) + 4, y: y(low) + 22 }, "random");
@@ -329,15 +335,17 @@ function orders(front, first = "written") {
 }
 
 function ordersWords(front) {
-  const { coverage, orders } = front;
+  const { coverage, orders, checks } = front;
   const known = {
     items: Math.round(coverage.all.items.sonnet / front.tenders.length),
     matched: Math.round(coverage.all.items_matched / front.tenders.length),
     random: percent(orders.all.random[20]),
+    most: percent(Math.max(...Object.values(checks.first_20_of_all_gaps))),
     ...Object.fromEntries(ORDERS.map(([name]) => [name, percent(orders.all[name][20].share)])),
   };
   document.querySelector('[data-n="orders-headline"]').textContent = front.words.orders;
-  $("orders-lede").textContent = front.words.ordersLede.replace(/\{(\w+)\}/g, (_, name) => known[name]);
+  say("ordersLede", known, front, "orders-lede");
+  say("rule", {}, front);
 }
 
 /* One tender */
@@ -525,7 +533,9 @@ async function start() {
   if (pairs.length) showPair(pairs, 0);
   findings(front);
   say("dates", datesKnown(front), front);
-  say("key", front.key, front);
+  const { before_the_cut: cut, second_look_kept: kept } = front.checks;
+  say("key", { ...front.key, beforeRead: percent(cut.sonnet / cut.gaps), beforeBlind: percent(cut.blind / cut.gaps) }, front);
+  say("matching", { keptRead: percent(kept.sonnet), keptBlind: percent(kept.blind) }, front);
   say("evidence", front.key, front);
   ordersWords(front);
   orders(front);

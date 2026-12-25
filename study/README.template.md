@@ -32,7 +32,7 @@ The ranges are what 95 percent of redraws of the {tenders} tenders give. A quest
 | Added after the first lists were in | Read the documents | Had only the notice | The bidders' own |
 |---|---|---|---|
 | Still has to be asked | {noise_read_open} | {noise_blind_open} | {noise_bidder_open} |
-| The package answers it | {noise_read_answered} | {noise_blind_answered} | {noise_bidder_answered} |
+| The model says the package answers it | {noise_read_answered} | {noise_blind_answered} | {noise_bidder_answered} |
 | Does not apply | {noise_read_idle} | {noise_blind_idle} | {noise_bidder_idle} |
 
 {quotes_words}
@@ -74,17 +74,18 @@ All of them call Claude through [Claude Code](https://claude.com/claude-code), s
 1. **The package.** A notice on CanadaBuys shows the day each file was added. The files of the first day are the package, and what came later holds the answers.
 2. **Reading.** Text pages go in as text. Drawing sheets go in as pictures with the text the file holds, and a large sheet with little text is cut in four so that small notes stay legible. The list is made in five turns of one conversation, so the package is paid for once.
 3. **Evidence.** An item cites a file, a page and the words on it, and code looks the words up. Where the letters on a sheet are only lines, a text recognition reads them.
-4. **The key.** A model copies the questions out of the addenda. Code checks that the wording stands in the file, notices numbers that were skipped and asks for them again. Two models label each question on their own from the question and the answer, and they agreed on {labels_agree} of {questions}. A larger model then looked for the answer to every gap in the first files, and {settled} of them turned out to be settled there and were taken out.
-5. **Matching.** A judge matches list and questions twice with the list in different orders. A larger model then looks at every match again, one pair at a time. Both see only the title and the question of an item, because the lists look alike there.
+4. **The key.** A model copies the questions out of the addenda. Code checks that the wording stands in the file, notices numbers that were skipped and asks for them again. Two models label each question on their own from the question and the answer, and they agreed on {labels_agree} of {questions}. A third pass with the documents open settled the others. A larger model then looked for the answer to every gap in the first files. Where that matched what the owner answered, the question no longer counts, which took out {settled}. Before that the two lists raised {before_read_pct} and {before_blind_pct}.
+5. **Matching.** A judge matches list and questions twice with the list in different orders. A larger model then looks at every match again, one pair at a time. Both see only the title and the question of an item. Nothing tells them which list it is from, but the wording often gives that away. The second look kept {kept_read_pct} of the pairs from reading and {kept_blind_pct} of those from the notice.
 6. **Sorting.** Each order comes from ratings made in separate calls that see only the text of the items, shuffled, three times each.
 
-The sample, the prompts and the measures were written down in [`PROTOCOL.md`](PROTOCOL.md) before any model saw a package. A review of the first version found mistakes in it, and the marking was done again. Everything that changed is listed at the end of that file.
+The sample, the reading prompts and the main measures were written down in [`PROTOCOL.md`](PROTOCOL.md) before any model saw a package. The prompt of the second look was rewritten after the first lists had been judged and before it ran. Two reviews then found mistakes in the first versions, and the marking was done again. Everything that changed is listed at the end of that file.
 
 ## What it cannot tell you
 
-- No estimator has checked any of this. The labels, the matches and the ratings come from models.
+- No estimator has checked any of this. The labels, the matches and the ratings come from models. If you price work for a living, [`data/for_an_estimator.csv`](data/for_an_estimator.csv) holds 50 pairs to mark, and [the file next to it](data/for_an_estimator_models.json) says what the models said.
+- Two further runs of the larger model read 76 accepted matches and 50 missed gaps against the documents. They would have struck out 2 and counted 5 more as raised.
 - Bidders ask about what worries them and keep quiet about what gives them an edge. A point that nobody raised can still be right, and expensive.
-- The two orders by who pays follow [a post by Provision](https://provision.com/blog/how-to-triage-700-ai-flagged-conflicts) that leaves the money to an estimator, because it depends on how the trades are packaged and on the scope letters. The model that filled the buckets knew neither. I also put missing sizes and products into the third bucket, which the post does not mention.
+- The four buckets and the order that clears the last one first come from [a post by Provision](https://provision.com/blog/how-to-triage-700-ai-flagged-conflicts). The post leaves the dollars to an estimator, because they depend on how the trades are packaged and on the scope letters. Here a model guessed them and knew neither. I also put missing sizes and products into the third bucket, which the post does not mention.
 - Some of the bidders' questions read as if a model had helped to write them, so a match is not always two minds arriving at the same point.
 - All {tenders} are federal jobs, most of them repairs and replacements, and the largest package has {largest} drawing sheets.
 - Each package was read once. Another run would give a somewhat different list.

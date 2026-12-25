@@ -34,8 +34,37 @@ def test_the_pairs_have_their_pictures():
         assert all(c["url"].startswith("https://canadabuys.canada.ca/") for c in pair["crops"])
 
 
-def test_nobody_can_be_reached_through_the_answers():
-    for path in (DATA / "questions").glob("*.json"):
-        words = " ".join(f"{q['question']} {q['answer']}" for q in json.loads(path.read_text()))
-        assert not re.findall(r"[\w.+-]+@[\w-]+\.\w+", words), path.stem
-        assert not re.findall(r"\(?\b\d{3}\)?[ .-]\d{3}[ .-]\d{4}\b", words), path.stem
+def test_nobody_can_be_reached_through_the_data():
+    folders = ("questions", "keys", "lists", "matches", "open", "settled", "labels")
+    for path in (p for name in folders for p in (DATA / name).rglob("*.json")):
+        words = path.read_text()
+        assert not re.findall(r"\(?\b[2-9]\d{2}\)?[ .-]\d{3}[ .-]\d{4}\b", words), path
+        # Two public mailboxes for bids are part of what a list says is contradictory
+        people = [
+            m
+            for m in re.findall(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+", words)
+            if not re.search(r"bid|soumission", m)
+        ]
+        assert not people, path
+
+
+def test_what_is_written_by_hand_agrees_with_the_results():
+    results = json.loads((DATA / "results.json").read_text())
+    orders = {k: v["20"]["share"] for k, v in results["orders"]["all"].items() if k in readme.NAMES}
+    # "in four orders out of five", where the page leaves out plain dollars
+    halves = {k for k, share in orders.items() if 0.47 <= share <= 0.55}
+    assert halves == {"written", "severity", "passes", "dollars", "asked"}
+    held = {(c["better"], c["than"], c["within"]): round(100 * c["civil"]) for c in results["comparisons"]}
+    for than in ("dollars", "passes", "payer"):
+        assert all(("asked", than, k) in held for k in (10, 20, 40))
+    assert {held["asked", "passes", k] for k in (10, 20, 40)} <= {1, 2, 3}
+    assert not any(than == "severity" for _, than, _ in held)
+    c = results["coverage"]["all"]
+    assert 0.3 < c["gaps"]["hits"]["blind"] / c["gaps"]["questions"] < 0.37  # about a third
+    site = c["topics"]["site"]
+    assert site["hits"]["blind"] / site["questions"] > 0.5  # a list from experience has most of them
+    low, high = c["change_after_training"]["sonnet"]["interval"]
+    assert low < 0 < high  # a difference that could be chance
+    noise = results["noise"]
+    rate = {k: noise[k]["open"] / noise[k]["drawn"] for k in ("sonnet", "blind", "bidder")}
+    assert abs(rate["sonnet"] - rate["bidder"]) < 0.1 < rate["bidder"] - rate["blind"]

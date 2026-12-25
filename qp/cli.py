@@ -183,6 +183,8 @@ def main(argv: list[str] | None = None) -> None:
     for path in (args.folder,) if hasattr(args, "folder") else (args.key, args.list):
         if not path.exists():
             raise SystemExit(f"there is no {path}")
+        if path.is_dir() != hasattr(args, "folder"):
+            raise SystemExit(f"{path} should be a {'folder' if hasattr(args, 'folder') else 'file'}")
 
     if args.todo == "review":
         package = read(args.folder)

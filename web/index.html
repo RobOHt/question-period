@@ -55,11 +55,12 @@
     <div class="board">
       <div>
         <div id="strips"></div>
-        <p class="note">Each row is the model's list for one tender, first item on the left. Yellow items raise something a bidder asked. The white line stands after the 20th item, and the count on the right says how many yellow ones come before it.</p>
+        <p class="note">Each row is the model's list for one tender, first item on the left. Yellow items raise something a bidder asked. The white line stands after the 20th item, and the count on the right says how many yellow ones come before it. Several of them can belong to one question, so these counts are a little lower than the shares above.</p>
       </div>
       <div class="curve">
         <h3>Share of the questions reached, by items read</h3>
         <div id="curve"></div>
+        <p class="note" id="rule"></p>
       </div>
     </div>
   </div>
@@ -91,20 +92,20 @@
         <p>Claude Sonnet 5.6 got every page as text and every drawing sheet as a picture, cut in four when a large sheet holds little text. In five turns it listed what a bidder would have to ask. The other list was written by the same model from the title and the notice alone.</p>
         <h3>The marking</h3>
         <p id="key"></p>
-        <p>A judge compared each list with the questions twice, and Claude Opus 5.6 then looked at every match again. Both saw only the title and the question of an item, because there the two kinds of list look alike.</p>
+        <p id="matching"></p>
         <h3>The evidence</h3>
         <p id="evidence"></p>
         <h3>Could it have known the answers?</h3>
         <p id="dates"></p>
         <h3>What was planned and what came later</h3>
-        <p>The sample, the prompts and the main measures were <a href="https://github.com/RobOHt/question-period/blob/main/PROTOCOL.md">written down before any model saw a package</a>. The table by topic, the check of what still has to be asked, the two passes and the split by date were added after the first lists were in. A review of the first version then found mistakes, so the marking was done again. Everything that changed is listed there.</p>
+        <p>The sample, the prompts and the main measures were <a href="https://github.com/RobOHt/question-period/blob/main/PROTOCOL.md">written down before any model saw a package</a>. The table by topic, the check of what still has to be asked, the order by dollars with the cleanup last and the split by date were added after the first lists were in. The prompt of the second look was rewritten then as well. Two reviews found mistakes in the first versions, so the marking was done again. Everything that changed is listed there.</p>
       </div>
       <div>
         <h3>What it cannot tell you</h3>
         <ul>
-          <li>No estimator has checked any of this. The labels, the matches and the ratings all come from models.</li>
+          <li>No estimator has checked any of this. The labels, the matches and the ratings all come from models. Two further runs of the larger model read 76 accepted matches and 50 missed gaps against the documents, and would have struck out 2 and counted 5 more as raised.</li>
           <li>Bidders ask about what worries them and keep quiet about what gives them an edge. A point that nobody raised can still be right, and expensive.</li>
-          <li>The two sorts by who pays follow <a href="https://provision.com/blog/how-to-triage-700-ai-flagged-conflicts">a post by Provision</a> that leaves the money to an estimator, because it depends on how the trades are packaged and on the scope letters. The model that filled the buckets knew neither. I also put missing sizes and products into the third bucket, which the post does not mention.</li>
+          <li>The four buckets, and the order that clears the last one first, come from <a href="https://provision.com/blog/how-to-triage-700-ai-flagged-conflicts">a post by Provision</a>. The post leaves the dollars to an estimator, because they depend on how the trades are packaged and on the scope letters. Here a model guessed them and knew neither. I also put missing sizes and products into the third bucket, which the post does not mention.</li>
           <li>Some of the bidders' questions read as if a model had helped to write them, so a match is not always two minds arriving at the same point.</li>
           <li>All 32 are federal jobs, most of them repairs and replacements, and the largest package has 45 drawing sheets.</li>
         </ul>

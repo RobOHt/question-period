@@ -25,14 +25,18 @@ NAMES = {
     "dollars": "Dollars at stake",
     "written": "The model's own order",
     "severity": "Severity",
-    "passes": "Who pays, cleanup last and the rest by dollars, added later",
-    "payer": "Who pays, the four buckets one after the other",
+    "passes": "Dollars, cleanup last, added later",
+    "payer": "The four buckets in turn",
 }
 
 
 def percent(share: float) -> str:
     """Rounds a half up, as the page does. Python alone would make 62 of 62.5."""
     return f"{math.floor(100 * share + 0.5)}%"
+
+
+def points(share: float) -> int:
+    return math.floor(100 * share + 0.5)
 
 
 def words(front: dict | None = None) -> dict:
@@ -96,10 +100,25 @@ def values(results: dict) -> dict:
     for name in NAMES:
         out |= {f"{name}_{d}": percent(o[name][str(d)]["share"]) for d in DEPTHS}
     out |= {f"random_{d}": percent(o["random"][str(d)]) for d in DEPTHS}
-    for part in ("building", "civil"):
-        gap = results["orders"][part]["differences"]["payer - severity"]["20"]
-        low, high = sorted(abs(round(100 * x)) for x in gap["interval"])
-        out |= {f"gap_{part}": abs(round(100 * gap["points"])), f"low_{part}": low, f"high_{part}": high}
+    made, held = results["checks"], results["comparisons"]
+    out |= {
+        "early_turns_pct": percent(made["without_last_turn"]),
+        "read_cut_pct": percent(gaps["hits"]["read_cut"] / n),
+        "said_answered": made["said_to_be_answered"],
+        "most_of_all": percent(max(made["first_20_of_all_gaps"].values())),
+        "kept_read_pct": percent(made["second_look_kept"]["sonnet"]),
+        "kept_blind_pct": percent(made["second_look_kept"]["blind"]),
+        "before_read_pct": percent(made["before_the_cut"]["sonnet"] / made["before_the_cut"]["gaps"]),
+        "before_blind_pct": percent(made["before_the_cut"]["blind"] / made["before_the_cut"]["gaps"]),
+        "comparisons_made": len(DEPTHS) * len(NAMES) * (len(NAMES) - 1) // 2,
+        "comparisons_held": len(held),
+        "comparisons_table": "\n".join(
+            f"| {NAMES[c['better']].removesuffix(', added later')} | {NAMES[c['than']].removesuffix(', added later')}"
+            f" | {c['within']} | {points(c['points'])} ({points(c['interval'][0])} to {points(c['interval'][1])})"
+            f" | {points(c['civil'])} |"
+            for c in held
+        ),
+    }
     buckets = o["buckets"]
     out |= {f"bucket_{b}_asked": percent(buckets[b]["asked"] / buckets[b]["items"]) for b in "1234"}
     rest = [buckets[b] for b in "123"]
