@@ -1,0 +1,244 @@
+"""Turns the answers on disk into the numbers on the page. Calls no model.
+
+python study/analyse.py            # writes data/results.json
+"""
+
+from __future__ import annotations
+
+import json
+import math
+import random
+import statistics
+from collections import Counter
+from pathlib import Path
+
+from qp.order import ORDERS, expected_at_random, reached, share_within
+
+DATA = Path(__file__).resolve().parent.parent / "data"
+LISTS = ("sonnet", "haiku", "blind")
+KINDS = ("conflict", "missing", "unclear")
+DEPTHS = (10, 20, 40)
+
+
+def load(path: Path):
+    return json.loads(path.read_text())
+
+
+def final_labels(ref: str) -> dict[int, dict]:
+    """The label both models gave, or the decision where they differ."""
+    questions = load(DATA / "questions" / f"{ref}.json")
+    one, two = (load(DATA / "labels" / m / f"{ref}.json") for m in ("claude-sonnet-5-6", "claude-opus-5-6"))
+    path = DATA / "labels" / "decided" / f"{ref}.json"
+    decided = {int(k): v for k, v in load(path).items()} if path.exists() else {}
+    out = {}
+    for q, a, b in zip(questions, one, two, strict=True):
+        if q["id"] in decided:
+            out[q["id"]] = {**b, **decided[q["id"]], "by": "decided"}
+        elif a["about"] == b["about"]:
+            # The larger model names the kind of gap.
+            out[q["id"]] = {**b, "by": "both"}
+        else:
+            raise ValueError(
+                f"{ref} question {q['id']} is {a['about']} or {b['about']} and nobody has decided"
+            )
+    return out
+
+
+def raised(ref: str) -> dict[str, dict[int, list[int]]]:
+    """For each list and question the items that raise it, after the second look."""
+    out = {kind: {} for kind in LISTS}
+    for pair in load(DATA / "matches" / f"{ref}.json"):
+        if pair["holds"]:
+            out[pair["list"]].setdefault(pair["question"], []).append(pair["item"])
+    return out
+
+
+def scores(ref: str, items: list[dict]) -> dict[int, dict]:
+    """The mean of the three ratings of every item."""
+    runs = {
+        k: [load(DATA / "scores" / k / f"{ref}.{s}.json") for s in (1, 2, 3)]
+        for k in ("severity", "payer", "asked")
+    }
+    out = {}
+    for place, item in enumerate(items, 1):
+        i = str(item["id"])
+        out[item["id"]] = {
+            "place": place,
+            "severity": statistics.fmean(r[i]["severity"] for r in runs["severity"]),
+            "bucket": statistics.median(r[i]["bucket"] for r in runs["payer"]),
+            "dollars": math.exp(statistics.fmean(math.log(max(1.0, r[i]["dollars"])) for r in runs["payer"])),
+            "chance": statistics.fmean(r[i]["chance"] for r in runs["asked"]),
+        }
+    return out
+
+
+def tender(row: dict) -> dict:
+    ref = row["ref"]
+    labels, hits = final_labels(ref), raised(ref)
+    gaps = [q for q, label in labels.items() if label["about"] == "gap"]
+    lists = {k: load(DATA / "lists" / k / f"{ref}.json") for k in LISTS}
+    items = lists["sonnet"]["items"]
+    rated = scores(ref, items)
+    found = [q for q in gaps if hits["sonnet"].get(q)]
+    rankings = {
+        name: [i["id"] for i in sorted(items, key=lambda i, key=key: key(rated[i["id"]]))]
+        for name, key in ORDERS.items()
+    }
+    return {
+        "ref": ref,
+        "round": row["round"],
+        "title": row["title"],
+        "labels": Counter(label["about"] for label in labels.values()),
+        "gaps": {q: labels[q]["kind"] for q in gaps},
+        "hits": {k: {q: hits[k].get(q, []) for q in gaps} for k in LISTS},
+        "items": {k: len(lists[k]["items"]) for k in LISTS},
+        "cost": {k: lists[k]["cost_usd"] for k in LISTS},
+        "seconds": {k: lists[k].get("seconds", 0) for k in LISTS},
+        "quotes": Counter(e["state"] for i in items for e in i["evidence"]),
+        "rankings": rankings,
+        "places": {
+            name: dict(zip(found, reached(order, [hits["sonnet"][q] for q in found]), strict=True))
+            for name, order in rankings.items()
+        },
+        "found": found,
+    }
+
+
+def share(tenders: list[dict], order: str, k: int) -> float:
+    return share_within([p for t in tenders for p in t["places"][order].values()], k)
+
+
+def by_chance(tenders: list[dict], k: int) -> float:
+    each = [
+        expected_at_random(t["items"]["sonnet"], len(t["hits"]["sonnet"][q]), k)
+        for t in tenders
+        for q in t["found"]
+    ]
+    return sum(each) / len(each) if each else 0.0
+
+
+def interval(tenders: list[dict], measure, times: int = 4000, seed: int = 11) -> tuple[float, float]:
+    """The middle 95 percent of a measure when the tenders are drawn again with replacement."""
+    dice = random.Random(seed)
+    drawn = sorted(measure([dice.choice(tenders) for _ in tenders]) for _ in range(times))
+    return drawn[int(0.025 * times)], drawn[int(0.975 * times) - 1]
+
+
+def coverage(tenders: list[dict]) -> dict:
+    pairs = [(t, q) for t in tenders for q in t["gaps"]]
+    has = lambda t, q, k: bool(t["hits"][k][q])
+    both = sum(has(t, q, "sonnet") and has(t, q, "blind") for t, q in pairs)
+    read = sum(has(t, q, "sonnet") for t, q in pairs)
+    blind = sum(has(t, q, "blind") for t, q in pairs)
+    kinds = {}
+    for kind in KINDS:
+        some = [(t, q) for t, q in pairs if t["gaps"][q] == kind]
+        kinds[kind] = {"questions": len(some), **{k: sum(has(t, q, k) for t, q in some) for k in LISTS}}
+    return {
+        "questions": sum(sum(t["labels"].values()) for t in tenders),
+        "labels": dict(sum((t["labels"] for t in tenders), Counter())),
+        "gaps": len(pairs),
+        "raised": {k: sum(has(t, q, k) for t, q in pairs) for k in LISTS},
+        "both": both,
+        "only_read": read - both,
+        "only_blind": blind - both,
+        "neither": len(pairs) - read - blind + both,
+        "kinds": kinds,
+        "items": {k: sum(t["items"][k] for t in tenders) for k in LISTS},
+        "cost_usd": {k: round(sum(t["cost"][k] for t in tenders), 2) for k in LISTS},
+        "minutes": {k: round(statistics.median(t["seconds"][k] for t in tenders) / 60, 1) for k in LISTS},
+        "quotes": dict(sum((t["quotes"] for t in tenders), Counter())),
+    }
+
+
+def orders(tenders: list[dict]) -> dict:
+    out = {
+        "found": sum(len(t["found"]) for t in tenders),
+        "random": {k: by_chance(tenders, k) for k in DEPTHS},
+    }
+    for name in ORDERS:
+        out[name] = {
+            k: {
+                "share": share(tenders, name, k),
+                "over_random": interval(tenders, lambda ts, k=k, n=name: share(ts, n, k) - by_chance(ts, k)),
+            }
+            for k in DEPTHS
+        }
+    out["differences"] = {
+        f"{a} - {b}": {
+            k: {
+                "points": share(tenders, a, k) - share(tenders, b, k),
+                "interval": interval(tenders, lambda ts, k=k, a=a, b=b: share(ts, a, k) - share(ts, b, k)),
+            }
+            for k in DEPTHS
+        }
+        for a, b in (
+            ("payer", "severity"),
+            ("dollars", "severity"),
+            ("asked", "severity"),
+            ("asked", "payer"),
+            ("asked", "written"),
+        )
+    }
+    return out
+
+
+def main() -> None:
+    rows = [r for r in load(DATA / "tenders.json") if (DATA / "matches" / f"{r['ref']}.json").exists()]
+    done = [tender(r) for r in rows]
+    groups = {
+        "building": [t for t in done if t["round"] == "building"],
+        "civil": [t for t in done if t["round"] == "civil"],
+        "all": done,
+    }
+    groups = {k: v for k, v in groups.items() if v}
+    result = {
+        "tenders": {k: len(v) for k, v in groups.items()},
+        "coverage": {k: coverage(v) for k, v in groups.items()},
+        "orders": {k: orders(v) for k, v in groups.items()},
+        "each": [
+            {k: t[k] for k in ("ref", "round", "title", "labels", "items", "rankings")}
+            | {
+                "gaps": len(t["gaps"]),
+                "raised": {k: sum(bool(h) for h in t["hits"][k].values()) for k in LISTS},
+            }
+            for t in done
+        ],
+    }
+    (DATA / "results.json").write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n")
+    for name, c in result["coverage"].items():
+        print(
+            f"\n{name}: {result['tenders'][name]} tenders, {c['questions']} questions {c['labels']}, {c['gaps']} gaps"
+        )
+        print(
+            f"  raised {c['raised']}  both {c['both']} only read {c['only_read']} only blind {c['only_blind']} neither {c['neither']}"
+        )
+        print(
+            "  kinds",
+            c["kinds"],
+            "\n  items",
+            c["items"],
+            "cost",
+            c["cost_usd"],
+            "minutes",
+            c["minutes"],
+            "\n  quotes",
+            c["quotes"],
+        )
+        o = result["orders"][name]
+        print(f"  found {o['found']}   " + "  ".join(f"first {k}" for k in DEPTHS))
+        print("   random   " + "  ".join(f"{o['random'][k]:7.0%}" for k in DEPTHS))
+        for n in ORDERS:
+            print(f"   {n:9}" + "  ".join(f"{o[n][k]['share']:7.0%}" for k in DEPTHS))
+        for n, d in o["differences"].items():
+            print(
+                f"   {n:20}"
+                + "  ".join(
+                    f"{d[k]['points']:+.0%} ({d[k]['interval'][0]:+.0%} to {d[k]['interval'][1]:+.0%})"
+                    for k in DEPTHS
+                )
+            )
+
+
+if __name__ == "__main__":
+    main()
