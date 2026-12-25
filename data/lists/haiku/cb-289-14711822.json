@@ -1,0 +1,2352 @@
+{
+ "model": "claude-haiku-5-5",
+ "files": [
+  "25-58241 - Tender Package English_1.pdf",
+  "5874 Drawing 1 of 9.pdf",
+  "5874 Drawing 2 of 9.pdf",
+  "5874 Drawing 3 of 9.pdf",
+  "5874 Drawing 4 of 9.pdf",
+  "5874 Drawing 5 of 9.pdf",
+  "5874 Drawing 6 of 9.pdf",
+  "5874 Drawing 7 of 9.pdf",
+  "5874 Drawing 8 of 9.pdf",
+  "5874 Drawing 9 of 9.pdf"
+ ],
+ "cost_usd": 1.1236,
+ "seconds": 641,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Building scope: title block says M5 and M6, specs say M-6 only",
+   "detail": "The drawing title block names Building M5 and M6, but the specification scope and CanadaBuys description cover building M-6 only. Bidders cannot tell whether M5 is priced.",
+   "question": "Is Building M5 part of this tender? If yes, please issue its drawings and scope. If no, please confirm that the title block 'M5, M6' is an error and the scope is Building M-6 only.",
+   "kind": "conflict",
+   "trade": "General / scope",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "NRC - BUILDING M5, M6",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "floor gratings of building M-6, located at 1200 Montreal Rd, Ottawa, Ontario",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "toe boards, guardrails, and ladders located at building M-6 located at the Montreal Road Campus of",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Completion date: 12 weeks versus May 4, 2026, and end date left blank",
+   "detail": "Section 00 21 13 requires 12 weeks from award. The CanadaBuys notice requires completion by May 4, 2026. Articles of Agreement A2.1 leaves the end date blank, so the programme and any delay exposure cannot be priced.",
+   "question": "Which governs: completion within 12 weeks of acceptance, or completion by May 4, 2026? Please state the end date to be inserted in Articles of Agreement A2.1.",
+   "kind": "conflict",
+   "trade": "General / schedule",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "Complete all work by May 4, 2026 After receipt of notification of acceptance of tender.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 35,
+     "quote": "Perform Work in 12 weeks within time stated in Section [01 11 00 Summary of Work].",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 28,
+     "quote": "the [End Date of Contract]",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Tax basis: price including or excluding HST is contradictory",
+   "detail": "The tender form says the amount excludes GST/HST. Article 6 says the tender shall include all taxes. Article 11 says HST is applicable but must not be in the bid price. The RST guide in the package says federal building contracts should be tendered tax-included.",
+   "question": "Should the bid price include Ontario HST or exclude it (to be added on progress claims)? Should RST on materials be included in the price?",
+   "kind": "conflict",
+   "trade": "Tax / pricing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "in lawful money of Canada (excluding GST/HST)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 16,
+     "quote": "The amount of the tender shall include all taxes as levied under the Excise Act",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 17,
+     "quote": "However, the bidder shall NOT include any amount in the bid price for said HST.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 20,
+     "quote": "should be tendered on a tax -included basis.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Non-resident RST registration and 4% guarantee responsibility not stated",
+   "detail": "The package includes an archived 2006 Ontario RST guide saying non-resident contractors must register and post a 4% guarantee. GC14.6 requires proof of registration, but the package does not say whether the contractor or NRC carries this, or whether the guide still applies.",
+   "question": "Will NRC confirm whether RST applies under this contract, who registers and posts the 4% guarantee, and whether the archived RST guide still applies?",
+   "kind": "unclear",
+   "trade": "Tax / pricing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 18,
+     "quote": "post a guarantee equal to 4 per cent of the total of each Ontario contract.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 117,
+     "quote": "shall provide Her Majesty with proof of registration with the provincial sales tax authorities in the said province.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Exterior guardrails and toe boards: FRP in notes, steel in details",
+   "detail": "The general notes require Fibergrate composite guardrails and toe boards for exterior work. The guardrail and toe board details and schedules show steel (HSS48x4.8 rails, PL125x6 toe boards). The package does not say which elements are exterior.",
+   "question": "Which guardrail and toe board runs are exterior and must be FRP, and which are steel as detailed? Please confirm the material for each schedule mark.",
+   "kind": "conflict",
+   "trade": "Misc metals / guardrail",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "CONTRACTOR TO USE FIBERGRATE COMPOSITE STRUCTURES FOR EXTERIOR GUARDRAILS AND TOEBOARDS.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "ROUND HSS48x4.8 VERTICAL, TOP & MID-RAIL, U/N.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "EXTERIOR GUARDRAILS TO MAKE USE OF FIBERGRATE COMPOSITE STRUCTURES.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "No FRP product specification, connection or attachment detail",
+   "detail": "The FRP option is named in the notes and schedule, but there is no product section, no manufacturer or load data, and no connection detail to the existing steel. The FRP option cannot be priced.",
+   "question": "Please issue the FRP product specification (manufacturer or equal, load ratings, attachment and connection details to existing steel) or confirm that the FRP option is not part of the work.",
+   "kind": "missing",
+   "trade": "Misc metals / guardrail",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "EXTERIOR GUARDRAILS TO MAKE USE OF FIBERGRATE COMPOSITE STRUCTURES.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Exterior fasteners: hot-dip galvanized or 304 stainless?",
+   "detail": "Section 01 61 00 requires hot-dip galvanized fasteners and anchors for exterior work, with 304 stainless for exterior areas. Section 01 73 00 requires stainless steel anchors and fasteners for exterior work. The two sections conflict.",
+   "question": "For exterior guardrail, toe board and ladder connections, must fasteners and anchors be hot-dip galvanized or 304 stainless steel?",
+   "kind": "conflict",
+   "trade": "Misc metals / fasteners",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 75,
+     "quote": "Use non-corrosive hot dip galvanized steel fasteners and anchors for securing exterior work",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 75,
+     "quote": "Use No. 304 stainless steel for exterior areas.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 79,
+     "quote": "Provide stainless steel anchors and fasteners for securing exterior work;",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Level 1 ladder: modify with new rungs or replace all ladders?",
+   "detail": "Detail 30 shows a ladder modification at Level 1 north with new rungs. The ladder schedule note says to remove and replace all ladders in the schedule to meet current standards. It is not clear which ladders the note covers.",
+   "question": "Is the Level 1 north ladder (detail 30) to be modified with new rungs only, or replaced? Does the schedule note 'remove and replace all ladders' apply to it?",
+   "kind": "conflict",
+   "trade": "Misc metals / ladders",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "LADDER MODIFICATION AT LEVEL 1 NORTH PLATFORM",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "REMOVE AND REPLACE ALL LADDERS IN SCHEDULE TO MEET CURRENT STANDARDS. REFER TO GENERAL NOTES.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Ladder design is concept only; cage requirement not addressed",
+   "detail": "The typical ladder detail is marked for concept only. It states a cage is required above 5000 mm, but ladders L501 and L502 are 7915 mm high and the schedule does not show cages. No final ladder design or sealing responsibility is given.",
+   "question": "Please issue final ladder designs for schedule marks L501, L502, L601 and L602, including cages where height exceeds 5000 mm, and confirm who designs and seals them.",
+   "kind": "missing",
+   "trade": "Misc metals / ladders",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "(FOR CONCEPT ONLY)",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "LADDER CAGE. REQUIRED FOR LADDER HEIGHT GREATER THAN 5000mm",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "L501 7915.0 10 CONCRETE AT BASE, C75x5, W310x60",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Replacement grating panel size not given",
+   "detail": "Sheet S23002 calls for 20 replacement floor grates at an average 920x1460 mm and refers to the general notes for the new grating size. The general notes give only the type (30-102) and bearing bar (25x3 mm), not a panel size or layout.",
+   "question": "Please confirm the panel size and layout for the 20 replacement grates, and whether the 920x1460 mm average is the basis for pricing.",
+   "kind": "missing",
+   "trade": "Misc metals / grating",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "REPLACE 20 DAMAGED FLOOR GRATES",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "REFER TO GENERAL NOTES FOR NEW GRATING SIZE.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "NEW GRATING SHALL BE TYPE 30-102, WITH 25x3mm BEARING BAR SIZE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Photos 78 and 79 referenced but the photo set ends at 77",
+   "detail": "Detail 29D refers to photos 78 and 79 for the platform and ladder support cut at Level 3. The photo sheets stop at photo 77, so the cut condition cannot be verified.",
+   "question": "Please issue photos 78 and 79, or confirm what they show so the platform and ladder support cut can be assessed.",
+   "kind": "missing",
+   "trade": "Demolition / structural",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "REFER TO PHOTOS 78, 79",
+     "state": "found"
+    },
+    {
+     "file": 10,
+     "page": 1,
+     "quote": "PHOTOS #73-77",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Schedule marks G914 and G915 do not appear on any plan",
+   "detail": "The guardrail schedule lists G914 and G915 with lengths of 940 mm and 2770 mm, but the section column says only 'REFER TO SECTION'. Neither mark is tagged on any plan sheet, so location and detail cannot be confirmed.",
+   "question": "Where are G914 and G915 located? Please issue the plan tags and the section that governs them.",
+   "kind": "missing",
+   "trade": "Misc metals / guardrail",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "G914 24C/S32000 940.0 REFER TO SECTION PHOTO 49",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "G915 24C/S32000 2770.0 REFER TO SECTION PHOTO 49",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Toe boards T807 to T809 tagged on plan but marked NOT USED in schedule",
+   "detail": "Sheet S23002 tags T807, T808 and T809. The toe board schedule lists the same marks as NOT USED, so it is unclear whether these toe boards are in the work.",
+   "question": "Are toe boards T807, T808 and T809 on sheet S23002 in scope? Please correct the schedule or the plan.",
+   "kind": "conflict",
+   "trade": "Misc metals / toe boards",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "T807 NOT USED",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "T808 NOT USED",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "T808 G819 T809 G820 T807 G813",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Toe board notes refer to marks T218 and T219, which are not scheduled",
+   "detail": "Schedule entries T610 and T612 say to extend and weld to T219 and T218. The toe board schedule has no entries T218 or T219, so the extension and connection cannot be priced.",
+   "question": "Please issue the schedule entries for T218 and T219, or state the intended toe board to which T610 and T612 connect.",
+   "kind": "missing",
+   "trade": "Misc metals / toe boards",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "EXTEND & WELD TO T219",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "EXTEND & WELD TO T218",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "G412, G415 and G911 cite detail 26C on S32000, but 26C is on S33000",
+   "detail": "The schedule cites 26C/S32000 for G412, G415 and G911. Detail 26C (G415, G911 guardrail section) is drawn on sheet S33000. Sheet S32000 has detail 26 (ladder), not 26C.",
+   "question": "Should G412, G415 and G911 reference detail 26C on S33000? Please confirm the correct section reference.",
+   "kind": "conflict",
+   "trade": "Misc metals / guardrail",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "G911 26C/S32000 1535.0 HSS 51X51X4.8",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "26C -- G415, G911 GUARDRAIL SECTION - NEW CONSTRUCTION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "G817 cites detail 23C/23D on S32000, but they are drawn on S33000",
+   "detail": "The schedule cites 23D/S32000 and 23C/S32000 for G817. Details 23C and 23D are drawn on sheet S33000 and keyed to S23001.",
+   "question": "Should G817 reference details 23C and 23D on S33000 (keyed to S23001)? Please confirm.",
+   "kind": "conflict",
+   "trade": "Misc metals / guardrail",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "G817 23D/S32000 23C/S32000 4400.0",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "23C S23001 G817 GUARDRAIL ELEVATION - NEW CONSTRUCTION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Who seals misc. metals and stair shop drawings: PE or NRC representative?",
+   "detail": "The general notes define a professional engineer as an Ontario-licensed PE and require connections to be sealed by a PE. The misc. metals note, however, says shop drawings are to be sealed by an NRC Departmental Representative.",
+   "question": "Who seals the misc. metals, stair and guardrail shop drawings: a licensed Ontario professional engineer retained by the supplier or contractor, or the NRC Departmental Representative?",
+   "kind": "conflict",
+   "trade": "Misc metals / design",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "SHOP DRAWINGS ARE TO BE SEALED BY A NRC DEPARTMENTAL REPRESENTATIVE.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "MEANS A PROFESSIONAL ENGINEER REGISTERED IN AND LICENSED TO PRACTICE IN THE PROVINCE OF ONTARIO",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Design responsibility for guardrail, stair, support and connection details is split",
+   "detail": "The notes assign design of misc. metals and stairs to the supplier, pipe and seismic supports to the contractor's engineer, and weld connections at guardrail bases to the contractor. Steel connections are to be designed by a PE. The party of record for each is not clear.",
+   "question": "Who is the engineer of record for each item (misc. metals supplier, contractor's engineer, or consultant), and who pays for that design?",
+   "kind": "unclear",
+   "trade": "Design / misc metals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "MISC. METALS AND STEEL STAIRS ARE TO BE DESIGNED AND DETAILED BY MISC. METALS AND STEEL STAIRS SUPPLIER.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "SUPPORTS FOR MECHANICAL AND ELECTRICAL EQUIPMENT, PIPES AND SEISMIC ARE TO BE DESIGNED AND DETAILED BY CONTRACTORS ENGINEER.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "CONTRACTOR TO DESIGN WELD CONNECTION POINTS AT BASE OF GUARDRAIL PER TYPICAL GUARDRAIL SECTION ON S31000.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Relocation of existing services: who moves them and who pays",
+   "detail": "Sheet S32000 says existing services sit where new guardrails go and the contractor must coordinate with NRC for temporary relocation as needed. Sheet S23001 says to remove and reinstate supports for services. Relocation and reinstatement scope and cost are not assigned.",
+   "question": "Will NRC relocate the existing services at the guardrail locations, or will the contractor relocate and reinstate them under its price? If the contractor, please confirm the extent and the number of relocations.",
+   "kind": "unclear",
+   "trade": "Mechanical / electrical services",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "NOTE: EXISTING SERVICES LOCATED AT AREA OF PROPOSED GUARDRAIL INSTALLATION. CONTRACTOR TO COORDINATE WITH NRC DEPARTMENTAL REPRESENTATIVE FOR TEMPORARY SERVICE RELOCATION AS NEEDED TO COMPLETE WORK.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "REMOVE AND REINSTATE EXISTING SUPPORTS FOR SERVICES",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Scaffolding required 'where indicated' but no scaffolding is indicated",
+   "detail": "Section 01 52 00 requires scaffolding where indicated, but no sheet shows scaffold locations, heights or access. Scaffolding quantity and design responsibility cannot be priced.",
+   "question": "Where is scaffolding required, to what heights, and who designs and inspects it? Please confirm whether scaffolding is included in the contractor's scope.",
+   "kind": "missing",
+   "trade": "Temporary works / scaffolding",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 68,
+     "quote": "Provide and maintain scaffolding, ramps, and temporary stairs where indicated.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Existing connected structure is 'U/N' with no differing-condition cost route",
+   "detail": "The schedule states the connected existing structure is unknown and the contractor must advise where site conditions differ. The only differing-condition clause in GC35 covers soil conditions, so cost for structural differences is not assigned.",
+   "question": "Who bears the cost if existing connected structure differs from the schedule? Will NRC provide survey or as-built information for the connection points, and will a differing-structure claim be allowed?",
+   "kind": "unclear",
+   "trade": "Structural / existing conditions",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "CONNECTED MATERIAL PER TABLE ABOVE REPRESENTS EXISTING STRUCTURE U/N. CONTRACTOR TO ADVISE WHERE SITE CONDITIONS DIFFER.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 126,
+     "quote": "a substantial difference between the information relating to soil conditions at the work site",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Lead work area Type 1, 2 or 3 not assigned to any element",
+   "detail": "Section 02 83 00 says lead abatement must be classified and sets out Type 1, Type 2 and Type 3 work area requirements. The package does not say which type applies to which lead-painted element, so PPE, enclosure and air monitoring cost cannot be set.",
+   "question": "Please classify each lead-painted element (catwalk, ladders, stairs, tank platform) as Type 1, 2 or 3 and state the enclosure level required.",
+   "kind": "missing",
+   "trade": "Lead abatement",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 96,
+     "quote": "Classification of all lead abatement work in accordance with the criteria used in the document Guideline: Lead on Construction Projects issued by the Ontario Ministry of Labour.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "Type 1 Work Areas:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Designated substance report referenced but not in the package",
+   "detail": "The general notes tell the contractor to refer to a DSR report for designated substances on site. The specification says asbestos and silica may be encountered, but the report is not included, so the abatement scope and cost cannot be confirmed.",
+   "question": "Please issue the DSR report and confirm whether asbestos, silica or other designated substances are present in the areas to be disturbed.",
+   "kind": "missing",
+   "trade": "Hazardous materials",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "CONTRACTOR TO REFERENCE DSR REPORT FOR ADDITIONAL INFORMATION REGARDING DESIGNATED SUBSTANCES ON SITE.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 43,
+     "quote": "may be encountered while performing the work described in these contract documents",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Health and safety regime: Quebec clauses in an Ontario project",
+   "detail": "Section 01 35 29.06 names the Quebec Act Respecting Health and Safety and CSST, while citing Ontario OHSA and O. Reg. 213/91 for the same project in Ottawa. It is not clear which regime governs or who holds the Principal Contractor and Constructor roles.",
+   "question": "Which occupational health and safety regime governs this project (Ontario OHSA with O. Reg. 213/91, or Quebec)? Who is the Principal Contractor and who is the Constructor for this work?",
+   "kind": "conflict",
+   "trade": "Health and safety",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 57,
+     "quote": "Contractor shall be the Principal Contractor as described in the Quebec Act Respecting Health and Safety code for the Construction",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 55,
+     "quote": "Contractor to submit written acknowledgement to CSST along with Ouverture de Chantier Notice.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 1,
+   "title": "Labour Conditions and Fair Wage Schedule D marked N/A but referenced",
+   "detail": "The tender table of contents marks Schedule D (Labour Conditions and Fair Wage Schedule) as N/A. The Articles of Agreement and Terms of Payment still rely on Labour Conditions and Fair Wage Schedules, and the schedule is not in the package. Wage obligations cannot be priced.",
+   "question": "Does the Labour Conditions and Fair Wage Schedule apply to this contract? If yes, please issue it with the applicable wage rates.",
+   "kind": "missing",
+   "trade": "Labour / pricing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "Labour Conditions and Fair Wage Schedule D",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 27,
+     "quote": "marked “D” and entitled “Labour Conditions”",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 28,
+     "quote": "the document entitled Fair Wage Schedules for Federal Construction Contracts",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Gratings and platform demolition shown on drawings but not in tender scope text",
+   "detail": "The tender scope text lists toe boards, guardrails and ladders. The specification summary adds floor gratings, and the drawings also show 20 grate replacements and platform and ladder demolition. The bid description does not match the drawings.",
+   "question": "Are the floor grating replacement and the platform and ladder demolition part of this tender? Please confirm so the scope is priced consistently.",
+   "kind": "conflict",
+   "trade": "General / scope",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 35,
+     "quote": "including but limited to the toe boards, guardrails, and ladders located at building M-6",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "repairs and upgrades to the existing catwalk systems including but limited to the toe boards, guardrails, ladders, floor gratings",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "DEMOLISH EXISTING PLATFORM AND LADDER",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "REPLACE 20 DAMAGED FLOOR GRATES",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Question deadline: 7 days in one clause, 10 days in another",
+   "detail": "The instructions to bidders say clarifications must be in writing not less than seven days before the receipt of bids. The CanadaBuys notice says enquiries must be submitted no later than ten calendar days before closing. The cut-off for questions is unclear.",
+   "question": "What is the last date for written questions: seven days or ten calendar days before the February 5, 2026 closing?",
+   "kind": "conflict",
+   "trade": "General / procurement",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 36,
+     "quote": "Clarifications requested by Bidders must be in writing not less than seven days before date set for receipt of Bids.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "All enquiries must be submitted in writing to the Contracting Authority or Representative no later than ten (10) calendar days before the bid closing date.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "DOS security proof: with the tender or only before award?",
+   "detail": "The CanadaBuys notice says the Designated Organization Screening must be included with the tender or provided before award. The instructions list only the tender form, reciprocal procurement declaration, integrity form and bid security as required with the tender. Whether the DOS must be in the bid is unclear.",
+   "question": "Must the DOS proof be submitted with the bid, or may it be provided before contract award?",
+   "kind": "conflict",
+   "trade": "General / security",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "TO BE INCLUDED WITH THEIR TENDER OR PROVIDED PRIOR TO CONTRACT AWARD",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 14,
+     "quote": "the only documents required to be submitted with the tender are the Tender form",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Subcontractor list due 72 hours after closing or after award?",
+   "detail": "The instructions require a complete subtrade list within 72 hours after tender closing. The CanadaBuys security clause requires the general contractor to name all subcontractors within 72 hours of contract award. The two deadlines differ.",
+   "question": "Is the subtrade list due 72 hours after tender closing, or 72 hours after contract award? If with the bid, which information is required?",
+   "kind": "conflict",
+   "trade": "General / procurement",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 36,
+     "quote": "Submit no later than 72 hours after tender closing, a complete list of sub trades",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "Within 72 hours of contract award, the General Contractor must name all of his sub-contractors",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Warranty start: acceptance of declaration or Interim Certificate date?",
+   "detail": "Section 01 77 00 starts the lien and warranty periods on the owner's acceptance of the substantial performance declaration. General Condition GC32 runs the 12-month defect period from the date of the Interim Certificate of Completion. The start date for warranty pricing differs.",
+   "question": "Which date starts the 12-month warranty: the owner's acceptance of the substantial performance declaration, or the Interim Certificate of Completion?",
+   "kind": "conflict",
+   "trade": "General / closeout",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 89,
+     "quote": "Commencement of Lien and Warranty Periods: date of Owner's acceptance of submitted declaration of Substantial Performance",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 125,
+     "quote": "within 12 months from the date of the Interim Certificate of Completion;",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Lead removal: spray, grinding and welding on lead-painted steel not reconciled",
+   "detail": "The drawings call for grinding existing welds and welding new connections to steel that is painted with lead-containing coatings. Section 02 83 00 allows only mist-spraying and HEPA-equipped powered tools, pending approval. No method is given for grinding or hot work on lead-painted steel.",
+   "question": "What lead-control method applies to grinding and welding on lead-painted steel (grinding, welding, cutting), and who approves it?",
+   "kind": "conflict",
+   "trade": "Lead abatement / hot work",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "GRIND EXISTING WELDS TO STRUCTURE PRIOR TO REMOVING GRATING.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 102,
+     "quote": "Spray surfaces to be disturbed, that are finished with lead-containing paint, with water using airless spray equipment",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 102,
+     "quote": "Powered tools equipped with HEPA dust collection systems.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "No painting or structural steel section for the coating system",
+   "detail": "The drawings require shop primer to CAN/CGSB 1-40-97, one alkyd topcoat, paint in yellow to match existing, and a paint sample. The specification table of contents has no structural steel section (Division 05) and no painting section (Division 09), so the coating system and steel fabrication requirements are not specified.",
+   "question": "Please issue the structural steel and painting specification sections, or confirm which Division 05 and 09 requirements govern the coating and fabrication work.",
+   "kind": "missing",
+   "trade": "Structural steel / painting",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "STRUCTURAL STEEL SHALL RECEIVE ONE SHOP COAT OF PRIMER CONFORMING TO CAN/CGSB 1-40-97",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 33,
+     "quote": "Section 02 83 00 Lead Precautionary Measures",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Temporary power source for lighting, welding and abatement not assigned",
+   "detail": "Section 01 51 00 requires the contractor to provide and maintain temporary lighting throughout the project. Temporary water is supplied by NRC, but no temporary electrical supply is assigned to NRC or the contractor for lighting, welding, fume extraction or lead abatement equipment.",
+   "question": "Will NRC supply temporary electrical power at the work locations, and if so, at which points? If not, will the contractor provide its own generation or service?",
+   "kind": "unclear",
+   "trade": "Temporary services / electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 66,
+     "quote": "Provide and maintain temporary lighting throughout Project.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 66,
+     "quote": "Departmental Representative will provide continuous supply of potable water for construction use.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Temporary fall protection and access while guardrails and ladders are removed",
+   "detail": "Section 01 56 00 requires rigid guardrails around open edges. Section 01 14 00 requires temporary access and egress by stairs, runways, ladders or scaffolding. The drawings show removal of existing guardrails, platforms and ladders in an active building, but no temporary fall protection or access is shown or priced.",
+   "question": "Who supplies and pays for temporary guardrails, barricades and access while existing guardrails, platforms and ladders are removed? Please confirm the requirement for temporary access.",
+   "kind": "unclear",
+   "trade": "Temporary works / safety",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 71,
+     "quote": "Provide secure, rigid guard rails and barricades around deep excavations, open shafts, open stair wells, open edges of floors and roofs",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 40,
+     "quote": "Design, construct and maintain temporary",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "DEMOLISH EXISTING PLATFORM AND LADDER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Record drawings: two sets on drawings, one copy in specification",
+   "detail": "The structural general notes require two sets of record drawings, kept on site and submitted at completion. Section 01 78 00 requires one record copy kept at site for the Departmental Representative. The number of sets to deliver is unclear.",
+   "question": "How many record drawing sets must be delivered at completion, and how many must be kept on site?",
+   "kind": "conflict",
+   "trade": "General / closeout",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "CONTRACTOR SHALL MAINTAIN TWO SETS OF RECORD DRAWINGS",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 92,
+     "quote": "Maintain, at site for Departmental Representative one record copy of:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Completion certificate names differ between specs and General Conditions",
+   "detail": "Section 01 77 00 refers to a Certificate of Substantial Performance, and Section 01 78 00 refers to a Project Completion Certificate. The General Conditions use Interim and Final Certificates of Completion. The release conditions for holdbacks and the trigger for as-built submission are unclear.",
+   "question": "Which certificate triggers the as-built submission and the holdback release: the Interim Certificate of Completion, or the Final Certificate of Completion?",
+   "kind": "conflict",
+   "trade": "General / closeout",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 93,
+     "quote": "prior to Project Completion Certificate",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 89,
+     "quote": "make application for Certificate of Substantial Performance",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 133,
+     "quote": "issue a Final Certificate of Completion to the Contractor",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Maintenance manuals: English drafts or bilingual final?",
+   "detail": "Section 01 78 00 requires draft manuals in English two weeks before substantial performance. Later it requires bilingual maintenance manuals at completion before holdback release. The language of the submission is unclear.",
+   "question": "Must the maintenance manuals be in English only, or bilingual (English and French) at final submission?",
+   "kind": "conflict",
+   "trade": "General / closeout",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 91,
+     "quote": "electronic draft copies of operating and maintenance manuals in English.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 92,
+     "quote": "Provide electronic, bilingual maintenance manuals upon completion of the work",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Substitution approval: Departmental Representative or Owner and Consultant",
+   "detail": "Instructions to bidders say substitutions are considered by the Departmental Representative with bidder-side cost included. The drawings say a substitute steel shape is approved by owner and consultant at no extra cost. The approver and cost rule differ.",
+   "question": "Who approves a substitute steel shape or product: the Departmental Representative (with bidder cost included in the bid) or the owner and consultant (at no extra cost)?",
+   "kind": "conflict",
+   "trade": "General / procurement",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 35,
+     "quote": "substitutions will be considered by Departmental Representative up to 10 days before receipt of Bids.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "UPON APPROVAL BY OWNER AND CONSULTANT, AT NO EXTRA COST.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Building kept 'fully active and unimpeded' versus planned shutdowns",
+   "detail": "The drawings state that building operations stay fully active and unimpeded during all work. The specification allows service shutdowns and closures on approved schedules, with 72 hours' notice. The degree of disruption allowed is unclear.",
+   "question": "How many service shutdowns or closures are expected, and which work must be done after hours? Please state the allowance for after-hours work and security escorts.",
+   "kind": "conflict",
+   "trade": "General / site operations",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "THE EXISTING BUILDING OPERATIONS ARE TO REMAIN FULLY ACTIVE AND UNIMPEDED DURING ALL CONTRACTOR WORK.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 38,
+     "quote": "Submit schedule for approval by Departmental Representative for any shut-down or closure of active service or facility",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Sheet S24001 named 'Phase 9 roof' on drawing but 'Level 4' in index",
+   "detail": "The specification sheet list calls S24001 'Part Plan - Level 4 - South'. The drawing header calls it 'Phase 9 - Part Plan - Roof - Level 4'. It is not clear whether the roof level is in scope or whether this sheet is from another phase.",
+   "question": "Is sheet S24001 (roof level 4, south) part of this tender? Please confirm the scope of the roof level and the phase reference.",
+   "kind": "conflict",
+   "trade": "General / scope",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 34,
+     "quote": "S24001 - PART PLAN - LEVEL 4 - SOUTH - BUILDING M-6",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 1,
+     "quote": "PHASE 9 - PART PLAN - ROOF - LEVEL 4 - SOUTH - BUILDING M-6",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Tank platform in lead list but no tank on drawings",
+   "detail": "The lead section lists lead-painted black paint on the platform at the top of the tank. The drawings and schedules do not show a tank, so the location and extent of this lead-painted work cannot be found.",
+   "question": "Please identify the tank and platform referred to in the lead section, show them on the drawings, and confirm whether they are in the work.",
+   "kind": "conflict",
+   "trade": "Lead abatement / scope",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "Black paint applied to the platform at the top of the tank contains 273 ppm lead.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Contract form: CCDC 2 cited in closeout section, GC form in instructions",
+   "detail": "The instructions say the contract is similar to the Standard Contract Form for fixed-price construction contracts, and the attached General Conditions are the PWGSC form. Section 01 77 00 cites CCDC 2-2008 Stipulated Price Contract as its reference standard. The governing form is unclear.",
+   "question": "Does CCDC 2-2008 govern any part of this contract, or do the General Conditions (SACC R0202D as cited in other sections) govern throughout?",
+   "kind": "conflict",
+   "trade": "General / contract",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 89,
+     "quote": "CCDC 2- 2008, Stipulated Price Contract.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 14,
+     "quote": "similar to the Standard Contract Form for Fixed Price Construction Contracts",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Non-destructive weld testing: extent and payment not defined",
+   "detail": "The drawings require visual weld inspection, with non-destructive testing only where the testing agency or engineer deems it necessary or the weld is questionable. No number of tests, test method or payer is given for the NDT allowance.",
+   "question": "Please state the number and method of non-destructive weld tests to be priced, and confirm that the contractor pays for them.",
+   "kind": "unclear",
+   "trade": "Inspection / welding",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "WELDING INSPECTIONS TO BE VISUAL, EXCEPT WHERE NON-DESTRUCTIVE TESTING IS DEEMED NECESSARY BY THE TESTING AGENCY OR ENGINEER.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 63,
+     "quote": "Contractor will retain and pay for independent inspection and testing agencies",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Brick removal and reinstatement at guardrail anchorages not specified",
+   "detail": "Detail 24a requires locally removing brick to weld new top and mid rails to the steel column where the flange sits beyond the brick face. No masonry removal, repair or repointing requirement appears in the specifications.",
+   "question": "Please issue the masonry removal and reinstatement requirements (matching, repointing and sealing) or confirm the extent of brick removal and who repairs it.",
+   "kind": "missing",
+   "trade": "Masonry",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "LOCALLY REMOVE BRICK",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "Adhesive anchors shown with no product or testing requirement",
+   "detail": "Details on sheet S32000 use threaded adhesive anchors for the guardrail plates. The specifications only require proof of anchor capacity when requested. No product, embedment testing or proof-load requirement is given for the adhesive anchors.",
+   "question": "Please specify the adhesive anchor product and the pull-out or proof-load testing required, and who pays for it.",
+   "kind": "missing",
+   "trade": "Anchors / misc metals",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "ADHESIVE THREADED ROD",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 77,
+     "quote": "Submit proof of anchor and fastener load carrying capacity for a work result, when requested.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 2,
+   "title": "Quantities assumed for pricing with a fixed-price contract and no unit price table",
+   "detail": "The notes ask bidders to assume about 285 channel stiffeners and 100 transverse channels for estimation. The contract is fixed price with the unit price table marked N/A. The risk of quantity variation is not assigned.",
+   "question": "Are the assumed quantities (285 stiffeners, 100 transverse channels) binding for the lump-sum price, or may quantities be adjusted? Please confirm.",
+   "kind": "unclear",
+   "trade": "Pricing / quantities",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "ASSUME APPROXIMATELY 285 CHANNEL STIFFENERS FOR ESTIMATION PURPOSES",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 29,
+     "quote": "will be approximately $N/A",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 2,
+   "title": "Waste diversion target of 90% versus lead waste sent to landfill",
+   "detail": "Section 01 74 19 sets a 90% construction waste diversion target. Section 02 83 00 requires all lead-containing waste to go to a licensed landfill. The diversion target and how lead waste counts against it are not reconciled.",
+   "question": "Does the 90% diversion target apply to the lead-contaminated waste, and how is landfilled lead waste to be counted?",
+   "kind": "conflict",
+   "trade": "Waste / hazardous materials",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 86,
+     "quote": "Divert at least 90% (by weight) of all construction and demolition waste from landfills",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 105,
+     "quote": "Transport all waste to a landfill licensed by the Authority having jurisdiction.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 2,
+   "title": "Building permit fees: contractor pays under spec, GC14 tender process",
+   "detail": "Section 01 41 00 says the contractor applies for, obtains and pays permit fees. GC14 requires the contractor to tender the building permit fee amount to the municipal authority and to pay any shortfall to NRC. Who pays and how the amount is set is not consistent.",
+   "question": "Who pays the building permit fees, and how is the amount determined: the contractor's price under the specifications, or the GC14 tender-to-municipality process?",
+   "kind": "conflict",
+   "trade": "General / permits",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 59,
+     "quote": "Contractor shall apply for, obtain, and pay fees associated with permits, licenses, certificates, and approvals",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 116,
+     "quote": "tender to a municipal authority an amount equal to all fees and charges",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 2,
+   "title": "Laydown, storage and staging areas not identified on drawings",
+   "detail": "The specifications require the contractor to locate temporary structures, equipment and storage in designated areas, and to prepare a site plan for fenced areas and trailers. The drawings show no laydown, storage, trailer or staging area. The site area available for these uses is unknown.",
+   "question": "Please identify the designated laydown, storage, trailer and staging areas available to the contractor, and any charge for their use.",
+   "kind": "missing",
+   "trade": "Site / general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "Locate all temporary structures, equipment, storage, etc. to the designated areas.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 2,
+   "title": "Engineer and AAR roles undefined in drawings and instructions",
+   "detail": "The instructions say bidders must notify the Engineer of discrepancies, and the Articles leave the Engineer's name and address blank. The drawings refer to AAR for structural review and to the Consultant. It is unclear who the Engineer is and who responds to design questions.",
+   "question": "Who is the Engineer named in Articles of Agreement A1.2, and is AAR (the drawing consultant) the same party? Who answers structural questions during construction?",
+   "kind": "unclear",
+   "trade": "General / design",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 16,
+     "quote": "should at once notify the Engineer who will send written instructions or explanation to all bidders.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 28,
+     "quote": "The Council hereby designates of of the Government of Canada as the Engineer",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "AAR TO REVIEW TO BASE BUILDING STRUCTURE.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Carpentry: plywood floor cut out with no reinstatement or blocking detail",
+   "detail": "Detail 14D cuts out the 19 mm plywood platform floor and removes wood blocking. The sheet gives no replacement plywood, blocking, fasteners or reinstatement detail. Carpentry and flooring cannot be priced.",
+   "question": "Please issue the replacement plywood, blocking and fastener requirements for the cut-out platform floor, or confirm that it is to be left as cut.",
+   "kind": "missing",
+   "trade": "Carpentry / flooring",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "CUT EXISTING 19mm PLYWOOD FLOOR AND REMOVE BLOCKING AS NEEDED TO INSTALL",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Concrete and grout: base plate bearing and slab depth not specified",
+   "detail": "Detail 24a requires a grout bed under the anchor base plate for full bearing and a minimum slab depth of 200 mm. No grout product, placement method or slab depth check is specified, and the existing slab depth is not given.",
+   "question": "Please specify the grout product and placement for the anchor base plates, and give the existing slab depth or confirm that the contractor verifies it.",
+   "kind": "missing",
+   "trade": "Concrete / grout",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "BUTTER U/S OF PLATE TO ENSURE FULL BEARING ON CONCRETE.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "MIN. SLAB DEPTH = 200mm",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Survey: final survey certificate required but survey section missing",
+   "detail": "Section 01 78 00 requires a final survey certificate under Section 01 71 00, which is not in the package. No survey control, benchmark or survey scope is given, so the survey trade cannot price its work.",
+   "question": "Please issue Section 01 71 00 or state the survey control and number of survey stakes or certificates required.",
+   "kind": "missing",
+   "trade": "Survey",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 93,
+     "quote": "Submit final site survey certificate in accordance with Section 01 71 00 - Examination and Preparation",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Roof-level guardrail on roof with no roofing or membrane detail",
+   "detail": "Roof-level guardrail T915 and G916 are shown on the roof plan. No roofing detail, membrane protection, flashing or base-fixing detail is given for the posts or plates fixed to the roof.",
+   "question": "Please issue the roof-level guardrail base detail showing membrane protection and flashing, and confirm which trade (roofer or misc. metals) carries the work.",
+   "kind": "missing",
+   "trade": "Roofing / misc. metals",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 1,
+     "quote": "PHASE 9 - PART PLAN - ROOF - LEVEL 4 - SOUTH - BUILDING M-6",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "G916 5/S31000 4850.0 C150x19",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Removed steel, grating and ladders: disposal or salvage not assigned",
+   "detail": "The drawings and specification require demolition, but do not say whether removed steel, grating and ladders become NRC property, are salvaged or are disposed of by the contractor. General Condition GC13 vests materials in the Crown, while the clean-up section asks the contractor to store salvageable demolition materials.",
+   "question": "Do the removed steel, grating and ladders belong to NRC, and should they be stored for NRC or disposed of by the contractor? Please confirm.",
+   "kind": "unclear",
+   "trade": "Demolition / salvage",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 116,
+     "quote": "shall, after the time of their purchase, use or consumption be the property of Her Majesty",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 69,
+     "quote": "Store materials resulting from demolition activities that are salvageable.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Crane, hoist and lifting route not shown for grating and 7.9 m ladders",
+   "detail": "Replacement grating panels average 920x1460 mm and ladders L501 and L502 are 7915 mm high. The specification requires hoisting by the contractor 'required', but no crane, hoist or lifting route to the level 3 and roof work is shown.",
+   "question": "Will NRC provide a lifting route or access hatch for the grating and ladders at each level, and is crane or hoist work included in the contractor's price?",
+   "kind": "missing",
+   "trade": "Rigging / crane",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 68,
+     "quote": "Provide, operate and maintain hoists cranes required for moving of workers, materials and equipment.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Design loads for guardrails and toe boards given as point loads only",
+   "detail": "The typical guardrail and toe board details give Vf, Mf and Pf values, but no governing design load basis (for example the uniform or concentrated load cases) or design code clause for the guardrail and toe board designs.",
+   "question": "Please state the design load cases for guardrails, toe boards and ladders, including the uniform and concentrated loads, so the designer's calculations can be checked.",
+   "kind": "missing",
+   "trade": "Misc. metals / design",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Mf = 5 kNm (TYP.)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "GUARD RAIL SYSTEMS ARE TO DE DESIGNED IN ACCORDANCE WITH BUILDING CODE CLAUSE 4.1.5.14, -.15 & -.16",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "W840x576 section shown for ladder side bar and guardrail: size is doubtful",
+   "detail": "A W840x576 wide-flange section (840 mm deep, 576 kg/m) is shown as a new ladder side bar and as a guardrail connection. This is implausible for the locations shown and may be a typing error, so the steel tonnage and price could be wrong by a large amount.",
+   "question": "Please confirm the intended section for the ladder side bar and guardrail connections (L602, T612, G604, G606). Is W840x576 correct or should it be another size?",
+   "kind": "unclear",
+   "trade": "Structural steel",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "NEW LADDER SIDE BAR, W840x576",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "W 840x576, GUARDRAIL Ø = 42, C75x5",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Imported steel: boron testing required but who pays is not stated",
+   "detail": "The general notes require ISO 17025 material testing for steel from outside Canada, the United States and the EU, and a tracing report from point of origin. The origin of the steel is not known, and the cost and responsibility for the test are not assigned.",
+   "question": "Who pays for the boron content testing and tracing report, and will the origin of the steel be known before the bid? Please confirm whether the testing applies to this project.",
+   "kind": "unclear",
+   "trade": "Steel supply / testing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "PROVIDE MATERIAL TESTING TO CONFIRM THE CONFORMANCE TO THE RELEVANT STANDARDS AND THE MAXIMUM BORON CONTENT NOTED ABOVE.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Hazardous material workplan: who prepares it and when",
+   "detail": "Section 02 83 00 requires a lead abatement section within a Hazardous Material Work Plan. The workplan is not in the package and the specification does not say whether the contractor or NRC prepares it, or whether it is a precondition for starting work.",
+   "question": "Who prepares the Hazardous Material Work Plan (including the lead abatement section), and must it be complete before the contractor mobilizes?",
+   "kind": "unclear",
+   "trade": "Hazardous materials",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 97,
+     "quote": "Lead abatement section within Hazardous Material Work Plan.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Clearance air monitoring cost and re-cleaning allowance not assigned",
+   "detail": "Final clearance air monitoring is at the sole discretion of the Departmental Representative, and the contractor must re-clean at no extra cost if results are above 0.005 mg/m3. The laboratory fees and the number of clearance tests are not stated, so the cost cannot be priced.",
+   "question": "Who pays for the clearance air monitoring laboratory fees, and how many clearance tests should be allowed in the price?",
+   "kind": "unclear",
+   "trade": "Lead abatement / testing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 104,
+     "quote": "Final clearance air monitoring will be performed at the sole discretion of the Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "Decontamination shower: plumbing supply, drains and location not given",
+   "detail": "Section 02 83 00 requires a worker decontamination enclosure with a shower, hot and cold water and drains connected to existing sources. The location is to be specified by the Departmental Representative, and no plumbing scope, water source or drain point is shown on the drawings.",
+   "question": "Please designate the decontamination enclosure location and the water and drain connection points, and confirm whether NRC or the contractor provides the plumbing.",
+   "kind": "missing",
+   "trade": "Plumbing / enclosures",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 101,
+     "quote": "Provide piping and connect to water sources and drains.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "Pipe in toe board schedule: isolation and shutdown not addressed",
+   "detail": "The toe board schedule requires cutting the toe plate to clear an intersecting pipe of 160 mm diameter. The pipe service, its condition and any isolation or drain-down needed before cutting or welding are not described.",
+   "question": "What service is the 160 mm pipe at T505 carrying, and who isolates, drains or supports it during the work?",
+   "kind": "missing",
+   "trade": "Mechanical / piping",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "COPE TOE PLATE TO ACCOMMODATE INTERSECTING PIPE. PIPE Ø= 160MM",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 3,
+   "title": "Cutting platform and ladder supports: structural calculations and payer not stated",
+   "detail": "Detail 29D requires cutting platform and ladder supports at the top of the guardrail and at the underside of level 3. Section 01 73 00 requires engineer-sealed details and calculations for altering existing structural elements, but the drawings do not say who engages or pays the engineer.",
+   "question": "Who engages and pays the structural engineer for the calculations needed to cut the platform and ladder supports, and is that cost in the contractor's price?",
+   "kind": "unclear",
+   "trade": "Structural / demolition",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "CUT PLATFORM AND LADDER SUPPORTS AT TOP OF EXISTING GUARDRAIL AND AT U/S OF LEVEL 3.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 77,
+     "quote": "Engage a structural engineer licensed at the Place of the Work, to submit details and calculations when altering existing structural elements.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 3,
+   "title": "Electrical: no electrical section although devices and conduit are on the work",
+   "detail": "The pre-construction agenda lists electrical reminders, and the existing guardrails and supports carry services. The package has no electrical section and no scope for disconnecting, relocating or reinstating electrical devices or conduit that interfere with the new guardrails.",
+   "question": "Please confirm the electrical scope. Does the contractor disconnect and reinstate electrical devices and conduit at the guardrail locations, or does NRC's electrical trade do it?",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 47,
+     "quote": "18. Electrical Reminders",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 3,
+   "title": "Project sign: size, content and quantity not given",
+   "detail": "Section 01 52 00 requires a project sign erected within three weeks of contract signing, in both official languages, at a location to be designated. The sign size, content, mounting and quantity are not given.",
+   "question": "Please state the project sign size, content, mounting and the location to be designated, and confirm whether one sign is required.",
+   "kind": "missing",
+   "trade": "Signage",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 69,
+     "quote": "Provide and erect project sign, within three weeks of signing Contract, in a location designated by Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 3,
+   "title": "Dumpsters and recycling bins: number, size and location not given",
+   "detail": "Section 01 74 00 requires on-site dumpster containers and marked recycling bins. Section 01 15 00 requires consultation on location. No number, size or location is given for the containers, so the waste hauling and container cost cannot be priced.",
+   "question": "How many dumpsters and recycling bins are required, what size, and where may they be placed?",
+   "kind": "missing",
+   "trade": "Waste / site services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 80,
+     "quote": "Provide on-site dumpster containers for collection of waste materials and debris.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 3,
+   "title": "Washroom facilities: NRC assigns or contractor provides portable units",
+   "detail": "Section 01 14 00 says the Departmental Representative will assign sanitary facilities. Section 01 52 00 says that where existing washrooms cannot be used, the contractor provides sanitary facilities at its own cost. Which facilities are used is not decided.",
+   "question": "Will NRC assign existing washroom facilities for the whole contract? If not, please identify the washroom and confirm whether the contractor provides portable units.",
+   "kind": "unclear",
+   "trade": "Sanitary / general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 40,
+     "quote": "Departmental Representative will assign sanitary facilities for use by Contractor's personnel.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 69,
+     "quote": "Where existing washroom facilities cannot be used, provide sanitary facilities, and bear all associated costs.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 3,
+   "title": "Ladder base anchorage for L501 and L502 not detailed",
+   "detail": "The ladder schedule shows L501 and L502 fixed at the base to concrete with C75x5 and W310 members, with 10 and 8 connections. No base plate, anchor, grout or concrete detail is given for these ladders, so the anchorage cannot be priced.",
+   "question": "Please issue the anchorage detail for ladders L501 and L502 at the base, including the number and type of anchors and the base plate.",
+   "kind": "missing",
+   "trade": "Concrete / anchors / misc. metals",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "L501 7915.0 10 CONCRETE AT BASE, C75x5, W310x60",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 4,
+   "title": "Bid security: tenders are email-only, but original bid security must be mailed",
+   "detail": "Article 4 says tenders are submitted by email only. Article 5 says bid security must be sent in its original form to the Receiver General office at Building M-58 and that fax or photocopies are not acceptable. The delivery route and deadline for the bid security are unclear.",
+   "question": "Must the original certified cheque or bond be delivered by hand or courier to Building M-58 before closing, or may an e-bond be submitted with the emailed tender?",
+   "kind": "conflict",
+   "trade": "General / bonding",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 14,
+     "quote": "Tenders are to be submitted by email only:",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 15,
+     "quote": "Bid security must be sent in his original form to",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 4,
+   "title": "Acceptable bonding company list dated 2013",
+   "detail": "The acceptable bonding companies list is marked as published in August 2013. Bid, performance and labour and material bonds must come from an approved company, so the bidder cannot confirm the list is current.",
+   "question": "Is the acceptable bonding companies list still current? Please confirm the companies approved for bid, performance and labour and material bonds today.",
+   "kind": "unclear",
+   "trade": "General / bonding",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 23,
+     "quote": "Published August 2013",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 4,
+   "title": "Insurance certificate due 30 days or 25 days after acceptance",
+   "detail": "Insurance Conditions IC 1 requires the insurer's certificate within 30 days after acceptance of the tender. GIC 3 requires the insurer's certificate within 25 days. The deadline for the certificate is unclear.",
+   "question": "Is the insurer's certificate of insurance due 25 days or 30 days after acceptance of the tender?",
+   "kind": "conflict",
+   "trade": "Insurance",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 140,
+     "quote": "Within thirty (30) days after acceptance of the Contractor’s tender",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 141,
+     "quote": "Within twenty five (25) days after acceptance of the Contractor’s tender",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 4,
+   "title": "Insurance: existing building damage exposure may or may not apply",
+   "detail": "CGL 3 says the policy shall include or be endorsed for listed exposures 'if the Work is subject thereto'. One listed exposure is damage to the portion of an existing building beyond the addition or renovation. The package does not say whether this exposure applies to the catwalk repairs.",
+   "question": "Does the damage-to-existing-building exposure in CGL 3.6 apply to this work? Please state whether the endorsement is required in the contractor's liability policy.",
+   "kind": "unclear",
+   "trade": "Insurance",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 143,
+     "quote": "Damage to the portion of an existing building beyond that directly associated with an addition, renovation or installation contract.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 4,
+   "title": "Notice of Project filing: who files it and when",
+   "detail": "Section 01 35 29.06 says a Notice of Project must be filed with provincial authorities before work begins, but does not say whether the contractor or NRC files it, or who pays the fee.",
+   "question": "Who files the Notice of Project and pays any filing fee, and must it be filed before the bid closes or only before work starts?",
+   "kind": "unclear",
+   "trade": "Health and safety / permits",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 55,
+     "quote": "File Notice of Project with Provincial authorities prior to beginning of Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 4,
+   "title": "Notice to Proceed is referenced but not defined",
+   "detail": "Section 01 35 29.06 requires the health and safety plan within 7 days after the Notice to Proceed. The instructions use notice of contract award to start work within 3 days. The trigger for the 7-day period is not defined.",
+   "question": "Is the Notice to Proceed the same as the notice of contract award, and does the 7-day health and safety plan period start on that date?",
+   "kind": "conflict",
+   "trade": "General / health and safety",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 55,
+     "quote": "Within 7 days after date of Notice to Proceed and prior to commencement of Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Security clearances: time to obtain and cost not stated",
+   "detail": "Section 01 14 00 requires each worker to be cleared for security before entering the premises. The time to obtain clearance and who pays are not given. Delays in clearance affect the schedule and the labour cost.",
+   "question": "How long does NRC take to clear each worker, what is the cost per person, and is the contractor responsible for schedule delay caused by clearance?",
+   "kind": "unclear",
+   "trade": "General / security",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 41,
+     "quote": "Personnel employed on this project will be subject to security check. Obtain clearance, as instructed, for each individual who will require to enter premises.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Existing services: locate them before work and pay for unknown finds",
+   "detail": "Section 01 11 00 requires the contractor to establish the location and extent of service lines before starting, and to advise NRC if unknown services are found. No service location information is provided, and the cost of unknown services is not assigned.",
+   "question": "Will NRC provide service location drawings for the work area? Who pays for unknown services found during work, and is there a claim route?",
+   "kind": "missing",
+   "trade": "Services / existing conditions",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 38,
+     "quote": "Establish location and extent of service lines in area of work before starting Work.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 38,
+     "quote": "Where unknown services are encountered, immediately advise Departmental Representative and confirm findings in writing.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Subcontractor approval: bid stage or after award",
+   "detail": "General Condition GC4 requires written notice of each subcontract, and gives the Departmental Representative six days to object. The package does not say whether named subcontractors are pre-approved at bid, which affects the subcontract pricing and the sub-trade list deadline.",
+   "question": "Are subcontractors named in the bid pre-approved, or does each subcontract go through the GC4 notice and six-day objection period after award?",
+   "kind": "unclear",
+   "trade": "General / subcontracting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 113,
+     "quote": "The Contractor shall notify the Departmental Representative in writing of his intention to subcontract.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Two warranty periods (interim and final) with no split by work",
+   "detail": "GC32.1.1 gives 12 months from the Interim Certificate for parts accepted at that stage. GC32.1.2 gives 12 months from the Final Certificate for parts described in the Interim Certificate. The work item that falls under each period is not identified.",
+   "question": "Which parts of the work fall under the 12-month period from the Interim Certificate and which under the 12-month period from the Final Certificate?",
+   "kind": "unclear",
+   "trade": "General / warranty",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 125,
+     "quote": "within 12 months from the date of the Interim Certificate of Completion",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 125,
+     "quote": "within 12 months from the date of the Final Certificate",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "Warranty response contact must be local and bonded; none named",
+   "detail": "Section 01 78 00 requires the contractor to name a bonded and licensed company for warranty work, located in the local service area and continuously available. The response time and name of the company are to be given before completion, so the cost of standby cover cannot be estimated.",
+   "question": "What response time is required for warranty call-outs, and must the warranty company be local to Ottawa with continuous availability? Is standby cost included in the price?",
+   "kind": "missing",
+   "trade": "General / warranty",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 91,
+     "quote": "Contact information for bonded and licensed company for warranty work action",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Integrity list of names required with bid?",
+   "detail": "The CanadaBuys integrity clause requires the bidder to provide a list of names for integrity verification. Article 4 says the only documents required with the tender are the tender form, the reciprocal procurement declaration, the integrity declaration if applicable, and the bid security.",
+   "question": "Must the list of names for integrity verification be submitted with the bid, or only if requested after award?",
+   "kind": "conflict",
+   "trade": "General / procurement",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "a List of names for integrity verification that includes all information required by",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 14,
+     "quote": "the only documents required to be submitted with the tender are the Tender form",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 4,
+   "title": "Holdback percentage: 95% or 90% payment versus mandatory holdbacks under provincial law",
+   "detail": "The Terms of Payment pay 95% or 90% of the progress value depending on the bond, which implies a 5% or 10% holdback. General Condition GC42.5 requires compliance with the province's mandatory holdback laws. The holdback and release timing are not reconciled.",
+   "question": "What holdback percentage and release date apply to each progress claim, and is it the provincial mandatory holdback or the contract's 5% or 10% retention?",
+   "kind": "conflict",
+   "trade": "General / payment",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 107,
+     "quote": "if a labour and material payment bond has not been furnished by the Contractor",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 131,
+     "quote": "relating to payment period, mandatory holdbacks, and creation and enforcement",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 4,
+   "title": "Late completion damages: no daily rate stated",
+   "detail": "GC37.2 requires the contractor to pay NRC the aggregate of salaries, the cost of inability to use the work, and other losses for late completion. No daily amount or cap is given, so the late completion exposure cannot be priced.",
+   "question": "Is there a daily rate or cap for late completion damages, or are damages assessed only on actual loss? Please state the basis.",
+   "kind": "unclear",
+   "trade": "General / risk",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 128,
+     "quote": "the Contractor shall pay Her Majesty an amount equal to the aggregate of",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 4,
+   "title": "Visitor protective clothing and respirators: quantity and payer",
+   "detail": "Section 02 83 00 requires the contractor to provide protective clothing and approved respirators to authorized visitors who enter the lead work area. No number of visitors, sizes or respirator types are given, so the cost cannot be priced.",
+   "question": "How many authorized visitors should be allowed for in the price, and what respirator types and sizes must be supplied?",
+   "kind": "missing",
+   "trade": "Lead abatement / PPE",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "Provide protective clothing and approved respirators to Authorized Visitors to work areas.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 4,
+   "title": "Lead crew size and supervisor ratio not stated",
+   "detail": "Section 02 83 00 requires one supervisor for every ten or fewer workers, and a supervisor in the work area at all times. The number of workers or shifts is not stated, so the supervisory staffing cannot be priced.",
+   "question": "What is the expected lead abatement crew size and number of shifts for pricing the supervisor ratio?",
+   "kind": "missing",
+   "trade": "Lead abatement / labour",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 102,
+     "quote": "Minimum of one Supervisor for every ten or fewer workers is required.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 4,
+   "title": "Addenda list blank: confirm no addenda issued",
+   "detail": "The tender form has a blank addenda table. The package contains no addenda. The bidder cannot tell whether addenda have been issued since the drawings were dated.",
+   "question": "Please confirm whether any addenda have been issued. If so, please issue them so the bid can be priced against them.",
+   "kind": "unclear",
+   "trade": "General / procurement",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "The Total Tender Amount provides for the Work described in the following Addenda",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 4,
+   "title": "Competence evidence requirement not defined",
+   "detail": "Article 10 allows NRC to reject tenderers who cannot show reasonable acquaintance with the class of work, and says evidence must be furnished if required. The package does not say what evidence is needed or when.",
+   "question": "What evidence of competence will NRC require from the bidder, and by what date must it be provided?",
+   "kind": "unclear",
+   "trade": "General / procurement",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 16,
+     "quote": "Evidence of such competence must be furnished by the tenderers if required to do so.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 4,
+   "title": "Access route from site entrance to catwalks not defined",
+   "detail": "Section 01 56 00 requires access roads, sidewalk crossings, ramps and construction runways as may be required. No access route from the site entrance, loading point or service corridor to each level of the catwalks is shown on the drawings.",
+   "question": "Please identify the access route from the loading point to each catwalk level, and confirm whether any runways or ramps are to be provided.",
+   "kind": "missing",
+   "trade": "Site access / general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 71,
+     "quote": "Provide and maintain access roads, sidewalk crossings, ramps and construction runways as may be required for access to Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 4,
+   "title": "Construction parking: area not designated",
+   "detail": "Section 01 52 00 says parking will be permitted on site where directed by the Departmental Representative. No parking area is shown, so the bidder cannot allow for parking, shuttle or pass costs.",
+   "question": "Where is construction parking allowed, and are parking permits or fees charged to the contractor?",
+   "kind": "unclear",
+   "trade": "Site / general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 68,
+     "quote": "Parking will be permitted on site where directed by Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 4,
+   "title": "Quebec tax clauses in an Ontario project",
+   "detail": "The tender form and Article 6 contain Quebec sales tax clauses. The project is in Ottawa, Ontario. It is not clear whether these clauses apply, or whether they are boilerplate only.",
+   "question": "Please confirm that the Quebec sales tax clauses do not apply to this Ontario project and that only the Ontario tax treatment applies.",
+   "kind": "unclear",
+   "trade": "Tax",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "In the province of Quebec, the Quebec Sales Tax is not to be included in the tender amount",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 16,
+     "quote": "In Quebec, the Provincial Sales Tax should not be included in the Tender Price",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 5,
+   "title": "Temporary heat: tender basis excludes building systems, but winter work needs 10 °C",
+   "detail": "Section 01 51 00 requires minimum 10 °C wherever construction is in progress. It also says to submit tenders assuming existing or new systems will not be used for temporary heat, while allowing NRC to permit use of the permanent system after award. The heat source and cost for winter work are unclear.",
+   "question": "Will NRC permit use of the building's permanent heating for the winter work (January to May 2026)? If not, will the contractor supply temporary heat, and what is the heat source?",
+   "kind": "conflict",
+   "trade": "Mechanical / temporary heat",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 65,
+     "quote": "Maintain minimum temperatures of 10 °C in areas where construction is in progress.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 66,
+     "quote": "Submit tenders assuming existing or new equipment and systems will not be used for temporary heating and ventilating.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 5,
+   "title": "Fire alarm, sprinkler and pull stations in work zone: which stay live",
+   "detail": "Section 01 15 00 forbids shutting off fire protection, including sprinkler system and pull stations, without authorization, and requires alternative measures during any shutdown. The package does not show which fire protection devices sit in the work zones or whether any impairment is expected.",
+   "question": "Please identify fire alarm devices, pull stations and sprinkler components in the work zones, and say whether any impairment or shutdown is expected during the work.",
+   "kind": "missing",
+   "trade": "Fire protection",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 44,
+     "quote": "sprinkler system, pull stations, emergency call buttons and pa systems",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 5,
+   "title": "Boiler plant adjacent to work: operating status and isolation not stated",
+   "detail": "The level 1 plans show Boilers No. 1 to No. 4 next to the work platforms. The package does not say whether the boilers stay in operation, what lockout or isolation is needed, or what access must be kept to the boiler room while the catwalk and guardrail work is done.",
+   "question": "Will boilers 1 to 4 remain in operation during the work? Please state the lockout, isolation and access requirements for the boiler room.",
+   "kind": "missing",
+   "trade": "Mechanical / boiler plant",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "BOILER NO. 1",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 5,
+   "title": "Existing guardrail marked to remain: protection and reuse not specified",
+   "detail": "Sheet S23001 marks an existing guardrail to remain. The drawings also say to re-use existing connection points where U/N. No protection, reuse or condition requirement is given for the guardrail and connections to remain.",
+   "question": "Which existing guardrails and connection points are to remain and be reused? What condition check and protection is required, and who is responsible if they are damaged?",
+   "kind": "unclear",
+   "trade": "Misc. metals / existing elements",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "EXISTING GUARDRAIL TO REMAIN",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "CONTRACTOR TO RE-USE EXISTING CONNECTION POINTS, U/N.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 5,
+   "title": "Pre-existing damage: 'undamaged' required but no condition survey",
+   "detail": "The drawings require the contractor to ensure existing elements are undamaged and unimpacted. The specification says commencement of work implies acceptance of existing conditions. No condition survey is provided, so pre-existing damage and the contractor's liability for it cannot be assessed.",
+   "question": "Will NRC provide a condition survey of the existing catwalks, guardrails and ladders before work starts? Is the contractor responsible for damage found after work starts that existed before?",
+   "kind": "unclear",
+   "trade": "Existing conditions / general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "CONTRACTOR TO ENSURE THAT ALL EXISTING ELEMENTS ARE UNDAMAGED AND UNIMPACTED BY THE PROPOSED SCOPE OF WORK.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "Commencement of work will imply acceptance of existing conditions.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 5,
+   "title": "Welding: CSA W47.1 certification and Canadian Welding Bureau membership required",
+   "detail": "The general notes require all welding to be done by contractors certified to CSA W47.1 and members of the Canadian Welding Bureau. This limits which firms can bid the welding, and it is not stated whether the contractor's own shop or a sub must meet it.",
+   "question": "Must the contractor itself hold CSA W47.1 certification and Canadian Welding Bureau membership, or may a certified sub perform all welding? Please confirm the certification required for the field and shop welds.",
+   "kind": "missing",
+   "trade": "Welding",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "WORK SHALL BE PERFORMED BY CONTRACTORS CERTIFIED AS PER CSA W47.1 AND MEMBERS OF THE CANADIAN WELDING BUREAU.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 5,
+   "title": "Testing agencies: which accredited agencies are acceptable",
+   "detail": "Section 01 43 00 requires testing and inspection agencies accredited by the Standards Council of Canada. No named or approved agencies are given, and the bidder cannot tell whether NRC has preferred agencies or whether the contractor selects its own.",
+   "question": "Does NRC have approved testing and inspection agencies for this work, and may the contractor select its own SCC-accredited agency?",
+   "kind": "unclear",
+   "trade": "Testing / inspection",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "accredited organizations by the Standards Council of Canada for testing and inspection",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 5,
+   "title": "Health and safety coordinator: required experience and whether dedicated",
+   "detail": "Section 01 35 29.06 requires a health and safety coordinator with site experience in welding, steel cutting, heating plant work and lead abatement, who must be on site during work. Whether this person must be dedicated to the project, and whether the role is a separate cost, is not stated.",
+   "question": "Must the health and safety coordinator be dedicated full time to this project, and is the cost of that role included in the contractor's price?",
+   "kind": "unclear",
+   "trade": "Health and safety",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 57,
+     "quote": "Have site-related working experience specific to activities associated with",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 5,
+   "title": "Services to maintain in service during work: no list given",
+   "detail": "Section 01 14 00 requires the contractor to maintain existing services to the building and provide for personnel and vehicle access. No list of services, their locations or the duration they must stay live is provided.",
+   "question": "Please list the building services that must remain in service during the work (power, water, steam, drainage, ventilation), with their locations and the minimum availability required.",
+   "kind": "missing",
+   "trade": "Services / existing building",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 40,
+     "quote": "Maintain existing services to building and provide for personnel and vehicle access.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "turn": 5,
+   "title": "Building exit routes: which must stay open and for how long",
+   "detail": "Section 01 15 00 says building exit routes must not be obstructed without special permission, and that the Departmental Representative will arrange alternative routes. The exit routes affected by the scaffolding, lifting and platform removal are not identified.",
+   "question": "Which building exit routes are affected by the scaffolding, lifting and platform removal, and what alternative routes will NRC arrange?",
+   "kind": "missing",
+   "trade": "Site / egress",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 45,
+     "quote": "Building exit routes must not be obstructed in any way without special permission",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "turn": 5,
+   "title": "Fire routes and overhead clearance for lifting: not mapped",
+   "detail": "Section 01 56 00 requires maintaining access for emergency response vehicles, including overhead clearances. No fire route or overhead clearance is mapped, so the reach of any crane or lifting device and the clearance under the catwalks cannot be checked.",
+   "question": "Please identify the fire routes and the overhead clearances that must be kept, so the crane or lifting method can be priced and planned.",
+   "kind": "missing",
+   "trade": "Site / lifting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 71,
+     "quote": "Maintain access to property including overhead clearances for use by emergency response vehicles.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "turn": 5,
+   "title": "Communications: NRC phones not available, no site phone or radio defined",
+   "detail": "Section 01 51 00 says NRC phones may only be used in an emergency. No telephone, radio or site communication is provided or priced, and no call-out or emergency contact arrangement is set out for the contractor's crew.",
+   "question": "What communications will the contractor's crew use on site, and is any NRC phone or radio available for emergency use only?",
+   "kind": "missing",
+   "trade": "Communications",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 66,
+     "quote": "Use of NRC phones is not permitted unless in the case of an emergency.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "turn": 5,
+   "title": "Owner-supplied products: none listed but transport and storage clause exists",
+   "detail": "Section 01 61 00 says transport of products supplied by the owner is paid by the Departmental Representative, and the contractor must unload, handle and store them. The package does not list any owner-supplied products, but the clause implies there may be some.",
+   "question": "Does NRC supply any products or materials for this work (for example grating, paint or fasteners)? If so, please list them with quantities and delivery points.",
+   "kind": "unclear",
+   "trade": "Procurement / materials",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 74,
+     "quote": "Transportation cost of products supplied by Owner will be paid for by Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "turn": 5,
+   "title": "NRC furniture and equipment near work: who moves and protects it",
+   "detail": "Section 01 56 00 requires the contractor to protect building finishes, furniture and equipment during work. The rooms adjacent to the catwalks (including RM. 106, RM. 107 and RM. 209) may contain NRC furniture or equipment. The package does not say who moves, stores or replaces items in those rooms.",
+   "question": "Will NRC move its furniture and equipment out of the adjacent rooms before work, or will the contractor move, protect and return it? Please identify the rooms and items affected.",
+   "kind": "unclear",
+   "trade": "Protection / moving",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 72,
+     "quote": "Provide protection for finished and partially finished building finishes, furniture and equipment during performance of Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "turn": 5,
+   "title": "Impact and percussion tools prohibited without permission: method not set",
+   "detail": "Section 01 61 00 bans impact or percussion tools without permission. Section 01 35 29.06 requires permission for powder actuated devices. Anchor setting, chipping and concrete work depend on these tools, and the approved method is not given.",
+   "question": "Which tools may the contractor use for anchor setting, concrete and grout removal and grating removal? Please give the approved methods in advance, so the price reflects them.",
+   "kind": "missing",
+   "trade": "Methods / means",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 75,
+     "quote": "Do not use any kind of impact or percussion tool without first obtaining permission from Departmental Representative.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 58,
+     "quote": "Use powder actuated devices only after receipt of written permission from Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "turn": 5,
+   "title": "Winter access: snow and ice clearing responsibility at building access",
+   "detail": "Section 01 74 00 requires the contractor to clear snow and ice from access to the building and bank or pile snow in designated areas only. The work runs through winter, but the access route and the snow storage area are not designated, and the clearing is not priced.",
+   "question": "Who clears snow and ice from the building access route during the winter work, and where may snow be piled? Please identify the designated snow areas.",
+   "kind": "unclear",
+   "trade": "Site / winter works",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 80,
+     "quote": "Clear snow and ice from access to building, bank/pile snow in designated areas only.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "turn": 5,
+   "title": "Weather delays: entitlement to time or cost not defined",
+   "detail": "Section 01 32 16.19 says weather-related delays will be discussed and negotiated. No weather days are allowed, no threshold is set, and the entitlement to extension of time or cost is not defined. Winter work from January to May makes this a significant pricing item.",
+   "question": "What weather conditions, if any, give an entitlement to extension of time or cost, and is there an allowance for lost days in the price?",
+   "kind": "unclear",
+   "trade": "General / schedule",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 50,
+     "quote": "Weather related delays with their remedial measures will be discussed and negotiated.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "turn": 5,
+   "title": "Security responsibility: areas affected by the work not defined",
+   "detail": "Section 01 14 00 makes the contractor responsible for security of all areas affected by the work until acceptance, and to secure the working area each day. The areas affected are not defined, so the contractor cannot tell whether the adjacent rooms, boiler plant and roof are included.",
+   "question": "Please define the areas for which the contractor is responsible for security, including adjacent rooms, boiler plant and the roof level.",
+   "kind": "unclear",
+   "trade": "Security",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 41,
+     "quote": "Be responsible for security of all areas affected by the work under the Contract until acceptance by NRC.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "turn": 5,
+   "title": "Lead supervisor training certificate: who pays and must be on site",
+   "detail": "Section 02 83 00 requires proof that supervisory personnel attended a lead-containing paint abatement course of at least one day. The course cost, the number of supervisors trained and whether the course must be completed before the bid is not stated.",
+   "question": "Must the supervisors hold the one-day lead abatement course certificate before the work starts, and does the contractor pay for the course? How many supervisors must be certified?",
+   "kind": "missing",
+   "trade": "Lead abatement / training",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 97,
+     "quote": "supervisory personnel have attended a lead-containing paint abatement course",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2124 @@
+{
+ "model": "claude-haiku-5-5",
+ "files": [
+  "5P468-26-0275A - CCHM-2870_PLANS.pdf",
+  "5P468-26-0275A - CCHM-2870_SPECIFICATIONS.pdf",
+  "5P468-26-0275A - ITT.pdf",
+  "5P468-26-0275A - Integrity form.pdf"
+ ],
+ "cost_usd": 0.8406,
+ "seconds": 519,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Wall scope: overlay on existing wall or new concrete wall?",
+   "detail": "The appendix describes a concrete overlay that keeps the current configuration, but the construction plan legend shows a new concrete wall along the full length. The bidder cannot tell whether the wall is rebuilt or resurfaced, which changes demolition, formwork and concrete quantities.",
+   "question": "Is the wall to be rebuilt as a new concrete wall over its full length (S04 legend) or only overlaid with added thickness on the existing configuration (Appendix A)? Please confirm the new wall face and footing line.",
+   "kind": "conflict",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 164,
+     "quote": "Adding a concrete overlay to the existing wall while maintaining its current configuration.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "NOUVEAU MUR BÉTON",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Wall height: 1.23 m in appendix, about 1.40 m on sections",
+   "detail": "Appendix A gives the wall height as 1.23 m above ground. Section 1 on S05 shows top of wall at EL. 16730 and grade at EL. 15330, a difference of 1.40 m.",
+   "question": "What is the correct retained height of the wall at each section (for example section 1 on S05), and does the 1.23 m figure in Appendix A apply anywhere?",
+   "kind": "conflict",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 164,
+     "quote": "The concrete retaining wall is approximately 60 m long and 1.23 m high from ground level.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "ÉL. 16730",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Wall thickness, footing and reinforcement not dimensioned",
+   "detail": "The appendix says wall thickness, depth and footing dimensions are unknown. The S05 sections show the wall and a footing outline without dimensions, and the reinforcement of the existing wall is not shown, so demolition depth and anchor depth cannot be set.",
+   "question": "Provide the existing wall thickness at base and top, footing width, depth and underside elevation, and any existing reinforcement. If these are not known, state the basis the owner wants bidders to use.",
+   "kind": "missing",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 164,
+     "quote": "The geometry of the wall—including its thickness and depth—as well as the dimensions of the footing and the details of how the fence posts are anchored in the concrete are unknown.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "MUR DE SOUTÈNEMENT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Three different level systems for the same wall",
+   "detail": "Existing and demolition elevations use EL. 9980 range, the construction plan uses EL. 11,260 range, and the sections use EL. 16730 range. No datum is stated, so tie-in and grade levels cannot be checked.",
+   "question": "Which vertical datum applies to all sheets, and can the levels on S02, S04 and S05 be reconciled for the wall top, the grade on each side and the footing?",
+   "kind": "conflict",
+   "trade": "survey",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "EL. 9980",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "EL. 11,260",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "ÉL. 16730",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Fence scope: replace existing fence or keep three sides?",
+   "detail": "The appendix says the existing fence is replaced. S02 marks the existing fence and gate to remain on three sides, and the construction plan shows a new fence only in parts, so the demolition and new fence lengths are unclear.",
+   "question": "Which lengths of existing chain-link fence and gate are to be removed and replaced, and which three sides are kept? Please give lengths of new fence.",
+   "kind": "conflict",
+   "trade": "fencing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 165,
+     "quote": "Replacing the existing fence.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "CLÔTURE ET PORTE DE CLÔTURE EXIST. À CONSERVER (3 CÔTÉS)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Transformer base labelled generator base; keep or remove?",
+   "detail": "On the same sheet the base under the out-of-service transformer is labelled as a generator base in French and as a transformer base in English, both marked to preserve. The keep or remove decision for the base is therefore unclear.",
+   "question": "Is the concrete base under the out-of-service transformer a transformer base or a generator base, and is it to be preserved in place or removed?",
+   "kind": "conflict",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "BASE DE GÉNÉRATRICE EXIST. EN BÉTON",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "EXIST. CONCRETE TRANSFORMATOR BASE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Transformer de-energising and removal responsibility not stated",
+   "detail": "The transformer is shown as out of service, but the photo shows a high voltage warning sign and cables above. The package does not say who de-energises, disconnects, or removes the transformer and its supply.",
+   "question": "Confirm the transformer is fully de-energised and disconnected, state who does this (owner, utility or contractor), and whether removal is in the contractor's scope.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "TRANSFORMATEUR ÉLECTRIQUE EXIST. HORS-SERVICE, VOIR PHOTO",
+     "state": "in pieces"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "No design alternative if transformer base cannot be kept",
+   "detail": "The exploratory excavation note requires the contractor to check whether a partial excavation between the wall and the transformer is feasible and then wait for instructions. No alternative work or cost route is given if the check fails.",
+   "question": "If the exploratory excavation shows partial excavation is not feasible, what alternative design or method will be issued, who pays, and will the exploratory results be provided during the tender period?",
+   "kind": "missing",
+   "trade": "civil",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "INFORMER L'INGÉNIEUR ET ATTENDRE CES INSTRUCTIONS.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Excavated soil reuse: notes say no, specification allows it",
+   "detail": "The drawing note says excavated soil will not be reused as backfill, while the specification lists excavated material as a source of Class B backfill. This changes the quantity of imported MG-20 and the handling of excavated soil.",
+   "question": "May excavated soil that meets Class B be reused as backfill, or must all backfill behind the wall be imported MG-20? Please state the quantity expected to be imported.",
+   "kind": "conflict",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "L'ENTREPRENEUR DOIT PRÉVOIR QUE LES SOLS EXCAVÉS (MATÉRIAUX DE DÉBLAI) NE SERONT PAS",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 153,
+     "quote": "Class B materials: all compactable soils complying with MTQ 1101 standard from excavated material or other material authorized by Departmental Representative for the intended use.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Contaminated soil surcharges: C and ≥RESC categories not priced",
+   "detail": "The specification requires proof of acceptance for soils in categories C and ≥RESC, but the price form has rates only for A-B and B-C. The drawings give only estimated tonnages for those two ranges and no excavated volume.",
+   "question": "Should the bidder price surcharges for C and ≥RESC soils, and what estimated tonnage applies? Please also state the excavated volume and the split of soil by category.",
+   "kind": "missing",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 22,
+     "quote": "1.4.2.2 Surcharge for disposal and elimination of excavated material with contaminant concentrations falling within the B-C range",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 37,
+     "quote": "<A, AB, BC,> C, ≥ RESC",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Soil sampling lab: contractor's own or independent?",
+   "detail": "The same drawing note calls for an independent laboratory for environmental monitoring and also refers to sampling by the contractor's laboratory before soil leaves site. Cost and responsibility for analysis cannot be priced until this is clear.",
+   "question": "Who engages and pays the laboratory for sampling and monitoring: the contractor's laboratory or an independent laboratory retained by the owner?",
+   "kind": "conflict",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "PRÉVOIR LES SERVICES D'UN LABORATOIRE INDÉPENDANT POUR LA SURVEILLANCE ET LE SUIVI",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "AVANT LA SORTIE DES MATÉRIAUX PAR LE LABORATOIRE DE L'ENTREPENEUR.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Contractor work areas not shown on worksite plan",
+   "detail": "The specification says the site layout plan S-01 shows storage, facilities, soil characterization and contractor areas, but S01 shows only the temporary fence line. Stockpile, decontamination pad, concrete washout (at least 30 m from the canal), office and parking locations are missing.",
+   "question": "Please show on S01 the areas for contaminated soil stockpile, equipment decontamination pad, concrete washout, site trailer and Departmental Representative office, material storage and contractor parking.",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 87,
+     "quote": "The site layout plan (S-01) indicates:",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "CLÔTURE DE CHANTIER TEMPORAIRE (PAR ENTREPRENEUR)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Site access route not shown on worksite plan",
+   "detail": "The appendix gives two access options, Avenue Bourgogne through the parking lot or Rue Caron, but S01 shows no access route or truck entrance to the work zone.",
+   "question": "Which access route is designated for trucks and equipment, and may Rue Caron be used? Please show the route and gate on S01.",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 164,
+     "quote": "Access will be via Avenue Bourgogne through the public parking lot or via Rue Caron.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "VOIE DE CIRCULATION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Traffic and bike path closure or detour not defined",
+   "detail": "The contract requires safe vehicle and pedestrian traffic at all times, and the bike path runs along the work zone. S01 shows no closure, detour, signage or flagging for the bike path or the parking lot.",
+   "question": "Will the bike path stay open during the work, or is a closure and detour required? Who supplies signage, barricades and flaggers, and which sections of parking will be closed?",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 90,
+     "quote": "Provide access and temporary relocated roads as necessary to maintain traffic.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "PISTE CYCLABLE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Start and completion dates conflict across documents",
+   "detail": "The specification allows mobilization from October 26, 2026 and completion by April 30, 2027. The appendix gives October 15, 2026 to May 15, 2027, and the bid form requires completion by May 15, 2027.",
+   "question": "Which start and completion dates govern: mobilization on October 26 or October 15, 2026, and completion on April 30 or May 15, 2027?",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 26,
+     "quote": "The Contractor may mobilize starting October 26, 2026.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 164,
+     "quote": "Planned start date: October 15, 2026, through May 15, 2027",
+     "state": "other page"
+    },
+    {
+     "file": 3,
+     "page": 22,
+     "quote": "The Contractor must perform and complete the Work by May 15, 2027.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "EV charger removal: contractor scope or Parks Canada?",
+   "detail": "The specification says no external contractor will work on site, but the drawings say Parks Canada will remove and reinstall the EV chargers and their barriers within the work area, before and after the work. It is not stated who disconnects the chargers or when.",
+   "question": "Confirm who removes and reinstalls the EV chargers and barriers, who disconnects their power supply, the dates for removal and reinstallation, and whether a subordination agreement is needed.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 48,
+     "quote": "On this construction site, it is anticipated that work will be performed by an external contractor",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "LA DÉMOLITION TEMPORAIRE DES BORNES DE RECHARGES (PAR PARCS CANADA)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Overhead power line: de-energise, relocate or clearance?",
+   "detail": "An overhead power line crosses the work zone. The health and safety section allows the contractor to choose between options for work near overhead lines, but the drawings show no de-energising, relocation or clearance.",
+   "question": "Will the overhead line be de-energised, relocated or kept live? Who contacts the utility and pays, and what clearance distances apply for crane, excavator and concrete pump work?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 69,
+     "quote": "When there is an overhead power line in the work zone and that the Contractor chooses to apply paragraph b) of article 5.2.2",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "LIGNE ÉLECTRIQUE AÉRIENNE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Buried electric cable to protect: route, depth and owner unknown",
+   "detail": "The drawings show an existing electric cable to protect near the east end of the work, but give no route, depth, voltage, owner or status. Protection and any relocation cannot be priced.",
+   "question": "Provide the route, depth, voltage and owner of the buried electric cable to be protected, and say whether it is live and whether the contractor or the owner is responsible for relocation.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "CÂBLE ÉLECTRIQUE EXIST. À PROTÉGER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Temporary support of poles: required or conditional?",
+   "detail": "S02 shows poles and lamp posts to be temporarily supported without condition, while S05 says support is only needed if required. Who decides, who designs the support and who pays for utility-owner work is not stated.",
+   "question": "Which poles and lamp posts are to be temporarily supported, who decides the condition 'si requis', who designs and signs the support, and who pays for utility-owner work?",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "À SOUTENIR TEMPORAIREMENT",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "POTEAU ÉLECTRIQUE EXIST. À SOUTENIR TEMPORAIREMENT (SI REQUIS).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Concrete surface profile: CSP-6, CSP 9-10 or CSP7?",
+   "detail": "Three different surface profiles are specified for concrete preparation: CSP-6 for the steps, CSP 9-10 for the wall overlay, and CSP7 in the cast-in-place concrete section. The surface preparation method and cost depend on which applies.",
+   "question": "Which ICRI surface profile applies to the wall overlay and to the concrete steps: CSP-6, CSP 9-10 or CSP7?",
+   "kind": "conflict",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "RENDRE LES SURFACES RUGUEUSES (PROFIL CSP-6)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PRÉPARER LA SURFACE AFIN D'OBTENIR UN PROFIL CSP 9-10 SELON ICRI",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 143,
+     "quote": "the CSP7 configuration",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Fence posts: set in ground holes or on wall with base plates?",
+   "detail": "The fence detail shows posts on top of the wall with base plates and chemical anchors, while the fence specification requires excavated post holes of stated size. The bracketed dimensions in that specification were not filled in.",
+   "question": "Are the new fence posts on the wall top on base plates with anchors (S06) or set in excavated holes (specification 32 31 13)? Please confirm the post hole depth and diameter.",
+   "kind": "conflict",
+   "trade": "fencing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "COUPE TYPE - POTEAU DE CLÔTURE SUR MUR",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 161,
+     "quote": "Excavate post holes [to dimensions indicated on Drawings] [ [915]-mm depth x [250]-mm diameter].",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Integrity provisions form missing from the bid package",
+   "detail": "Appendix 2 is listed as required at closing and is said to be a separate attached file. The integrity form in the package contains only a loading placeholder, so the bidder cannot complete this bid requirement.",
+   "question": "Please reissue Appendix 2 Integrity Provisions as a readable document, since the attached file shows only a loading placeholder.",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 23,
+     "quote": "APPENDIX 2 - INTEGRITY PROVISIONS (Requested for solicitation closing) This document is attached as a separate pdf.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "Please wait...",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "New pavement: asphalt specification and build-up missing",
+   "detail": "The drawings call for ESG-10 asphalt with no thickness shown, and the package has no asphalt paving specification section. The granular base under the new pavement is not dimensioned, so paving quantities cannot be taken off.",
+   "question": "Please provide the asphalt paving specification section and the thickness of the asphalt and granular base for the new paving, including the transition paving areas.",
+   "kind": "missing",
+   "trade": "paving",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "FOURNIR ET INSTALLER LA COUCHE D'ASPHALTE ESG-10 PG 58S-28,",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "DIVISION 31 – EARTHWORK",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Concrete steps: roughen only or repair with mortar?",
+   "detail": "S02 says the existing concrete steps are to be roughened, while S04 says they are to be repaired. Roughening alone and repair with mortar are different scopes and prices.",
+   "question": "Are the existing concrete steps only to be roughened, or repaired with repair mortar and reformed to the existing profile? Please state the area to be repaired.",
+   "kind": "conflict",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "MARCHES DE BÉTON EXIST. À RENDRE RUGUEUSE, VOIR PROCÉDURE.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "MARCHES DE BÉTON EXIST. À RÉPARER, VOIR PROCÉDURE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 1,
+   "title": "Formwork ties and exposed finish contradict each other",
+   "detail": "The formwork specification forbids ties in exposed retaining wall concrete, but also allows watertight ties for retaining walls. A sandblast finish is the default in the concrete section, and no finish is shown on the drawings.",
+   "question": "Are formwork ties permitted through the new wall, and if so what type? What exposed finish applies to the wall face: architectural, sandblast or other?",
+   "kind": "conflict",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 121,
+     "quote": "For the placement of exposed concrete, and specifically for the retaining wall, no formwork ties are permitted.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 121,
+     "quote": "Unless otherwise specified, use watertight formwork ties with a tight neoprene washer in the middle of the tie rod (must withstand a 12m head of water) for retaining walls.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Sod height given as 1500 mm, against 35 to 65 mm maximum",
+   "detail": "The sod requirements give a sod height of 1500 mm after mowing, which cannot be right. The next line gives a maximum height of 35 to 65 mm, so the sod quality cannot be confirmed from the notes.",
+   "question": "Is the sod height requirement 1500 mm or a different value? Please confirm the maximum height of the sod turf to be supplied.",
+   "kind": "conflict",
+   "trade": "landscaping",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "GAZON D'UNE DENSITÉ TELLE QUE LA TERRE RESTE INVISIBLE, D'UNE HAUTEUR DE 1500 mm,",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "HAUTEUR MAXIMALE: DE 35 À 65 mm.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Sodding extent: all removed grass or only damaged areas?",
+   "detail": "The demolition section says existing grass is to be removed across the work area. The sod note says sod is to be placed only where existing grass was damaged by the work, so the sodding area is not defined.",
+   "question": "Is sod to be placed over all grass areas removed for the work, or only over areas damaged by the work? Please give the sodding area in square metres.",
+   "kind": "conflict",
+   "trade": "landscaping",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "GAZON EXIST. À ENLEVER",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PRÉVOIR POSER DU GAZON EN PLAQUE SUR 150mm DE TERRE VÉGÉTALE PARTOUT OÙ LE GAZONNEMENT EXISTANT A ÉTÉ ABÎMÉ SUITE AUX TRAVAUX.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Barbed wire required by specification but not on fence details",
+   "detail": "The fence specification requires barbed wire strands on the new fence, but the typical chain-link fence detail on the drawings shows no barbed wire, no number of strands and no height.",
+   "question": "Is barbed wire required on the new chain-link fence? If so, state the number of strands, the arm or extension details and the height above the fabric.",
+   "kind": "conflict",
+   "trade": "fencing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 161,
+     "quote": "Install barbed wire strands and clip securely to lugs of each projection.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "DÉTAIL TYPE - NOUVELLE CLÔTURE À MAILLES DE CHAÎNE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Grounding rods required by specification, none shown on drawings",
+   "detail": "The fence specification requires grounding rods as shown on the drawings, but the fence details and plans show no grounding rods, their locations or their connection.",
+   "question": "Where are the grounding rods for the new fence to be located, and how are they to be connected to the fence? Please provide the detail.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 161,
+     "quote": "Install grounding rods as indicated on Drawings.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "DÉTAIL TYPE - PORTE SIMPLE DE CLÔTURE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Double gate has a detail but no location on the plans",
+   "detail": "A double gate detail is given, but the plans show only a new simple fence door. The location and gate opening width of the double gate are not stated.",
+   "question": "Where is the double gate to be installed, and what is the clear opening width? If none is required, please say so and confirm the single gate location.",
+   "kind": "missing",
+   "trade": "fencing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "NOUV. PORTE SIMPLE DE CLÔTURE",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "DÉTAIL TYPE - PORTE DOUBLE DE CLÔTURE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "No joint layout shown for the new wall",
+   "detail": "The concrete specification says construction and expansion joints are to be located as indicated, but no joint locations, spacing or joint type appear on the wall plans or sections.",
+   "question": "Please show the construction and expansion joint locations, spacing and joint type for the new or overlaid wall and for the steps.",
+   "kind": "missing",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 128,
+     "quote": "Locate and construct construction and expansion joints as indicated.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Weep holes: protect, or clean and extend?",
+   "detail": "On the demolition section the existing weep holes are to be protected. On the construction section they are to be cleaned and extended with a sleeve, but the sleeve is not detailed.",
+   "question": "Are the existing weep holes to be protected as they are, or cleaned and extended with a sleeve? If extended, please give the sleeve type and detail.",
+   "kind": "conflict",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "BARBACANE EXIST. À PROTÉGER",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "BARBACANE EXIST. À NETTOYER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Repair mortar named MR01 in French, RP01 in English",
+   "detail": "The stair repair procedure gives the mortar as MR01 in the French text and RP01 in the English text. The specification defines MR01 as the stair tread mortar, so the product designation is unclear.",
+   "question": "Is the stair repair mortar designation MR01 or RP01? Please confirm the product to be used for the step repair.",
+   "kind": "conflict",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "APPLIQUER LE MORTIER DE RÉPARATION MR01,",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "APPLY THE REPAIR MORTAR RP01,",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 128,
+     "quote": "Concrete surface repair mortar MR01 (stair treads):",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Cement type: GU in one clause, GUb-SF in the next",
+   "detail": "The concrete materials clause names Portland cement GU and also names blended cement GUb-SF. It is unclear which cement the concrete mix must use.",
+   "question": "Which cement type is required for the cast-in-place concrete: GU, or blended GUb-SF? Please confirm one type for the mix.",
+   "kind": "conflict",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 141,
+     "quote": ".1 Portland Cement: GU.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 141,
+     "quote": ".2 Blended Hydraulic Cement: Type GUb-SF to CSA A3000 (specifically CSA A3001).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Disposition of removed plantings not stated",
+   "detail": "The drawings say plantings are to be removed near the east end of the work, but do not say whether they are to be replanted, relocated or disposed of. The photos show shrubs in this area.",
+   "question": "Are the removed plantings to be replanted, relocated or disposed of? If replanted, please give the species and location.",
+   "kind": "missing",
+   "trade": "landscaping",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "ENLEVER PLANTATIONS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Archaeology participation and cost not confirmed for excavation",
+   "detail": "The work restrictions section says Parks Canada archaeology wishes to take part in preliminary work if excavation is in scope, and that controlled excavations may be needed. The excavation is in scope, but the schedule allowance and who pays for archaeological work are not stated.",
+   "question": "Will archaeological assessment or monitoring be done before excavation, and how is the schedule allowance and standby time to be priced?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "If excavations are to be included in the scope of the work, Parks Canada's Terrestrial Archaeology team wishes to participate in the preliminary work",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Hatch legend for wall to demolish also used on building",
+   "detail": "The hatched pattern is defined as existing concrete wall to demolish, but the same hatch is labelled as the existing building at the west and east ends. Bidders cannot tell whether the building is to be demolished.",
+   "question": "Is the hatched area labelled existing building to be demolished, or only the concrete wall? Please confirm the building is not in demolition scope.",
+   "kind": "unclear",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "MUR DE BÉTON EXISTANT",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "BÂTIMENT EXIST.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Wall demolition called complete in one place, partial in the drawings",
+   "detail": "The site storage requirements refer to wall sections scheduled for complete demolition, but the drawings show only partial demolition of the wall. The bidder cannot tell whether any section is to be fully removed.",
+   "question": "Is any section of the wall to be completely demolished? If so, please identify the stations and the temporary support required.",
+   "kind": "unclear",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 89,
+     "quote": "Storing loads within 3 m of wall sections scheduled for complete demolition without temporary supports is strictly prohibited.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "DÉMOLIR PARTIELLEMENT MUR DE BÉTON",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Depth of surface demolition of wall not dimensioned",
+   "detail": "The drawings call for surface demolition of the wall and controlled concrete demolition, but the depth of the surface removal is not given numerically on the plans or sections. The partial demolition quantity depends on this depth.",
+   "question": "What is the depth of surface demolition on the wall face and the top of the wall, and what depth of removal is required for each side?",
+   "kind": "missing",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 118,
+     "quote": ".3 Partially demolish the structures. Carry out controlled concrete demolition.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "DEMOLISH CONCRETE SURFACE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Shed to be replaced in French, reinstalled in English",
+   "detail": "The construction plan labels the existing shed as to be replaced in French, while the English label and the specification describe it as reinstalled after removal. The removal and reinstallation scope differs.",
+   "question": "Is the shed to be removed, stored and reinstalled at its original location, or replaced with a new shed? Please confirm.",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "CABANON EXIST. À REPLACER",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 21,
+     "quote": "reinstallation of existing equipment (tables, shed, trash cans, etc.)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "New overlay thickness not labelled on the detail",
+   "detail": "The repair section shows a dimension of 330 near the top of the new wall section, but the overlay thickness is not labelled. The thickness is needed for concrete quantities and reinforcement cover.",
+   "question": "What is the thickness of the new concrete overlay at top, base and mid-height, and what does the 330 dimension on the repair section refer to?",
+   "kind": "missing",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "330",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Unexplained dimension string 1350 @ 1700",
+   "detail": "The string 1350 @ 1700 appears on the demolition plan and on the repair section with no legend, arrow or note. The meaning cannot be confirmed.",
+   "question": "What does the dimension 1350 @ 1700 refer to on the demolition plan and the repair section? Please explain.",
+   "kind": "unclear",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "±1350 @ 1700",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "1350 @ 1700",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Gutter diversion shown, but no method or detail given",
+   "detail": "The demolition plan shows a note to temporarily divert the gutter near the building, but no diversion method, pipe size, outlet or detail is given.",
+   "question": "How is the gutter to be temporarily diverted, where does the water discharge, and who supplies and removes the diversion?",
+   "kind": "missing",
+   "trade": "civil",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "DÉVIER TEMPORAIREMENT GOUTTIÈRE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "No geotechnical or groundwater data in the package",
+   "detail": "The earthworks specification refers to existing studies and to dewatering, but no geotechnical report, soil profile or groundwater level is included in the package. Dewatering and excavation support cannot be priced without these.",
+   "question": "Will the owner provide the geotechnical or soils report, borehole logs and groundwater level data for the work area?",
+   "kind": "missing",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 151,
+     "quote": "If required, the Contractor shall use experts, at its expense, to interpret existing studies and assess possible difficulties and construction methods to be recommended.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "Unshrinkable fill required where drawings indicate, none shown",
+   "detail": "The earthworks specification requires unshrinkable fill in areas indicated on the drawings, but no unshrinkable fill area appears on the plans or sections.",
+   "question": "Where is unshrinkable fill required? Please show the areas and thickness on the drawings, or confirm that none is required.",
+   "kind": "missing",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 156,
+     "quote": "Place unshrinkable fill in areas as indicated on Drawings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 2,
+   "title": "Backfill timing behind the wall: 24 hours or 14 days?",
+   "detail": "The earthworks specification allows backfilling 24 hours after concrete placement around installations, but requires 14 days cure where unbalanced earth pressures may develop on walls. The backfill sequence and time for the new wall are unclear.",
+   "question": "What minimum cure period must the new wall reach before backfill is placed behind it, 24 hours or 14 days or strength-based? Please confirm for the wall backfill.",
+   "kind": "unclear",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 156,
+     "quote": "Allow cast-in-place concrete to cure minimum 24 hours before backfilling.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 157,
+     "quote": "allow concrete to cure minimum 14 days, or until it has sufficient strength to withstand earth and compaction pressure",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 2,
+   "title": "Order of precedence unclear between plans, specs and Appendix 1",
+   "detail": "The general conditions say plans take precedence over specifications, and that Appendix 1 takes precedence over the specification sections. The package has no clear Appendix 1 in the technical documents, so the precedence is unclear.",
+   "question": "Which document governs where plans, specifications and Appendix 1 conflict? Please identify Appendix 1 and confirm the order of precedence.",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "Plans take precedence over specifications.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "Appendix 1 takes precedence over the specification sections.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 2,
+   "title": "Specification refers to sections not in the package",
+   "detail": "The specification refers to sections 31 11 00, 31 32 19.01 and 01 60 00, which are not in the package. The clearing, geotextile and material handling requirements that they cover cannot be checked.",
+   "question": "Please provide sections 31 11 00, 31 32 19.01 and 01 60 00, or confirm they are not part of this contract.",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 115,
+     "quote": "Refer to Sections 01 35 43 and 31 11 00.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 154,
+     "quote": "see section 31 32 19.01",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 140,
+     "quote": "Deliver, store, and handle materials in accordance with Section 01 60 00",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 2,
+   "title": "Work near canal: water-work requirements may apply",
+   "detail": "The site key plan places the work zone beside the Chambly Canal. The health and safety section sets requirements for work near a body of water, including a rescue plan, but does not say whether these apply to this work.",
+   "question": "Do the work-near-water requirements (rescue plan, transport on water, rescue vessel, training) apply to this work? If so, please say which parts of the work are within that zone.",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 67,
+     "quote": "For all work done near a body of water (such as work above water, work on a wharf, work on the edge of a watercourse, etc.)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "Canal-de-Chambly",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 2,
+   "title": "Coarse debris size: 25 cm in one section, 75 mm in another",
+   "detail": "The contaminated materials section requires removal of coarse debris greater than 25 cm before reuse, but the earthworks section allows backfill with stone up to 75 mm. The debris screening and the fill acceptance size differ.",
+   "question": "What maximum stone or debris size applies to reused excavated soil and to backfill: 25 cm for removal, or 75 mm for backfill? Please confirm.",
+   "kind": "conflict",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 42,
+     "quote": "Contractor must manually or mechanically remove all coarse debris of any kind present in the ground and of a diameter greater than 25 cm",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 153,
+     "quote": "free of stone exceeding 75mm in diameter",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Rebar shown by spacing only, no bar schedule or lap lengths",
+   "detail": "The wall and anchor details give bar sizes and spacings in a few places, but no bar schedule, bar marks, bar lengths, lap lengths or lengths of dowels are shown. Reinforcing cannot be quantified from the sections.",
+   "question": "Please provide a bar schedule for the new or overlaid wall, footing and steps, with bar marks, lengths, lap lengths and dowel lengths, or confirm that the contractor's engineer will prepare it.",
+   "kind": "missing",
+   "trade": "rebar",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "10M @ 150c/c CH. DIR.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "2 - 15M CONT.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Anchor rod galvanizing not stated on drawings",
+   "detail": "The fence and wall anchor details show threaded rods of a stated diameter with no grade or coating. The specification requires galvanized anchor rods, but the drawings do not say so, so the bidder cannot be sure which rods to price.",
+   "question": "Are the threaded anchor rods to be hot-dip galvanized as the specification requires, and what is the grade and length of each rod?",
+   "kind": "unclear",
+   "trade": "concrete accessories",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "TIGE FILETÉES Ø 13 mm + ANCRAGE CHIMIQUE",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 126,
+     "quote": "Galvanised steel anchor rods for chemical anchors: Hot-dip galvanised steel threaded rods conforming to ISO 898 Class 5.8",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Fence base plate: steel grade and finish not given",
+   "detail": "The fence post details show a 12 mm steel base plate with no steel grade or coating. The specification names galvanized fittings for the fence but gives no plate grade for these base plates.",
+   "question": "What steel grade and galvanizing (or other finish) applies to the 12 mm base plates, and are they supplied by the fence trade or the concrete trade?",
+   "kind": "missing",
+   "trade": "steel",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PL 12 mm ÉP.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 160,
+     "quote": "Fittings and Hardware: To CAN/CGSB-138.2, galvanized steel.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Existing fence and post removal quantities not dimensioned",
+   "detail": "The demolition elevation calls for removal of the existing fence, posts and mesh, but gives no lengths, post count or height of the fence to be removed. The demolition cannot be priced by quantity.",
+   "question": "Please give the length and height of existing chain-link fence to demolish, the number of posts and cross ties, and the mesh area to be removed.",
+   "kind": "missing",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "DÉMOLIR POTEAU EXIST. TYP.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Concrete step dimensions not given",
+   "detail": "The steps at the east end are shown in section with a repair procedure, but no riser height, tread depth, number of steps or step width is dimensioned. Repair area and form cannot be quantified.",
+   "question": "Please give the number of steps, riser height, tread depth and width of the concrete steps, and the area to be repaired on each step.",
+   "kind": "missing",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "VOIR PROCÉDURE POUR RÉPARATION DES MARCHES EN BÉTON",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Surface repair areas to the wall not quantified",
+   "detail": "The construction plan marks surface repair of the retaining wall over parts of its length, but gives no area, depth or extent of repair for each section. Repair quantities cannot be estimated.",
+   "question": "Please give the area and depth of surface repair for each wall section marked for repair, and state whether repair is in the overlay or a separate item.",
+   "kind": "missing",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "RÉPARATION DE SURFACE DU MUR DE SOUTÈNEMENT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Air conditioning unit: protection method and shutdown not stated",
+   "detail": "The demolition plan requires temporary protection of the existing air conditioning unit against damage, debris and dust, but does not say how it is protected, whether it must stay running, or who shuts it down or restarts it.",
+   "question": "Must the air conditioning unit stay in operation during the work? If not, who shuts it down and restarts it, and what protection method is required?",
+   "kind": "missing",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "PROTÉGER TEMPORAIREMENT L'UNITÉ DE CLIMATISATION EXIST.",
+     "state": "in pieces"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "Exit to maintain: enclosure or barrier detail not given",
+   "detail": "Two exits from the adjacent building are marked to be maintained, but the drawings show no barrier, covered walkway or exit route for the work zone. The fire and egress requirements cannot be priced.",
+   "question": "How are the marked exits to be kept open during the work: covered walkway, fence gap, signage or lighting? Please provide the detail and who supplies it.",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "ISSUE À MAINTENIR",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Existing furniture and bike rack count not given",
+   "detail": "The legend lists tables, a garbage bin, a bike rack and a shed to be moved, preserved and reinstalled, but gives no count of each item. The plan shows several table symbols, so the removal and reinstallation quantity is unclear.",
+   "question": "How many tables, garbage bins, bike racks and sheds are to be removed and reinstalled, and what is the condition of each item?",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "DÉPLACER, CONSERVER ET RÉINSTALLER LE MOBILER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Paving to remove for transition has variable width",
+   "detail": "The transition paving to be removed is marked with a variable width, and no maximum length or area is given. The removal and new paving quantities cannot be fixed.",
+   "question": "What is the maximum width and total length of paving to be removed for the transition, and where does the transition end at each side?",
+   "kind": "missing",
+   "trade": "paving",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "PAVAGE À DÉMOLIR POUR FAIRE LA TRANSITION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Existing MG-20 granular fill: remove or leave in place?",
+   "detail": "Existing granular fill (MG-20) is shown in both the demolition and the construction sections, but no instruction says whether it is removed, reused or left in place. Removal, disposal and new fill quantities depend on this.",
+   "question": "Is the existing MG-20 granular fill behind the wall to be removed and disposed of, reused, or left in place? Please state the volume to remove.",
+   "kind": "unclear",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "REMBLAI GRANULAIRE EXIST. (MG-20)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "REMBLAI GRANULAIRE EXIST. (MG-20)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "Gate opening refers to a plan view not in the package",
+   "detail": "The gate detail gives the clear opening as 'voir vue plan', but no plan view of the gate opening is included, so the opening width and position cannot be confirmed.",
+   "question": "Please provide the plan view referred to for the gate opening, with the clear width and the gate posts location.",
+   "kind": "missing",
+   "trade": "fencing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "OUVERTURE LIBRE (VOIR VUE PLAN PLAN)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "Fence post footings: concrete trade or fence trade?",
+   "detail": "The fence specification says the fence concrete must meet the cast-in-place concrete section, while the fence details show posts on the wall with anchors. It is not clear whether footings, anchors and base plate installation are by the concrete trade or by the fence trade.",
+   "question": "Who installs the fence post anchors and base plates on the wall, and who supplies the post footing concrete: the concrete trade or the fence trade?",
+   "kind": "unclear",
+   "trade": "fencing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 159,
+     "quote": "Concrete Materials: In accordance with Section 03 30 00 - Cast-in-Place Concrete and CSA A23.1/CSA A23.2.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "COUPE TYPE - POTEAU DE CLÔTURE SUR MUR",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 3,
+   "title": "Sawcut location left to contractor on site",
+   "detail": "The sawcut lines at the pavement edges are marked to be adjusted on site to the condition found, with no fixed line. The paving and concrete trades cannot agree the cut line or the quantity until it is set.",
+   "question": "Who sets the sawcut lines on site, and are they to be fixed by the owner before the start of the work?",
+   "kind": "unclear",
+   "trade": "paving",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "SCIER PLEINE PROFONDEUR, AJUSTER EMPLACEMENT AU CHANTIER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 3,
+   "title": "Curb and sidewalk near the east end: no protection or repair stated",
+   "detail": "The existing curb and sidewalk near the east end are shown on the plans, but no instruction says whether they are protected, repaired or replaced after the work. The bidder cannot tell whether this is in scope.",
+   "question": "Is the existing curb and sidewalk near the east end to be protected only, or repaired or replaced where damaged by the work?",
+   "kind": "unclear",
+   "trade": "civil",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "BORDURE EXIST. EXIST. CURB",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 3,
+   "title": "Building fresh-air intakes near work not located",
+   "detail": "The demolition specification requires that dust and vapour are kept away from building fresh-air intakes, but the drawings show no intake locations. The protection scope for the mechanical trade cannot be set.",
+   "question": "Please show the building fresh-air intakes and exhausts near the work, so the dust and vapour enclosure can be designed and priced.",
+   "kind": "missing",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 115,
+     "quote": "contaminating the air near building fresh-air intakes",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 3,
+   "title": "Burlap wrapping of plantings: none shown as required",
+   "detail": "The environmental section requires trees and shrubs to be wrapped in burlap where the drawings indicate. The drawings show plantings near the east end but no wrapping, so it is unclear whether any planting is to be protected.",
+   "question": "Which plantings, if any, are to be wrapped in burlap and protected during the work? Please mark them on the plan.",
+   "kind": "missing",
+   "trade": "landscaping",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 77,
+     "quote": "Wrap trees and shrubs in burlap [where indicated on Drawings.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "PLANTATION EXIST.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 3,
+   "title": "Temporary construction fence: height and product not given",
+   "detail": "The site plan shows a temporary construction fence by the contractor around the work area, with no height, product, post spacing or gate detail. The fence cannot be priced for quantity or type.",
+   "question": "What height, fabric, post spacing and gate type apply to the temporary construction fence, and how long must it stay up?",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "CLÔTURE DE CHANTIER TEMPORAIRE (PAR ENTREPRENEUR)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 4,
+   "title": "Underpinning and removal of support insurance not confirmed",
+   "detail": "The insurance certificate requires commercial general liability cover for removal or weakening of support of any structure or land. Demolition works beside the wall and nearby buildings may fall under this, but the package does not say whether the wall work is treated as underpinning or support removal.",
+   "question": "Does the owner require the contractor's liability policy to include underpinning and removal or weakening of support for this wall work, or is this wording not applicable?",
+   "kind": "unclear",
+   "trade": "insurance",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 38,
+     "quote": "Removal or weakening of support of any structure or land",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 4,
+   "title": "Warranty term: one year in spec, six years for completed works in SC02",
+   "detail": "The closeout specification requires a one-year overall warranty, while the supplementary conditions require the contractor to keep products and completed-operations liability cover for six years after substantial performance. The warranty period for the new wall and fence is not clear.",
+   "question": "What warranty period applies to the new concrete wall, steps, fence and paving: one year, or a longer period for structural work? Please confirm.",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 108,
+     "quote": "Warranties and terms of warranty: include one-year overall warranty of construction.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 15,
+     "quote": "for a period of six (6) years beyond the date of the Certificate of Substantial Performance.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 4,
+   "title": "Indigenous participation plan: mandatory or recommended?",
+   "detail": "The instructions say the contractor should ensure Indigenous benefits, and the evaluation is worth 10 percent. The non-compliance clause allows deduction from holdback for unmet guarantees, which makes the commitments binding after award, but the wording is 'should' throughout.",
+   "question": "Are the Indigenous participation commitments in the bid binding contract obligations with holdback deductions, or are they evaluation criteria only?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "The Contractor should ensure provision of specific and agreed upon benefits for Indigenous People and Indigenous Businesses in the Area of the Contract.",
+     "state": "other page"
+    },
+    {
+     "file": 3,
+     "page": 36,
+     "quote": "If the Contractor fails to fulfill their guarantee of the IPP, an amount of up to the assessed value of the guarantee may be deducted from the hold back provisions or final payment.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 4,
+   "title": "Concrete testing: who pays for independent lab and QC tests?",
+   "detail": "The general quality section says the owner retains and pays independent testing agencies. The concrete section requires the contractor to supply plant certificates and test data from an independent laboratory. The cost of cylinder tests and the quality control lab is therefore unclear.",
+   "question": "Does the owner pay for the independent concrete testing, or does the contractor pay for the laboratory test data required in the concrete section?",
+   "kind": "conflict",
+   "trade": "testing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 85,
+     "quote": "Departmental Representative will retain and pay for independent inspection and testing agencies",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 139,
+     "quote": "Test data and certification by qualified independent inspection and testing laboratory",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 4,
+   "title": "Hazardous materials: no survey, removal by owner under separate contract",
+   "detail": "The demolition specification says any hazardous substances encountered will be removed by the owner under a separate contract or as a change, and the contractor must stop work. No hazardous materials survey is in the package for the wall, fence, shed or steps.",
+   "question": "Has a hazardous materials survey been done for the wall, fence, shed, steps and transformer enclosure, and if not, will one be provided before the bid closes?",
+   "kind": "missing",
+   "trade": "hazardous materials",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 113,
+     "quote": "Hazardous Substances will be removed by Owner under a separate contract or as a change to the Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 4,
+   "title": "Site restoration standard beyond the drawn items not defined",
+   "detail": "The work restrictions section calls site restoration a significant component of the project, but restoration is defined only for the drawn areas. The standard for restoring surfaces outside the work zone, such as the parking lot and bike path, is not set.",
+   "question": "What restoration standard applies to pavement, landscape and bike path surfaces outside the drawn work limits that are affected by the work, and who inspects them?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "Site restoration following the completion of the structures is a significant component of the project.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 4,
+   "title": "Notice period for existing services left in brackets",
+   "detail": "The notice required before working on existing services is given as a bracketed number, and the owner's name is missing from the same clause. The notice period a bidder must plan around is not fixed.",
+   "question": "What is the minimum notice period before breaking into or connecting to existing services: 48 hours or another period?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "Give the Departmental Representative a minimum [48] hours' notice",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "List of confined spaces referred to but not provided",
+   "detail": "The health and safety section refers to a list of confined spaces that the contractor will likely access, but the list is not in the package. Entry permit, gas testing and rescue costs depend on which spaces exist.",
+   "question": "Please provide the list of confined spaces on the site referred to in the health and safety section, with location, size and openings.",
+   "kind": "missing",
+   "trade": "health and safety",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 59,
+     "quote": ".2 List of confined spaces",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Full-time safety officer: condition not decided",
+   "detail": "The health and safety section requires a full-time safety officer only if the site meets a threshold in the safety code, and otherwise a designated competent person. Which applies is not stated, and this changes the labour cost.",
+   "question": "Will the owner confirm whether the site meets the threshold that requires a full-time safety officer, or is a designated competent person acceptable?",
+   "kind": "unclear",
+   "trade": "health and safety",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 51,
+     "quote": "If the construction site meets the requirements of article 2.5.3 of the Code",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Crane or boom truck lifts: not stated whether any are planned",
+   "detail": "The health and safety section sets hoisting plan rules for crane and boom truck lifts, but the drawings and specifications do not say whether any lifts are planned, such as for fence panels, the transformer or formwork.",
+   "question": "Will any crane or boom truck lifts be needed for this work? If yes, which items are lifted and where, so the hoisting plan and crane cost can be priced?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 64,
+     "quote": "Unless specified otherwise, the Contractor must prepare a hoisting plan",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Cultural resources consultant: who engages and pays",
+   "detail": "The environmental impact appendix says the work must be done with a cultural resources management consultant and specialists to assess effects and set mitigation. The package does not say whether the contractor or the owner hires them, or who pays.",
+   "question": "Will the owner engage the cultural resources consultant and archaeologists, or must the contractor engage and pay them? Please state the cost basis.",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 165,
+     "quote": "Work with a cultural resources management consultant",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "Drawing language: translation not contract, but drawings are bilingual",
+   "detail": "The contract documents take the language of the bid form, and the translated version of sealed drawings is said to be not part of the contract. The drawings are printed in French and English side by side, so the governing text for each note is unclear.",
+   "question": "Which language governs the sealed drawings and notes where the French and English text differ, and can the English text be used for pricing?",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 14,
+     "quote": "The language of the contract documents is the language of the Bid and Acceptance Form submitted.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 19,
+     "quote": "shall not be used, referred to, or relied upon in the performance of any work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Shop drawing review period: 10 days or 10 business days",
+   "detail": "The submittal procedure allows 10 days for review of each submission, while the reinforcement section allows 10 business days. The review period affects the schedule for shop drawings and formwork.",
+   "question": "Which review period applies to shop drawings: 10 calendar days or 10 business days?",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 30,
+     "quote": "Allow 10 days for Departmental Representative's review of each submission.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 132,
+     "quote": "Departmental Representative reserve 10 business days to verify and return to Contractor the submitted shop drawings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 4,
+   "title": "Winter shelter for backfill: cost and trigger open-ended",
+   "detail": "The winter section requires a temporary shelter and heating if granular compaction results do not meet requirements, with no trigger test, size or duration. This is an open cost risk that the bidder cannot price.",
+   "question": "What test and frequency determine when a temporary shelter and heat are required for backfill, and what shelter size and duration apply?",
+   "kind": "unclear",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "If compaction results for granular materials do not meet requirements, the Contractor shall provide and erect a temporary shelter",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 4,
+   "title": "CAD base files not provided for shop and as-built drawings",
+   "detail": "The submittal section requires submission and as-built drawings in DWG format, but the bid package gives only PDF sealed drawings and states one electronic copy of drawings after award. The CAD base files needed for shop and as-built drawings are not provided.",
+   "question": "Will the owner provide the drawings in DWG format for preparing shop drawings and as-built drawings, and if so when?",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 32,
+     "quote": "The submission, construction and \"as-built\" plans must be provided in DWG files",
+     "state": "other page"
+    },
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "The successful Contractor will be provided with one electronic copy of the sealed and signed drawings",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 4,
+   "title": "Pre-construction photo survey: who leads, and when",
+   "detail": "The work restrictions section requires the contractor to photograph adjacent infrastructure before work, and the demolition section requires a joint survey with the owner. The package does not say who leads it, the date, or what it covers.",
+   "question": "Will the owner lead the joint pre-construction survey with photographs, and when will it be done before mobilization? Please confirm the extent of the survey area.",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "Before commencing work, the Contractor must document—by means of photographs—existing adjacent infrastructure",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 4,
+   "title": "Price form has no line for electrical or utility relocation",
+   "detail": "The price form has lump sums for site organization, demolition, civil works and furniture, but no line for electrical or utility work, such as pole support, transformer removal or EV charger coordination. Those costs have no pricing home.",
+   "question": "Under which price item should the electrical and utility work be priced: pole and lamp post support, transformer removal, overhead line coordination and EV charger coordination?",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 21,
+     "quote": "1.5.1 Removal, refurbishment or reinstallation of existing equipment $",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 4,
+   "title": "Night and weekend work: is any planned?",
+   "detail": "Work hours are fixed at 7 a.m. to 5 p.m., Monday to Friday, but the work restrictions allow weekend or night work on five days notice. Lighting, noise and municipal approval costs depend on whether any such work is planned.",
+   "question": "Is any night, weekend or holiday work planned or expected to be required, for example to shut down the bike path or the transformer?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "If the Contractor plans to perform work on weekends, public holidays, or at night, they must provide written notice",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 5,
+   "title": "Water for site facilities from existing hydrant: clearance and rate not stated",
+   "detail": "The site plan marks an existing fire hydrant that must stay accessible, and the payment section allows water for site facilities from existing hydrants with City authorization. The package does not say whether the owner allows use of the hydrant, what flow or volume is available, or who pays for the water.",
+   "question": "Will the owner allow the contractor to draw water from the existing hydrant for dust control and compaction, and if so what authorization, metering and cost arrangement applies?",
+   "kind": "unclear",
+   "trade": "utilities",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "BORNE FONTAINE EXIST.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "Water supply for site facilities from existing hydrants with the authorization of the City of Chambly.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 5,
+   "title": "Existing picnic tables, bins and bike rack: condition not recorded",
+   "detail": "The furniture to be removed and reinstalled is shown on the plan, but no condition record or photo set for each item is included. The specification says condition is based on observation at tender, so damage claims after removal cannot be assessed.",
+   "question": "Will the owner provide a dated condition record for each piece of furniture to be removed and reinstalled, and who is responsible for damage during removal and storage?",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 112,
+     "quote": "Condition of materials identified as being salvaged or demolished are based on their observed condition",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 5,
+   "title": "Temporary storage site for removed furniture not defined",
+   "detail": "The specification says the furniture is transported to a secure temporary storage site proposed by the contractor. No storage area is shown on the site plan, and no storage duration or security requirement is given.",
+   "question": "Is the owner providing a secure storage location for the removed furniture, or must the contractor find one? If the contractor, how long must items be stored and what security applies?",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 21,
+     "quote": "transport to a secure temporary storage site proposed by the Contractor",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 5,
+   "title": "Existing street lighting: stay on or switch off during work?",
+   "detail": "The site includes existing lamp posts and parking lot lighting near the work, and the specification makes temporary street lighting the contractor's responsibility. It is not stated whether the existing lights must stay energized, or be switched off for the work.",
+   "question": "Must the existing lamp posts and parking lot lights stay in service during the work, and who controls their switching and maintenance?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 88,
+     "quote": "temporary street lighting;",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 5,
+   "title": "Garage access at all times: method not defined",
+   "detail": "The site plan requires access to the garage to be kept open at all times, but the plan does not show the access route, width or what happens if the garage door is blocked during the work.",
+   "question": "What clear width and route must be kept for garage access at all times, and are there any periods when the garage door may be closed or the access blocked?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "GARDER L'ACCÈS AU GARAGE EN TOUT TEMPS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 5,
+   "title": "Storm drains and catch basins near the work not shown",
+   "detail": "The environmental section requires sealing drains and catch basins near the work before sweeping or washing, but no storm drains or catch basins are shown on the site plans or sections.",
+   "question": "Please show all storm drains and catch basins near the work, their outlets and their condition, so the contractor can plan the sealing and protection.",
+   "kind": "missing",
+   "trade": "civil",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 76,
+     "quote": "Seal drains and catch basins in close proximity to the work site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 5,
+   "title": "Underground services: no utility plan provided",
+   "detail": "The specification requires the contractor to confirm the location and extent of service lines in the work area before work starts. The drawings show only a buried electric cable and no other underground services, and no utility location plan is included.",
+   "question": "Will the owner provide a plan of all known underground services in the work area, with locations and depths, including any unmarked lines?",
+   "kind": "missing",
+   "trade": "utilities",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 93,
+     "quote": "Confirm locations and extent of service lines in work area before beginning work on site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 5,
+   "title": "Survey reference points not shown",
+   "detail": "The layout specification requires the contractor to locate and confirm reference points before site work. No reference points, benchmarks or control stations are shown on the drawings.",
+   "question": "Please give the location, coordinates and elevation of the survey reference points and benchmarks to be used for layout, and confirm they are set on site.",
+   "kind": "missing",
+   "trade": "survey",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 93,
+     "quote": "Locate and confirm reference points before starting site work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 5,
+   "title": "Existing trees to preserve not identified",
+   "detail": "The environmental section requires preservation of designated trees before site changes, but the drawings do not identify which trees or shrubs are designated for preservation, and the photos show several plantings near the work.",
+   "question": "Which existing trees and shrubs are designated for preservation, and which may be removed? Please mark them on the plan with trunk size.",
+   "kind": "missing",
+   "trade": "landscaping",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 76,
+     "quote": "Preserve existing designated trees before making site modifications.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 5,
+   "title": "Concrete plant and dosing unit: approval still open",
+   "detail": "The concrete section requires concrete from a single dosing unit with ABQ-BNQ certification, and says the choice of manufacturer is subject to the owner's approval. No approved plant or list of approved plants is in the package.",
+   "question": "Please provide the list of plants already approved for this contract, or the approval process and timing for a plant the contractor proposes.",
+   "kind": "missing",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 139,
+     "quote": "must be from a single dosing unit that must have ABQ-BNQ certification",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 5,
+   "title": "Concrete placement method and truck access not stated",
+   "detail": "The concrete section allows pumping only after equipment acceptance, but the drawings do not show truck access, pump position or chute location for the wall and steps, which are beside a parking lot and buildings.",
+   "question": "Is concrete to be placed by pump, crane and bucket, or chute? Please show the truck and pump access routes and any restriction on pump position.",
+   "kind": "missing",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 143,
+     "quote": "Pumping of concrete permitted only after acceptance of equipment and mix.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 5,
+   "title": "Building entrances to keep open: which ones?",
+   "detail": "The work restrictions require access to all commercial, institutional and private entrances at all times, but the plans do not show which building entrances, doors or stairs are affected by the work.",
+   "question": "Which building entrances, doors and stairs must stay open during the work, and what alternative access is required if one is closed?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "Maintain access to all commercial, institutional, and private entrances at all times.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 5,
+   "title": "Shed and bin contents: ownership and removal not stated",
+   "detail": "The shed and the bins near the work hold items that are not described. The package does not say whether the contents belong to the owner, must be removed, or must be kept in place.",
+   "question": "Are the contents of the shed and bins owned by the owner, and must they be removed, stored or left in place during the work?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "turn": 5,
+   "title": "Transformer oil: PCB testing before removal not addressed",
+   "detail": "The transformer is marked out of service and is to be removed or kept depending on the exploratory excavation. The package does not say whether its oil has been tested for PCBs or other contaminants, which affects handling, disposal and cost.",
+   "question": "Has the transformer oil been tested for PCBs or other contaminants, and who pays for handling, testing and disposal of the transformer and any oil found?",
+   "kind": "missing",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "TRANSFORMATEUR ÉLECTRIQUE EXIST. HORS-SERVICE, VOIR PHOTO",
+     "state": "in pieces"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "turn": 5,
+   "title": "Existing wall condition: no test data on concrete quality",
+   "detail": "The appendix says the wall is in poor condition from advanced surface deterioration, but gives no core strengths, chloride or carbonation tests, cover measurements or depth of deterioration. Repair quantities depend on these results.",
+   "question": "Will the owner provide concrete test results for the existing wall (strength, chloride content, cover and depth of deterioration) or a condition survey with depth readings?",
+   "kind": "missing",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 164,
+     "quote": "primarily due to advanced surface deterioration of the concrete throughout the structure",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "turn": 5,
+   "title": "Visitor access route through the work area not shown",
+   "detail": "The traffic section requires safe access for visitors to the National Historic Site, but the site plan shows no visitor route through or around the work area and no signage plan for it.",
+   "question": "What route must visitors use through or around the work area, and what signage and barricades must be provided for it?",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 88,
+     "quote": "safe access for visitors to the National Historic Site",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "turn": 5,
+   "title": "Heritage approval for new materials and finishes",
+   "detail": "The work is on a site of high heritage value, but the package does not say whether the new fence, gates, wall finish or paving need heritage approval or a particular colour or finish.",
+   "question": "Does any heritage review or approval apply to the new fence, gates, concrete finish and paving, and what colour or finish is required?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "The work is being carried out on a site of high heritage value.",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

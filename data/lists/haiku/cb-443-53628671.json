@@ -1,0 +1,2612 @@
+{
+ "model": "claude-haiku-5-5",
+ "files": [
+  "704397-0000-40EF-0001_00 - 100pct_ENG.pdf",
+  "704397-0000-40EF-0001_0A -100pct_Annexe C.pdf",
+  "ITT - 5P468-26-0024A.pdf",
+  "Integrity verification-en.pdf"
+ ],
+ "cost_usd": 1.1528,
+ "seconds": 514,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Drawings 0001 to 0014 listed but not in the package",
+   "detail": "The drawing list names 14 sheets, but the package contains none of them as numbered sheets. The only drawing-like sheet is one unnumbered composite deficiency sheet, and Annexe C sheets 2 to 5 could not be read in this review. Gate sill, sealing joint, wall repair layouts, rebar and anchor details are referenced as 'shown on the structural drawings' but are not in the package.",
+   "question": "Please issue drawings 704397-1000-42DD-0001 to -0014 in full, plus any sill, sealing joint, wall repair and anchor detail drawings the specification refers to, and reissue Annexe C sheets 2 to 5 in a readable form.",
+   "kind": "missing",
+   "trade": "General / structural",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "704397-1000-42DD -0014 00 DIFFUSER - REINFORCEMENT CONSTRUCTION - CONCRETE SECTIONS AND DETAILS (SHEET 2)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 14,
+     "quote": "Demolition and reconstruction of the vertical gate sill and sealing joint as shown on the structural drawings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Contract type: lump sum or unit price?",
+   "detail": "The specification says the work is a lump sum contract, but the bid form is a unit price table with estimated quantities for most civil items plus a lump sum amount. Bidders cannot tell whether quantities govern payment or are only estimates.",
+   "question": "Please confirm the contract basis. If unit prices govern, which items are lump sum and which are measured on unit prices, and are the estimated quantities binding for payment?",
+   "kind": "conflict",
+   "trade": "Contract / general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "Work shall be subject to a Lump Sum contract.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 25,
+     "quote": "The Unit Price Table designates Work to which a Unit Price Arrangement applies.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Floor slab areas exceed the lock chamber floor",
+   "detail": "The chamber is stated as 13.7 m by 56.6 m, about 775 m2 of floor. The bid form has 1,051 m2 of horizontal slab finishing and 1,261 m2 of slab demolition, which is far larger. The basis of these areas (approaches, vertical faces, or other zones) is not stated.",
+   "question": "Please state how the 1,261 m2 slab demolition and 1,051 m2 slab finishing quantities were measured, and which areas (floor, approaches, vertical faces, conduits) they include.",
+   "kind": "conflict",
+   "trade": "Concrete / quantities",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "The inside dimensions of the lock are 13,7m wide by 56,6m long.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 25,
+     "quote": "Demolition of 150 mm of the floor slab – horizontal and vertical sections m2 1261",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 26,
+     "quote": "Finishing of the floor slab – horizontal section m2 1 051",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Who captures and relocates fish is not settled",
+   "detail": "The summary of work says fish relocation is performed by a Parks Canada representative and that Parks relocates trapped fish at the start. The environmental section requires the contractor to hire a qualified environmental professional to capture and relocate fish. Labour, permits and schedule depend on which applies.",
+   "question": "Who carries out fish capture and relocation: Parks Canada staff, or a qualified professional hired by the contractor? If the contractor, who obtains the permits and is the 3 working day allowance counted from the start?",
+   "kind": "conflict",
+   "trade": "Environmental / dewatering",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "(performed by a representative of Parks Canada Agency)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "will be relocated by the Department's Representative at the beginning of the contract",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 49,
+     "quote": "The Contractor must hire a qualified environmental professional to ensure that all required permits for fish and aquatic organism relocation have been obtained",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "In-water work window ends March 31; works run to April 30",
+   "detail": "The environmental section restricts work in fish habitat to August 1 to March 31. The contract runs from October 26, 2026 to April 30, 2027 including demobilization. The specification does not say whether April work in the lock is exempt.",
+   "question": "Is the August 1 to March 31 restriction applicable to work inside the dewatered lock? If so, how should April 2027 work and demobilization be handled, and who approves an exemption?",
+   "kind": "conflict",
+   "trade": "Environmental / schedule",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 49,
+     "quote": "This period extends from August 1 to March 31.",
+     "state": "other page"
+    },
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "must be completed by April 30, 2027 including demobilization.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Water testing month is May or April 2027",
+   "detail": "One section puts water testing in May 2027, after the April 30, 2027 completion date. Another requires contractor presence at water testing scheduled for April 2027. The bid form completion date is April 30, 2027.",
+   "question": "Is water testing in April or May 2027? If May, is the contractor required on site after the April 30, 2027 completion date, and is that time paid?",
+   "kind": "conflict",
+   "trade": "Schedule / commissioning",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "Water testing will be conducted in May 2027",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "Contractor presence is required during water testing scheduled for April 2027.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 23,
+     "quote": "The Contractor must perform and complete the Work by April 30, 2027.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Demolition hours conflict with general work hours",
+   "detail": "The demolition section limits work to 8:00 to 16:00, weekdays only. The work restrictions section allows construction from 7:00 to 19:00, Monday to Friday. Crew shifts and equipment hire depend on which applies.",
+   "question": "Which hours apply to concrete demolition: 8:00 to 16:00 or 7:00 to 19:00? Is night or weekend demolition possible with notice?",
+   "kind": "conflict",
+   "trade": "General / demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 120,
+     "quote": "Demolition work shall be carried out during daytime hours only, between 8:00 a.m. and 4:00 p.m.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 16,
+     "quote": "Construction work is allowed between 7h00 and 19h00, Monday to Friday.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Pneumatic tools banned without approval, yet required for demolition",
+   "detail": "The general execution section prohibits pneumatic or percussion tools on masonry without prior authorization. The demolition section requires handheld pneumatic hammers for walls and the slab. The contractor cannot price the method without knowing if the hammers are pre-approved.",
+   "question": "Are the handheld pneumatic hammers (15 kg and 7 kg classes) pre-authorized for this work? If yes, what energy class and approval process apply, and does the impact hammer data sheet need submittal before mobilization?",
+   "kind": "conflict",
+   "trade": "Concrete demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 105,
+     "quote": "Without prior authorization, the use of pneumatic or percussion tools on masonry work is prohibited.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 120,
+     "quote": "the Contractor shall use a handheld pneumatic hammer not exceeding 15 kg for walls and the lock floor slab.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Slab removal depth: fixed 150 mm or to sound concrete?",
+   "detail": "Pay items call for demolition of the base slab to a fixed depth of 150 mm. The concrete section says remove to a sound surface at least 150 mm thick. The deficiency sheet shows slab degradation up to 100 mm. Removal volume depends on whether 150 mm is a fixed depth or a minimum.",
+   "question": "Is slab demolition a fixed 150 mm depth everywhere, or removal to sound concrete with 150 mm as a minimum? How should areas with only 100 mm of degradation be measured?",
+   "kind": "unclear",
+   "trade": "Concrete demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 19,
+     "quote": "demolition of the base slab to a depth of 150 mm",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 152,
+     "quote": "down to a sound surface at least 150 mm thick.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 32,
+     "quote": "Dégradation du radier autour du mur séparateur sur une profondeur allant jusqu'à 100mm",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Rebar payment: by mass or included in concrete unit price?",
+   "detail": "The reinforcement section says reinforcing steel is measured by calculated mass. The concrete payment clause says rebar and anchors are included in the unit price. Both cannot apply, and the rebar tonnage is needed to price.",
+   "question": "Is reinforcing steel paid separately by mass, or included in the concrete unit prices? If by mass, please provide the bar schedule and quantities.",
+   "kind": "conflict",
+   "trade": "Reinforcing steel",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 141,
+     "quote": "Measure reinforcing steel incorporated into the works",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 19,
+     "quote": "Wire mesh, rebars and anchors shall be included in the unit price.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Rebar corrosion protection not chosen",
+   "detail": "The reinforcement section gives epoxy coating and galvanizing with chromate as options, with placeholder text such as 'class [I] [II]'. Galvanizing with chromate treatment is also required in the execution section. The protection system for each element is not settled.",
+   "question": "Which corrosion protection applies to which bars: epoxy-coated, hot-dip galvanized with chromate, or both? Please confirm the ASTM A767 class where it is referenced.",
+   "kind": "unclear",
+   "trade": "Reinforcing steel",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 145,
+     "quote": "ASTM A767/A767M, class [I] [II]",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 146,
+     "quote": "The galvanizing of the reinforcing bars must include a chromate treatment.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Gate sill: galvanized or site-painted?",
+   "detail": "The payment clause requires a galvanized steel sill. The metal section offers two site galvanizing or painting products with minimum temperatures, one for on-site touch-up. Winter works and coating cost depend on which finish is required.",
+   "question": "Is the new sill hot-dip galvanized in the shop, painted on site with one of the two listed products, or both? If painted on site, which product and at what temperature minimum given the winter works?",
+   "kind": "conflict",
+   "trade": "Structural steel / coatings",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 21,
+     "quote": "installation of a new galvanized steel sill anchored into the existing slab",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 157,
+     "quote": "Galvanizing and painting (2 options)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Who supplies sill anchors and embedded items",
+   "detail": "The concrete formwork section lists anchor bolts, bearing plates and sleeves as installed but not supplied under that section. The metal section requires the metal supplier to deliver setting templates and items to be buried. No section assigns supply of sill anchor bolts and embedded plates.",
+   "question": "Who supplies and pays for the sill anchor bolts, bearing plates, sleeves and embedded items: the steel supplier, the formwork trade, or the general contractor?",
+   "kind": "unclear",
+   "trade": "Steel / formwork",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 136,
+     "quote": "Products installed but not supplied under this section are as follows:",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 157,
+     "quote": "Deliver setting templates and items to be buried in concrete",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Is the vertical lift gate moved during the work?",
+   "detail": "The summary says the downstream gate is a 200 ton vertical lift gate. The winch shelter heating applies only if door movements are needed in winter, and temporary works require a door support and movement system. It is not stated whether the gate must be lifted, supported or removed for sill work.",
+   "question": "Will the vertical lift gate or sector gates be operated, supported or removed for the sill and sealing joint work? If so, who operates them and which temporary door support system is required?",
+   "kind": "unclear",
+   "trade": "Gate / temporary works",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "200 tons vertical lift gate with counterweight on the downstream side.",
+     "state": "in pieces"
+    },
+    {
+     "file": 1,
+     "page": 96,
+     "quote": "Heating of the winch shelter at the lock gate (Only if door movements are required during the winter period);",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 35,
+     "quote": "Plans of temporary works (door support, door movement system, etc.)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Heated enclosure: no size, power or fuel defined",
+   "detail": "The contractor must provide heated enclosures for the lock floor work through winter. No enclosure size, heating method, temperature or power source is stated. Electrical power is available on site with a metered connection and no water is supplied.",
+   "question": "Please give the enclosure extent, required temperature, and the heating method you require. Confirm whether site power capacity and metered connection costs are for the contractor, and whether the owner supplies any heat or fuel.",
+   "kind": "missing",
+   "trade": "Temporary works / mechanical / electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "the Contractor must provide heated enclosures for the execution of the lock floor rehabilitation work.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "Electrical power is available on the construction site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Pay items missing for surface repair, coating and sludge removal",
+   "detail": "The scope includes surface repair of the walls and floor, joint loss repair on the side walls, coating of the walls and slab, and removal, characterization and disposal of sludge from the floor. The bid form has no pay items for these, so the cost has no line to go into.",
+   "question": "Please confirm whether these items are covered by the lump sum or need unit price lines: surface repair without overlay, joint repair on the left and right walls, coating of walls and slab, and sludge removal and disposal. If covered, state the lump sum allocation.",
+   "kind": "missing",
+   "trade": "Concrete / coatings / environmental",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 131,
+     "quote": ".3 Apply coating to exterior surfaces of the lock walls and bottom slab.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "removal of sludge and other debris",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "repair of joint loss, efflorescence, and mold traces.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Item numbers and scope split differ between spec and bid form",
+   "detail": "The payment clauses group wall, slab and diffuser demolition in article 2.1.1 and number the gate sill 2.1.2. The bid form splits demolition into 2.1.1, 2.1.2 and 2.1.3 and numbers the gate sill 2.1.8. Item references in the Q&A and in the contract will not match.",
+   "question": "Please confirm the correct item numbering and definitions, and whether the bid form items (for example 2.1.8 gate sill and 2.1.1 wall demolition including the intake valve conduit) replace the specification payment articles.",
+   "kind": "conflict",
+   "trade": "Contract / quantities",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 21,
+     "quote": "Article 2.1.2 – Reconstruction of the galvanized steel gate sill",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 26,
+     "quote": "2.1.8 Reconstruction of the gate sill m.l 14",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 19,
+     "quote": "Articles 2.1.1 to 2.1.3 – Demolition work of delaminated wall areas and intake gate conduit",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 25,
+     "quote": "Controlled demolition of delaminated wall areas (upstream, left, right) and the intake valve conduit",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Two different non-shrink grouts specified",
+   "detail": "The concrete section requires a non-shrink grout with at least 50 MPa at 28 days from three named products. The metal section requires a non-shrink flowable grout with 25 MPa at 24 hours. Strength and product for anchor and sill grouting cannot both apply.",
+   "question": "Which grout applies to the sill anchors and base plates: the 50 MPa at 28 day grout from the concrete section, or the 25 MPa at 24 hour grout from the metal section? Please confirm the product.",
+   "kind": "conflict",
+   "trade": "Concrete / steel anchorage",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 150,
+     "quote": "with a compressive strength of at least 50 MPa at 28 days",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 156,
+     "quote": "Grout: non-shrink, non-metallic, flowable, and a resistance of 25 MPa at 24 hours.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Lead and PCB coatings: steel only or concrete too?",
+   "detail": "The lead paint section assumes lead only on existing steel surfaces and gives disposal and testing steps for steel. The concrete section requires removal of the top 1.6 mm of any concrete coating contaminated with lead or PCBs, with no testing or disposal steps for concrete. The scope and cost of testing and disposal for concrete coatings is unclear.",
+   "question": "Will existing concrete surfaces be tested for lead or PCBs before work? Who pays for testing and disposal of concrete residues, and do the steel lead-paint procedures apply to concrete?",
+   "kind": "unclear",
+   "trade": "Hazardous materials / concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 125,
+     "quote": "The Contractor shall assume that existing steel surfaces are coated with a paint system containing lead.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 151,
+     "quote": "In the case of protective coating layers contaminated with lead or PCBs, remove only the top 1.6 mm layer",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Concrete mix ratio and wall repair mix not fully defined",
+   "detail": "The diffuser mix gives maximum water/binder ratio as 0.45 with 0.42 in brackets, so the governing value is unclear. The wall repair mix is a pre-bagged non-shrink concrete with no air content, exposure class or repair depth given. Wall items are measured per square metre with no depth.",
+   "question": "Which water/binder ratio governs (0.45 or 0.42)? Please give the exposure class and air content for the wall repair concrete and the repair depth to be used for pricing wall areas.",
+   "kind": "unclear",
+   "trade": "Concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 148,
+     "quote": "Maximum water/binder ratio: 0.45 (0.42).",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 150,
+     "quote": "Non-shrink pre-bagged concrete",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Appendix C and D conflict; mobilization zones and dewatering appendix missing",
+   "detail": "The contents list calls Appendix C the 2024 inspection photos and Appendix D the mobilization zones. The mobilization map sheets are labelled Appendix C. The text refers to Annex D for zones, Appendix A for photos and an Appendix A for dewatering 'to come'. The dewatering appendix is not in the package.",
+   "question": "Please confirm which appendix holds the mobilization zones and which holds the 2024 inspection photos. Please issue the lock dewatering appendix that is marked 'to come'.",
+   "kind": "conflict",
+   "trade": "General / dewatering",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "Appendix C: 2024 Inspection Photos",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 166,
+     "quote": "APPENDIX C - MOBILIZATION AREA",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "Appendix A for lock dewatering (to come).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Referenced specification sections missing from the package",
+   "detail": "Several sections are referenced but not included: joint sealants 07 92 00 (needed for the sealing joint and 'Supply of new bolts for the sealing joint system'), temporary access 01 56 00, waste management 01 74 21, and the Ministry Standard 3101 for cold weather concreting. The sealing joint product is not named anywhere.",
+   "question": "Please issue sections 07 92 00, 01 56 00 and 01 74 21, and the Ministry Standard 3101. Please name the sealing joint system and sealant product the joints must be built to.",
+   "kind": "missing",
+   "trade": "Sealants / general / concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 136,
+     "quote": "Section 07 92 00 – Joint sealants",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 22,
+     "quote": "Section 01 56 00 – Temporary Access and Protection",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 153,
+     "quote": "Ministry Standard 3101",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 14,
+     "quote": "Supply of new bolts for the sealing joint system.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Who submits the Hydro-Québec concrete pour authorization",
+   "detail": "The concrete section requires that the 'Supplier' complete the 'Authorization to pour concrete' form with Hydro-Québec. Supplier is not defined, and the bid could be read as the ready-mix supplier or the general contractor. The Hydro-Québec approval timing affects the pour schedule.",
+   "question": "Who is the 'Supplier' in this clause, and will the general contractor be responsible for obtaining the Hydro-Québec authorization before each pour? Is the authorization needed for each pour?",
+   "kind": "unclear",
+   "trade": "Concrete / coordination",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 134,
+     "quote": "The Supplier must complete the “Authorization to pour concrete” form with Hydro-Québec.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Intake and discharge valve conduits: in or out of scope?",
+   "detail": "The dewatering section keeps the intake and discharge valve conduits dry, but the bid form item covers only the intake valve conduit. The deficiency sheet shows leaks and erosion at the valve shaft, and no repair item covers the valve shaft or discharge conduit.",
+   "question": "Is repair of the discharge valve conduit and the valve shaft (leaks, erosion, cavitation) in scope? If yes, which pay item and which drawing apply?",
+   "kind": "conflict",
+   "trade": "Concrete repair / gates",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "including the intake and discharge valve conduits accessible through the diffuser",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 25,
+     "quote": "Controlled demolition of delaminated wall areas (upstream, left, right) and the intake valve conduit",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 32,
+     "quote": "Fuites d'eau de chaque côtés de la vanne. Érosion du béton et cavitation de part et d'autre dans le bas de la vanne.",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 1,
+   "title": "Corroded embedded steel and slot concrete: no repair item",
+   "detail": "The deficiency sheet notes rust blisters on embedded parts and delaminated, hollow-sounding secondary concrete on both sides of the slots. The specification has no article or pay item for repairing embedded steel or slot concrete, and the drawings showing the slots are not in the package.",
+   "question": "Is repair or replacement of corroded embedded steel and delaminated slot concrete in scope? If yes, please provide the slot details and the pay item or quantity.",
+   "kind": "missing",
+   "trade": "Concrete / metal",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 32,
+     "quote": "Boursouflures de rouille sur les pièces encastrées (TYP.).",
+     "state": "not found"
+    },
+    {
+     "file": 1,
+     "page": 32,
+     "quote": "Béton secondaire délaminée et de couleur blanche sonnant creux au martelage de chaque côté des rainures.",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Diffuser: full reconstruction or lower-wall demolition only?",
+   "detail": "The summary calls for demolition and complete reconstruction of the diffuser, and the bid form prices controlled demolition by volume. The demolition section limits controlled demolition to the lower portion of the diffuser wall between 600 mm and 150 mm. The deficiency sheet shows erosion only at the bottom of the diffuser walls.",
+   "question": "Is the whole diffuser demolished and rebuilt, or only the lower diffuser wall band? Please state the extent of removal for the walls, ceiling and floor of the diffuser, and which drawing shows it.",
+   "kind": "conflict",
+   "trade": "Concrete demolition / structural",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 14,
+     "quote": "Demolition and complete reconstruction of the diffuser as shown on the structural drawings.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 120,
+     "quote": "controlled demolition of the lower portion of the diffuser wall (between 600 mm and 150 mm)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 32,
+     "quote": "Érosion dans le bas des murs du diffuseur 300mm H x 40mm d'épaisseur.",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Environmental section copied from another project",
+   "detail": "The environmental section is headed Saint-Ours Lock, and the cleaning section refers to snow thrown into the Lachine Canal. The Carillon specification is otherwise written for this lock. It is unclear whether these passages apply to Carillon.",
+   "question": "Please confirm that Sections 01 35 43 and 01 74 11 apply to Carillon Lock as written, and correct the references to Saint-Ours and Lachine Canal.",
+   "kind": "conflict",
+   "trade": "Environmental / general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 46,
+     "quote": "Saint-Ours Lock – National Historic Site of Canada",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 106,
+     "quote": "No snow can be thrown in the Lachine Canal.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Lock closed to navigation or used by the owner during works?",
+   "detail": "One clause requires the work to take place during the lock closure to navigation. Another says the owner uses the premises for normal operation for the whole construction period. Access, traffic and night or day works depend on which applies.",
+   "question": "Is the lock closed to all navigation and operation for the whole contract period? If the owner continues normal operation, which parts of the lock and access must stay available, and when?",
+   "kind": "conflict",
+   "trade": "General / schedule",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "The work must be carried out during the lock's closure to navigation.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "The Owner will use the premises during the entire construction period for normal operation.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Who installs and removes the downstream cofferdam beams",
+   "detail": "The work sequence says the Ministry Representative installs and removes the downstream cofferdam beams. A second sentence in the same section says the Department Representative installs them. It is not clear whether removal is by the same party and whether the contractor has any role.",
+   "question": "Please confirm who installs and who removes the downstream cofferdam beams, and whether the contractor's sealing and any lifting help are required at removal.",
+   "kind": "conflict",
+   "trade": "Temporary works / dewatering",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "The Ministry Representative will be responsible for installing and removing the cofferdam beams located downstream of the lock at the beam slot.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "The Department Representative will be responsible for installing the cofferdam beams located downstream of the lock at the beam slot for the construction site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Metric requirement versus imperial depth in the dewatering section",
+   "detail": "Shop drawings, data sheets and samples must be expressed in metric units. The dewatering section gives the working water depth as 2 feet and pump sizes in inches.",
+   "question": "Please confirm the working water depth in metres and confirm that the pump sizes given in the dewatering section are for reference only.",
+   "kind": "conflict",
+   "trade": "Dewatering / general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "maintain an approximate depth of 2 feet",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 27,
+     "quote": "must be expressed in metric (SI) units.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Pumping equipment: minimum to expect, or binding?",
+   "detail": "The dewatering section lists minimum pumping equipment to be expected for leakage. It also says that equipment information is for reference only and the contractor is fully responsible for the method. Pump capacity, standby and cost are therefore not clear.",
+   "question": "Is the listed pumping equipment (12-inch, 6-inch, 4-inch and 1.5-inch pumps and their durations) a minimum that must be provided, or only an example? Please confirm the required standby and pump capacity.",
+   "kind": "unclear",
+   "trade": "Dewatering",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "Minimum pumping equipment to be expected in case of leakage:",
+     "state": "other page"
+    },
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "the Contractor is fully responsible for the methodology",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Sealing materials list conflicts with 5 mm particle limit",
+   "detail": "The dewatering section lists volcanic ash as a sealing material for the cofferdam. The environmental section prohibits cofferdam materials with particles smaller than 5 mm unless in double bags and installed manually. Volcanic ash is fine-grained, so the two cannot both apply without a method.",
+   "question": "Is volcanic ash permitted as a cofferdam sealing material? If so, must it be double-bagged and installed manually, and who pays for that method?",
+   "kind": "conflict",
+   "trade": "Dewatering / environmental",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "Various sealing materials (membrane, oakum, volcanic ash).",
+     "state": "other page"
+    },
+    {
+     "file": 1,
+     "page": 72,
+     "quote": "with materials containing particles smaller than 5 mm is prohibited",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Noise limit stated without a value",
+   "detail": "The environmental section requires noise levels never to exceed the limit, and that a noise control system with sensors and a visual alert be installed. No threshold value is given, and the only figure, 80 dB, applies to percussion tools in late fall.",
+   "question": "What is the noise limit (dB, measurement point and averaging) that the monitoring system must enforce, and is the monitoring system to be supplied by the contractor?",
+   "kind": "missing",
+   "trade": "Environmental / monitoring",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 68,
+     "quote": "The contractor must ensure that noise levels never exceed the limit",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Rebar welding and bending on site both prohibited and required",
+   "detail": "The reinforcement section says bars must not be bent or welded on site unless authorized. A later clause says bars must be welded to CSA W186 once approved. Splicing method and whether site welding is expected are not clear.",
+   "question": "Is site welding of reinforcing bars expected or permitted? If yes, which splices and bars, and who approves the welding procedure?",
+   "kind": "conflict",
+   "trade": "Reinforcing steel",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 146,
+     "quote": "Unless otherwise specified or authorized by the Ministry Representative, the reinforcing bars must not be bent or welded on site.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 146,
+     "quote": "As soon as they are approved by the Ministry Representative, the reinforcing bars must be welded in accordance with CSA W186.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Two rebar grades listed without saying which bars use which",
+   "detail": "The reinforcement section lists 400W grade billet steel and low-alloy weldable steel as separate rebar products, both 'unless otherwise specified'. The bar grade for each element is not stated, and the weldability requirement differs between them.",
+   "question": "Please specify the rebar grade for each element (walls, slab, diffuser, sill anchors), and confirm whether the low-alloy weldable bar is required anywhere.",
+   "kind": "unclear",
+   "trade": "Reinforcing steel",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 145,
+     "quote": "Rebar: Unless otherwise specified, high-adhesion bars made of 400W grade billet steel, conforming to CSA G30.18.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 145,
+     "quote": "Rebar: High-adhesion bars made of low-alloy weldable steel, conforming to CSA G30.18.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Concrete cover to reinforcement not stated",
+   "detail": "The reinforcement section asks for cover dimensions on the shop drawings and a minimum cover during pours, but no cover value is given anywhere in the specification. The reinforcement drawings are not in the package, so repair thickness and bar placement cannot be priced.",
+   "question": "What concrete cover is required for the walls, slab, diffuser and repair areas, and is it to be taken from the reinforcement drawings?",
+   "kind": "missing",
+   "trade": "Reinforcing steel / concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 143,
+     "quote": "Indicate the dimensions of the concrete cover over the reinforcement.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 147,
+     "quote": "Maintain a minimum concrete cover over the reinforcement during the concrete pour.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Who retains and pays for rebar and concrete testing",
+   "detail": "The quality section says the contractor retains independent testing agencies and bears the cost. The reinforcement section says tests are carried out by a laboratory designated by the Representative. Cost and responsibility for these tests are unclear.",
+   "question": "Who retains the testing laboratory for reinforcement and concrete testing, who pays for it, and is it included in the contractor's price?",
+   "kind": "conflict",
+   "trade": "Testing / quality control",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 86,
+     "quote": "The cost of such services shall be assumed by the contractor.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 147,
+     "quote": "will be carried out by the testing laboratory designated by the Representative",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Product information sheet timing: 3 days or 48 hours?",
+   "detail": "The health and safety section requires identification sheets for controlled products at least three days before use. The environmental section requires information sheets at least 48 hours before the products arrive on site. The stricter timing is not identified.",
+   "question": "Which timing applies to product information sheets for hazardous materials: three days before use, or 48 hours before arrival on site?",
+   "kind": "conflict",
+   "trade": "Health and safety / environmental",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "at least three (3) days before using the products.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 55,
+     "quote": "at least 48 hours before their arrival on the construction site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Two concrete shrinkage admixtures listed",
+   "detail": "The diffuser concrete section lists both a shrinkage-reducing admixture and a shrinkage-compensating admixture, each with its own standard. The specification does not say whether one or both are required or which governs.",
+   "question": "Are both the shrinkage-reducing and the shrinkage-compensating admixtures required, or is one optional? If one is required, which one for the diffuser and for the slab?",
+   "kind": "unclear",
+   "trade": "Concrete materials",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 148,
+     "quote": "Shrinkage-reducing admixture: Conforming to ASTM C494/C494M, Type S.",
+     "state": "other page"
+    },
+    {
+     "file": 1,
+     "page": 148,
+     "quote": "Shrinkage-compensating admixture: Conforming to ASTM C494/C494M, Type S and ACI Guide 223.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Surface hardener: diffuser, slab, or both?",
+   "detail": "The surface hardener is listed in the diffuser concrete requirements, while the hardening step appears later under the slab placing sequence. The scope of hardener on the diffuser, the slab, and any wall repairs is not clear.",
+   "question": "Is surface hardener required on the diffuser concrete, the new slab concrete, or both? Please confirm the area and whether the hardener cost is in the concreting unit price.",
+   "kind": "unclear",
+   "trade": "Concrete finishing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 149,
+     "quote": "Provide a surface hardener of the following type:",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 153,
+     "quote": "Apply the hardening product to the new concrete base.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Surface preparation: sandblasting or piston chipping?",
+   "detail": "The concrete restoration section calls for sandblasting deteriorated surfaces. The cast-in-place section requires surface stripping with a pneumatic piston chipping tool. The environmental section prefers olivine over silica abrasives. Method and containment cost are not settled.",
+   "question": "Which surface preparation method is required for the walls and floor (sandblasting, piston chipping, or both), and is silica abrasive allowed or must olivine be used?",
+   "kind": "conflict",
+   "trade": "Concrete surface preparation / environmental",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 131,
+     "quote": "Perform general surface preparation and sandblast deteriorated surfaces of lock walls and bottom slab",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 151,
+     "quote": "Strip surfaces of their protective coatings using a pneumatic piston chipping tool",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 81,
+     "quote": "Whenever possible, use an abrasive with less impact than silica, e.g., olivine.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Unfinished EPD placeholders in the reinforcement section",
+   "detail": "The reinforcement section has bracketed options for the EPD type, and a note that the EPD requirements were translated literally and the wording retained. Whether a product-specific EPD, an industry EPD, or both is required for the reinforcement is not decided.",
+   "question": "Please confirm which EPD is required for the reinforcing steel (industry-wide, product-specific, or both per mill) and for the concrete, and remove the bracketed options.",
+   "kind": "unclear",
+   "trade": "Reinforcing steel / concrete / sustainability",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 143,
+     "quote": "Submit an industry-wide EPD [and] [a product-specific EPD] for each mill supplying reinforcing steel.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 143,
+     "quote": "(EPD requirements translated literally – retained structure and wording exactly)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Holdback and payment term: different certificate names",
+   "detail": "The payment section releases the final 25% on a Substantial Certificate of Completion of Work. The contract conditions release payment on a Certificate of Substantial Performance. Which certificate triggers payment is not clear.",
+   "question": "Which certificate triggers the final 25% payment and the substantial completion holdback: the Substantial Certificate of Completion of Work or the Certificate of Substantial Performance?",
+   "kind": "conflict",
+   "trade": "Contract / payment",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 17,
+     "quote": "Substantial Certificate of Completion of Work",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 19,
+     "quote": "a Certificate of Substantial Performance",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Ceiling hole in the diffuser has no repair item",
+   "detail": "The deficiency sheet records a hole in the diffuser ceiling 130 mm deep. The repair specification covers the walls and slab, and no pay item or repair method names the diffuser ceiling.",
+   "question": "Does the diffuser ceiling need repair as shown on the deficiency sheet? If so, please provide the repair method and which pay item covers it.",
+   "kind": "missing",
+   "trade": "Concrete repair",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 32,
+     "quote": "Trou au plafond 130mm de profondeur",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "Joint erosion inside the tunnel and diffuser has no repair item",
+   "detail": "The deficiency sheet notes some erosion at joints inside the tunnel and the diffuser, marked typical. The only joint sealing item covers the upstream wall joints, so the tunnel and diffuser joints are not priced.",
+   "question": "Are the joints inside the tunnel and diffuser to be repaired or sealed? If yes, please provide the pay item and joint details.",
+   "kind": "missing",
+   "trade": "Concrete repair / joint sealing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 32,
+     "quote": "Un peu d'érosion aux joints à l'intérieur du tunnel et du diffuseur. (TYP.)",
+     "state": "not found"
+    },
+    {
+     "file": 1,
+     "page": 21,
+     "quote": "Article 2.9.1 – Sealing of upstream wall joints",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 2,
+   "title": "Utility lines under the floor slab: locations not given",
+   "detail": "The demolition section requires disconnecting, capping or rerouting service lines beneath the lock floor slab and recording them on the as-builts. No locations, sizes or owners are shown on any drawing in the package, so this work cannot be scoped or priced.",
+   "question": "Please provide the location, size and owner of every service line under the lock floor slab and the abandoned lines, and say who pays for relocation or capping.",
+   "kind": "missing",
+   "trade": "Utilities / demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 119,
+     "quote": "Disconnect, cap, or reroute, as required, existing service lines located beneath the lock floor slab that interfere with the execution of the work",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 2,
+   "title": "Vibration monitoring: who supplies and pays for it",
+   "detail": "The demolition section sets a 25 mm/s particle velocity limit and says the inspector decides the monitoring location and the seismograph sensitivity. It does not say who supplies, installs and reads the seismograph or who pays for it.",
+   "question": "Will the owner's inspector supply the seismograph and monitoring, or must the contractor provide and pay for vibration monitoring? If the contractor, what frequency and recording format are required?",
+   "kind": "unclear",
+   "trade": "Demolition / monitoring",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 121,
+     "quote": "exceeds 25 mm/s",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 2,
+   "title": "Marine, dredging and lifeboat hazards may be copied from another project",
+   "detail": "The health and safety section lists risks from transshipment of floating equipment, dredging and offshore oil spills, and requires lifeboats and a Transport Canada compliance letter for boats. The lock is to be dewatered, so it is unclear whether these requirements apply.",
+   "question": "Which marine and dredging requirements in the health and safety section apply to this dewatered lock work, and can the contractor omit the boat, lifeboat and dredging provisions?",
+   "kind": "unclear",
+   "trade": "Health and safety",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 39,
+     "quote": "Risk related to transshipment, handling and boarding of floating equipment",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 2,
+   "title": "Snow disposal area: who approves it?",
+   "detail": "The demolition and earthworks section says snow is disposed of in an area approved by the Ministry Representative. The cleaning section says the area must be authorized by the environmental ministry and agreed with Parks Canada. The approving party and the authorization step are different.",
+   "question": "Who approves the snow disposal site: the Ministry Representative alone, or the environmental authority with Parks Canada agreement? Please identify the site on the mobilization plan.",
+   "kind": "conflict",
+   "trade": "Environmental / site logistics",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 57,
+     "quote": "approved by the Ministry's Representative",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 106,
+     "quote": "in an area authorized by MSDEFACC in agreement with Parks Canada Agency",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 2,
+   "title": "Sealing joint at the gate: reuse existing or supply new?",
+   "detail": "The summary requires reinstallation of the existing sealing joints after the new sill is built, and separately requires supply of new bolts for the sealing joint system. It is not clear whether the joint elements are reused or replaced, or who supplies the joint material.",
+   "question": "Are the existing sealing joint elements reused and reinstalled, or replaced with new? If new, who supplies the joint material and what is its specification?",
+   "kind": "conflict",
+   "trade": "Gate / sealing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 14,
+     "quote": "Reinstallation of sealing joints after installation of the new vertical gate sill.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 14,
+     "quote": "Supply of new bolts for the sealing joint system.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Scaffolding and access for wall and slab work not specified",
+   "detail": "Scaffolding is listed as a payment item and work platforms are included in several unit prices, but no scaffold type, loads, heights or access arrangement is given for the walls, the diffuser or the gate sill. The access trade cannot price the platforms or the temporary works design.",
+   "question": "Please specify the access system for the walls and slab (scaffold, platforms or lift), the working heights, and whether the design must be sealed by an engineer under the temporary works requirement.",
+   "kind": "missing",
+   "trade": "Scaffolding / access",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 18,
+     "quote": "Scaffolding.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Lifting plan and crane access not provided",
+   "detail": "The appendix requires a lifting plan 'if applicable', but no lifting is described. Diffuser formwork, the new sill, reinforcement cages and fish tanks all need lifting, and no crane position, capacity, or access route is shown.",
+   "question": "Will a crane or hoist be needed for the diffuser formwork, reinforcement, sill and fish tanks? If so, please give the lift weights, the crane location, and whether the lifting plan is for the contractor to produce.",
+   "kind": "missing",
+   "trade": "Lifting / general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 35,
+     "quote": ".14 Lifting plan (if applicable).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Concrete placing method and access to the diffuser not defined",
+   "detail": "The concrete section requires mixer truck delivery to the site, but no placing method is given for the diffuser interior, the walls or the slab. Pump position, chute or bucket access, and hose routing depend on the access and are not described.",
+   "question": "What placing method is required for the diffuser and the wall pours (pump, bucket, chute), and where may the pump or crane be positioned given the site and the dewatered lock?",
+   "kind": "missing",
+   "trade": "Concrete placing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 149,
+     "quote": "All concrete must be delivered to the construction site by mixer truck.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Chemical anchors: adhesive, embedment and testing not specified",
+   "detail": "Anchors for the diffuser and the gate sill are paid per unit and described as installed with chemical adhesive after slab scanning. No adhesive product, embedment depth, hole tolerance, pull-out testing or scanning method is specified, so anchor cost cannot be firmed up.",
+   "question": "Please name the approved chemical adhesive, the required embedment and hole diameters, and whether pull-out tests are required. Who does the slab scanning and is it a GPR scan?",
+   "kind": "missing",
+   "trade": "Anchors / concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 20,
+     "quote": "including slab scan for rebar detection",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Formwork products and tie-hole patching not priced",
+   "detail": "The formwork section names a release agent that must be proprietary, form liners and removable or break-back ties leaving holes up to 25 mm. No product is named for the release agent or form liners, and the patching of tie holes is not assigned to any trade or item.",
+   "question": "Please name the release agent and form liner products or allow approved equivalents, and confirm that patching of tie holes is included in the concrete repair unit prices.",
+   "kind": "missing",
+   "trade": "Formwork",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 139,
+     "quote": "Use removable or break-back ties that do not leave holes exceeding 25 mm.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 139,
+     "quote": "Release agent: proprietary, non-staining material not affecting coatings or finishes.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Finish category per surface not stated",
+   "detail": "The cast-in-place section gives a 6 mm tolerance for Category B surfaces, but no drawing or schedule states which surfaces are Category B. The formwork section also refers to architectural concrete without saying whether any surface is architectural.",
+   "question": "Please identify the finish category for each surface (walls, slab, diffuser interior, exposed repair faces), and state whether any surface is architectural concrete.",
+   "kind": "missing",
+   "trade": "Concrete finishing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 152,
+     "quote": "for Category B surfaces",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Shoring and bracing left conditional",
+   "detail": "The demolition section requires shoring and bracing drawings sealed by a Quebec engineer 'if required', but nothing states whether shoring is needed for the diffuser or the walls. Shoring cost cannot be priced without a decision on this.",
+   "question": "Is shoring or bracing of the walls, diffuser or slab required during demolition? If yes, please state the locations and loads, and whether the owner or the contractor's engineer will decide.",
+   "kind": "unclear",
+   "trade": "Temporary works / demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 118,
+     "quote": "shoring and bracing drawings, if required",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "Survey datum and control not given",
+   "detail": "The summary gives elevations for the lock crest and dike, but no datum, benchmark or survey control point is identified. Survey is listed as an item within temporary works, and the elevation reference cannot be fixed without a datum.",
+   "question": "Please state the elevation datum for the stated levels (43.28 m and 43.43 m) and provide benchmarks or control points for setting out the sill, wall repairs and diffuser.",
+   "kind": "missing",
+   "trade": "Survey",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "The lock crest is at the elevation of 43,28m and the dike is at elevation 43,43m.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Fish holding tanks and their handling equipment not specified",
+   "detail": "The contractor must provide lifting equipment for handling fish tanks on both sides of the downstream cofferdam. No tank size, number, aeration, water supply, or crane for the tanks is given, and fish capture equipment is listed only generically.",
+   "question": "Who supplies the fish holding tanks and aeration, how many and what size, and what lifting equipment and crew are needed at each side of the cofferdam?",
+   "kind": "missing",
+   "trade": "Environmental / fish relocation",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "The Contractor must also provide lifting equipment for handling fish tanks on both sides of the downstream cofferdam.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Fish screens at intakes and outlets: no size or type",
+   "detail": "The environmental section requires screens at pump intakes and outlets to prevent fish entrainment, with a reference to a DFO code. No screen mesh, size, or type is given, and the pump flow rates that set screen size are not stated.",
+   "question": "Please give the screen mesh size and type required at pump intakes and outlets, and the pump flow rates to be used for sizing them.",
+   "kind": "missing",
+   "trade": "Dewatering / environmental",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 49,
+     "quote": "The Contractor must install screens at water intakes and outlets to prevent fish entrainment or impingement.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Treatment system, pumping rate and water sampling undefined",
+   "detail": "Pumped water must be tested regularly and treated in a settling basin or other system if it fails discharge criteria. No sampling frequency, no laboratory, no maximum pumping rate and no treatment capacity are given, so the size and cost of treatment cannot be estimated.",
+   "question": "Please state the sampling frequency and parameters, the maximum allowable pumping rate, and the treatment capacity required. Who selects and pays for the treatment system and its sampling?",
+   "kind": "missing",
+   "trade": "Environmental / dewatering",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 52,
+     "quote": "must be tested regularly in accordance with provincial and municipal regulations",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 73,
+     "quote": "Determine the maximum pumping rate and avoid having the pumped water flow cause resuspension of sediments.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "Sediment characterization: who samples and pays",
+   "detail": "The environmental section requires additional characterization where soil quality in place is not precisely known, and the summary requires sludge characterization on the lock floor. No sampling plan, quantity of samples or party responsible for the sampling and lab cost is identified.",
+   "question": "Will the owner provide the characterization of the lock floor sludge and sediment, or must the contractor sample and analyse it? If the contractor, how many samples and which parameters?",
+   "kind": "missing",
+   "trade": "Environmental / hazardous materials",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 69,
+     "quote": "Additional characterization must be carried out if the quality of the soils in place is not precisely known.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "Pump-gate agitator: no mechanical or electrical spec",
+   "detail": "The dewatering section requires either a pump upstream of the sector gates or a permanent agitator to prevent ice forming at the gate junction. No equipment type, power supply, controls or maintenance responsibility is given, and no mechanical or electrical section covers it.",
+   "question": "Which option is required (pump or permanent agitator)? If an agitator, please give the power supply, controls and who supplies and maintains it after commissioning.",
+   "kind": "missing",
+   "trade": "Mechanical / electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "Installation of a pump upstream of the sector gates or a permanent agitator to prevent ice formation at the gate junction.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 3,
+   "title": "Site services: 'no services' versus 'electrical power available'",
+   "detail": "The site facilities section says Parks Canada supplies no services, including electricity. The electrical supply clause says power is available on site for connection at the contractor's cost. Temporary generator and power sizing for pumps, lighting and heated enclosures depends on which applies.",
+   "question": "Is site electrical power available at the lock for the contractor to connect, and at what capacity and metering point? Is the contractor to supply generators for pumping and the heated enclosures?",
+   "kind": "conflict",
+   "trade": "Electrical / temporary power",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 97,
+     "quote": "Parks Canada does not supply any services (water, electricity or other).",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "Electrical power is available on the construction site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 3,
+   "title": "Demolition concrete volume and disposal destination not given",
+   "detail": "Demolished concrete from the walls, slab and diffuser has no stated volume, and inert concrete may go to landfill. The contractor is told to find recovery and disposal resources, but the volume, disposal sites and haul distances are not given.",
+   "question": "Please give the estimated volume of demolished concrete by element, and state whether it must be recycled or may go to inert landfill. Is there an owner-designated disposal site?",
+   "kind": "missing",
+   "trade": "Waste / demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 109,
+     "quote": "Landfill – inert waste: bituminous materials and concrete exclusively.",
+     "state": "other page"
+    },
+    {
+     "file": 1,
+     "page": 110,
+     "quote": "The Contractor is responsible for finding waste recovery resources and service providers.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 3,
+   "title": "Removed steel ownership unclear, possibly lead-painted",
+   "detail": "Scrap materials removed become the contractor's property unless stated otherwise. The old gate sill and embedded steel are likely lead-painted, and disposal of lead-containing steel is governed by a separate section. The owner's and contractor's rights to the removed steel are unclear.",
+   "question": "Does the owner want any removed steel (old sill, embedded plates, slot steel) returned or stored? If not, confirm that the contractor owns it and handles the lead-containing disposal at its cost.",
+   "kind": "unclear",
+   "trade": "Metals / hazardous materials",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 110,
+     "quote": "Unless otherwise indicated, scrap materials to be removed become the property of the Contractor.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 3,
+   "title": "HEPA dust extraction given to both concrete and lead abatement",
+   "detail": "The concrete section requires a HEPA dust extraction and drum filling system for chipping, and the lead section requires mechanical equipment with HEPA filters for coating removal. The two trades each assume the other supplies the HEPA equipment.",
+   "question": "Who supplies and operates the HEPA extraction and drum filling equipment, and is one unit shared between the concrete chipping and the lead coating removal?",
+   "kind": "conflict",
+   "trade": "Concrete / hazardous materials",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 125,
+     "quote": "Removal of lead-containing coatings shall be carried out using mechanical equipment equipped with a high-efficiency particulate filter and an effective dust collection system.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 151,
+     "quote": "a HEPA dust extraction and drum filling system.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 3,
+   "title": "Blasting shelter and recovery tarp not sized",
+   "detail": "The environmental section requires a shelter and recovery tarp to retain blasting particles and paint residues, with a ground capture mechanism. No size, height, material, or location for the shelter is given, and it is not stated whether the shelter is for the lock floor, walls or both.",
+   "question": "Please give the size, height and location of the blasting containment shelter, and whether one shelter covers both walls and floor. Who designs and supplies it?",
+   "kind": "missing",
+   "trade": "Environmental / blasting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 81,
+     "quote": "install a shelter and a recovery tarp",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 3,
+   "title": "Waterproofing of joints given to concrete restoration and joint sealing",
+   "detail": "The concrete restoration section assigns waterproofing of exterior joints at wall and slab intersections, conduit openings and penetrations. The joint sealing item assigns sealing of the upstream wall joints. The boundary between the two items is not set.",
+   "question": "Which joints are waterproofed under the concrete restoration item and which under the upstream wall joint sealing item? Please list the locations for each.",
+   "kind": "conflict",
+   "trade": "Concrete restoration / joint sealing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 131,
+     "quote": ".4 Waterproof exterior joints at intersections with concrete walls and slab, conduit openings, and penetrations.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 21,
+     "quote": "Article 2.9.1 – Sealing of upstream wall joints",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 3,
+   "title": "Coating, bonding and repair products not named",
+   "detail": "The concrete restoration section requires submittals for repair compounds, bonding agents, base coats, finish coats, backer rods and sealants. No product or performance is named, and the coating is not identified in the specification, so the material cost cannot be priced.",
+   "question": "Please name the repair compound, bonding agent, base coat, finish coat, backer rod and sealant products, or the performance standards to meet for each.",
+   "kind": "missing",
+   "trade": "Coatings / repair materials",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 132,
+     "quote": ".3 Base coats",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 3,
+   "title": "Bolt specification conflicts between stainless and galvanized A325",
+   "detail": "The metal section sets bolts and anchor bolts to ASTM F593 stainless unless the drawings say otherwise, and structural bolts to ASTM A325 galvanized. The sealing joint bolts and sill bolts are not assigned a type, so the bolt material cannot be priced.",
+   "question": "Which bolt type applies to the gate sill, the sealing joint and the anchor bolts: stainless to F593, or galvanized A325? Please give the bolt sizes and count.",
+   "kind": "conflict",
+   "trade": "Metals / fasteners",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 156,
+     "quote": ".5 Bolts and anchor bolts: to ASTM F593, unless specified otherwise on drawings.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 156,
+     "quote": ".6 Structural bolts: to ASTM A-325, galvanized.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 3,
+   "title": "Steel pipe and grating listed without any location or item",
+   "detail": "The metal section lists steel pipe to ASTM A53 Class B and grating to ASTM A36, and stainless tubing and screws. No item, drawing or location uses these products, so it is not clear whether they are priced or whether they are supplied by the owner.",
+   "question": "Where are the steel pipe, grating and stainless tubing used? Please give the item, quantity and location, or confirm they are not part of this contract.",
+   "kind": "missing",
+   "trade": "Metals",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 155,
+     "quote": ".2 Steel pipe: to ASTM A53/A53M, Class B.",
+     "state": "other page"
+    },
+    {
+     "file": 1,
+     "page": 156,
+     "quote": ".8 Grating: to ASTM A36/A36M",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 3,
+   "title": "Geotextile and membrane thickness and quantity not given",
+   "detail": "The environmental section recommends a sufficiently thick geotextile membrane under cofferdams and a thick non-woven geotextile before temporary structures. No thickness, grade or quantity is given, and the sealing membrane on the cofferdam is left to the contractor.",
+   "question": "Please specify the geotextile and membrane grade and minimum thickness, and the approximate area to be covered under the cofferdam and temporary structures.",
+   "kind": "missing",
+   "trade": "Temporary works / environmental",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 72,
+     "quote": "The use of a sufficiently thick geotextile membrane is recommended to facilitate material recovery",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 3,
+   "title": "Archaeology: 'Not Used' in the work restrictions but monitoring required",
+   "detail": "The work restrictions section marks archaeology as 'Not Used', but the environmental section requires compliance with archaeological monitoring requirements and procedures for chance discoveries. The owner's position on archaeological monitoring and its cost is unclear.",
+   "question": "Is archaeological monitoring required for this lock work? If yes, who provides and pays for the archaeologist, and does work stop for a discovery at any location?",
+   "kind": "conflict",
+   "trade": "Archaeology / environmental",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 15,
+     "quote": "1.2 ARCHEOLOGY .1 Not Used",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 71,
+     "quote": "Comply with all specific requirements established by Parks Canada regarding archaeological monitoring.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 3,
+   "title": "Insulation standard referenced but no insulation item",
+   "detail": "The formwork section references a polystyrene thermal insulation standard, but no insulation product, thickness or location is specified in any section. Cold weather protection and any insulated forms cannot be priced without it.",
+   "question": "Is thermal insulation (polystyrene or other) required for the formwork or cold weather protection? If yes, please give the product, thickness and locations.",
+   "kind": "missing",
+   "trade": "Formwork / cold weather",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 137,
+     "quote": "CAN/ULC-S701.1:20, Standard for Thermal Insulation, Polystyrene, Boards and Pipe Covering.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Bid summary says downstream walls are repaired; spec does not",
+   "detail": "The bid identification describes repairs to the upstream and downstream walls. The specification's civil work lists the upstream wall and the left and right walls only, and the gate sill is the only downstream element. A bidder cannot tell whether the downstream wall is in the price.",
+   "question": "Is the downstream wall in scope for concrete repair? If so, which faces, areas and repair type apply, and where is it shown?",
+   "kind": "conflict",
+   "trade": "Concrete repair",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 23,
+     "quote": "repairing deteriorated concrete surfaces on the upstream and downstream walls as well as the lock floor",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "Surface repair of major damage on the left and right walls as shown on the drawings",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Diffuser concrete volume exceeds the volume removed",
+   "detail": "The bid form prices 44 m3 of controlled diffuser demolition and 54 m3 of diffuser concrete. The difference (10 m3) is not explained, and it is not clear whether the extra volume is new wall, slab or infill.",
+   "question": "Please explain the 54 m3 diffuser concrete against the 44 m3 removal. Which new elements (walls, ceiling, floor, infill) make up the difference, and are the volumes measured from the drawings?",
+   "kind": "conflict",
+   "trade": "Concrete quantities",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 25,
+     "quote": "Controlled demolition of the diffuser m3 44",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 26,
+     "quote": "Concreting of the diffuser m3 54",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Vertical slab concrete quantity without depth",
+   "detail": "The bid form measures 210 m2 of vertical floor-slab concreting and prices it per square metre. The specification does not give the thickness or height of the vertical portion, so the concrete volume and formwork cannot be estimated.",
+   "question": "What is the thickness and height of the vertical slab portion, and does the 210 m2 include the formwork faces of the new slab edge at the walls?",
+   "kind": "missing",
+   "trade": "Concrete / formwork",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 25,
+     "quote": "Concreting of the floor slab – vertical section m2 210",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 20,
+     "quote": "the vertical portion with formworks",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Dowel length in bid form not in the specification",
+   "detail": "The bid form specifies 20M x 1200 mm dowels at the diffuser interface, but the specification only says 20M dowels at the interface with no length or embedment. The dowel length and whether it governs the drilling depth are not established in the spec.",
+   "question": "Please confirm the dowel length and embedment depth for the diffuser interface. Is the 1200 mm length in the bid form the required length, and is it in the specification?",
+   "kind": "conflict",
+   "trade": "Anchors / concrete",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 26,
+     "quote": "Drilling and installation of 20Mx1200 long dowels",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 20,
+     "quote": "as well as 20M dowels at the interface between the diffuser and the existing structure",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "Environmental liability insurance required but absent from insurance annex",
+   "detail": "The lead paint section requires proof of general and environmental liability insurance. The insurance annex lists only commercial general liability, umbrella and builder's risk, with no pollution or environmental liability line and no limit.",
+   "question": "Is environmental (pollution) liability insurance required? If so, what limit and form, and does the commercial general liability annex include pollution cover?",
+   "kind": "conflict",
+   "trade": "Insurance",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 126,
+     "quote": "Submit documentation demonstrating that the Contractor holds general liability insurance and environmental liability insurance.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 48,
+     "quote": "Commercial General Liability",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Builder's risk limit depends on materials supplied by Canada",
+   "detail": "The builder's risk limit must include the value of material and equipment supplied by Canada at the site. The package does not state whether Canada supplies any material or equipment for the work, such as the cofferdam beams or other items.",
+   "question": "Does Canada supply any materials or equipment to the site for incorporation in the work? If so, please list them with values so the builder's risk limit can be set.",
+   "kind": "unclear",
+   "trade": "Insurance",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 48,
+     "quote": "supplied by Canada at the site of the project",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 4,
+   "title": "Mould and efflorescence repair may fall under builder's risk exclusion",
+   "detail": "The builder's risk annex allows the policy to exclude loss caused by fungi or spores. The repair scope includes removal of mold traces and efflorescence on the side walls, so an exclusion would leave that repair uninsured.",
+   "question": "Who insures the mould and efflorescence repair work against loss, and does the owner accept the builder's risk exclusion for fungi or spores on this contract?",
+   "kind": "unclear",
+   "trade": "Insurance / hazardous materials",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 48,
+     "quote": "fungi or spores",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "repair of joint loss, efflorescence, and mold traces.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 4,
+   "title": "Security: 'no requirement' versus contractor security staff",
+   "detail": "The security section says there is no security requirement for the contract. The health and safety section requires the contractor to recruit security staff to supervise the site after hours and on holidays at its own cost.",
+   "question": "Is contractor-supplied security staffing required after hours and on holidays? If so, what level and hours, and does the 'no security requirement' statement apply?",
+   "kind": "conflict",
+   "trade": "Security / general",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 17,
+     "quote": "There is no security requirement applicable to this Contract.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 42,
+     "quote": "Recruit reliable security staff to ensure the supervision of the Site, materials and equipment after working hours and during holiday at Contractor's cost.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 4,
+   "title": "Owner site rules and standing orders not in the package",
+   "detail": "The contract requires compliance with all security measures, standing orders, policies and rules in force at the site. None of these documents is in the package, so the contractor cannot know the site access and conduct rules to price.",
+   "question": "Please issue the site security measures, standing orders, policies and rules that apply at Carillon Lock, so bidders can price compliance.",
+   "kind": "missing",
+   "trade": "General / site rules",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 20,
+     "quote": "The Contractor must comply and ensure that its employees and subcontractors comply with all security measures, standing orders, policies or other rules in force at the site where the Work is performed.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 4,
+   "title": "Warranty period not stated",
+   "detail": "The closeout section requires a warranty management plan and a general construction warranty, and the insurance annex requires products and completed operations cover for six years after substantial performance. No warranty period is stated for the concrete repairs, joint sealing, sill or diffuser.",
+   "question": "What warranty period applies to the concrete repairs, joint sealing, gate sill, sealing joints and diffuser, and does it run from substantial performance or from completion of each element?",
+   "kind": "missing",
+   "trade": "Warranties / general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 115,
+     "quote": "The Contractor must prepare a warranty management plan including all information related to warranties.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 4,
+   "title": "Performance and payment bond amounts not stated",
+   "detail": "The contract security clause sets the form of the performance bond and the labour and material payment bond but gives no percentage or amount for either bond. The bid cannot be priced for bond cost without the amounts.",
+   "question": "What is the required amount of the performance bond and of the labour and material payment bond, expressed as a percentage of the contract price or as a fixed sum?",
+   "kind": "missing",
+   "trade": "Contract security / bonding",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 21,
+     "quote": "A performance bond (form PWGSC-TPSGC 505) and a labour and material payment bond",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 4,
+   "title": "Indigenous participation guarantees may be deducted at final payment",
+   "detail": "Undelivered Indigenous participation guarantees can be deducted from holdback or final payment, up to the assessed value of the guarantee. The deduction exposure is not priced into the bid and the guarantee values are set by the bidder.",
+   "question": "Please confirm whether guarantee shortfall deductions apply to the bid price, and whether they are included in the contract value for calculating the deduction. Is there any cap on the deduction?",
+   "kind": "unclear",
+   "trade": "Contract / Indigenous participation",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 46,
+     "quote": "an amount of up to the assessed value of the guarantee may be deducted from the hold back provisions or final payment.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 4,
+   "title": "Language of site documents and drawing annotations",
+   "detail": "The contract language is that of the bid form, which is English, but the deficiency drawing annotations are in French and the site-language rules for workers and safety documents are not stated. Pricing for translations, bilingual training and signage depends on the answer.",
+   "question": "Which language governs the drawing annotations and the site documents? Are safety training, signage, the prevention plan and the environmental plan required in French, English, or both?",
+   "kind": "unclear",
+   "trade": "General / language",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 16,
+     "quote": "The language of the contract documents is the language of the Bid and Acceptance Form submitted.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 32,
+     "quote": "Érosion dans le bas des murs du diffuseur 300mm H x 40mm d'épaisseur.",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 4,
+   "title": "Drawings issued only after award, not to bidders",
+   "detail": "The solicitation says the successful contractor will be given one electronic copy of the sealed drawings and specifications upon acceptance of the offer. Bidders must price the work from documents they do not yet hold, and the drawings are not in this package.",
+   "question": "Will all bidders receive the sealed drawings and specifications now, before the bid closes, so the work can be priced from the drawings?",
+   "kind": "conflict",
+   "trade": "Tender process / drawings",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 12,
+     "quote": "The successful Contractor will be provided with one electronic copy of the sealed and signed drawings",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 4,
+   "title": "Owner-caused delay notice is ten working days",
+   "detail": "Claims for delay caused by the owner require written notice within ten working days of the neglect or delay, with detailed claims within 180 days. Missing drawings or late owner decisions can trigger this clock, and bidders need to know the schedule risk they carry.",
+   "question": "Please confirm the owner's approach to delay claims for late drawings, late approvals or late owner decisions, and whether the ten working day notice applies to items the owner has not yet issued.",
+   "kind": "unclear",
+   "trade": "Contract / schedule risk",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 19,
+     "quote": "within ten working days of the date the neglect or delay first occurred",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 4,
+   "title": "Award date not given; shop drawing deadline depends on it",
+   "detail": "The contractor has 30 working days after the letter of intent to submit all shop drawings, and no work can begin until review is complete. The award date is not stated, so the earliest start and the shop drawing deadline cannot be planned against the October 26, 2026 start.",
+   "question": "What is the expected award date and letter-of-intent date? Please confirm whether the October 26, 2026 start can be met given the shop drawing review periods.",
+   "kind": "missing",
+   "trade": "Schedule / submittals",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 31,
+     "quote": "shall have thirty (30) working days to provide all shop drawings for approval purposes.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 4,
+   "title": "Active utilities at the lock not inventoried",
+   "detail": "The contractor must submit a shutdown schedule for active facilities, including communications and electrical services, and provide temporary utility services to keep systems running. No list of active utilities, controls, communications or electrical services at the lock is given.",
+   "question": "Please list the active utilities, controls, communications and electrical services at the lock that must stay operational during the work, with their locations and the required temporary supply.",
+   "kind": "missing",
+   "trade": "Utilities / electrical / communications",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "The Contractor must provide temporary utility services as directed by the Department Representative to ensure that all systems remain operational.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 4,
+   "title": "Canadian Navigable Waters Act approval not assigned",
+   "detail": "The environmental section states the project is subject to the Canadian Navigable Waters Act and the contractor must conform to Transport Canada requirements. No approval, plan or application is assigned to either party for the cofferdam or the works in the waterway.",
+   "question": "Will the owner apply for any Canadian Navigable Waters Act approval for the cofferdam and temporary works, or must the contractor apply? If the contractor, which documents and fees apply?",
+   "kind": "unclear",
+   "trade": "Permits / marine",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 46,
+     "quote": "Since the project is subjected to the Canadian Navigable Waters Act (R.S.C., 1985, c. N-22), Contractor shall conform to Transport Canada (TC) requirements.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 4,
+   "title": "Access road load limits and Hydro-Québec access not defined",
+   "detail": "The contractor must verify the adequacy and allowable load limits on existing roads, repair road damage, and notify the owner before blocking Hydro-Québec access. No load limit, route, or access schedule is given for heavy deliveries and cranes.",
+   "question": "What are the load limits and approved truck and crane routes to the lock? When may access to the Hydro-Québec site be blocked, and what notice is required?",
+   "kind": "missing",
+   "trade": "Access / site logistics",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 98,
+     "quote": ".7 Verify adequacy and allowable load limit on the existing roads.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "If required for the work, the Contractor must notify the Ministry Representative before blocking access to Hydro-Québec.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 4,
+   "title": "Other contractors on site: 'if required' with no names",
+   "detail": "The contractor must cooperate and coordinate with other contractors 'if required'. The package does not identify any other contractor, their work or their dates, so coordination costs and interface risks cannot be assessed.",
+   "question": "Which other contractors (owner, Hydro-Québec or others) are expected on site during the contract period, and what work and dates do they have?",
+   "kind": "missing",
+   "trade": "Coordination",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "Cooperate with other Contractors, if required, in carrying out their respective works",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 4,
+   "title": "Delay damages and milestone consequences not stated",
+   "detail": "The schedule section says the start date, rate of progress and completion are essential terms of the contract. No liquidated damages or delay charge per day is stated, so the owner's remedy for late completion is unknown.",
+   "question": "Are liquidated damages or a daily delay charge applicable for late completion or slow progress, and at what rate? Is there a cap?",
+   "kind": "missing",
+   "trade": "Contract / schedule",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 24,
+     "quote": "are essential terms of the contract.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 4,
+   "title": "Markup for changes and unit rates for extra work not in bid form",
+   "detail": "The project meeting section refers to allowable markup percentages for change orders, and the bid form references allowable costs for changes. No markup percentages or unit rates for added or deleted work are given in the bid form, so changes cannot be priced consistently.",
+   "question": "What markup percentages are allowed for changes, and what unit rates apply to added or deleted work not covered by the bid form items?",
+   "kind": "missing",
+   "trade": "Contract / prices",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 22,
+     "quote": "Proposed changes, change orders, procedures, required approvals, allowable mark‑up percentages",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 16,
+     "quote": "Allowable Costs for Contract Changes Under GC6.4.1 R2950D (2015-02-25);",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 4,
+   "title": "Integrity declaration form not in the package",
+   "detail": "The bid requires Appendix 2 Integrity Provisions as a separate PDF. The separate integrity PDF in the package contains only a loading message and no form, so the bidder cannot complete or return the required integrity declaration.",
+   "question": "Please reissue Appendix 2, Integrity Provisions, as a readable form, or confirm which document the bidder must submit.",
+   "kind": "missing",
+   "trade": "Forms / bid submission",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 27,
+     "quote": "This document is attached as a separate pdf.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "Please wait...",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 4,
+   "title": "Commissioning scope and owner's operations not defined",
+   "detail": "The summary lists commissioning as a contractor item, but no commissioning procedure, test list, operating responsibility or witness requirement is given. Who operates the gates, valves and pumps during commissioning is not stated.",
+   "question": "What does commissioning include (tests, operation, witnesses, duration), and who operates the gates, valves and pumps during it? Is commissioning paid under the lump sum?",
+   "kind": "missing",
+   "trade": "Commissioning / gates and valves",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 14,
+     "quote": "Commissioning.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "turn": 4,
+   "title": "Curing and mixing water source not defined",
+   "detail": "No water supply is available on the site, and the concrete must be water-cured for seven days, with mixing water from a potable source. The source, storage, quantity and cost of water for mixing and curing are not stated.",
+   "question": "Who supplies the water for concrete mixing and the seven day curing, from what source, in what quantity, and is it included in the unit prices?",
+   "kind": "missing",
+   "trade": "Concrete / utilities",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "No water supply is available on the site.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 148,
+     "quote": "Water curing in accordance with CSA A23.1/A23.2 for 7 days.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "turn": 5,
+   "title": "Existing condition baseline: contractor accepts it on starting",
+   "detail": "Starting the work means the contractor accepts existing site conditions. The only baseline is a contractor photo and video record to be made before work, plus a 2024 inspection set that is not in this package. Bidders cannot judge what condition they are accepting.",
+   "question": "Will the owner provide a condition survey or the 2024 inspection report with measured defects for all walls, the slab, the diffuser and the gates before bids close, so contractors can accept a defined baseline?",
+   "kind": "missing",
+   "trade": "Existing conditions / general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 16,
+     "quote": "Starting the work completely or partially means that the Contractor accepts the existing conditions of the site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "turn": 5,
+   "title": "Historic dry-docking photographs referenced but absent",
+   "detail": "The reference list cites photographs from the 2008 and 2018 dry-dockings. These are not in the package, and no text explains what they show or whether they are part of the baseline.",
+   "question": "Please issue the 2008 and 2018 dry-docking photographs, and state whether they are a baseline for the existing condition.",
+   "kind": "missing",
+   "trade": "Existing conditions",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "Photographs taken during the 2008 dry-docking",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "turn": 5,
+   "title": "Existing record drawings of the lock not provided",
+   "detail": "The project file section says the owner will provide two sets of drawings for the project file. The package has no existing as-built or record drawings of the lock, gates, conduits or valves, so the existing layout and embedded services are unknown.",
+   "question": "Will the owner provide the existing as-built drawings of the lock, intake and discharge conduits, valves, slots and gate structures now, and identify which of them are the project file sets?",
+   "kind": "missing",
+   "trade": "Existing conditions / drawings",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 103,
+     "quote": "The Department Representative will provide two (2) sets of copies of the drawings to be placed in the project file.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "turn": 5,
+   "title": "Gate cables, winch and valves: in service during works or not?",
+   "detail": "Winter de-icing and heating of the gate winch and cables apply only if door movements are needed. The specification does not say whether the lift gate, sector gates, cables, winch or valves stay in service, or whether they must be proven operable at the start and end.",
+   "question": "Which gate, cable, winch and valve systems must stay in service, be operable at the start, or be proven operable at handover? Who operates them, and when?",
+   "kind": "unclear",
+   "trade": "Gates / mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 97,
+     "quote": "De-icing of the lock gate cables (Only if door movements are required during the winter period).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "turn": 5,
+   "title": "Salvage list not provided",
+   "detail": "The demolition section says to refer to the drawings for which materials are to be salvaged for reuse. No drawing in the package shows salvage items, so the contractor cannot tell which removed steel, fittings or concrete are to be kept.",
+   "question": "Please provide the list of items to be salvaged for reuse (for example slot steel, sill parts, fittings, cofferdam or gate components), with the reuse location for each.",
+   "kind": "missing",
+   "trade": "Demolition / salvage",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 121,
+     "quote": "Refer to the drawings to determine which materials are to be salvaged for reuse.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "turn": 5,
+   "title": "Storage location for recovered elements not given",
+   "detail": "Recovered scrap and reusable elements must be stored in locations indicated by the Department Representative, and recovered elements must be catalogued. No storage area is shown, and the size, security and duration of storage are not stated.",
+   "question": "Where are the recovered and reusable elements to be stored, for how long, and what size and security is required? Will the owner designate the storage on the mobilization plan?",
+   "kind": "missing",
+   "trade": "Storage / site logistics",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 110,
+     "quote": "in locations indicated by the Department Representative",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "turn": 5,
+   "title": "Shutdown durations and outage allowances not stated",
+   "detail": "The contractor must submit a shutdown or closure schedule for active facilities or works for approval. The package gives no maximum outage duration, no permitted outage windows and no notice period for any utility or system shutdown.",
+   "question": "What is the maximum duration and notice period for each allowed shutdown of an active facility, and which windows are permitted?",
+   "kind": "missing",
+   "trade": "Shutdowns / utilities",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "The Contractor must submit to the Department Representative for approval a schedule for the shutdown or closure of active facilities or works",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "turn": 5,
+   "title": "Lock lift and head: design water levels not given",
+   "detail": "The lock chamber has a vertical drop of 19.8 m. The upstream and downstream water levels, flow regime and their variation during the work are not stated, so the design head and loads for the cofferdam, the dewatering and the temporary works cannot be set.",
+   "question": "Please give the upstream and downstream water levels (normal, minimum and maximum) during the October to April period, and the design head to be used for the cofferdams and temporary works.",
+   "kind": "missing",
+   "trade": "Temporary works / hydrology",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "The lock chamber allows crossing a vertical drop of 19,8m.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "turn": 5,
+   "title": "Ready-mix plant location and haul time not given",
+   "detail": "All concrete must come from one ready-mix supplier with a certified plant, delivered by mixer truck. The plant location, haul distance and maximum discharge time are not stated, which affects winter placing and slump control.",
+   "question": "Where is the certified ready-mix plant that will supply the lock, what is the haul distance and time, and what maximum time from batching to placement does the owner accept?",
+   "kind": "missing",
+   "trade": "Concrete supply",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 149,
+     "quote": "All concrete must be supplied ready-mix by the same supplier.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "turn": 5,
+   "title": "Required crew certification: NACE accreditation for coating operators",
+   "detail": "At least half of the coating operators must hold ANSI/NACE No. 13 accreditation, and coating specialists must keep accreditation through the work. The number of qualified operators and the accreditation evidence needed at bid are not stated.",
+   "question": "Must the accreditation evidence be submitted with the bid, or before work begins? Please confirm how many accredited operators are required on site at each stage.",
+   "kind": "unclear",
+   "trade": "Coatings / qualifications",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 133,
+     "quote": "At least 50% of operators must be accredited in accordance with ANSI/NACE No. 13.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "turn": 5,
+   "title": "Existing structures to preserve not identified",
+   "detail": "The contractor must dismantle or modify existing structures without damaging the sections to be preserved. The sections to be preserved are not identified in the package, so the contractor cannot plan the cutting and protection around them.",
+   "question": "Which existing sections, faces, joints and conduits must be preserved, and where are they shown? Please identify them on a plan.",
+   "kind": "missing",
+   "trade": "Demolition / protection",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "The Contractor must dismantle or modify existing structures to avoid damaging the existing sections to preserve.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "turn": 5,
+   "title": "Storage areas for materials and equipment not shown",
+   "detail": "Storage is permitted only in areas indicated in the drawings, but the drawings for storage areas are not in the package. Materials, containers, fuel, and the equipment for the lock work have no defined area.",
+   "question": "Please identify on the site plan the storage areas for materials, equipment, hazardous materials and waste, with their dimensions and surface type.",
+   "kind": "missing",
+   "trade": "Site logistics / storage",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 97,
+     "quote": "Storage is permitted in areas indicated in the drawings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "turn": 5,
+   "title": "Parking areas not identified",
+   "detail": "Parking is allowed only in certain limited areas, and the contractor must propose the number of spaces needed. The areas and capacity available are not shown, so the site parking plan and crew transport cannot be settled.",
+   "question": "Which areas are available for contractor parking, how many spaces are available in each, and are there any restrictions on vehicle type or hours?",
+   "kind": "missing",
+   "trade": "Site logistics / access",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 97,
+     "quote": "Parking is permitted on certain areas only and limited.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "turn": 5,
+   "title": "Visitor access during the work not defined",
+   "detail": "The contractor must provide safe access for visitors to the National Historic Site. The route, separation from work areas, hours and any closures for visitors are not given, so the cost of safe visitor access cannot be estimated.",
+   "question": "What route, separation, hours and closures are required for visitor access during the work, and who maintains the visitor route and signage?",
+   "kind": "missing",
+   "trade": "Site safety / visitor access",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 96,
+     "quote": "Safe access for visitors to the National Historic Site;",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "turn": 5,
+   "title": "Bike paths and pedestrian routes: 'three outlets' copied text",
+   "detail": "The facilities section requires that bike paths be kept open at all times for 'the three (3) Outlets' and that pedestrian and cycling traffic on affected tracks be protected. The package does not identify the outlets, the bike paths or the affected tracks.",
+   "question": "Please identify the bike paths, pedestrian routes and tracks that must stay open, and confirm whether the 'three (3) Outlets' reference applies to this lock.",
+   "kind": "unclear",
+   "trade": "Site access / traffic",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "For the three (3) Outlets, keep the bike paths open at all the time.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "turn": 5,
+   "title": "Percussion tool restriction over the October to May bat season",
+   "detail": "The environmental section says percussion tools should be avoided from October to May for bat hibernation, and that above 80 dB is not to be exceeded if used later in the fall. The contract runs entirely across this period, and the demolition plan relies on pneumatic hammers.",
+   "question": "Given that the work runs from October to April, will the owner allow pneumatic or percussion demolition in the bat season, and if so, which noise limits apply? Is any wildlife survey required?",
+   "kind": "conflict",
+   "trade": "Demolition / environmental",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 68,
+     "quote": "Avoid using percussion tools during the bat hibernation season, from October to May.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "turn": 5,
+   "title": "Hazardous materials storage area not designated",
+   "detail": "Petroleum and hazardous materials must be stored more than 30 m from all waterbodies. The lock sits in the canal, and the package does not show any storage area for fuels, paints, sealants or hazardous materials that meets this distance.",
+   "question": "Please identify a storage area for fuels, paints, sealants and other hazardous materials at least 30 m from the canal, and say whether the owner will provide it.",
+   "kind": "conflict",
+   "trade": "Hazardous materials / storage",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 55,
+     "quote": "Petroleum products as well as all other hazardous materials must be stored more than 30m from all waterbodies.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "turn": 5,
+   "title": "Licensed liquid waste service for vacuum recovery not identified",
+   "detail": "Where a vacuum truck is used, it must be from an authorized contaminated liquid management service, with a daily recovery report in litres. No such service is named or required, and the water treatment and disposal arrangements depend on it.",
+   "question": "Will the owner name an authorized contaminated liquid service, or must the contractor retain one? Please confirm the expected volumes of contaminated water and sludge to be removed by vacuum truck.",
+   "kind": "missing",
+   "trade": "Environmental / waste",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 53,
+     "quote": "Use of a vacuum truck from an authorized contaminated liquid management service",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "turn": 5,
+   "title": "Site restoration baseline not defined",
+   "detail": "The site must be restored to its original state once the work is complete, and grassed areas damaged by the work are to be restored with turf. No record of the original state, the grassed areas or the turf area is in the package, so the restoration scope and quantity cannot be fixed.",
+   "question": "Please identify the grassed and disturbed areas that must be restored, their area, and the original state to be restored to, with photographs or survey as the baseline.",
+   "kind": "missing",
+   "trade": "Landscape / restoration",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 57,
+     "quote": "The site must be restored to its original state once all work activities are completed.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "turn": 5,
+   "title": "Trees and shrubs near the work: which ones are to be protected?",
+   "detail": "The contractor must delineate a protection zone around trees and shrubs to be preserved, and damaged trees require a forest engineer report. The trees to be preserved and their locations are not identified in the package.",
+   "question": "Which trees and shrubs are to be preserved, where are they, and what protection is required? Will the owner provide a tree survey with protection zones?",
+   "kind": "missing",
+   "trade": "Landscape / environmental",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 50,
+     "quote": "The Contractor must establish and delineate a protection zone around trees and shrubs to be preserved",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "turn": 5,
+   "title": "Owner's operators for gates and valves on call not defined",
+   "detail": "The refill of the lock at the end of the work is done by valve opening by Parks Canada Agency. The availability, call-out time and number of owner operators for gate and valve operation during the work are not stated.",
+   "question": "Who will operate the gates and valves on the owner's side during the works, what notice do they need, and what hours and call-out time can the contractor expect?",
+   "kind": "missing",
+   "trade": "Gates / owner operations",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "Refilling of the lock at the end of the work (valve opening by Parks Canada Agency).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "turn": 5,
+   "title": "Existing lock ladders: stay in service or temporary ladders?",
+   "detail": "Ladders must be installed at 60 m intervals on any pier, pond or wharf structure, and a temporary ladder may be used only if the owner does not have basic facilities. Whether the lock has existing ladders that remain in service is not stated.",
+   "question": "Does the lock have existing access ladders that will stay in service and be kept clear during the work? If not, will the owner accept the temporary ladders as part of the contractor's scope?",
+   "kind": "unclear",
+   "trade": "Access / safety",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 40,
+     "quote": "a temporary (or portable) ladder can be used and removed at the end of the work if the owner does not have the basic facilities.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "turn": 5,
+   "title": "Canal water use restricted; dust and cleaning water source unclear",
+   "detail": "Canal water may not be used for washing equipment or other construction operations without authorization. The package gives no water source for dust suppression, cleaning or the concrete work, and says no water supply is available on site.",
+   "question": "What water source is authorized for dust suppression, equipment washing and general site use? Will the owner authorize canal water, and at what location and volume?",
+   "kind": "conflict",
+   "trade": "Water supply / environmental",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 60,
+     "quote": "Canal water cannot be used to wash equipment or perform other construction operations without prior authorization from the Parks Canada Representative.",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 124,
+   "turn": 5,
+   "title": "Sanitary wastewater disposal area not identified",
+   "detail": "Wastewater from temporary sanitary facilities must be disposed of in an area authorized by the environmental ministry, with proof of disposal given to the owner. No disposal area is named, and the frequency of pump-outs is not stated.",
+   "question": "Which authorized disposal area will be used for sanitary wastewater, and does the owner provide the disposal site or must the contractor arrange it?",
+   "kind": "missing",
+   "trade": "Environmental / sanitary",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 57,
+     "quote": "in an area authorized by the MEFACC.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 125,
+   "turn": 5,
+   "title": "Owner's cofferdam beams: where they are stored when removed",
+   "detail": "The owner installs and removes the downstream cofferdam beams, but the package does not say where removed beams and their fittings are stored, or whether the contractor must move or handle them during removal.",
+   "question": "Where are the removed cofferdam beams and fittings to be stored, and what contractor handling or transport, if any, is expected during removal?",
+   "kind": "unclear",
+   "trade": "Temporary works / storage",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "The Ministry Representative will be responsible for installing and removing the cofferdam beams located downstream of the lock at the beam slot.",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

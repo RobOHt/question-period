@@ -1,0 +1,2709 @@
+{
+ "model": "claude-haiku-5-5",
+ "files": [
+  "26-58015_Annex Ai_Specifications.pdf",
+  "26-58015_Annex Aii_Drawings.pdf",
+  "26-58015_M-10 Partial Exterior Envelope Replacement_ITT.pdf",
+  "26-58015_NPP.NoticeofProposedProcurement-AvisdeProjetdeMarché.APM_.pdf"
+ ],
+ "cost_usd": 1.6487,
+ "seconds": 697,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Extent of exterior re-cladding is not clear from the key plan",
+   "detail": "The location plan defines the work area by a dashed perimeter, but the elevations and demolition legends show different faces and areas as in or out. Bidders cannot price the cladding area without knowing which faces and wings are included.",
+   "question": "Please confirm, face by face and wing by wing, which exterior walls are included in the re-cladding and the stucco/EIFS replacement. Please mark the included areas on the key plan and the elevations.",
+   "kind": "unclear",
+   "trade": "Cladding / EIFS",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "INCLUDES ALL BUILDING FACES LOCATED ALONG THIS PERIMETER OUTLINE, REFER ALSO TO ELEVATIONS",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "Work of this Contract comprises the exterior envelope and main entrance renewal of NRC building M-10",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "1950s stucco is asbestos-bearing but drawings keep it under new EIFS",
+   "detail": "The designated substances survey finds friable asbestos in the 1950s stucco and says asbestos materials must be removed before demolition. The architectural details keep the existing stucco and apply the new insulation and stucco system over it.",
+   "question": "Does the existing 1950s stucco stay in place under the new EIFS, or must it be abated and removed as the designated substances report requires? If it is removed, which areas are affected and who carries the abatement scope?",
+   "kind": "conflict",
+   "trade": "Abatement / Cladding",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 15,
+     "quote": "E1 EXISTING STUCCO FINISH, TO REMAIN.",
+     "state": "in pieces"
+    },
+    {
+     "file": 1,
+     "page": 297,
+     "quote": "Friable (when disturbed) stucco finish on the walls of the 1950s structure was confirmed to contain 1-3% Chrysotile asbestos",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 301,
+     "quote": "must be removed prior to demolition",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Asbestos caulking at windows and entrance doors has no removal scope",
+   "detail": "The survey finds asbestos in black caulking at the 1950s windows (1-5%) and around the main entrance doors (8%). The drawings remove the entrance doors and frames and call for new sealants around frames, but no section covers removal of the existing asbestos caulking.",
+   "question": "Please confirm who removes the existing asbestos-bearing caulking around windows, doors and the entrance pipe penetrations, and whether that work falls under the abatement scope or the cladding scope.",
+   "kind": "missing",
+   "trade": "Abatement / Glazing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 297,
+     "quote": "Non-friable, rigid, black caulking around the main entrance doors to the 1950s structure was confirmed to contain 8% Chrysotile asbestos",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "PROVIDE NEW SEALANTS AROUND WINDOW & DOOR FRAMES.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "REMOVE EXISTING ENTRANCE ALUMINUM DOORS, FRAMES, SIDELITES, GLAZING, ETC..",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Lead-bearing paint removal and new parge have no specification",
+   "detail": "The drawings remove black paint from the foundation and apply a new cement parge. The survey measured 442 ppm lead in that black paint. No specification section covers lead paint removal or cement parge, and the sandblasting clause does not address lead.",
+   "question": "Please provide the specification for removing the lead-bearing black paint on the foundation and for the new cement parge, including the surface prep, the lead-handling method, and the waste disposal and TCLP requirements.",
+   "kind": "missing",
+   "trade": "Abatement / Masonry / Painting",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "X15 REMOVE EXISTING BLACK PAINT AND PREPARE SURFACE FOR NEW PARGE FINISH.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "N23 NEW CEMENT PARGE ON EXISTING CONCRETE SURFACE.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 299,
+     "quote": "Black paint sampled from the concrete foundation was confirmed to contain 442 ppm lead",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 107,
+     "quote": "Blast clean exterior painted surfaces to repair uncovered deteriorations and delamination.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "EIFS insulation RSI value is not stated",
+   "detail": "The drawings call for 102 mm rigid insulation under the stucco system, but the specification says the EPS insulation is 'RSI as indicated' and no RSI value appears on any drawing. The insulation product and its thermal value cannot be priced or verified.",
+   "question": "Please state the required RSI value for the EIFS insulation board and confirm that the 102 mm thickness is the required thickness.",
+   "kind": "missing",
+   "trade": "Cladding / EIFS",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 143,
+     "quote": "Moulded (expanded) polystyrene (EPS): to CAN/ULC-S701, Type 2, RSI as indicated.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 14,
+     "quote": "102mm RIGID INSULATION BOARD c/w DRAINAGE CAVITY",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "EIFS mechanical fastening details are referred to structural drawings that do not show them",
+   "detail": "The architectural details say the mechanical fastening of the insulation and stucco system is shown on the structural drawings. The structural sheets contain no fastener layout, anchor pattern or embedment detail for the stucco system.",
+   "question": "Please provide the fastener layout, anchor pattern and embedment details for the mechanically fastened EIFS, or confirm the specified spacing and that the anchors are to be laid out by the EIFS manufacturer.",
+   "kind": "missing",
+   "trade": "Cladding / EIFS / Structural",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 15,
+     "quote": "REFER ALSO TO STRUCTURAL FOR MECHANICAL FASTENING INFORMATION AND TO ARCHITECTURAL SPECIFICATIONS FOR STUCCO SYSTEM INFORMATION.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 142,
+     "quote": "Self-tapping masonry anchors, stainless steel 6mm diameter, minimum 25 mm penetration into substrate",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Stucco colour zones, control joints and mock-up location are not defined",
+   "detail": "Elevations label white and black stucco areas, and the legend shows control joints, but the zones and joint layout are not dimensioned. The mock-up is called for on the drawings, but the mock-up note has no location marker.",
+   "question": "Please provide a colour zone plan for each elevation, a control joint layout with dimensions, and the mock-up location marked on the elevation.",
+   "kind": "unclear",
+   "trade": "Cladding / EIFS",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 11,
+     "quote": "MOCK UP LOCATION FOR NEW STUCCO SYSTEM.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 140,
+     "quote": "Construct mock-up where indicated on drawings.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 143,
+     "quote": "Acrylic: non-cementitious, fibre reinforced base coat system, texture smooth, colour White and Black.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Metal window sill flashing thickness conflicts between drawing and spec",
+   "detail": "The architectural detail calls for 1.2 mm anodized aluminum flashing. The metals specification calls for 2 mm anodized aluminum sheet for the same flashing.",
+   "question": "Which thickness governs the anodized aluminum window sill flashing, 1.2 mm per the detail or 2 mm per the specification?",
+   "kind": "conflict",
+   "trade": "Sheet metal / Cladding",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 15,
+     "quote": "N4 NEW 1.2mm THICK ANODIZED ALUMINUM FLASHING COMPLETE WITH DRIP-EDGE.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 126,
+     "quote": "Anodized aluminum sheet: 2mm thickness, clear finish.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Steel finish for guardrails and ladder steel conflicts across documents",
+   "detail": "The guardrail note calls for stainless steel. The metals spec calls for galvanized guardrails and Grade 316 stainless angles and plates. The structural general notes require galvanizing for exposed steel, and the ladder bracket angles are specified as 300W carbon steel.",
+   "question": "Please confirm one finish and grade for the guardrails, the ramp railings and the roof ladder brackets and steel angles: stainless 316, hot-dip galvanized, or another finish.",
+   "kind": "conflict",
+   "trade": "Metals / Railings",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 17,
+     "quote": "NOTE: ALL STEEL FOR HANDRAIL & GUARDRAIL, POSTS, PICKETS, BRACKETS, AND BASEPLATES ARE TO BE STAINLESS STEEL.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 126,
+     "quote": "Steel guardrails: Galvanized",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 126,
+     "quote": "Steel angles, plates, pipes: Grade 316, stainless steel per ASTM A276.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 20,
+     "quote": "O. ALL STRUCTURAL STEEL EXPOSED TO WEATHER SHALL BE GALVANIZED IN ACCORDANCE WITH CSA G164.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Anchor material for exterior work conflicts with the ladder anchor detail",
+   "detail": "The specification requires stainless anchors and fasteners for exterior work. The roof ladder detail uses carbon-grade Hilti HIT-V-5.8 threaded rod, and the structural notes use A307 anchor bolts.",
+   "question": "Please confirm the material for anchors on the roof ladder connections and the other exterior anchors. Should the HIT-V-5.8 rod be replaced with stainless, or is a galvanized option acceptable?",
+   "kind": "conflict",
+   "trade": "Metals / Anchors",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 28,
+     "quote": "8. 4 - HILTI Ø9.5 HIT-V-5.8 THREADED ROD W/ HY 270 AND 75 MM EMBED PER ICC-ES ESR-4143.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 67,
+     "quote": "Provide stainless steel anchors and fasteners for securing exterior work;",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Existing beam sizes differ between demolition and new construction sheets",
+   "detail": "The demolition plan gives existing beam sizes of 355x585 and 335x625. The new construction sections give 356x584 and 330x635 for the same beams. The bidder cannot tell which beams are chipped out, which are removed, and which sizes the replacement beams must match.",
+   "question": "Please confirm the actual sizes of the existing concrete beams at the entrance and provide a reconciled schedule of which beams are removed and replaced and at what size.",
+   "kind": "conflict",
+   "trade": "Concrete / Structural",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "13. EXISTING 355X585DP. CONCRETE BEAM",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "17. EX. 335WX625DP. CONC BEAM",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 26,
+     "quote": "16. EXISTING 356X584 DP CONCRETE BEAM, CHIP OUT ONLY ±150MM LENGTH AT JUNCTION OF TWO BEAMS",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 27,
+     "quote": "15. EXISTING 330X635DP CONCRETE BEAM. ASSUMED REINFORCING FROM ORIGINAL DRAWINGS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Existing foundation reinforcing is assumed from 1949 drawings",
+   "detail": "The repair and dowel details assume the existing foundation wall and beam reinforcing from the original 1949 drawings. No survey or scanning of the existing reinforcing is shown, and the structural notes say the reinforcing must be located in the field.",
+   "question": "Will the owner provide a scan or survey of the existing reinforcing at the entrance walls and beams before bid, or should the bidder allow for field scanning and extra dowels/repair if the assumed reinforcing is not found?",
+   "kind": "unclear",
+   "trade": "Concrete / Structural",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 23,
+     "quote": "ASSUMED BASED ON ORIGINAL 1949 DRAWINGS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Concrete exposure classes and strengths are inconsistent or incomplete",
+   "detail": "The structural notes give strengths for C-1, F-1 and not-exposed concrete only. The ramp details use a C-2 class at 32 MPa, which the notes never define. The specification says exposure class locations are on the drawings, but the drawings give them only for the ramp.",
+   "question": "Please confirm the strength and exposure class for every concrete element, including the C-2 class at 32 MPa for the ramp, and show the exposure class on the drawings for the landings, stairs and curbs.",
+   "kind": "conflict",
+   "trade": "Concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 26,
+     "quote": "TYPE C-2 F'C = 32MPA",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 20,
+     "quote": "A. EXPOSED TO FREEZE-THAW & CHLORIDES (EXPOSURE CLASS C-1): f'c = 35 MPa.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 20,
+     "quote": "C. NOT EXPOSED: f'c = 25 MPa.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 121,
+     "quote": "Durability and class of exposure: C-1, C-2. See drawings for locations.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Footing bearing value is stated as unfactored in one place and ULS in another",
+   "detail": "The structural general notes require an unfactored bearing stress of 75 kN/m2. The ramp section notes say the footings are sized for a factored (ULS) bearing capacity of 75 kPa. The footing size depends on which basis applies.",
+   "question": "Please confirm whether the 75 kPa bearing capacity is unfactored (service) or factored (ULS), and confirm the design basis used to size the ramp footings.",
+   "kind": "conflict",
+   "trade": "Structural / Geotechnical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 20,
+     "quote": "FOUND ALL FOOTINGS (AND UNDERPINNING) ON SOIL CAPABLE OF SUSTAINING AN UNFACTORED BEARING STRESS OF 75 kN/m².",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 26,
+     "quote": "GEOTECH APPROVED SUBGRADE. NEW FOOTINGS WERE SIZED ASSUMING A ULS BEARING CAPACITY OF 75KPA.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Geotechnical report is not in the package",
+   "detail": "The specification says a soil report is available only on request, and the insulation work depends on a geotechnical inspection. No geotechnical report or bearing recommendation is in the tender package, and the bidder must retain a geotechnical engineer.",
+   "question": "Please issue the geotechnical investigation report and the frost, bearing and backfill recommendations for the ramp and entrance foundations as part of the tender package.",
+   "kind": "missing",
+   "trade": "Geotechnical / Earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 262,
+     "quote": "Examine soil report available upon request to Departmental Representative.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "Contractor shall retain the services of a qualified Geotechnical Engineer to perform required geotechnical investigations, testing, and reporting as specified.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 134,
+     "quote": "Install insulation after support surface inspection by Geotechnical Engineer.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Excavation depth for the ramp is left to the contractor, with no shoring design",
+   "detail": "The drawings say the excavation depth is to be set by the general contractor and that the line shown is schematic. No excavation depth or shoring design is shown for the ramp excavation beside the foundation walls, though the specification requires stamped shoring drawings.",
+   "question": "Please give the excavation limits and depth for the ramp, and state whether a shoring or bracing design stamped by a professional engineer is provided by the owner or must be carried by the contractor.",
+   "kind": "missing",
+   "trade": "Excavation / Shoring",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "DEPTH OF EXCAVATION TO SUIT INTENDED WORK SCOPE AND TO BE ESTABLISHED BY GENERAL CONTRACTOR.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "Submit for review and approval by Departmental Representative shoring, and other temporary supports procedures and systems drawings stamped and signed by professional engineer",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Backfill source for the ramp conflicts between architectural and structural",
+   "detail": "The architectural note calls for new non-frost-susceptible backfill. The structural section note allows reused material approved by the geotechnical engineer or free-draining granular material.",
+   "question": "Will the backfill behind the ramp walls and under the ramp be imported non-frost-susceptible granular fill, or may reused on-site material be used if approved by the geotechnical engineer?",
+   "kind": "conflict",
+   "trade": "Earthworks",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "BACKFILL EXCAVATION WITH NEW NON-FROST SUSCEPTABLE BACKFILL",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 27,
+     "quote": "BACKFILL AGAINST WALL WITH REUSED MATERIAL APPROVED BY GEOTECH OR FREE DRAINING",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Landscape note says seed, specification says sod",
+   "detail": "The landscape legend on the entrance grading drawing calls for new seed and topsoil. The landscape specification calls for Number One turf grass nursery sod.",
+   "question": "Will the disturbed landscape areas at the entrance be seeded or sodded? Please confirm the product and the area.",
+   "kind": "conflict",
+   "trade": "Landscaping",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "NEW SEED AND TOPSOIL.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 270,
+     "quote": "Number One Turf Grass Nursery Sod: sod that has been especially sown and cultivated in nursery fields",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "New asphalt path has no paving specification in the package",
+   "detail": "The entrance drawing calls for a new asphalt path on a granular base. The traffic-control section refers to an asphalt paving section, but that section is not in the package.",
+   "question": "Please issue the asphalt paving specification (the section referred to as 32 12 16) with mix design, thickness, base course and compaction requirements for the new path.",
+   "kind": "missing",
+   "trade": "Paving",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "NEW ASPHALT PATH ON NEW GRANULAR BASE.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 48,
+     "quote": "Place and compact asphalt concrete pavement in accordance with Section 32 12 16 - Asphalt Paving.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "CHEXIT delayed egress is a new device on D01 or relocated on D02",
+   "detail": "The integrated testing plan describes removal and reinstatement of an existing CHEXIT on the inner vestibule door. The hardware schedule shows D01 with a standard exit device and D02 with the CHEXIT. The specification calls for a new Von Duprin CHEXIT on D01 and a delayed egress device on D02.",
+   "question": "Which door(s) get the CHEXIT delayed egress device, is the existing device reinstalled or a new one supplied, and does the owner supply the existing unit for reuse?",
+   "kind": "conflict",
+   "trade": "Doors / Hardware / Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 19,
+     "quote": "EXIT DEVICE, CHEXIT (ED-CX)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 159,
+     "quote": "1 exit device: Von Duprin XP98 CHEXIT, keyed cylinder exterior side, satin 630 finish.",
+     "state": "other page"
+    },
+    {
+     "file": 3,
+     "page": 276,
+     "quote": "Removal and reinstatement of one (1) CHEXIT delayed egress system on the inner vestibule door at the main entrance.",
+     "state": "no such page"
+    },
+    {
+     "file": 2,
+     "page": 32,
+     "quote": "RELOCATE EXISTING CHEXIT DEVICE TO NEW DOOR.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Responsibility for door security devices is split between unnamed contractors",
+   "detail": "The electrical drawings say the security hardware is supplied and installed by a security contractor, and the CHEXIT power supply by general trades. The hardware specification does not list card readers, door contacts, request-to-exit devices or electric strikes, and the security contractor is not identified in the specifications.",
+   "question": "Who supplies, installs and pays for the card readers, door contacts, request-to-exit devices, electric strikes and the CHEXIT power supply: the general contractor, a named security contractor, or the owner? Please name the security and fire alarm contractors.",
+   "kind": "unclear",
+   "trade": "Security / Electrical / Fire alarm",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "PROVIDE BACK BOX AND 21mmC UP TO CEILING SPACE FOR NEW DOOR SECURITY HARDWARE SUPPLIED AND INSTALLED BY SECURITY CONTRACTOR.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "PROVIDE POWER SUPPLY AND 15A, 120V, CONNECTION TO NEW DELAYED EGRESS CHEXIT DEVICE SUPPLIED AND INSTALLED BY GENERAL TRADES.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 31,
+     "quote": "ELECTRICAL CONTRACTOR, SECURITY CONTRACTOR AND FIRE ALARM CONTRACTOR SHALL ALLOW FOR ADDITIONAL TIME",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Emergency lighting voltage does not match the building supply",
+   "detail": "The emergency lighting specification calls for 347 V supply. The electrical drawings show the panel at 120/208 V and the lighting schedule at 120 V, and 347 V is not available from the panel shown.",
+   "question": "Please confirm the voltage for the emergency lighting and battery units, and identify the supply point, since 347 V is not shown on the 120/208 V panel.",
+   "kind": "conflict",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 257,
+     "quote": "Supply voltage: 347 V, AC.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 31,
+     "quote": "VOLTAGE 120/208V",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Fixture types and panels on the plans have no schedules",
+   "detail": "The lighting schedule lists only one fixture type, a 4-inch LED downlight. The plans show other fixture tags (T492, T658, T659) and panels or distribution boards (PD1, PD7, LD1) with no schedule or panel detail in the package.",
+   "question": "Please issue schedules for fixture types T492, T658 and T659 and for panels PD1, PD7 and LD1 with their loads, sizes and circuit lists.",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 31,
+     "quote": "NEW 4\" LED ROUND DOWNLIGHT",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "PD7",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Privacy film on glazing is called for on drawings but not specified",
+   "detail": "The door schedule calls for privacy film on the glass, referring to the specification. The glazing specification gives only a bird-safe frit on the insulating glass units and does not specify privacy film.",
+   "question": "Please specify the privacy film (product, locations and glazing units) and confirm whether the bird-safe frit also applies to the units that receive privacy film.",
+   "kind": "conflict",
+   "trade": "Glazing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 19,
+     "quote": "PRIVACY FILM ON GLASS, SEE SPECS.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 163,
+     "quote": "Bird Safe Frit: Acid etched on surface No1, maximum spacing 50x50 on center, staggered",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 1,
+   "title": "Referenced mechanical and firestopping sections are missing from the package",
+   "detail": "The mechanical and plumbing sections refer to firestopping, refrigerant piping, and bronze valves, and the mechanical plan shows steam relief piping. None of these sections is in the package, so the steam, refrigerant and valve scope cannot be priced.",
+   "question": "Please issue the firestopping section (07 84 00), the refrigerant piping section (23 23 00), the bronze valves section (23 05 23.01) and a steam relief piping specification, or confirm that these items are excluded from this contract.",
+   "kind": "missing",
+   "trade": "Mechanical / Firestopping",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 197,
+     "quote": "Section 23 23 00 – Refrigerant Piping",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 191,
+     "quote": "Section 23 05 23.01 - Valves - Bronze",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 30,
+     "quote": "STEAM RELIEF PIPING(X&R)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Cold-weather temperature limits differ between sections",
+   "detail": "Minimum temperatures for construction work are set at 10 °C in the general conditions, 4 °C for concrete repair and EIFS, 5 °C for cast-in-place concrete, and 10 °C for glazing and painting. The bidder cannot know when heating and protection must be provided without one controlling figure.",
+   "question": "Please confirm one minimum ambient temperature and protection trigger for concrete, EIFS, glazing and painting work, and state which section governs.",
+   "kind": "conflict",
+   "trade": "General / Concrete / Cladding / Glazing / Painting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 43,
+     "quote": "Maintain minimum temperatures of 10 °C in areas where construction is in progress.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 119,
+     "quote": "Use such equipment when ambient temperature below 5°C",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 111,
+     "quote": "When temperatures are forecast to go below 4ᵒC",
+     "state": "other page"
+    },
+    {
+     "file": 1,
+     "page": 141,
+     "quote": "Maintain ambient temperature above 4 degrees C during adhesive application and until cured minimum 24 hours.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 162,
+     "quote": "Install glazing when ambient temperature is 10 degrees C minimum.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Several section numbers in the table of contents do not match their headings",
+   "detail": "The table of contents and cross-references use section numbers that do not match the section headings in the body, for example concrete restoration, cast-in-place concrete, door hardware and the progress schedule. A bidder pricing by section number cannot be sure which text applies.",
+   "question": "Please confirm the correct section numbers for concrete restoration, cast-in-place concrete, door hardware and the progress schedule, and reissue the table of contents and cross-references to match.",
+   "kind": "conflict",
+   "trade": "General / Concrete / Doors and Hardware",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "Section 03 01 30 – Concrete Restoration",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 103,
+     "quote": "Section 03 10 37",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "Section 08 71 00 – Door Hardware",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 149,
+     "quote": "Section 08 71 10 - Door Hardware",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 90,
+     "quote": "Coordinate with Section 01 32 16.16 - Progress Schedule",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 25,
+     "quote": "Section 01 32 16.19",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Concrete repair bonding agent is acrylic in one clause and cement slurry in another",
+   "detail": "The material clause specifies a non-yellowing acrylic polymer emulsion bonding agent. The execution clause requires a cement slurry bonding agent brushed on the surface before the repair concrete is placed.",
+   "question": "Which bonding agent is required for the concrete repairs: the acrylic polymer emulsion in the material clause or the cement slurry in the execution clause?",
+   "kind": "conflict",
+   "trade": "Concrete Restoration",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 105,
+     "quote": "Bonding agent: acrylic polymer emulsion formulated for bonding new concrete to cured concrete, non-yellowing, water based",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 110,
+     "quote": "Brush a bond coat of cement slurry bonding agent onto the clean concrete surface to be repaired",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Sawcut depth is 19 mm in one clause and 13 mm in another",
+   "detail": "The sawcut clause requires the perimeter of repair areas to be cut 19 mm deep, but then allows a 13 mm sawcut where cover is insufficient. The depth and the allowance for shallower cuts are not reconciled.",
+   "question": "Please confirm the required sawcut depth at repair perimeters and the conditions under which a shallower cut is permitted.",
+   "kind": "conflict",
+   "trade": "Concrete Restoration",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 108,
+     "quote": "The perimeter of all areas of repair shall be sawcut to 19 mm deep with the following stipulations:",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 108,
+     "quote": "Where insufficient concrete cover exists over the reinforcing steel to permit the 13 mm deep sawcut",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Who pays for concrete testing is stated two ways",
+   "detail": "The concrete section says the Owner will pay for the costs of tests. The quality control section says the Contractor will retain and pay for independent inspection and testing agencies.",
+   "question": "Who pays for the concrete testing and inspection: the Owner, as the concrete section says, or the Contractor, as the quality control section says? Please confirm the scope of tests covered by each payer.",
+   "kind": "conflict",
+   "trade": "General / Concrete / Testing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 123,
+     "quote": "Owner will pay for costs of tests.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 41,
+     "quote": "Contractor will retain and pay for independent inspection and testing agencies to inspect, test, or perform other quality control reviews of parts of the work",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Sanitary facilities: owner assigns them or contractor provides them",
+   "detail": "One clause says the Departmental Representative will assign sanitary facilities for the contractor's personnel. Another says the contractor must provide sanitary facilities and bear all associated costs.",
+   "question": "Will the owner supply and maintain the sanitary facilities for the contractor's workforce, or must the contractor provide and pay for them?",
+   "kind": "conflict",
+   "trade": "General / Temporary facilities",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 15,
+     "quote": "Departmental Representative will assign sanitary facilities for use by Contractor's personnel.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 46,
+     "quote": "Provide sanitary facilities, in accordance with governing regulations and ordinances, and bear all associated costs",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Removed items: storage on site is banned in one clause and required in another",
+   "detail": "The demolition section bans storage or sale of removed items on site. The clean-up clause requires salvageable demolition material to be stored, and the salvage table requires on-site storage for items to be reinstalled.",
+   "question": "May salvaged or reusable demolished items be stored on site, and if so where and for how long? Please confirm which items are to be stored on site and which must be removed from the site.",
+   "kind": "conflict",
+   "trade": "Demolition / Salvage",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 92,
+     "quote": "Storage or sale of removed items or materials on site will not be permitted.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 47,
+     "quote": "Store materials resulting from demolition activities that are salvageable.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Concrete restoration is measured per square metre but the bid is lump sum",
+   "detail": "The concrete restoration section says the work is measured in square metres, which implies unit-price payment. The bid form asks for a single total bid amount, so the bidder cannot tell whether the restoration quantities are fixed or will be remeasured.",
+   "question": "Is the concrete restoration priced as a lump sum with the quantities in the bid, or as a unit price per square metre with remeasurement? If unit price, please provide the estimated square metres and the unit price schedule.",
+   "kind": "unclear",
+   "trade": "Concrete Restoration / General",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 103,
+     "quote": "Concrete restoration and coating will be measured in square metres.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 71,
+     "quote": "for the Total Bid Amount of",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Completion date in the solicitation conflicts with the 36-week construction period",
+   "detail": "The notice of proposed procurement requires all deliverables by March 31, 2027. The bid and acceptance form allows 36 weeks from acceptance of the offer, which runs past that date if acceptance comes after mid-summer 2026.",
+   "question": "What is the required substantial completion date and the final completion date? Please confirm whether the 36-week period or the March 31, 2027 date governs.",
+   "kind": "conflict",
+   "trade": "General / Schedule",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "All the deliverables must be received on or before March 31, 2027.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 72,
+     "quote": "The Contractor must perform and complete the Work within 36 weeks from the date of notification of acceptance of the offer.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Tender refers to electrical drawings dated July 2025, not this issue",
+   "detail": "The integrated systems testing plan says it reviewed electrical permit drawings dated July 15, 2025. The tender drawings are the January 2026 issue, so the testing plan may describe a superseded design.",
+   "question": "Please confirm that the integrated testing plan and the CHEXIT and fire alarm integration described in it match the current electrical drawings and specifications, or issue a reconciled testing plan.",
+   "kind": "conflict",
+   "trade": "Electrical / Fire alarm",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 276,
+     "quote": "Electrical Permit Drawings and Specifications, prepared by Goodkey, Weedmark & Associates Ltd., dated July 15, 2025.",
+     "state": "no such page"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Stormwater and erosion control rules cite US permits on a Canadian site",
+   "detail": "The temporary controls section requires the erosion and sediment control plan to follow an EPA construction general permit and NPDES, which are US federal rules. It also says to follow the authority having jurisdiction, which for this Ottawa site is the City or the Province.",
+   "question": "Which stormwater and erosion control regime applies to this site: the EPA permit cited in the specification, or the Ontario and City of Ottawa requirements? Please confirm the governing requirements for the erosion and sediment control plan.",
+   "kind": "unclear",
+   "trade": "Site / Temporary controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 54,
+     "quote": "Create and implement a site-specific erosion and sedimentation control plan (ESCP) in accordance with EPA, Construction General Permit",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Site enclosure fence is described two different ways",
+   "detail": "One section calls for a 1.2 m snow fence on steel T-posts at 2.4 m centres with one lockable truck gate. Another calls for temporary site enclosure fencing with lockable gates before excavation begins. The bidder cannot tell which fence type, height and gate arrangement to price.",
+   "question": "Please confirm the type, height and gate arrangement of the site enclosure fence, and whether one fence serves both the enclosure and the security requirement.",
+   "kind": "conflict",
+   "trade": "Temporary works / Site security",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 52,
+     "quote": "Erect temporary site enclosure using new 1.2 m high snow fence wired to rolled steel \"T\" bar fence posts spaced at 2.4 m on centre.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 57,
+     "quote": "provide temporary site enclosure fencing with lockable gates to prevent unauthorized access",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Vestibule weather enclosure is required but not designed or shown",
+   "detail": "The temporary enclosures section requires weather-sealed enclosures on both sides of the entrance vestibule, designed for wind and snow, and maintained for the whole work period. No drawing or design shows the enclosure, its framing, or its door and access arrangement.",
+   "question": "Please provide the temporary vestibule enclosure design or drawings, including framing, sealing, access and the required wind and snow loads, or confirm that the contractor designs it.",
+   "kind": "missing",
+   "trade": "Temporary enclosures",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 51,
+     "quote": "Construct temporary enclosures on both interior and exterior sides of the front entrance vestibule.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Warranty periods are set in several sections and conflict with the general one-year term",
+   "detail": "The EIFS section gives a 60-month warranty, glazing 10 years, FRP products 3 years, luminaires 5 years, and emergency battery 120 months. The closeout section sets a one-year overall warranty. The bidder cannot tell which warranties are the contractor's and which are the manufacturers'.",
+   "question": "Please confirm which of these warranty periods the contractor must provide and carry, and which are manufacturer warranties passed through to the owner.",
+   "kind": "unclear",
+   "trade": "General / Warranties",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 142,
+     "quote": "For work of this Section 07 24 00 - Exterior Insulation and Finish System 12 months warranty period is extended to 60 months.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 161,
+     "quote": "Insulated Glass Units : provide 10 year warranty for sealed insulated glass units.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 130,
+     "quote": "Manufacturer shall offer a 3 year limited warranty on all FRP products",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 254,
+     "quote": "5-year luminaire warranty, minimum.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 85,
+     "quote": "include one-year overall warranty of construction.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Operations and maintenance manual format is electronic in one place and bound in another",
+   "detail": "The mechanical general notes require one electronic PDF copy of the operations and maintenance manuals. The closeout section requires electronic bilingual manuals and also hard-cover loose-leaf binders.",
+   "question": "Should the operations and maintenance manuals be delivered as electronic PDF only, or as bilingual electronic files plus hard-cover binders? How many copies of each?",
+   "kind": "conflict",
+   "trade": "Mechanical / Electrical / Closeout",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 29,
+     "quote": "ONE (1) COPY OF OPERATIONS AND MAINTENANCE MANUALS",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 82,
+     "quote": "Manuals to be neatly bound in hard cover loose leaf binders.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Hose bib replacement conflicts with the non-freeze hydrant specification",
+   "detail": "The mechanical demolition plan removes and extends existing hose bibs at several wall locations. The plumbing section specifies a surface-mounted non-freeze wall hydrant with a vacuum breaker, and does not cover hose bibs.",
+   "question": "Are the existing hose bibs to be reconnected as they are, or replaced with the non-freeze wall hydrant in the plumbing specification? Please confirm the product and count.",
+   "kind": "conflict",
+   "trade": "Plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 30,
+     "quote": "HOSE BIBB(X&R)",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 186,
+     "quote": "NON-FREEZE WALL HYDRANTS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Aluminum weather jacket on exterior ductwork is not in the duct insulation specification",
+   "detail": "The mechanical demolition plan calls for 50 mm semi-rigid insulation with aluminum jacketing and stainless steel band clamps on the exhaust duct penetrating the new cladding. The duct insulation specification gives a galvanized wire-mesh facing and a vapour-retarder jacket but no aluminum jacket.",
+   "question": "Please specify the aluminum weather jacket for the exterior exhaust duct, including gauge, joint sealing and the connection to the new cladding.",
+   "kind": "missing",
+   "trade": "Mechanical insulation",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 30,
+     "quote": "ALUMINUM JACKETING WITH STAINLESS STEEL BAND CLAMPS",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 207,
+     "quote": "Facing: 25 mm galvanized steel hexagonal wire mesh stitched on one face.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Tactile warning indicator is cast-in-place in one drawing and an insert in another",
+   "detail": "The architectural entrance note calls for a cast-in-place tactile warning indicator. The structural entrance note shows a tactile insert assumed 20 mm thick, to be confirmed with the architect. The specification gives a cast-in-place indicator system.",
+   "question": "Is the tactile indicator cast in place or an insert set into the concrete, and what is its thickness? Please confirm with the architect.",
+   "kind": "conflict",
+   "trade": "Concrete / Architectural finishes",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "CAST-IN-PLACE TACTILE WARNING INDICATOR",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 25,
+     "quote": "TACTILE INSERT (ASSUMED 20MM THICK). CONFIRM WITH ARCH.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 266,
+     "quote": "Cast in place tactile warning surface indicator (TWISI) system",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Fire alarm notification devices are specified but not shown on the drawings",
+   "detail": "The fire alarm specification requires speakers, visual signal devices, smoke detectors and manual stations to be installed. The electrical drawings show only the entrance pull station and the door-related devices, with no speaker, strobe or detector layout.",
+   "question": "Will the fire alarm device layout (speakers, strobes, detectors and pull stations) be issued, or should the fire alarm contractor provide the layout as part of its design?",
+   "kind": "missing",
+   "trade": "Fire alarm",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 260,
+     "quote": "Install speakers and visual signal devices and connect to signaling circuits.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "Fire alarm station mounting height differs between drawing and specification",
+   "detail": "The typical CHEXIT detail gives the blue emergency button at 1200 mm above finished floor. The electrical general section gives 1100 mm for fire alarm stations.",
+   "question": "What mounting height applies to the blue emergency buttons and the fire alarm pull stations at the entrance: 1200 mm or 1100 mm above finished floor?",
+   "kind": "conflict",
+   "trade": "Electrical / Fire alarm",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 31,
+     "quote": "1200mm AFF",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 218,
+     "quote": "Fire alarm stations: 1100 mm.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 2,
+   "title": "Occupancy sensors and dimmers are specified but not shown on the plans",
+   "detail": "The wiring device section requires wall and ceiling occupancy sensors and 0-10 V dimmers with programming and training. The lighting plans and legend show no sensors, dimmers or control zones.",
+   "question": "Where are the occupancy sensors and dimmers to be installed, and how many zones and control points are required? Please issue the control layout or confirm that the bidder allows for it as an allowance.",
+   "kind": "missing",
+   "trade": "Electrical / Lighting controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 242,
+     "quote": "Wall mounted occupancy sensor switches",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 2,
+   "title": "Fire-resistance rating of the new gypsum partition is not shown on the drawings",
+   "detail": "The gypsum partition specification requires a non-combustible, fire-resistance-rated assembly with a test report. The vestibule drawing calls for 13 mm gypsum sheathing on new metal studs but gives no rating, stud size or assembly number.",
+   "question": "Please state the required fire-resistance rating and assembly for the new vestibule partition and identify the tested assembly to be used.",
+   "kind": "missing",
+   "trade": "Drywall / Fire separations",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 167,
+     "quote": "Partition assembly to be non-combustible construction fire resistance rated.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "N6 NEW 13mm GYPSUM BOARD SHEATHING ON NEW METAL STUD FRAMING - PAINT FINISH.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 2,
+   "title": "Permanent lock cores and keying responsibility are unclear",
+   "detail": "The hardware section requires construction cores, a permanent keyed system tied to the building master, and a Medeco system keyed by a named supplier. It also says the contractor carries all keying costs, but does not say who supplies the permanent cores.",
+   "question": "Who supplies the permanent cores and the Medeco key system, and who pays the named supplier? Please confirm whether the owner's key system is to be supplied as part of this contract.",
+   "kind": "unclear",
+   "trade": "Doors and Hardware",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 158,
+     "quote": "Provide construction cores.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 158,
+     "quote": "Contractor to carry all costs associated with keying of doors.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 2,
+   "title": "Materials shown on drawings have no matching specification",
+   "detail": "The drawings call for 75 mm spray foam insulation at the entrance, metal closure trim, 38 mm rigid insulation under roof pavers, and semi-rigid insulation at the ladder. The insulation and cladding specifications cover only XPS, EPS and the stucco system, so these products have no spec to price against.",
+   "question": "Please issue specifications for the spray foam insulation, the metal closure trim, the roof paver and rigid insulation assembly, and the semi-rigid insulation at the ladder, or confirm the product and standard to be used.",
+   "kind": "missing",
+   "trade": "Insulation / Sheet metal / Roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "N8 NEW 75mm THICK SPRAY FOAM INSULATION CONTINUOUS COVER.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "N12 NEW 2 - 50mm THICK 610X610mm CONCRETE PAVER ON 38mm THICK RIGID INSULATION.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 135,
+     "quote": "Extruded polystyrene XPS) insulation to CAN/ULC-S701.1, Type 4, thickness as indicated on drawings, shiplapped edges, under ground level",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 2,
+   "title": "Asbestos waste disposal is not reconciled with the 90 percent diversion target",
+   "detail": "The waste section sets a 90 percent diversion target for the project. The designated substances report requires asbestos waste to be disposed at a licensed landfill. The diversion calculation does not say whether the hazardous waste is counted in the 10 percent landfill share.",
+   "question": "Does the 90 percent diversion target exclude asbestos- and lead-bearing waste that must go to a licensed landfill, and how is that waste counted in the diversion report?",
+   "kind": "unclear",
+   "trade": "Waste management / Abatement",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 75,
+     "quote": "Project Waste Diversion Target: 90%.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 301,
+     "quote": "The waste must be disposed at a licensed waste disposal site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Roof ladder brackets depend on a ladder supplier not yet named",
+   "detail": "The structural connection plate is sized 'to suit' the ladder supplier's requirements, but the ladder is FRP from a named manufacturer whose bracket geometry is not in the package. The steel fabricator cannot finalise bracket length or hole pattern until the ladder supplier is known.",
+   "question": "Who supplies the roof ladder and its wall brackets, and will the ladder supplier's bracket geometry and bolt pattern be issued before the steel brackets are fabricated?",
+   "kind": "unclear",
+   "trade": "Metals / FRP ladder",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 28,
+     "quote": "COORDINATE LENGTH WITH LADDER SUPPLIER REQUIREMENTS",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 130,
+     "quote": "Ladder and cage components shall be Dynarail",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Roof ladder platform grating and guardrails have no product or spec",
+   "detail": "The roof ladder detail shows a platform grating and walk-through guardrails, but no grating size, load rating, guardrail height or material is given. The pipe railing clause only refers to the drawings and shop drawings.",
+   "question": "Please give the platform grating size, load rating and material, and the guardrail height, spacing and finish for the roof ladder platform.",
+   "kind": "missing",
+   "trade": "Metals / Railings",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "N9 NEW LADDER PLATFORM GRATING.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "N10 NEW LADDER WALK-THRU GUARDRAILS.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 127,
+     "quote": "Install pipe railings as indicated, and as per approved shop drawings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Hollow-block anchor condition has no price allowance",
+   "detail": "The roof ladder anchor note says that if the masonry is found to be hollow, a screen tube must be provided. The number of hollow anchor locations is not stated and no allowance is given, so the bidder cannot price the extra work.",
+   "question": "Please state how many ladder anchors are expected to fall into hollow block, or give a unit allowance for screen tubes and any extra anchor work.",
+   "kind": "missing",
+   "trade": "Masonry / Metals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 28,
+     "quote": "IF MASONRY IS FOUND TO BE HOLLOW, PROVIDE HILTI HIT-SC SCREEN TUBE.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Entrance louver has no product, size or head/sill detail",
+   "detail": "The elevation notes call for a louver at the entrance, referring to a head, sill and jamb detail similar to a typical window. No louver size, free area, finish, or detail sheet is provided, and the louver is not in the mechanical or cladding specifications.",
+   "question": "Please give the entrance louver size, free area, finish, frame detail and the mechanical duct connection, or name the section that covers it.",
+   "kind": "missing",
+   "trade": "Cladding / Mechanical / Glazing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "E21 HEAD, SILL AND JAMB DETAIL AT LOUVER SIMILAR TO TYPICAL WINDOW.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Automatic door operator power supply is split between hardware and electrical",
+   "detail": "The door hardware section says the switched line voltage to the operator control box is provided, with a switch beside it. The electrical drawings show a 120 V supply to the door operator on a 15 A breaker. No trade is named for the switch, the supply conductors or the box.",
+   "question": "Who provides the switched line voltage, the switch, the conductors and the control box for the automatic door operators: the hardware supplier or the electrical contractor?",
+   "kind": "unclear",
+   "trade": "Doors and Hardware / Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 157,
+     "quote": "Provide switched line voltage to control box. Locate switch adjacent to box.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 31,
+     "quote": "AUTOMATIC DOOR OPERATOR",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Two door sets are shown on one 15 A breaker without a load check",
+   "detail": "The basement plan shows both ground-floor door operator sets fed from the same existing circuit, L33-12. The door operator, CHEXIT power supply and card reader loads are not added up against that breaker, and no panel load calculation is shown.",
+   "question": "Please confirm that circuit L33-12 can carry both door operator sets and the CHEXIT power supply, or identify a new circuit and breaker for each.",
+   "kind": "unclear",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "L33-12",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 31,
+     "quote": "AUTOMATIC DOOR OPERATOR",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Blue emergency buttons are shown but have no product or spec",
+   "detail": "The typical CHEXIT detail shows a blue emergency button on each side of the door, with a note that all power is done on 2 x 18 AWG. No blue emergency button product, box, cover or specification is given, and the fire alarm and electrical specifications do not cover it.",
+   "question": "Please give the blue emergency button product, mounting box and cover, and confirm which trade supplies and connects the buttons.",
+   "kind": "missing",
+   "trade": "Electrical / Fire alarm / Security",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 31,
+     "quote": "BLUE EMERGENCY BUTTON",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "Basement equipment tags EL-6 and F3 are not identified",
+   "detail": "The basement electrical plan shows equipment EL-6 at an approximate location and a disconnect labelled F3 at 600 V. Neither has a rating, a schedule, a name or a connection schedule, so the electrical contractor cannot price or identify them.",
+   "question": "Please identify equipment EL-6 and disconnect F3, with their ratings, enclosure type and the circuits they serve.",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 34,
+     "quote": "EL-6 (APPROXIMATE LOCATION IN BASEMENT)",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 34,
+     "quote": "F3 600V",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Replacement exhaust fans and ductwork have no capacity or size",
+   "detail": "The mechanical demolition plan shows an inline exhaust fan and a wall-mounted exhaust fan removed and reinstalled, with ductwork and a transition to be extended. No fan capacity, airflow, static pressure, motor, or size is given for the new or reinstalled units or the transition.",
+   "question": "Please confirm the exhaust fan capacities (CFM and static pressure) and whether the removed fans are reinstalled unchanged or replaced, and give the duct and transition sizes.",
+   "kind": "missing",
+   "trade": "Mechanical / HVAC",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 30,
+     "quote": "INLINE EXHAUST FAN(X&R)",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 30,
+     "quote": "DUCTWORK & TRANSITION(X&R)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Cooling tower disconnect is assigned to electrical, with no electrical scope",
+   "detail": "The mechanical sheet says the existing cooling tower stays in place and that electrical will disconnect power. The electrical drawings do not show this disconnect, and the mechanical specification does not mention it.",
+   "question": "Please confirm that the electrical contractor disconnects and re-energises the cooling tower, and show the disconnect and any lockout requirement on the electrical drawings.",
+   "kind": "unclear",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 30,
+     "quote": "ELECTRICAL TO DISCONNECT POWER.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Suspended air handling unit removal is referred to electrical, not mechanical",
+   "detail": "The structural demolition plan calls for the contractor to coordinate removal and reinstatement of a suspended air handling unit and refers to the electrical drawings. The mechanical demolition sheet does not show the unit, and no mechanical or electrical detail covers its removal, support or reconnection.",
+   "question": "Which trade removes, stores and reinstalls the suspended air handling unit, and who disconnects and reconnects its piping and power? Please provide the unit's size, weight and support detail.",
+   "kind": "unclear",
+   "trade": "Mechanical / Electrical / Structural",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "CONTRACTOR TO COORDINATE REMOVAL AND REINSTATEMENT OF SUSPENDED AIR HANDLING UNIT REFER TO ELECTRICAL DRAWINGS AND SPECIFICATIONS.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "Ceiling access panels for the junction box have no size or rating",
+   "detail": "Two notes call for a new ceiling access panel above the door junction box, one referring to electrical. No panel size, fire rating, frame, or ceiling type is given, and the ceiling is a plaster ceiling on the drawings.",
+   "question": "Please give the size, fire rating and frame type of the access panel above the door junction box, and confirm which trade supplies and installs it.",
+   "kind": "missing",
+   "trade": "Drywall / Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "N26 NEW CEILING ACCESS PANEL FOR ACCESS TO THE DOOR JUNCTION BOX. REFER TO ELECTRICAL.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "New entrance steps have no riser, tread or count",
+   "detail": "The entrance drawing shows new concrete steps and a finished grade profile beyond, with no number of steps, riser height, tread depth, nosing or handrail connection shown in the note.",
+   "question": "Please give the number of steps, riser height, tread depth and nosing detail for the new entrance steps, and the handrail connection.",
+   "kind": "missing",
+   "trade": "Concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "N13 NEW CONCRETE STEPS AND FINISHED GRADE PROFILE, BEYOND.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 3,
+   "title": "Grade slope at the entrance is called 'down' with no value",
+   "detail": "Two structural notes say only 'GRADE SLOPE DOWN' next to the slab and ramp areas, with no slope percentage, direction or spot levels. The slope controls drainage at the new ramp and entrance slab.",
+   "question": "Please give the grade slope value and direction for each area marked 'GRADE SLOPE DOWN', and the finished elevations at the drainage points.",
+   "kind": "missing",
+   "trade": "Concrete / Site grading",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "19. GRADE SLOPE DOWN",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 25,
+     "quote": "28. GRADE SLOPE DOWN",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 3,
+   "title": "Replacement rebar is allowed 'if required' with no quantity",
+   "detail": "The structural notes say replacement 25M top bars are to be provided if required, and the bottom bars likewise. No quantity, length or allowance is given, so the bidder cannot price the replacement steel.",
+   "question": "Please give a unit allowance or estimated quantity for the replacement 25M top and bottom bars, and state who decides when they are required.",
+   "kind": "missing",
+   "trade": "Concrete / Reinforcing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 27,
+     "quote": "PROVIDE REPLACEMENT 25M TOP BARS IF REQUIRED",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 27,
+     "quote": "PROVIDE REPLACEMENT 25M BOTTOM BARS IF REQUIRED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 3,
+   "title": "Concrete repair quantities are shown only as approximate",
+   "detail": "The repair elevations show patch extents as approximate, and the entrance note estimates a repair area of 1 m2 without a count of locations. Concrete restoration is measured per square metre, so the bidder cannot tell the total quantity.",
+   "question": "Please give a schedule of concrete repair locations with area, depth and rebar exposure for each, so that the per-square-metre quantity can be priced.",
+   "kind": "missing",
+   "trade": "Concrete Restoration",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 24,
+     "quote": "APPROXIMATE PATCH REPAIR EXTENTS PER TYP. DETAIL RE6.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 25,
+     "quote": "ESTIMATED REPAIR AREA 1M2.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 3,
+   "title": "Ramp wall dowels have no length or embedment",
+   "detail": "The ramp wall section calls for 10M dowels at 400 mm centres, but gives no dowel length, embedment into the existing wall or footing, or epoxy requirement. The entrance plan elsewhere gives 15M dowels with 150 mm embedment.",
+   "question": "Please give the length, embedment, epoxy requirement and bending for the 10M dowels at the ramp wall, and confirm whether the 15M dowels on the entrance plan apply in the same locations.",
+   "kind": "missing",
+   "trade": "Concrete / Reinforcing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 26,
+     "quote": "10M@400 DOWELS",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 27,
+     "quote": "10M@400 DOWELS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 3,
+   "title": "Drainage pipe and its outlet are not sized",
+   "detail": "The ramp section calls for a perforated drainage pipe with geotextile and a cast-in drainage pipe at 1500 mm centres. Neither the pipe diameter, slope, outlet or connection point is shown.",
+   "question": "Please give the drainage pipe diameter, material, slope, outlet location and discharge point for the ramp drainage.",
+   "kind": "missing",
+   "trade": "Concrete / Earthworks / Plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 26,
+     "quote": "CAST-IN DRAINAGE PIPE @ 1500 C/C.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 26,
+     "quote": "PERFORATED DRAINAGE PIPE WITH GEOTEXTILE.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 3,
+   "title": "No below-grade waterproofing is specified for the new ramp walls",
+   "detail": "The ramp and entrance walls are new concrete below grade, and the drawings show drainage pipe but no membrane. The specification index lists a crystalline waterproofing admixture section, but that section is not in the package and no below-grade membrane is named.",
+   "question": "Please confirm the below-grade waterproofing or dampproofing for the new ramp walls and footings, including the membrane or admixture, and issue the missing waterproofing section.",
+   "kind": "missing",
+   "trade": "Waterproofing / Concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "Section 03 05 15 – Crystalline Waterproofing Admixture",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 3,
+   "title": "Glass batt and painted sheathing removal has no method or disposal spec",
+   "detail": "The wall demolition legend requires the painted strand board sheathing, metal stud framing and glass batt insulation to be removed. The designated substances survey did not sample the painted sheathing or the batt insulation, and the demolition specification gives no method or disposal for these materials.",
+   "question": "Has the painted sheathing, paint on the metal framing, or the glass batt insulation been sampled? Please confirm the removal method and disposal route for these materials.",
+   "kind": "unclear",
+   "trade": "Demolition / Abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "GLASS BATT INSULATION TO BE DEMOLISHED AND REMOVED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 3,
+   "title": "Paint removal method on the stucco is not specified",
+   "detail": "The elevation calls for a mock-up of paint removal on the existing stucco, but no removal method is specified: no sandblasting, chemical, or water-blasting clause covers the stucco, and no test area is defined beyond the mock-up location.",
+   "question": "Please specify the paint removal method for the existing stucco and the mock-up size and location, and state whether the method must be accepted before the rest of the work.",
+   "kind": "missing",
+   "trade": "Painting / Abatement / Cladding",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "MOCK UP LOCATION FOR EXISTING STUCCO PAINT REMOVAL.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 3,
+   "title": "Pedestrian walkway and hoarding are required but not located",
+   "detail": "The temporary barriers section requires pedestrian walkways with roof and side covers, signs and electrical lighting, and protection over building entrances and exits. No plan shows where the walkway, hoarding or entrance protection goes, or the required size.",
+   "question": "Please issue the hoarding and pedestrian walkway plan showing locations, lengths and heights, and the entrance and exit protection.",
+   "kind": "missing",
+   "trade": "Temporary works",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 51,
+     "quote": "Erect and maintain pedestrian walkways including roof and side covers, complete with signs and electrical lighting as required by law.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 3,
+   "title": "No roof plan is provided for the scaffold bearing layout",
+   "detail": "The scaffolding section requires the shop drawings to show a roof plan with the scaffold area, bearing details and load paths on the existing roof. The drawing list contains no roof plan, and the roof is not shown on any sheet.",
+   "question": "Please issue a roof plan showing the roof structure, the roof membrane, and the areas and paths where the scaffold loads will bear.",
+   "kind": "missing",
+   "trade": "Scaffolding / Roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 87,
+     "quote": "Site plan and roof plan indicating location and dimension of area to be scaffolded",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 3,
+   "title": "Existing wood platforms are to remain with no protection responsibility",
+   "detail": "The location plan says the existing wood platforms are to remain, but they lie in the area of new ramp and excavation work. No protection, repair or reinstatement responsibility for these platforms is given to any trade.",
+   "question": "Which trade protects, repairs or rebuilds the existing wood platforms that are to remain near the excavation and new work, and what condition is required at completion?",
+   "kind": "unclear",
+   "trade": "General / Carpentry / Site",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "EXISTING WOOD PLATFORMS TO REMAIN.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 3,
+   "title": "Elevator work is assigned to a named firm with no scope on the drawings",
+   "detail": "The electrical general section hires a named elevator firm to do all elevator work. No elevator work is shown on the drawings for this envelope project, so the bidder cannot tell whether the elevator firm's work is within this contract or is a separate contract.",
+   "question": "Is any elevator work within this contract? If so, please issue its scope and drawings, and if not, confirm that the elevator firm is a separate contractor and the coordination responsibility.",
+   "kind": "unclear",
+   "trade": "Elevators / General",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 212,
+     "quote": "Hire the services of KONE Elevators & Escalators of Ottawa to do all work related to the elevators.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Site visit: unclear whether one of the two days satisfies the mandatory attendance",
+   "detail": "The bid instructions make the site visit mandatory and offer two dates, but do not say whether attending one day is enough or whether both days must be attended. Bids without a signed attendance sheet are rejected.",
+   "question": "Is attendance at either the 16 June or the 17 June site visit sufficient to meet the mandatory site visit requirement, or must the bidder attend both days?",
+   "kind": "unclear",
+   "trade": "General / Bid administration",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "There will be a site visit on 16 June 2026 and 17 June 2026 at 10:00 AM (ET).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Bid e-mail size limit conflicts with electronic bid and bid security routes",
+   "detail": "The bid must be sent by e-mail, but the e-mail limit is 10 MB including attachments and zip files are refused. The bid documents, drawings-based pricing and bid security may exceed that limit, and paper or e-bond security is offered as an alternative.",
+   "question": "How should a bid larger than 10 MB be submitted, for example through split e-mails or an upload link, and which route should be used for bid security?",
+   "kind": "unclear",
+   "trade": "General / Bid administration",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 15,
+     "quote": "The maximum e-mail message size including all file attachments must not exceed 10MB.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 15,
+     "quote": "Zip files or links to bid documents will not be accepted.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Subcontractor list is due with the bid in one place and 72 hours after closing in another",
+   "detail": "The bid instructions say the bidder must submit the names of subcontractors and suppliers, and failure to do so disqualifies the bid. The special conditions for the work give 72 hours after tender closing for the complete sub-trade list.",
+   "question": "Is the subcontractor and supplier list required with the bid at closing, or within 72 hours after closing? Please confirm the deadline and the level of detail required.",
+   "kind": "conflict",
+   "trade": "General / Bid administration",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 12,
+     "quote": "The Bidder must submit the names of Subcontractors and Suppliers for the part or parts of the Work listed.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "Submit no later than 72 hours after tender closing, a complete list of sub trades",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Divisions to be listed for subcontractors and suppliers are not identified",
+   "detail": "The appendix for the subcontractor and supplier list shows only two example divisions, one of which is architecture, with blank rows. The bidder cannot tell which divisions must be listed or whether own-forces work must also be declared.",
+   "question": "Which divisions of the work must have a named subcontractor or supplier listed, and must own-forces work be declared?",
+   "kind": "unclear",
+   "trade": "General / Bid administration",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 74,
+     "quote": "The Bidder must submit the list of Subcontractors and Suppliers for any division of the Work as listed in the table below.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "Building permit fees: contractor pays them, but it is unclear who applies for the permit",
+   "detail": "The general conditions require the contractor to tender the permit fee amount to the municipality before starting work, and the regulatory section makes the contractor apply for and pay permit fees. Neither section says who is the permit holder or who signs the application.",
+   "question": "Who applies for and holds the building permit, and does the contractor pay the full municipal permit fees, or only the fees the owner has agreed to pay?",
+   "kind": "unclear",
+   "trade": "General / Permits",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 25,
+     "quote": "Prior to the commencement of the Work at the site, the Contractor shall tender to a municipal authority an amount equal to all fees and charges that would be lawfully payable",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 35,
+     "quote": "Contractor shall apply for, obtain, and pay fees associated with permits, licenses, certificates, and approvals",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Builder's risk policy may exclude asbestos damage at a building with asbestos",
+   "detail": "The insurance annex allows the builder's risk policy to exclude loss or damage caused by asbestos, while the designated substances survey confirms asbestos in the stucco, caulking and roofing. The bidder cannot price the uninsured exposure without knowing whether the owner or the contractor carries that risk.",
+   "question": "Will the builder's risk policy cover asbestos-related loss and damage, and if the exclusion applies, who carries that exposure?",
+   "kind": "unclear",
+   "trade": "General / Insurance",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 79,
+     "quote": "The policy may exclude or be endorsed to exclude coverage for loss or damage caused by asbestos, fungi or spores, cyber and terrorism.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 4,
+   "title": "Security clearance level and timing are not stated for the crew",
+   "detail": "The bid instructions require a security clearance application and make the successful bidder's personnel meet the security requirement. The contract refers to a checklist, but the required screening level (reliability, confidential, or site access only) and the time to obtain it are not clearly stated.",
+   "question": "What personnel screening level applies to the crew and subcontractors, and how long will screening take before the crew can start on site?",
+   "kind": "unclear",
+   "trade": "General / Security",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "the Bidder must provide a completed Contract Security Program Application for Registration (AFR) form to be given further consideration in the procurement process.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 69,
+     "quote": "The security requirement (Annex “B” Security Requirement Check List (SRCL) and related clauses) applies",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 4,
+   "title": "After-hours escort cost has no estimated hours",
+   "detail": "Personnel must be escorted after normal working hours at the contractor's cost, charged at the security officer's average hourly rate with a minimum of 8 hours per late request. No estimate of after-hours or weekend hours is given, so the bidder cannot price the escort allowance.",
+   "question": "Please give an estimated number of after-hours and weekend work hours and the expected number of escort requests for each stage, so that the escort allowance can be priced.",
+   "kind": "missing",
+   "trade": "General / Security",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 16,
+     "quote": "Calculation of costs will be based on average hourly rate of security officer for minimum of 8 hours per day for late service request",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 4,
+   "title": "Number and duration of service shutdowns are not scheduled",
+   "detail": "Shutdowns of power, communications and other services need 72 hours' notice and an approved schedule. The drawings do not show which services are interrupted, how often, or for how long, so the bidder cannot price the after-hours work or standby crews.",
+   "question": "Please list each planned shutdown of power, communications, mechanical or fire services with its approximate date window, duration, and whether it must happen after hours.",
+   "kind": "missing",
+   "trade": "General / Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "Submit schedule for approval by Departmental Representative for any shut-down or closure of active service or facility including power and communications services.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 4,
+   "title": "Temporary power is capped at 30 A although temporary heat and tools are required",
+   "detail": "The owner provides temporary electricity only up to 230 V at 30 A for lighting and power tools. The contractor must provide temporary heating, hoists and other equipment, and the limit is not reconciled with the heater and equipment loads that will be needed.",
+   "question": "Can the 30 A temporary supply support the temporary heaters, hoists and tools needed for this work, or will a larger supply or a generator be provided by the owner or by the contractor?",
+   "kind": "conflict",
+   "trade": "Temporary electrical / Temporary heat",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 42,
+     "quote": "Departmental Representative will provide for temporary electricity for lighting and operating of power tools during construction to a maximum supply of 230 volts 30 amps.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 4,
+   "title": "Storage, staging and parking areas are required but not designated",
+   "detail": "The summary of work requires temporary structures, equipment and storage to be located in designated areas and the contractor to obtain and pay for any additional storage or work areas. The drawings and the bid documents do not designate any storage, staging or parking area.",
+   "question": "Please designate the storage, staging, laydown and parking areas on site, and state whether any additional off-site storage must be found and paid for by the contractor.",
+   "kind": "unclear",
+   "trade": "General / Site logistics",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "Locate all temporary structures, equipment, storage, etc. to the designated areas.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 4,
+   "title": "Owner occupancy during the work has no phasing plan",
+   "detail": "The owner occupies the building for the whole construction period and the contractor must cooperate in scheduling operations. No phasing or sequence drawing shows which parts of the building and entrance remain in use at each stage.",
+   "question": "Please issue a phasing plan showing which building areas and entrances remain occupied at each stage, and the working boundaries the contractor must keep to.",
+   "kind": "missing",
+   "trade": "General / Phasing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "Owner will occupy premises during entire construction period for execution of normal operations.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 4,
+   "title": "Main entrance access during the work is not defined",
+   "detail": "The work limits remove the main entrance doors and rebuild the entrance ramp and landing. The contractor must obtain approval for regular means of access during construction, but no alternate entrance or access route is shown for occupants and for the public.",
+   "question": "How will building occupants and the public enter the building during the main entrance work, and what alternate entrance, route and duration must the contractor provide?",
+   "kind": "unclear",
+   "trade": "General / Access",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 15,
+     "quote": "Obtain approval of Departmental Representative for regular means of access during the construction period.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "E10 EXISTING BURIED UTILITY TUNNEL, TO REMAIN.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 4,
+   "title": "Buried utility tunnel near the entrance ramp has no location or clearance",
+   "detail": "A buried utility tunnel runs beside the entrance ramp work and is to remain, but its location, depth, clearance to the new excavation and protection requirements are not dimensioned on any drawing.",
+   "question": "Please give the location, depth and clearance of the buried utility tunnel relative to the new ramp foundations and excavation, and the protection required during the excavation.",
+   "kind": "missing",
+   "trade": "Excavation / Utilities",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "E10 EXISTING BURIED UTILITY TUNNEL, TO REMAIN.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 11,
+     "quote": "E9 EXISTING BURIED UTILITY TUNNEL.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 4,
+   "title": "Buried electrical duct bank location is assumed",
+   "detail": "The structural plan marks the buried electrical duct bank as an assumed location and asks the contractor to take extreme care when excavating west of the entry slab. No survey or utility locate is in the package, so the bidder cannot price the excavation risk or hand-digging needed.",
+   "question": "Will the owner provide a utility locate or survey of the buried electrical duct bank before bid, and who is responsible for locating and protecting it?",
+   "kind": "missing",
+   "trade": "Excavation / Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "EXISTING BURIED ELECTRICAL DUCT BANK (LOCATION ASSUMED).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 4,
+   "title": "Pricing detail required in the bid is not defined",
+   "detail": "The bid asks for the total bid amount only, but the general instructions require a bid with 'all requested pricing details' that permits a complete evaluation. No pricing form, breakdown, unit rate table or allowance schedule is attached.",
+   "question": "What pricing detail is required with the bid: a total only, a breakdown by division, unit rates, or allowances? Please issue the pricing form.",
+   "kind": "missing",
+   "trade": "General / Bid administration",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 15,
+     "quote": "including all requested pricing details, that will permit a complete evaluation in accordance with the criteria set out in the bid solicitation",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 71,
+     "quote": "excluding Applicable Taxe(s).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 4,
+   "title": "Taxes: bid excludes applicable taxes but contractor is liable for provincial tax",
+   "detail": "The bid amount is stated excluding applicable taxes, but the general conditions say the contractor cannot use the federal exemptions and must pay provincial sales tax on taxable goods and services used in the work, including material incorporated in the building.",
+   "question": "Should the bid price include the provincial sales tax and any tax payable on materials incorporated into the building, or is it excluded as the bid form states?",
+   "kind": "conflict",
+   "trade": "General / Taxes",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 71,
+     "quote": "excluding Applicable Taxe(s).",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 25,
+     "quote": "The Contractor is not entitled to use Canada’s exemptions from any tax",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 4,
+   "title": "No price escalation applies over a 36-week construction period",
+   "detail": "The general conditions state that the contract amount is not adjusted for changes in the cost of labour, plant, material or wages. The bidder must carry all escalation risk over the construction period, which the contract fixes at 36 weeks.",
+   "question": "Please confirm that the bid is fixed with no escalation adjustment for labour, material or wage changes during the construction period, or state any exceptions.",
+   "kind": "unclear",
+   "trade": "General / Pricing risk",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 39,
+     "quote": "The Contract Amount shall not be increased nor decreased by reason of any increase or decrease in the cost of the Work that is brought about by an increase or decrease in the cost of labour, Plant, Material or any wage adjustment.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 4,
+   "title": "Late completion damages have no daily rate or cap",
+   "detail": "If the work is late, the contractor pays the owner's salaries, wages, travel, lost use of the work and other damages. No daily rate, cap or estimate is given, so the bidder cannot assess its exposure or price it.",
+   "question": "Please state the liquidated damages or late completion charge as a daily rate, or give an estimate of the owner's daily costs of delay, and confirm any cap.",
+   "kind": "missing",
+   "trade": "General / Contract risk",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 44,
+     "quote": "all salaries, wages and travelling expenses incurred by Canada in respect of persons overseeing the performance of the Work during the period of delay;",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 4,
+   "title": "Qualification submittals are due before contract signing, not stated for the bid",
+   "detail": "The concrete restoration section requires a list of three similar jobs from the past five years before the contract is signed, and the installer must be approved by the manufacturer. The bid instructions do not say whether these are due with the bid or only before award.",
+   "question": "Are the project-reference lists and manufacturer approvals required with the bid, or only before contract signing? Please confirm the due date for each qualification submittal.",
+   "kind": "unclear",
+   "trade": "Concrete Restoration / General",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 103,
+     "quote": "Submit a list of 3 jobs of a similar nature that the Contractor has completed within the previous 5 years, before signing of contract",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 4,
+   "title": "Backfill testing is assigned to the general contractor with no payer",
+   "detail": "The earthworks section requires the general contractor to provide testing and inspection of backfill material and compaction by a qualified laboratory. It does not say whether the owner pays for this testing as it does for concrete, or whether the contractor pays.",
+   "question": "Who engages and pays the testing laboratory for backfill material and compaction, the contractor or the owner?",
+   "kind": "unclear",
+   "trade": "Earthworks / Testing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 262,
+     "quote": "The General Contractor shall provide testing and inspection services by a qualified testing laboratory for backfill material and compaction.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 4,
+   "title": "Roof was excluded from the hazardous materials survey but roof work is in scope",
+   "detail": "The designated substances survey states that a roof assessment was not included, and it lists roofing materials as suspected asbestos. The ladder and roof penetration work reaches the roof, but no roof material sampling is in the package.",
+   "question": "Will the roof be sampled for asbestos before bid, or should the bidder allow for abatement and testing of the roof membrane and roof penetrations?",
+   "kind": "missing",
+   "trade": "Abatement / Roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 293,
+     "quote": "A roof assessment was not included as part of this survey.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 4,
+   "title": "Laboratory entry and occupied research areas are mentioned without a scope",
+   "detail": "The health and safety section requires a laboratory safety orientation if entry to a laboratory is needed. The building is an occupied research facility, but the drawings do not show whether any work enters laboratories or affects research equipment.",
+   "question": "Does any of the work require entry to laboratories or work near research equipment? If so, which rooms, and what orientation and dust or vibration controls apply?",
+   "kind": "unclear",
+   "trade": "General / Health and safety",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 32,
+     "quote": "If entry to a laboratory is required as part of the work of the Contractor, a safety orientation shall be provided to all his employees",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 4,
+   "title": "Owner-supplied products are referred to but none are listed",
+   "detail": "The common product requirements refer to products supplied by the owner and say the owner pays their transport. No list of owner-supplied materials or equipment is given, so the bidder cannot tell whether any material is provided free.",
+   "question": "Does the owner supply any materials or equipment for this work? If so, please list each item, its quantity, its delivery point and its handling responsibility.",
+   "kind": "missing",
+   "trade": "General / Procurement",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "Transportation cost of products supplied by Owner will be paid for by Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "turn": 4,
+   "title": "Designated substances list must be given to subcontractors, but the bid process does not say when",
+   "detail": "The regulatory section makes the general contractor responsible for ensuring every prospective subcontractor has received the list of designated substances. It is not stated whether this must happen before the bid is submitted, which affects which subcontractors can price the abatement and cladding.",
+   "question": "Must the designated substances list be issued to each prospective subcontractor before bid closing, and how will the owner confirm that each subcontractor has received it?",
+   "kind": "unclear",
+   "trade": "General / Health and safety",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 18,
+     "quote": "It is the responsibility of the General Contractor to ensure that each prospective sub-contractor for this project has received a copy of the above list.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "turn": 5,
+   "title": "No pre-construction condition survey is assigned to a party",
+   "detail": "The earthworks section requires a condition survey of existing structures, paving and other features before work starts, but does not say who performs it, who records it, or whether photos are required. The as-found images are not a measured condition record.",
+   "question": "Who carries out the pre-construction condition survey of the building walls, the paving and the adjacent features, and will the owner accept the as-found photos as the baseline record?",
+   "kind": "unclear",
+   "trade": "General / Condition survey",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 262,
+     "quote": "Before commencing work, conduct, with Departmental Representative condition survey of existing structures",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "turn": 5,
+   "title": "Existing doors and windows to remain have no condition or repair scope",
+   "detail": "The elevations say the existing exterior doors, frames and windows are to remain, and that the window sill flashing is removed. Nothing says whether the retained windows and doors are to be checked, sealed, repaired or replaced, or who is responsible for leaks at them.",
+   "question": "Are the retained exterior doors, frames and windows to be inspected and repaired or replaced within this contract? If repaired, what is the scope, and who is responsible for any leak after the new cladding is installed?",
+   "kind": "missing",
+   "trade": "Glazing / Doors / Cladding",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "E1 EXISTING EXTERIOR DOOR & FRAME, TO REMAIN.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "E2 EXISTING EXTERIOR WINDOW, TO REMAIN.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "turn": 5,
+   "title": "Existing metal parapet flashing is to remain with no condition or tie-in detail",
+   "detail": "The elevations keep the existing metal parapet flashing, but the new stucco and insulation are applied up to it. No detail shows how the new system ties into the old flashing, and no repair or replacement scope is given for it.",
+   "question": "Please confirm the condition the existing metal parapet flashing must be in at completion, and whether any repair, replacement or new tie-in flashing is included in this contract.",
+   "kind": "missing",
+   "trade": "Sheet metal / Cladding",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "E3 EXISTING METAL PARAPET FLASHING, TO REMAIN.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "turn": 5,
+   "title": "Existing gas pipe and its guard are kept, but no gas work or shutdown is defined",
+   "detail": "The entrance elevation keeps an existing gas pipe with its protective steel guard. The package gives no gas utility notice, no isolation or purge requirement, and no protection detail for the pipe during ramp excavation and cladding work.",
+   "question": "Who notifies the gas utility, who protects the gas pipe and guard during excavation and cladding, and is any gas isolation or shutdown needed?",
+   "kind": "missing",
+   "trade": "Gas / General / Excavation",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "E5 EXISTING GAS PIPE AND PROTECTIVE STEEL GUARD, TO REMAIN.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "turn": 5,
+   "title": "Fire alarm bypass for mechanical work is charged to the contractor with no procedure",
+   "detail": "The mechanical general notes make the contractor pay all costs of fire alarm bypass for mechanical work, and the fire protection section requires authorization before any system is shut down or left inactive at day's end. No bypass procedure, duration or fire watch requirement is given.",
+   "question": "Please give the fire alarm and fire protection bypass procedure for the mechanical tie-ins, the maximum bypass duration allowed, and who performs and monitors the bypass.",
+   "kind": "missing",
+   "trade": "Fire alarm / Mechanical / General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 29,
+     "quote": "CONTRACTOR TO PAY ALL COSTS ASSOCIATED WITH FIRE ALARM BYPASS",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 19,
+     "quote": "Do not leave fire protection or alarm systems inactive at the end of a working day without notification and authorization",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "turn": 5,
+   "title": "Whether existing building heating and ventilation stay running is not decided",
+   "detail": "The temporary works section allows the permanent heating and ventilating system to be used when available, but only on conditions to be agreed after award. The bidder cannot tell whether to price temporary heat for the whole work period or whether the building system will heat and ventilate the work.",
+   "question": "Will the building heating and ventilation system be kept in service for the work, and on what conditions? If not, please confirm that the contractor must supply temporary heat and ventilation for the full period.",
+   "kind": "unclear",
+   "trade": "Mechanical / Temporary heat",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 43,
+     "quote": "Permanent heating, ventilating, and air conditioning system of building, may be used when available.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "turn": 5,
+   "title": "Salvaged signage and disposal bin have no removal or storage scope",
+   "detail": "The elevations say the wall-mounted signage and the wall disposal bin are to be removed, salvaged and reinstalled. The salvage schedule does not list them, and no storage location or condition record is given for them.",
+   "question": "Who removes, stores and reinstalls the wall-mounted signage and the wall disposal bin, and where will the owner store them while the cladding is replaced?",
+   "kind": "unclear",
+   "trade": "General / Salvage",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "E4 SALVAGED WALL MOUNTED SIGNAGE TO BE REINSTALLED AT SIMILAR LOCATION.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 102,
+     "quote": "Items salvaged by Contractor and retained by Owner include, but are not limited to:",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "turn": 5,
+   "title": "Waste container and chute locations are to be agreed but not designated",
+   "detail": "The fire and safety section requires the contractor to consult on a safe location for waste containers and the arrangement of chutes before bringing containers on site. No waste bin, chute or hoist location is shown on the drawings, so the site set-up cannot be priced.",
+   "question": "Please designate the locations for the waste containers, the debris chute or hoist, and the recycling bins, and confirm the access route for the waste haulers.",
+   "kind": "missing",
+   "trade": "General / Waste",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 20,
+     "quote": "Consult with the Departmental Representative to determine an acceptable safe location for any containers and the arrangement of chutes etc.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "turn": 5,
+   "title": "Hoist or crane supplier, location and cost split are not defined",
+   "detail": "The construction facilities section requires the contractor to provide hoists and cranes for moving workers, materials and equipment, and to make financial arrangements with subcontractors for their use. The crane or hoist type, lift capacity, set-up location and lifting zone are not given.",
+   "question": "Please state the hoist or crane needed for the ramp, the entrance canopy and the roof ladders, the set-up location, and whether the owner allows its use over the building entrance and the roof.",
+   "kind": "missing",
+   "trade": "General / Lifting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 45,
+     "quote": "Provide, operate and maintain hoists cranes required for moving of workers, materials and equipment.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "turn": 5,
+   "title": "Scaffold erector is required to be a named single-source firm",
+   "detail": "The scaffolding section requires the general contractor to engage a qualified scaffold erection company and to use equipment from a single source. No erector is named or pre-qualified, and the scaffold shop drawings must be sealed by an engineer.",
+   "question": "Is the scaffold erector pre-approved or named by the owner, and what qualification must the bidder provide for the scaffold erection company and its engineer?",
+   "kind": "unclear",
+   "trade": "Scaffolding",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 88,
+     "quote": "The General Contractor will contract with a qualified scaffold erection company, specializing in this field.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "turn": 5,
+   "title": "Licensed asbestos abatement contractor and exposure control plan are not required",
+   "detail": "The survey says an Asbestos Exposure Control Plan must be developed before any work disturbing asbestos-containing material. The specification requires no licensed abatement contractor, no abatement plan, and no certificate of competence, so the bidder cannot tell who must do the asbestos work.",
+   "question": "Must the asbestos abatement be done by a licensed abatement contractor, and must the bid include the Asbestos Exposure Control Plan and worker training records?",
+   "kind": "missing",
+   "trade": "Abatement",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 301,
+     "quote": "Before undertaking any work activity that involves asbestos-containing materials, an Asbestos Exposure Control Plan shall be developed",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "turn": 5,
+   "title": "Clearance air testing after abatement is not assigned",
+   "detail": "The survey gives the exposure limit for airborne asbestos and says work procedures must hold workers below it, but it does not require post-abatement clearance air sampling or say who performs it before the new cladding is installed over the work area.",
+   "question": "Who carries out clearance air sampling after the asbestos and lead removal, and must the new cladding wait for the clearance result?",
+   "kind": "missing",
+   "trade": "Abatement / Testing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 301,
+     "quote": "Work procedures and personal protective equipment must be used to ensure that workers are not exposed to airborne asbestos levels that exceed this TWAEL.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "turn": 5,
+   "title": "Interior furniture and equipment near the work are to be protected but not moved",
+   "detail": "The temporary barriers section requires protection of finished building finishes, furniture and equipment during the work. It does not say who moves the furniture and equipment out of the way at the entrance and vestibule, or who stores it.",
+   "question": "Who moves, covers and stores the furniture and equipment in the lobby, vestibule and adjacent rooms, and will the owner clear these areas before each stage?",
+   "kind": "unclear",
+   "trade": "General / Protection",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 52,
+     "quote": "Provide protection for finished and partially finished building finishes, furniture and equipment during performance of Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "turn": 5,
+   "title": "Concrete truck access and road load limits are not defined",
+   "detail": "The construction facilities section requires the contractor to verify the road load limits and repair any road damage caused by its operations. The ramp concrete placement requires concrete trucks and a pump on site, but no access route or load limit is stated.",
+   "question": "What truck and pump access route is allowed to the ramp and entrance, and are there load limits on the roads or service lanes the trucks must use?",
+   "kind": "missing",
+   "trade": "Concrete / General",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 46,
+     "quote": "Verify adequacy of existing roads and allowable load limit on these roads. Contractor: responsible for repair of damage to roads caused by construction operations.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "turn": 5,
+   "title": "Snow removal is required during the work but has no defined area",
+   "detail": "The construction facilities section requires the contractor to provide snow removal during the period of work. The areas to be cleared, the snow storage location and the access that must be kept open for the owner and fire department are not defined.",
+   "question": "Which areas must the contractor keep clear of snow, where may cleared snow be stored, and what access must be kept open at the entrance and fire routes in winter?",
+   "kind": "missing",
+   "trade": "General / Site",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 47,
+     "quote": "Provide snow removal during period of Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "turn": 5,
+   "title": "Trees and plants to remain are not identified on the drawings",
+   "detail": "The temporary barriers section requires barriers around trees and plants designated to remain, and the earthworks section requires existing trees to be protected. The drawings do not show which trees and plants are designated, so protection cannot be priced or located.",
+   "question": "Please mark the trees, shrubs and plants to remain on the site plan, and state the protection required for each.",
+   "kind": "missing",
+   "trade": "Landscaping / Site protection",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 52,
+     "quote": "Provide barriers around trees and plants designated to remain.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 263,
+     "quote": "Unless otherwise indicated or located in an area to be occupied by new construction, protect existing trees from damage.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "turn": 5,
+   "title": "Overhead clearance and fire route access during scaffold and crane work is required",
+   "detail": "The temporary barriers section requires access for emergency response vehicles and overhead clearances. The scaffold, crane and canopy work near the entrance may reduce these clearances, and no fire route plan or height limit is given.",
+   "question": "What overhead clearance and fire route must be kept for emergency vehicles during the scaffold and crane work, and has the Fire Commissioner's office reviewed the access plan?",
+   "kind": "missing",
+   "trade": "General / Fire access",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 52,
+     "quote": "Maintain access to property including overhead clearances for use by emergency response vehicles.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "turn": 5,
+   "title": "Existing roof membrane to remain has no protection responsibility",
+   "detail": "The roof ladder details keep the existing roofing membrane in place, and the ladder anchors, knife plates and roof penetrations pass through it. No section says who protects the membrane during the anchor work or who repairs and warrants the penetrations.",
+   "question": "Who protects the existing roofing membrane during the ladder anchor and knife-plate work, and who repairs and warrants the membrane at the penetrations?",
+   "kind": "missing",
+   "trade": "Roofing / Metals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "E3 EXISTING ROOFING MEMBRANE, TO REMAIN.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "turn": 5,
+   "title": "NRC instruments and panels to remain are not protected or defined",
+   "detail": "The elevation notes keep an existing NRC instrument and an existing panel in place next to the work. No protection method, relocation rule or owner contact is given for these items during the cladding and excavation work.",
+   "question": "Please identify the owner's instrument and panel to remain, state the protection required, and confirm who relocates them if the cladding or excavation requires it.",
+   "kind": "missing",
+   "trade": "General / Electrical / Instrumentation",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "E28 EXISTING NRC INSTRUMENT TO REMAIN.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "E30 EXISTING PANEL TO REMAIN.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "turn": 5,
+   "title": "Refrigerant lines and power cables to live condensers must stay in service",
+   "detail": "The elevations keep wall-mounted refrigerant lines and power cables serving the existing condensers. Refrigerant and live power must not be damaged during the cladding work, and no isolation, pump-down or protection procedure is given.",
+   "question": "Are the condensers to stay running during the work? If so, please give the protection for the refrigerant lines and power cables, and who isolates or reconnects them if needed.",
+   "kind": "missing",
+   "trade": "Mechanical / Electrical / Refrigeration",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "E3 EXISTING WALL-MOUNTED REFRIGERANT LINES AND POWER CABLES TO EXISTING CONDENSERS, TO REMAIN.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "turn": 5,
+   "title": "Terrazzo patching requires an original installer or a named specialist",
+   "detail": "The selective demolition section requires the original installer to patch damaged terrazzo if possible, and otherwise a recognized specialist firm. The lobby terrazzo is to remain, but no original installer is identified and no specialist firm is named.",
+   "question": "Can the original terrazzo installer be identified for the lobby terrazzo patching, and if not, which specialist firm is to be used?",
+   "kind": "missing",
+   "trade": "Terrazzo / Flooring",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 92,
+     "quote": "Engage another recognized experienced and specialized firm where it is not possible to retain original installer",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "turn": 5,
+   "title": "Telephone outlets and backboard must stay in service during removal",
+   "detail": "The electrical demolition section requires removal of telephone outlets and sub-backboards, but also requires telephone service and the main terminal backboard to be maintained. No telecom contractor is named and no telephone shutdown or transfer is scheduled.",
+   "question": "Who disconnects and relocates the telephone outlets and sub-backboards, who maintains the telephone service during the work, and who is the telecom provider?",
+   "kind": "missing",
+   "trade": "Telecom / Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 222,
+     "quote": "maintain telephone service and main terminal backboard as is.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "turn": 5,
+   "title": "Electrical circuits and feeders must be maintained while demolition proceeds",
+   "detail": "The electrical demolition section requires circuits and panel feeders to be disconnected while electrical service and the main distribution panel stay as they are. The sequence of circuit isolation and the locations where service must stay live are not shown.",
+   "question": "Please show which circuits and feeders must stay live during each stage and which may be isolated, and who issues the isolation and lockout permits?",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 221,
+     "quote": "Disconnect electrical circuits and panel feeders; maintain electrical service and main distribution panel as is, ready for subsequent Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 124,
+   "turn": 5,
+   "title": "Topsoil is both to be stockpiled and to be disposed of off site",
+   "detail": "The earthworks section allows topsoil to be stockpiled without covering it, but also requires the topsoil to be disposed of off site. The landscaping section requires unused topsoil to be disposed of responsibly and not used as landfill, with no stockpile location.",
+   "question": "Will the stripped topsoil be stockpiled on site for reuse in the landscaping, or disposed of off site? If stockpiled, where, and who pays for trucking if it is removed?",
+   "kind": "conflict",
+   "trade": "Earthworks / Landscaping",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 263,
+     "quote": "Dispose of topsoil off site.",
+     "state": "other page"
+    },
+    {
+     "file": 1,
+     "page": 268,
+     "quote": "Disposal of unused topsoil is to be in an environmentally responsible manner but not used as landfill.",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

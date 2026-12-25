@@ -18,6 +18,8 @@ DATA = Path(__file__).resolve().parent.parent / "data"
 LISTS = ("sonnet", "haiku", "blind")
 KINDS = ("conflict", "missing", "unclear")
 DEPTHS = (10, 20, 40)
+# The reader, Claude Sonnet 5.6, has training data up to October 2026.
+AFTER_TRAINING = "2026-11-01"
 
 
 def load(path: Path):
@@ -94,6 +96,7 @@ def tender(row: dict) -> dict:
         "title": row["title"],
         "labels": Counter(label["about"] for label in labels.values()),
         "gaps": {q: labels[q]["kind"] for q in gaps},
+        "late": {q["id"] for q in load(DATA / "questions" / f"{ref}.json") if q["date"] >= AFTER_TRAINING},
         "hits": {k: {q: hits[k].get(q, []) for q in gaps} for k in LISTS},
         "named": {k: {q: named[k].get(q, []) for q in gaps} for k in LISTS},
         "items": {k: len(lists[k]["items"]) for k in LISTS},
@@ -168,6 +171,10 @@ def coverage(tenders: list[dict]) -> dict:
         "labels": dict(sum((t["labels"] for t in tenders), Counter())),
         "gaps": table(pairs),
         "kinds": {kind: table([(t, q) for t, q in pairs if t["gaps"][q] == kind]) for kind in KINDS},
+        "dates": {
+            "before": table([(t, q) for t, q in pairs if q not in t["late"]]),
+            "after": table([(t, q) for t, q in pairs if q in t["late"]]),
+        },
         "intervals": {
             f"{how} {k}": interval(
                 tenders,
@@ -262,9 +269,9 @@ def main() -> None:
     (DATA / "results.json").write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n")
     for name, c in result["coverage"].items():
         print(f"\n{name}: {result['tenders'][name]} tenders, {c['questions']} questions {c['labels']}")
-        for part, row in [("all", c["gaps"]), *c["kinds"].items()]:
+        for part, row in [("all", c["gaps"]), *c["kinds"].items(), *c["dates"].items()]:
             for how in ("hits", "named"):
-                x, n = row[how], row["questions"]
+                x, n = row[how], row["questions"] or 1
                 print(
                     f"  {part:9}{how:6}{n:4}  read {x['sonnet']:3} {x['sonnet'] / n:4.0%}  small {x['haiku']:3} {x['haiku'] / n:4.0%}"
                     f"  not read {x['blind']:3} {x['blind'] / n:4.0%}  both {x['both']} only read {x['only_read']}"

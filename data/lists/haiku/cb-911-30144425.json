@@ -1,0 +1,2593 @@
+{
+ "model": "claude-haiku-5-5",
+ "files": [
+  "30008580 - ITT.pdf",
+  "30008580 - PLANS (ENG-FR).pdf",
+  "30008580 - Specs.pdf"
+ ],
+ "cost_usd": 1.2298,
+ "seconds": 614,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Contaminated sediment dredging quantity is a placeholder in the spec",
+   "detail": "Section 35 20 23 gives the estimate as 'XXX m3mp', while the bid price form and section 01 29 00 use 515 m3mp. The bidder cannot confirm the quantity used to price Item 4.1.",
+   "question": "Section 35 20 23, clause 1.14, reads 'approximately XXX m3mp'. Please confirm the estimated contaminated sediment quantity to price, and confirm it is the 515 m3mp shown in Appendix 1, Item 4.1.",
+   "kind": "missing",
+   "trade": "Dredging",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 209,
+     "quote": "approximately XXX m3mp",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 63,
+     "quote": "Contaminated Sediments m3mp 515",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 14,
+     "quote": "approximately 515 m3 measured in situ",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Dredge limits, grade and containment are not drawn",
+   "detail": "Section 01 29 00 says the dredge area is defined by limits and depths 'indicated on drawings', and the spec requires a turbidity curtain and floating boom. No plan shows the dredge limits, the grade, the side slopes or the curtain and boom locations.",
+   "question": "Please issue a plan showing the dredge limits, the grade elevation, the 3H:1V side slopes, and the location and length of the turbidity curtain and floating boom.",
+   "kind": "missing",
+   "trade": "Dredging / marine",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 15,
+     "quote": "The dredging area is defined by the lateral limits and depth levels indicated on drawings",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Slabs over cribs: precast or cast-in-place is not settled",
+   "detail": "Drawings label the crib slab as precast in one place and cast-in-place in another. Note 22 makes the joists conditional on precast slabs, and spec 03 20 00 mentions macrofibres only if precast slabs are used.",
+   "question": "Are the slabs over the cribs precast (to section 03 41 00) or cast-in-place? If the choice is the contractor's, please confirm that the anchors and joists shown for each option are to be priced.",
+   "kind": "unclear",
+   "trade": "Concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 21,
+     "quote": "DALLE PRÉFAB. 200 mm",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "SI PRÉFABRIQUÉES.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 126,
+     "quote": "if Contractor use precast slabs (cribs)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Number of lightpost concrete bases: 4 on one sheet, 6 on another",
+   "detail": "Sheet 22 counts four lightpost bases and sheet 23 counts six, both on the same wharf layout.",
+   "question": "How many lightpost concrete bases are to be built or reinstalled: four or six? Please confirm the count and the locations.",
+   "kind": "conflict",
+   "trade": "Concrete / electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "(4) BASE DE BÉTON POUR LAMPADAIRE",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 23,
+     "quote": "(6) BASE EN BÉTON",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Wheelguard block spacing given as 1400, 1500 and 1600 mm",
+   "detail": "Three drawings give three different centre-to-centre spacings for the 75x254x600 wheelguard blocks, and the spec gives 1500 mm.",
+   "question": "What is the centre-to-centre spacing of the wheelguard blocks, 1400, 1500 or 1600 mm, for the new cribs?",
+   "kind": "conflict",
+   "trade": "Timber cribwork",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 14,
+     "quote": "1400 c/c",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 25,
+     "quote": "1500 c/c",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 25,
+     "quote": "1600C/C",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 190,
+     "quote": "placed at every 1 500 mm on center",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Ballast floor: untreated logs in the spec, 254x254 timber on drawings",
+   "detail": "The spec calls for a ballast platform of 200 to 250 mm diameter untreated logs. The drawings show a 254x254 ballast floor.",
+   "question": "Is the ballast floor made of untreated 200 to 250 mm logs (spec 31 53 13) or 254x254 timber (drawings)? Please confirm the material and treatment.",
+   "kind": "conflict",
+   "trade": "Timber cribwork",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 188,
+     "quote": "200 to 250 mm diameter logs, untreated",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 21,
+     "quote": "PLANCHER DE CHARGE 254 x254",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Ballast stone quantity to fill the cribs is not stated",
+   "detail": "DFO will supply a 2,500 t stockpile of 300–400 mm ballast stone, and the contractor supplies any shortfall. No drawing or bid item gives the ballast volume needed to fill the cribs.",
+   "question": "What total volume of ballast stone must the contractor place, and how much of the 2,500 t stockpile will DFO make available? Please state the volume to price for any shortfall.",
+   "kind": "missing",
+   "trade": "Timber cribwork / marine",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 15,
+     "quote": "has a stockpile of 2,500 metric tons",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Mechanical and drift bolt diameter: 24 mm on drawings, 25 mm in spec",
+   "detail": "The drawings specify 24 mm drift pins and M24 bolts, while spec 31 53 13 gives 25 mm bolts and drift bolts.",
+   "question": "Should the drift bolts and mechanical bolts be 24 mm (drawings) or 25 mm (spec 31 53 13)?",
+   "kind": "conflict",
+   "trade": "Timber cribwork",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 25,
+     "quote": "B.P.P. 24Ø x 470mm GALV. D.P.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 187,
+     "quote": "using a machine bolt, 25 mm in diameter",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Ladder and sheathing lag screw sizes differ between spec and drawings",
+   "detail": "Spec 31 53 13 gives 19 mm lag screws for the ladder. The ladder and sheathing details show M20 and M16 lag screws.",
+   "question": "What diameter and length of lag screw should be used for the ladder and for the sheathing: 19 mm per spec, M20 per the ladder detail, or M16 per the sheathing detail?",
+   "kind": "conflict",
+   "trade": "Timber cribwork",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 190,
+     "quote": "using 19 mm diameter lag screw",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 25,
+     "quote": "TIRE-FOND M20 x 450 mm LAGSCREW",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 26,
+     "quote": "TIRE FOND M20 x 250 mm",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Timber preservative: ACC in Annex B, CCA in spec 06 05 73",
+   "detail": "Annex B says the cribs are ACC-treated, while spec section 06 05 73 specifies water-soluble CCA at 24 kg/m3.",
+   "question": "Which preservative applies to the cribs and protection wall: CCA (spec 06 05 73) or ACC (Annex B)? Please confirm the retention and treatment.",
+   "kind": "conflict",
+   "trade": "Timber supply",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 70,
+     "quote": "ACC-treated timber crib wharves",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 149,
+     "quote": "Water-soluble CCA (Chromated copper arsenate )",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Protection wall: new in spec, existing on drawings",
+   "detail": "Spec 01 11 01 asks the contractor to supply materials for a new protection wall in CCA wood. The plan shows the wooden protection wall as existing, and no new wall is drawn.",
+   "question": "Is a new timber protection wall to be built, or is the existing wooden protection wall to be preserved? If new, please provide its location, length and section.",
+   "kind": "conflict",
+   "trade": "Timber cribwork",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "a protection wall with CCA treated wood",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 18,
+     "quote": "MURET DE PROTECTION EN BOIS EXISTANT / WOODEN PROTECTION WALL",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "New armour stone: no quantity, source or bid item",
+   "detail": "The drawings show new stone protection, but Appendix 1 has no armour stone line and the spec's stone production section covers 300–400 mm ballast stone only. Some drawings show recovered stone.",
+   "question": "What volume of new stone protection is required, where does it come from (recovered or quarried), and under which bid item is it priced?",
+   "kind": "missing",
+   "trade": "Marine / stone",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 18,
+     "quote": "NOUVEL ENROCHEMENT / NEW STONE PROTECTION",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 21,
+     "quote": "PIERRE 400 @ 800 kg RÉCUPÉRÉE",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 219,
+     "quote": "300-400mm ballast stone",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Sounding survey dates conflict between sheets",
+   "detail": "The sounding note on the existing-conditions plan gives 2025 survey dates, while the general layout and the demolition plans say the survey was in 2024.",
+   "question": "Which bathymetric survey date and source are correct for the seabed data on the drawings: April 4 and May 14, 2025, or April 27, 2024? Please confirm whether the current soundings are valid for the dredge and crib foundation quantities.",
+   "kind": "conflict",
+   "trade": "Survey / dredging",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "DATES DES SONDAGES: 2025-04-04 ET 2025-05-14",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "2024-04-27.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 15,
+     "quote": "DATE DU SONDAGE : 2024.04.27",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Chart datum benchmark: two different references used",
+   "detail": "The spec names benchmark M09L9012 at 2.740 m. The demolition and proposed plans use M09L9010 at 1.882 m, while the general layout uses M09L9012 at +2.741.",
+   "question": "Which benchmark and elevation define the project datum: M09L9012 at 2.740 m or M09L9010 at 1.882 m? Please confirm which benchmark the drawings were levelled from.",
+   "kind": "conflict",
+   "trade": "Survey",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 89,
+     "quote": "The elevation is 2.740 meters above chart datum.",
+     "state": "other page"
+    },
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "M09L9012 S.H.C. +2.741",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 15,
+     "quote": "M09L9010 S.H.C. 1.882",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "High water level used on sections: +1.14 m and +1.20 m",
+   "detail": "The spec gives H.H.W.L.T. as about +1.14 m. The demolition section 108 gives +1.20 m for the same level.",
+   "question": "Which high water elevation (+1.14 m or +1.20 m) governs the sections and the stone and crib levels?",
+   "kind": "conflict",
+   "trade": "Survey / marine",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 89,
+     "quote": "approximately + 1.14m",
+     "state": "other page"
+    },
+    {
+     "file": 2,
+     "page": 17,
+     "quote": "+1.20m",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Sea water shed shown as removed but still fed by a new cable",
+   "detail": "The existing plan says the shed no longer exists, but the notes add a new cable feed to the sea water shed.",
+   "question": "Is the sea water shed still to be fed? If not, should the new 3#6 feed cable be deleted from the price, or is the shed to be rebuilt?",
+   "kind": "conflict",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 29,
+     "quote": "CE CABANON N'EXISTE PLUS",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 30,
+     "quote": "POUR L'ALIMENTATION DU CABANON D'EAU DE MER.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Waste oil tank: preserve on demolition sheet, replace by others on electrical sheet",
+   "detail": "The demolition plan says to remove and preserve the waste oil tank. The electrical plan says to remove and replace it, by others.",
+   "question": "Is the waste oil tank to be removed and preserved by the contractor, or removed and replaced by others? Who supplies the replacement tank?",
+   "kind": "conflict",
+   "trade": "Demolition / mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 15,
+     "quote": "RÉSERVOIR HUILES USÉES À RETIRER ET CONSERVER",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 29,
+     "quote": "USED OIL TANK TO REMOVE AND REPLACE (BY OTHERS)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Lightpost conduit size: 100 mm on plan, 75 mm on base detail",
+   "detail": "The plan calls for a 100 mm PVC conduit to each lightpost. The lighting base detail shows a 75 mm conduit.",
+   "question": "Is the lightpost conduit 100 mm or 75 mm PVC, and does the same size apply to the pulling box connection?",
+   "kind": "conflict",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 32,
+     "quote": "(1) CONDUITS PVC Ø 100 mm :",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 31,
+     "quote": "CONDUIT PVC DE 75mm Ø",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Electrical panels PSS2 and PSS3 named but only PSS1 is drawn",
+   "detail": "The note calls for panels PSS1, PSS2 and PSS3, but the detail shows only PSS1 and no schedule, location or feeders for the other two.",
+   "question": "Are panels PSS2 and PSS3 required? If so, please provide their locations, schedules and feeders, since only PSS1 is drawn.",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "NOUVEAU PANNEAU DE DISTRIBUTION (PSS1/PSS2/PSS3)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "PSS1",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Wiring and appliances: budget allowance or lump sum?",
+   "detail": "The spec calls item 9.2 a budget allocation to be carried out on a controlled or lump-sum basis, but the bid form prices it as a single lump sum.",
+   "question": "Is item 9.2 Wiring and Appliances a fixed lump sum to be priced by the bidder, or a provisional budget to be paid on the owner's direction? If the latter, who issues the guidelines?",
+   "kind": "unclear",
+   "trade": "Electrical / plumbing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 18,
+     "quote": "is a budget allocation for the execution of electrical and plumbing work",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 63,
+     "quote": "9.2 Wiring and Appliances Lump sum 1",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Water service: no route, size or spec for the new line",
+   "detail": "The new potable water line is drawn at 19 mm polyethylene, but the existing crossing is a 50 mm conduit and no water route plan or water product specification is provided.",
+   "question": "Please provide the route, pipe size and material for the potable water line, and the spec section that governs it, since section 22 05 00 covers only general plumbing.",
+   "kind": "missing",
+   "trade": "Plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 29,
+     "quote": "PASSE DANS UN CONDUIT DE 50mm",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "CONDUITE EAU POTABLE EN POLYETHYLENE",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 150,
+     "quote": "COMMON WORK RESULTS FOR PLUMBING",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Future electrical shed slab is priced but not drawn",
+   "detail": "Section 01 29 00 includes a slab for a future electrical shed in the concrete slab item, but no drawing shows its location or size.",
+   "question": "Please provide the location, dimensions, thickness and reinforcement of the future electrical shed slab, or confirm that it is not to be built under this contract.",
+   "kind": "missing",
+   "trade": "Concrete",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 16,
+     "quote": "a slab for a future electrical shed",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Spec refers to a 'dolosse protection' sector that is not on the project",
+   "detail": "Section 02 41 16 asks the contractor to account for tides in the dolosse protection sector. No dolosse appear on the drawings or in the scope.",
+   "question": "Does the reference to dolosse protection in section 02 41 16 apply to this project? If not, please confirm that no dolosse work or removal is included.",
+   "kind": "unclear",
+   "trade": "Demolition / marine",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 114,
+     "quote": "in particular, in the sector of the dolosse protection.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 18,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Items to be removed and stored are not listed",
+   "detail": "Section 02 41 16 says to remove certain materials and equipment and store them where the Representative designates, but the list that follows is blank.",
+   "question": "Please provide the list of materials and equipment to be removed and stored (winch, lighting fixtures, posts, camera system, service stations, and so on) and the storage location.",
+   "kind": "missing",
+   "trade": "Demolition",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 114,
+     "quote": "Remove following materials and equipment and store in location designated by Departmental Representative",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 1,
+   "title": "Site office and reserved storage area are not shown on the plans",
+   "detail": "Section 01 52 00 requires the site offices within a reserved area 'as shown on the plans', but no plan shows that area or any laydown or stockpile area.",
+   "question": "Please show on a plan the reserved area for site offices, contractor storage and the stockpile of ballast stone, or confirm where they must be located.",
+   "kind": "missing",
+   "trade": "General / site",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 78,
+     "quote": "The site offices shall be located within reserved area as shown on the plans.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Granular compaction: 90% in spec 32 11 23, 98% on drawings",
+   "detail": "Spec 32 11 23 requires base material compacted to not less than 90% of maximum dry density. The drawings call for MG-56 and MG-20 compacted to 98%.",
+   "question": "Which compaction requirement governs the MG-20 and MG-56 layers under the wharf and approach: 90% (spec 32 11 23) or 98% (drawings)? Please confirm the density test and the layer thickness to price.",
+   "kind": "conflict",
+   "trade": "Earthworks / granular",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 198,
+     "quote": "Compact to density not less than 90% maximum dry density to ASTM D698.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 17,
+     "quote": "COMPACTE / COMPACTED 98%",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Concrete cover: 75 mm in spec, 50 mm on slab details",
+   "detail": "Spec 03 20 00 sets 75 mm cover unless otherwise indicated. The slab details show 50 mm cover.",
+   "question": "Is the reinforcement cover 75 mm (spec) or 50 mm (slab details) for the crib slabs and approach slabs? Please confirm whether the 50 mm is an intentional override.",
+   "kind": "conflict",
+   "trade": "Concrete",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 126,
+     "quote": "Concrete cover requirement of reinforcement is 75 mm, otherwise indicated.",
+     "state": "other page"
+    },
+    {
+     "file": 2,
+     "page": 27,
+     "quote": "50mm REC. COVER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Wheelguard fixing: spec uses 25 mm rods, drawing shows M24 rod",
+   "detail": "Spec 31 53 13 fixes the wheelguard with 25 mm threaded bars and chemical anchors. The wheelguard detail shows an M24 threaded rod with washer and nut.",
+   "question": "Should the wheelguard be fixed with 25 mm threaded bars (spec) or M24 threaded rods (drawing)?",
+   "kind": "conflict",
+   "trade": "Timber cribwork",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 190,
+     "quote": "using 25 mm diameter threaded bars",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 25,
+     "quote": "TIGE FILETÉE AVEC RONDELLE ET ÉCROU M24 x 775",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Wheelguard width: 254 mm in spec, 250 mm on section 205",
+   "detail": "Spec 31 53 13 calls for a 254 x 254 mm wheelguard. The new section 205 on the proposed-conditions sheet labels it 250 x 250.",
+   "question": "Is the wheelguard 254 x 254 mm (spec and typical details) or 250 x 250 mm (section 205)?",
+   "kind": "conflict",
+   "trade": "Timber cribwork",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 190,
+     "quote": "A wooden 254 mm x 254 mm wheel guard",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 21,
+     "quote": "250 x 250 WHEEL GUARD",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Ladder angle thickness: 12.7 mm in spec, 13 mm on ladder detail",
+   "detail": "Spec 31 53 13 gives the ladder angle as 152x89x12.7 mm. The ladder detail labels it L 152x89x13.",
+   "question": "Is the ladder angle 12.7 mm or 13 mm thick? Please confirm the section to order.",
+   "kind": "conflict",
+   "trade": "Metals / timber cribwork",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 189,
+     "quote": "2 L 152x 89 x 12.7 mm",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 25,
+     "quote": "L 152x89x13",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Ladder top: spec requires a handrail, drawing shows a crampon handhold",
+   "detail": "Spec 31 53 13 says a galvanized handrail is installed at the top of the ladder. The drawing shows only a 25 mm crampon handhold.",
+   "question": "Is a galvanized handrail required at the top of each ladder, and if so, what height and details? Or is the crampon handhold the only top fixing?",
+   "kind": "conflict",
+   "trade": "Metals",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 190,
+     "quote": "a galvanized handrails will be installed",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 26,
+     "quote": "CRAMPON Ø25mm x 1300mm HANDHOLD",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Plastic sheathing sizes differ between spec and drawings",
+   "detail": "Spec 31 53 13 gives the underwater sheathing as 54 x 254 mm nominal (37 x 203 mm in place). The drawings show 54 x 203 mm, and the above-water sheathing is 102 x 154 mm on the drawings against 103 x 154 mm in the spec.",
+   "question": "Please confirm the sheathing sizes to order, both underwater (54 x 203 or 54 x 254 mm) and above water (102 or 103 mm wide).",
+   "kind": "conflict",
+   "trade": "Timber cribwork / plastics",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 190,
+     "quote": "nominal 54 x 254mm (37 x 203mm in place)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 24,
+     "quote": "EMBOUVETÉ 54 x 203 mm",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Recycled plastic shims required on drawing, not in spec",
+   "detail": "A drawing note requires recycled plastic shims to level the stringers or crosstie. The spec does not address shims or their material.",
+   "question": "Please confirm that the shims are recycled plastic as the note requires, and that their supply and quantity are included in the crib work.",
+   "kind": "missing",
+   "trade": "Timber cribwork",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "USE SHIMS MADE OF RECYCLED PLASTIC, NOT MADE OF WOOD.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 187,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Concrete jersey barrier has no specification section or quantity",
+   "detail": "The drawings show 2400 mm concrete jersey units with a lock system on both sides of the new wharves, but no spec section covers them and no quantity is listed in the bid form.",
+   "question": "Please provide the specification for the concrete jersey (material, strength, lock system, fixing) and its quantity, or confirm where it is priced.",
+   "kind": "missing",
+   "trade": "Concrete / marine",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 19,
+     "quote": "GLISSIÈRE EN BÉTON 2400 mm LG AVEC",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Prong mending plates in spec but not drawn",
+   "detail": "Spec 31 53 13 requires 203 x 203 mm prong mending plates at the ends of CCA pieces. The drawings show no such plate.",
+   "question": "Where and how many prong mending plates are required, and do they apply to every cut end? Please provide a detail or confirm the quantity to price.",
+   "kind": "missing",
+   "trade": "Timber cribwork",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 185,
+     "quote": "203 x 203 mm prong mending plate",
+     "state": "other page"
+    },
+    {
+     "file": 2,
+     "page": 25,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Electrical product specs missing for luminaires, poles, panels and controls",
+   "detail": "Division 26 has only the general section 26 05 00. No section covers the luminaires, poles, panels, contactors, photocells or receptacles drawn on the electrical sheets.",
+   "question": "Please issue the product specifications for the panel, contactors, photocell, receptacles and any owner-supplied fixtures, or confirm the approved products.",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "Section 26 05 00 - Common Work Results for electrical",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "LE FÛT, LE BRAS ET LE LUMINAIRE SONT FOURNIS PAR LE MPO",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Section 26 05 00 refers to a DFO materials list that is absent",
+   "detail": "Spec 26 05 00 says that materials supplied by the Departmental Representative are indicated in section 2.1.1. Section 2.1 has no such list.",
+   "question": "Please list the materials and equipment that DFO supplies under the electrical work, such as the luminaires and poles, or confirm that none are supplied.",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 157,
+     "quote": "indicated in section 2.1.1 – Materials and Equipment",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "POLE, ARM, AND LIGHT FIXTURE ARE PROVIDED BY DFO",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Lighting mounting height: 9.1 m default, pole height not drawn",
+   "detail": "Spec 26 05 00 sets 9.1 m as the default mounting height for lighting fixtures. The pole is coded SSS-20-60-7 and no drawing states its installed height.",
+   "question": "Is the luminaire mounting height 9.1 m as the spec default, or a different height set by the pole code? Please confirm the pole height and the fixture elevation.",
+   "kind": "unclear",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 159,
+     "quote": "Lighting fixtures: 9.1 m.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "SSS-20-60-7-A1-TR-GALV",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Temporary power: DFO in one section, contractor in another",
+   "detail": "Section 01 51 00 says DFO provides temporary power for electric equipment. Section 01 52 00 says the contractor supplies and pays for electrical services on site.",
+   "question": "Who supplies and pays for temporary power on site: DFO (section 01 51 00) or the contractor (section 01 52 00)?",
+   "kind": "conflict",
+   "trade": "General / electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 75,
+     "quote": "Temporary power for electric equipment requiring of above is provided by Departmental Representative.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 80,
+     "quote": "Supply necessary electrical services on work site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Noisy work hours: Monday to Friday only, or every day?",
+   "detail": "Section 01 14 00 restricts noisy work to Monday through Friday. Section 01 35 43 allows noisy work during normal hours without naming weekdays.",
+   "question": "Is noisy work limited to Monday to Friday, 7 am to 6 pm (section 01 14 00), or may it also occur on Saturdays under section 01 35 43?",
+   "kind": "conflict",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 11,
+     "quote": "Noisy work shall be performed Monday through Friday between 7 am and 18 pm.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 54,
+     "quote": "Schedule particularly noisy work during normal working hours",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Creosoted wood: reusable in one section, disposal in another",
+   "detail": "Section 01 35 43 lists creosoted treated wood as reusable or recyclable. Section 01 29 00 prices all treated wood from the existing wharves for disposal by weight.",
+   "question": "Is the creosoted wood from the existing wharves to be reused, recycled, or disposed of? If disposed of, is it included in the treated wood disposal item at m.t.?",
+   "kind": "conflict",
+   "trade": "Demolition",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 46,
+     "quote": "Creosoted treated wood",
+     "state": "other page"
+    },
+    {
+     "file": 3,
+     "page": 13,
+     "quote": "Treated Wood Disposal",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "02 41 16 mentions a breakwater that the project does not include",
+   "detail": "Spec 02 41 16 says the excavated material is to be reused as run material for a new breakwater. No breakwater is shown on the drawings or in the scope.",
+   "question": "Is there a breakwater in this contract? If not, please confirm that the excavated material is not to be used for one, and where it is to be placed.",
+   "kind": "unclear",
+   "trade": "Demolition / marine",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 113,
+     "quote": "Reuse the excavated material as stone, run material for new breakwater.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 18,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Bollards in the cribwork item but none on the drawings",
+   "detail": "Section 01 29 00 includes cleats and bollards with bolts in the cribwork item when identified on drawings. The drawings show cleats and protective poles, but no bollards.",
+   "question": "Are there bollards in this contract? If so, please show their location and detail. If not, please confirm that the bollard reference does not apply.",
+   "kind": "unclear",
+   "trade": "Marine / metals",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 15,
+     "quote": "cleats and bollards with bolt, when identified on drawings",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 25,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Stone section headers name other projects",
+   "detail": "The stone production spec headers read 'St-Godefroi & Newport Harbours' and 'Pointe-Basse', with project numbers F3731-230XXX and F3731-240XXX, not this project.",
+   "question": "Are the stone production requirements in section 35 31 24 correct for this project? Please issue a corrected section with this project's title and number.",
+   "kind": "conflict",
+   "trade": "Marine / stone",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 222,
+     "quote": "St-Godefroi & Newport Harbours",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 223,
+     "quote": "Pointe-Basse – Magdalen Islands Region",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "Asphalt mix: ESG-14 or ESG-10 not chosen, 65 mm drawn",
+   "detail": "Spec 32 12 16 allows either ESG-14 or ESG-10 asphalt concrete. The drawings show a 65 mm bituminous layer, but no mix is selected for it.",
+   "question": "Which asphalt mix is required for the 65 mm wharf approach layer: ESG-14 or ESG-10? Please confirm the layer count and any base course.",
+   "kind": "unclear",
+   "trade": "Paving",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 202,
+     "quote": "ESG-14 or ESG-10 type",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 21,
+     "quote": "ENROBÉ BITUMINEUX 65mm",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 2,
+   "title": "Zinc coating: 600 g/m2 in section 05 50 00, 460 g/m2 for bolts",
+   "detail": "Section 05 50 00 requires a minimum zinc coating of 600 g/m2 for all hot-dip galvanizing. Section 31 53 13 gives 460 g/m2 for bolts and nuts.",
+   "question": "Which zinc coating governs the bolts and nuts in the cribs: 460 g/m2 (section 31 53 13) or 600 g/m2 (section 05 50 00)?",
+   "kind": "conflict",
+   "trade": "Metals / timber cribwork",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 144,
+     "quote": "minimum zinc coating of 600 g/m2",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 183,
+     "quote": "Bolts and nuts: 460 g/m2;",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 2,
+   "title": "Anchor bolt grade not given on the drawings",
+   "detail": "Section 05 50 00 says the anchor bolt is ASTM A307 or A325 as indicated on the drawings. The drawings show anchor bolt sizes and galvanizing but no grade.",
+   "question": "Which anchor bolt grade applies to the lightpost bases and cleats: A307 or A325? Please confirm.",
+   "kind": "unclear",
+   "trade": "Metals",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 144,
+     "quote": "Anchor bolts: to ASTM A307 or A325, as indicated on drawings.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 25,
+     "quote": "BOULONS D'ANCRAGE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 2,
+   "title": "Trench bedding: sand CG 14 on drawing, granular material in spec",
+   "detail": "The drawing notes say conduits are bedded in compacted CG 14 sand with geotextile. The spec calls for compacted granular material for bedding, and the trench drawing shows 25–150 mm stone.",
+   "question": "Is the conduit bedding CG 14 sand (drawing note) or granular material to the spec? Please confirm the material for the trench bedding and cover.",
+   "kind": "conflict",
+   "trade": "Earthworks / electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 172,
+     "quote": "Place and compact granular material for bedding and surround of underground services",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "ENROBAGE DES CONDUITS DANS LE SABLE CG 14",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 2,
+   "title": "Pulling box note: 102 mm conduit, plan shows 100 mm",
+   "detail": "The pulling box note calls for 102 mm PVC empty conduits 20 m apart, while the plan and the conduit schedule show Ø100 mm PVC.",
+   "question": "Are the empty conduits 102 mm or 100 mm PVC? Please confirm the size to price.",
+   "kind": "conflict",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "CONDUITS VIDES 102mm PVC",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 32,
+     "quote": "(4) CONDUITS PVC Ø 100 mm :",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 2,
+   "title": "Section cross-references point to sections that do not exist",
+   "detail": "Section 22 05 00 refers to waste management as 01 74 19, and section 03 10 00 refers to 01 47 21. The correct section is 01 74 21.",
+   "question": "Please confirm that the waste management section governing these divisions is 01 74 21, and issue corrected references if needed.",
+   "kind": "conflict",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 150,
+     "quote": "Section 01 74 19- Waste Management and Disposal",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 120,
+     "quote": "Section 01 47 21 - Construction/Demolition Waste Management and Disposal",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Bathymetric survey: DFO in one clause, contractor in others",
+   "detail": "Section 35 20 23 says the Departmental Representative does the pre- and post-dredge soundings. Section 02 41 16 requires the contractor to survey the seabed after demolition, and section 31 53 13 requires a full survey before the cribs. No one is named to price the survey work.",
+   "question": "Who performs and pays for the bathymetric surveys: pre-dredge, post-demolition, and the pre-crib foundation survey? If the contractor, please confirm the survey frequency and the report to be delivered.",
+   "kind": "conflict",
+   "trade": "Survey / dredging",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 211,
+     "quote": "Pre-dredging and post dredging sounding survey will be taken by Departmental Representative.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 114,
+     "quote": "After demolishing wharf and before installing the new structures, the Contractor shall conduct a bathymetric and/or land survey",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Mechanical boilerplate in 22 05 00 with no mechanical scope",
+   "detail": "Section 22 05 00 refers to ductwork, air handling units, TAB reports and LEED. The drawings show no HVAC or ductwork, so a mechanical subcontractor cannot tell whether any mechanical work is in scope.",
+   "question": "Is there any HVAC, ductwork or mechanical equipment in this contract? If not, please confirm that section 22 05 00 applies only to the water service.",
+   "kind": "unclear",
+   "trade": "Mechanical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 154,
+     "quote": "Clean interior and exterior of all systems including strainers. Vacuum interior of ductwork and air handling units.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Lightpost base: concrete in item 6.2, anchors and conduit in electrical",
+   "detail": "Item 6.2 Base includes the fabrication and installation of the bases. Item 9.1 includes the connection to the lighting bases. The anchor bolts, conduit stub-ups and base setting fall between concrete and electrical, and only one trade can be priced for them.",
+   "question": "Who sets the lightpost anchor bolts and conduit in the base, the concrete trade (item 6.2) or the electrician (item 9.1)?",
+   "kind": "unclear",
+   "trade": "Concrete / electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 16,
+     "quote": "Item .2 Base, includes fabrication and installation of bases",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 18,
+     "quote": "connection to lighting bases and service station",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Geogrid and geotextile under the cribs priced as landscaping",
+   "detail": "Item 8 is called Landscaping, yet geotextile and geogrid are measured there. The drawings show geogrid under the cribs as part of the foundation, and the spec does not say which item owns it.",
+   "question": "Under which bid item is the geogrid placed under the cribs priced: item 8.2 Landscaping, or the cribwork or granular item?",
+   "kind": "unclear",
+   "trade": "Earthworks / marine",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 17,
+     "quote": "Items .1 Geotextile and .2 Geogrid will be measured by square meter",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 21,
+     "quote": "GÉOGRILLE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Preserved timber: repair is required, but no repair scope is shown",
+   "detail": "Section 01 11 01 requires preserved structures to be left in the same or better condition than before the work. The drawings mark existing wooden pieces to be preserved, but show no repair or replacement detail.",
+   "question": "Which existing wooden pieces are to be repaired or replaced to meet the 'same or better condition' requirement, and who supplies the timber for that repair?",
+   "kind": "missing",
+   "trade": "Timber / demolition",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "Once the work is completed, preserved structures must be in the same or better condition than before the work began.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "EXISTING WOODEN PIECES TO BE PROTECTED",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Saw cut lines and depths not shown for the slab removal",
+   "detail": "The demolition section shows a saw cut for the slab removal, but gives no depth, offset or length. Section 31 23 33 says only 'make saw cuts' to delineate the trench.",
+   "question": "Please give the saw cut depth and location for the slab removal, and confirm whether the cut is priced in demolition or in excavation.",
+   "kind": "missing",
+   "trade": "Demolition / concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 17,
+     "quote": "SAW CUT",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 171,
+     "quote": "Make saw cuts to delineate the excavation trenches.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Temporary support of the launching ramp: design and cost not shown",
+   "detail": "Section 02 41 16 requires temporary supporting structures to protect the existing hauling ramp, to be designed and sealed by an engineer. The drawings show the launching ramp but no support detail, and no bid item covers the work.",
+   "question": "Who designs, supplies and pays for the temporary support of the hauling ramp during demolition, and is it to be shown on drawings or left to the contractor's engineer?",
+   "kind": "missing",
+   "trade": "Demolition / temporary works",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 111,
+     "quote": "If the demolition works require the installation of temporary supporting structures to protect the existing hauling ramp",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "RAMPE DE L'ANCEMENT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "Dredged material disposal site is not shown",
+   "detail": "Section 35 20 23 says the dredged material goes to a designated stockpile site 'as indicated' by the Departmental Representative. No drawing or spec section names or locates that site.",
+   "question": "Please identify the disposal or stockpile site for dredged material, including its location, haul distance and any dyke or containment requirements.",
+   "kind": "missing",
+   "trade": "Dredging",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 212,
+     "quote": "Dispose dredged material by depositing in designated stockpile site as indicated by Departmental Representative.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Drain valve on the water pipe: no size, type or spec",
+   "detail": "The existing-services plan shows a drain valve on the water pipe in the pulling box. No drawing or spec section gives its size, type or connection, and section 22 05 00 has no product requirements.",
+   "question": "Please give the drain valve size, type and connection, and the spec section that governs the valve.",
+   "kind": "missing",
+   "trade": "Plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 29,
+     "quote": "DRAIN VALVE ON WATER PIPE",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 150,
+     "quote": "COMMON WORK RESULTS FOR PLUMBING",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Service station water connection not drawn",
+   "detail": "The service station detail shows an electrical box and receptacles only. The spec includes the service station connection in the electrical and water item, but no water connection, valve or meter is drawn.",
+   "question": "Does the service station require a water connection, and if so, what size, valve and route? Please show it on the detail.",
+   "kind": "missing",
+   "trade": "Plumbing / electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 18,
+     "quote": "connection to lighting bases and service station",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Equipment grounding: ground connection shown, no grounding spec",
+   "detail": "The electrical drawings show a ground connection at the outdoor lighting control, but no grounding electrode, conductor size or grounding detail is given. The spec relies on the general CSA code reference.",
+   "question": "Please give the grounding electrode, conductor size and grounding detail for the lighting control and the service stations, or confirm that the CSA code governs.",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 31,
+     "quote": "GROUND CONNECTION",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 155,
+     "quote": "Canadian Electrical Code, Part 1",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "Fasteners: stainless steel for exterior areas, but all steel galvanized",
+   "detail": "Section 01 61 00 requires No. 304 stainless steel for exterior fasteners. Section 05 50 00 requires all steel components to be hot-dip galvanized, not painted. The drawings show stainless bolts at the service station and galvanized bolts elsewhere.",
+   "question": "Which fastener material governs for exterior work: stainless steel No. 304 (section 01 61 00) or hot-dip galvanized (section 05 50 00)? Please confirm for the service station, anchors and cribwork.",
+   "kind": "conflict",
+   "trade": "Metals / all trades",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 87,
+     "quote": "Use No. 304 stainless steel for exterior areas.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 145,
+     "quote": "All steel components to be hot-dip galvanized, not painted",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "Building to be removed and preserved: no size, dismantling or storage",
+   "detail": "The demolition plan marks an existing building to be removed and preserved. Section 01 29 00 includes the building in the demolition item, but gives no dismantling method, storage location or handover.",
+   "question": "How is the existing building to be dismantled and preserved, where is it to be stored or returned, and who is responsible for relocation or transport?",
+   "kind": "missing",
+   "trade": "Demolition",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 13,
+     "quote": "wharf components (plastic sheathing, building), as indicated on drawings",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 15,
+     "quote": "BÂTIMENT EXISTANT À RETIRER ET CONSERVER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 3,
+   "title": "Pulling box frame and cover: supplier and size not settled",
+   "detail": "The existing-services details show a 775 mm frame and cover, and a 610 mm frame and cover. The spec includes pulling boxes and covers in the electrical item but does not say who supplies them.",
+   "question": "Who supplies the pulling box frames and covers, the electrician or the civil contractor? Which size applies: 610 mm or 775 mm?",
+   "kind": "conflict",
+   "trade": "Electrical / civil",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 31,
+     "quote": "CADRE ET COUVERCLE 775 Ø",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 18,
+     "quote": "pulling boxes and cover",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 3,
+   "title": "Transitions to existing wharves: spec requires them, no detail given",
+   "detail": "Section 01 29 00 includes the transitions between new and existing wharves in the cribwork item. Section 02 41 16 requires the contractor to submit a method for the junction, but no drawing shows the transition.",
+   "question": "Please provide the transition detail between the new cribs and the existing wharves, or confirm that the contractor designs the junction and submits the method.",
+   "kind": "missing",
+   "trade": "Timber cribwork / demolition",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 15,
+     "quote": "This item also includes the work required to create transitions between the new wharf and the existing wharves.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 111,
+     "quote": "Contractor shall provide Departmental Representative with Work method about junction between existing wharves sections",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 18,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 3,
+   "title": "Concrete expansion joints: 'as indicated' but spacing not drawn",
+   "detail": "Section 03 30 00 says the construction expansion joints are formed 'as indicated'. The slab details show expansion joints, but no spacing, layout or joint plan is given.",
+   "question": "Please show the expansion joint layout and spacing for the crib slabs and the approach slab.",
+   "kind": "missing",
+   "trade": "Concrete",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 134,
+     "quote": "Locate and form construction expansion joints as indicated.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 25,
+     "quote": "JOINT DE DILATATION",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 3,
+   "title": "Signage plan for traffic: engineer's seal, cost and who prepares it",
+   "detail": "Section 01 35 00 requires a signage plan signed and sealed by an engineer, if the MTQ requires one. The drawings show no traffic or access plan, and no bid item covers the signage plan.",
+   "question": "Is a sealed MTQ signage plan required for this project? If so, who prepares it and pays for it, and is it included in the work site item?",
+   "kind": "unclear",
+   "trade": "General / traffic",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 32,
+     "quote": "Signage plan signed and sealed by an engineer.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 3,
+   "title": "Reference sheets marked for information, with demolition marks",
+   "detail": "The 1982 and 1986 plans in sheets 4 to 14 are stamped 'for information', but some show partial demolition marked 'indicative only'. The demolition sheets 15 to 17 are not clearly the governing demolition limits.",
+   "question": "Which plan governs demolition: the 'for information' reference sheets or demolition sheets 15 to 17? Please confirm that the reference sheets are not part of the demolition scope.",
+   "kind": "unclear",
+   "trade": "Demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "POUR INFORMATION / FOR INFORMATION",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "REPRÉSENTATION À TITRE INDICATIF SEULEMENT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 3,
+   "title": "Temporary access to work areas: no design or responsibility assigned",
+   "detail": "Section 01 14 00 requires the contractor to design, construct and maintain temporary access and egress to work areas, including stairs, runways and ladders. No drawing shows any temporary access, and no bid item covers it.",
+   "question": "Is temporary access to the crib and dredge work areas to be priced by the contractor, and if so, can the owner confirm access points, the ferry route and any restrictions on the harbour walls?",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "Design, construct and maintain temporary \"access to\" and \"egress from\" work areas",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 3,
+   "title": "Above-water sheathing spacing: 'as indicated on drawings', not shown",
+   "detail": "Section 31 53 13 requires above-water recycled plastic sheathing with spaces 'as indicated on drawings'. The drawings give no spacing for the sheathing boards.",
+   "question": "Please give the spacing of the above-water sheathing boards on the crib faces, and show it on the elevations.",
+   "kind": "missing",
+   "trade": "Timber cribwork / plastics",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 190,
+     "quote": "Leave space as indicated on drawings.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 25,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 3,
+   "title": "Obstruction removal rate: negotiated later, not in the bid",
+   "detail": "Section 35 20 23 says obstruction removal is paid at a rate negotiated in advance. The bid form has no line for obstruction removal and no hourly rate is given, so the bidder cannot price the risk.",
+   "question": "What hourly rate for dredging equipment on obstruction removal should be used for pricing, and is there a bid item for it?",
+   "kind": "missing",
+   "trade": "Dredging",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 205,
+     "quote": "rate negotiated in advance and authorized in writing",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 3,
+   "title": "Ferry access for materials and crews not priced anywhere",
+   "detail": "Annex B notes that access to the site includes ferry services, which the contractor must review. No bid item or spec section says who pays for ferry crossings for equipment, materials or crews.",
+   "question": "Who pays for ferry crossings for equipment, materials and crews, and are the costs to be included in the mobilization item or elsewhere?",
+   "kind": "unclear",
+   "trade": "General / marine",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 70,
+     "quote": "the means of access to the site (including ferry services)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 3,
+   "title": "Environmental monitoring: contractor's designated professional cost unclear",
+   "detail": "Section 01 35 44 requires the contractor to mandate a Professionnel désigné for the tracking certification, and also says the contractor monitors temporarily stored material. The spec does not say whether the professional's fees are in a bid item.",
+   "question": "Is the Professionnel désigné and the environmental monitoring by the contractor paid within the unit prices, or as a separate item?",
+   "kind": "unclear",
+   "trade": "Environmental / contaminated soils",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 63,
+     "quote": "the Contractor shall mandate a Professionnel désigné",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 3,
+   "title": "Marine liability insurance: required for watercraft, but dredging needs a vessel",
+   "detail": "Annex A says marine liability insurance is required only if the work uses watercraft. Section 35 20 23 requires the contractor to supply a survey vessel, and dredging and scows are part of the work, so the insurance requirement is not clear.",
+   "question": "Is marine liability insurance required for this contract? Given the survey vessel and dredging equipment in section 35 20 23, please confirm the policy limit and whether it applies.",
+   "kind": "unclear",
+   "trade": "Insurance / marine",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 69,
+     "quote": "Marine Liability Insurance is only required when the bidder intends to use the operation of a watercraft to complete the work.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 209,
+     "quote": "Provide, at own expense, survey vessel, equipment and crew",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 4,
+   "title": "Floating plant appendix cited in GI06 is not in the bid forms",
+   "detail": "GI06 says the floating-plant certificate must accompany the bid, as described in a Floating Plant Appendix of the Bid and Acceptance Form. The bid forms list only Appendices 1 to 4, and none is for floating plant.",
+   "question": "Is a floating-plant appendix to be included with the bid? If yes, please issue it. If the certificate is not needed, please confirm that GI06 does not apply to the dredging or crib-immersion plant.",
+   "kind": "missing",
+   "trade": "Marine / bid administration",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "as described in the Floating Plant Appendix of the Bid and Acceptance Form",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "APPENDIX 4 – RECIPROCAL PROCUREMENT DECLARATION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Annex letters differ between table of contents and body",
+   "detail": "The table of contents lists the specifications as Annex D, while the body of the tender labels them Annex C. The drawings are Annex D in both places.",
+   "question": "Which annex letter is correct for the specifications, C or D? Please confirm which document is the controlling specification for the bid.",
+   "kind": "conflict",
+   "trade": "Bid administration",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "ANNEX D – SPECIFICATIONS",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 71,
+     "quote": "ANNEX C – SPECIFICATIONS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Bid security delivery: electronic bonds in one place, paper in another",
+   "detail": "The cover page says digital bid bonds must be electronically verifiable. Instruction SI04 says bid security in paper format must be received by Ottawa by the closing time. The two methods lead to different delivery steps.",
+   "question": "Must bid security be delivered as a digital bond by email, or as a paper bond to the Ottawa address by the closing time? Please confirm which method is accepted.",
+   "kind": "conflict",
+   "trade": "Bid administration",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "These Digital Bid Bonds will need to be in an electronically verifiable/enforceable format.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "Bidders must submit their bid electronically by email to the email address identified on the cover page.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Site visit: 'not required' in SI03, 'recommended' in Annex B",
+   "detail": "SI03 says no site visit is required because the site is accessible independently. Annex B says contractors are recommended to visit the site before bidding and to review access, ferry services and soil conditions.",
+   "question": "Is a site visit required, recommended, or not needed? If recommended, please state whether the owner will arrange access to the wharf and the crane base.",
+   "kind": "conflict",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "No site visit required – the site is accessible independently by bidders.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 70,
+     "quote": "it is recommended that Contractors visit the site",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Builder's risk limit: declared value of DFO-supplied material not stated",
+   "detail": "Annex A requires the builder's risk limit to cover the contract value plus the declared value of material and equipment supplied by Canada. The declared value is not given, and DFO supplies ballast stone and some fixtures.",
+   "question": "What is the declared value of DFO-supplied material and equipment for the builder's risk limit, including the ballast stone stockpile and the lightposts?",
+   "kind": "missing",
+   "trade": "Insurance",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 69,
+     "quote": "The policy must have a limit that is not less than the sum of the contract value plus the declared value (if any) set forth in the contract documents of all material and equipment supplied by Canada",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "Order of precedence: specs override drawings, but which dimension governs",
+   "detail": "GC1.2.2 says specifications govern over drawings, and dimensions shown on drawings govern over scaled dimensions. Many of the conflicts noted earlier fall between a spec and a drawing, so the precedence rule matters for pricing.",
+   "question": "Please confirm that the precedence rule in GC1.2.2 applies to every conflict in the package, and identify any item where DFO intends the drawing to govern over the spec.",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 21,
+     "quote": "specifications shall govern over drawings",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Unit-price variation: which items carry the 15% and 85% adjustment",
+   "detail": "GC6.4.3 allows the unit price to be renegotiated if the final quantity exceeds 115% or falls below 85% of the tendered quantity. The contaminated sediment, stone and dredging quantities are estimates, but the bid does not say which items are unit-priced with this adjustment.",
+   "question": "Which unit-price items are subject to the GC6.4.3 quantity variation, and do the 15% and 85% limits apply to contaminated sediments, stone and treated wood disposal?",
+   "kind": "unclear",
+   "trade": "General / quantities",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 43,
+     "quote": "If the final quantity of the price per unit item exceeds the estimated tendered quantity by more than 15 percent",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 4,
+   "title": "Provincial sales tax: included in prices, or added as 'taxes extra'?",
+   "detail": "GC1.8.12 requires the contractor to pay provincial sales tax, including on material incorporated into real property. The bid form prices the unit items as 'applicable taxe(s) extra', so it is not clear whether QST is in the unit rates.",
+   "question": "Is the provincial sales tax on incorporated materials to be included in the unit prices, or added to them as taxes extra? Please confirm the treatment for the stone, concrete, timber and bitumen items.",
+   "kind": "conflict",
+   "trade": "General / all trades",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 23,
+     "quote": "The Contractor must pay applicable provincial sales tax, ancillary taxes, and any commodity tax",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 63,
+     "quote": "applicable taxe(s) extra",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 4,
+   "title": "Subsurface reports: no geotechnical report in the package",
+   "detail": "GC6.2.8 says Canada does not warrant the content of any subsurface report not part of the contract. No geotechnical or borehole report is in the package, although the cribs sit on dredged foundations and the spec mentions possible bedrock.",
+   "question": "Is there a geotechnical or subsurface investigation report for the crib foundation and the approach? If so, please issue it; if not, please confirm the subsurface conditions to be assumed.",
+   "kind": "missing",
+   "trade": "Geotechnical / marine",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 40,
+     "quote": "Canada does not warrant the content expressed in any subsurface report available for the perusal of the Contractor",
+     "state": "other page"
+    },
+    {
+     "file": 3,
+     "page": 187,
+     "quote": "If bedrock is found at a level higher than the location of the crib bottom, notify Department Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 4,
+   "title": "Soil characterization: contractor pays in one clause, the work is shared in another",
+   "detail": "Section 01 35 43 says the contractor provides a soil characterization at its own expense before and after the work. Section 01 74 21 says the soil characterization will be done before and after the work, without saying by whom or at whose cost.",
+   "question": "Who carries out and pays for the pre- and post-works soil characterization, the contractor (section 01 35 43) or DFO (section 01 74 21)?",
+   "kind": "conflict",
+   "trade": "Environmental",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 47,
+     "quote": "Before work begins and after it is completed, the Contractor shall provide, at its own expense, a characterization",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 98,
+     "quote": "Soils characterization of work site will be done prior and after works.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 4,
+   "title": "No hazardous materials survey for existing structures to be demolished",
+   "detail": "The demolition scope includes the wharf, a building, electrical equipment and a waste oil tank, but no hazardous materials survey (paint, asbestos, PCBs or oils) is in the package. Section 02 41 16 only says to stop work if a hazardous substance is found.",
+   "question": "Has a hazardous materials survey been done on the existing wharf, building, lightposts and waste oil tank? If yes, please issue it; if not, please confirm the handling and disposal responsibility.",
+   "kind": "missing",
+   "trade": "Demolition / hazardous materials",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 111,
+     "quote": "Should material resembling hazardous substance be encountered in course of demolition, stop work",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 4,
+   "title": "Security measures 'in force at the site' not defined",
+   "detail": "SC04 requires the contractor to comply with all security measures, standing orders, policies and rules in force at the site. No site rules, access control or security measures are identified in the package.",
+   "question": "What security measures, standing orders and site rules are in force at the harbour, and do they require fencing, guards or access control that the contractor must price?",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 60,
+     "quote": "The Contractor must comply and ensure that its employees and subcontractors comply with all security measures, standing orders, policies or other rules in force at the site where the Work is performed.",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 4,
+   "title": "Storage on the harbour requires Harbour Authority approval, not yet obtained",
+   "detail": "Section 01 52 00 requires written authorization from the Harbour Authority before any equipment or materials are stored on site. The package gives only one contact for harbour operations and does not say where storage is allowed.",
+   "question": "Please identify the Harbour Authority contact who gives the written storage authorization, and the areas (slipway, wintering park, wharf) where storage is permitted.",
+   "kind": "unclear",
+   "trade": "General / site",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 77,
+     "quote": "Before storing equipment or materials on-site, the Contractor shall obtain written authorization from Harbour Authority.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 4,
+   "title": "Civil completion by March 31, 2027 in the harbour's off-season",
+   "detail": "BA06 requires the civil works to be substantially complete by March 31, 2027. Section 01 11 01 says fishing activities run from mid-April to mid-October, and the harbour is subject to ice. The package does not say whether winter in-water work is allowed.",
+   "question": "Is in-water or wharf work allowed in winter (December to March) and during ice conditions? Please state any winter restrictions, ice-related shutdowns, and whether the March 31 date assumes winter working.",
+   "kind": "unclear",
+   "trade": "General / schedule",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "The Contractor must substantially complete the civil works no later than March 31, 2027.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "Fishing activities normally start in mid-April and ends in mid-October.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 4,
+   "title": "Bird nesting window May to August against in-water work",
+   "detail": "Section 01 35 43 asks the contractor to avoid work during the migratory bird nesting period, May 1 to August 15, 'when possible'. This overlaps the summer work window and the dredging and crib-placement season.",
+   "question": "Is in-water work (dredging, crib placement, stone placement) restricted between May 1 and August 15? If so, is there a stop period that should be priced or scheduled?",
+   "kind": "unclear",
+   "trade": "Environmental / marine",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 51,
+     "quote": "When possible, carry out work outside the migratory bird nesting period between May 1st and August 15th",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 4,
+   "title": "Weather delays: 'no additional payment' versus time extension",
+   "detail": "Section 35 20 23 says there will be no additional payment for time lost to weather. GC6.5 allows a time extension for causes beyond the contractor's control, and the package does not say whether weather is such a cause.",
+   "question": "Does weather lost time qualify for a time extension under GC6.5, or does the no-payment clause in section 35 20 23 apply in full? Please state the number of weather days assumed in the schedule.",
+   "kind": "conflict",
+   "trade": "General / schedule",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 209,
+     "quote": "There will be no additional payment for time lost due to weather conditions.",
+     "state": "other page"
+    },
+    {
+     "file": 1,
+     "page": 43,
+     "quote": "Canada may extend the time for completion of the Work by fixing a new date if Canada determines that causes beyond the control of the Contractor have delayed its completion.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 4,
+   "title": "Municipal building-permit fees: amount to be tendered before work",
+   "detail": "GC1.8.3 requires the contractor to tender to the municipality an amount equal to the building-permit fees before starting work, and GC1.8.4 requires notice of the amount within 10 days. The amount is not known and GI05 limits what the bidder may include.",
+   "question": "What municipal building-permit fees are payable for this project, and should the bidder include them in the bid price or leave them for DFO to pay directly?",
+   "kind": "unclear",
+   "trade": "General / permits",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 23,
+     "quote": "shall tender to a municipal authority an amount equal to all fees and charges",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "The Bidder shall not include any monies in the bid amount for special municipal development",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 4,
+   "title": "Timber storage in the boats' wintering park: conflicts with harbour use",
+   "detail": "Section 31 53 13 requires the timbers to be stored in the boats wintering park and stacked up to four metres high. The harbour users need that area for their boats, and section 01 35 00 requires access for winter-stored boats to be maintained at all times.",
+   "question": "Where may the timber be stored, given that the wintering park must stay available to boat owners? Please confirm the storage location and the maximum stack height permitted.",
+   "kind": "conflict",
+   "trade": "Timber / general",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 185,
+     "quote": "Timbers bundles must be sorted by length in the storage area (boats wintering park)",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 32,
+     "quote": "Access to harbor must be maintained at all times for users that their boat is wintered in the harbor",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 4,
+   "title": "Holdback: 95% with bond or 90% without, which applies here",
+   "detail": "GC5.4 pays 95% of progress values if a labour and material payment bond is furnished, and 90% if not. The package requires bonds only at 50% of contract value, and bonds or a security deposit at 20%, so the holdback option is unclear.",
+   "question": "Will the contractor furnish a labour and material payment bond, which sets the progress payment at 95%? Or will the contractor post a security deposit only, with 90% progress payments?",
+   "kind": "unclear",
+   "trade": "General / payment",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 36,
+     "quote": "95 percent of the value that is indicated in Canada's progress report if a labour and material payment bond has been furnished by the Contractor",
+     "state": "not found"
+    },
+    {
+     "file": 3,
+     "page": 56,
+     "quote": "a security deposit or an irrevocable standby letter of credit in an amount that is equal to not less than 20 percent",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 4,
+   "title": "Concrete delivery within 120 minutes: plant location not stated",
+   "detail": "Section 03 30 00 requires concrete to be delivered and discharged within 120 minutes of batching. The Magdalen Islands are reached by ferry, and no concrete plant location or ferry schedule is given for the wharf.",
+   "question": "Where is the concrete plant to supply the wharf (on the islands or on the mainland by ferry), and how is the 120 minute delivery limit met given the ferry schedule?",
+   "kind": "unclear",
+   "trade": "Concrete",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 131,
+     "quote": "deliver to site of Work and discharged within 120 minutes maximum after batching.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 5,
+   "title": "Slipway and travel lift: owner use during the works not defined",
+   "detail": "Section 01 11 01 lists the slipway and travel lift among the owner's uses of the premises. The package does not say which hours, days or periods they must stay open, or how the contractor's work is to be scheduled around them.",
+   "question": "Which hours, days and periods must the slipway and travel lift stay available, and what notice does the contractor get if they must close for a boat haul-out?",
+   "kind": "unclear",
+   "trade": "General / site",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "Users occupancy of the premises including the use of the slipway and the travel lift",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 5,
+   "title": "Wharf access 'at any time': no plan for keeping the wharf usable",
+   "detail": "Section 01 11 01 says harbour access and the wharf shall be available and safe at any time. The demolition and crib sequence will close parts of the wharf, but no staging or temporary access plan is shown.",
+   "question": "Which parts of the existing wharf and approach must remain open to vehicles and boats at each stage, and what temporary access route must the contractor provide?",
+   "kind": "unclear",
+   "trade": "General / site",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "Harbour access and wharf shall be available and safe at any time.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 5,
+   "title": "Power interruption: notice given, but allowable duration not stated",
+   "detail": "Section 01 14 00 requires 48 hours notice before any interruption of electrical or mechanical services, and asks that the duration be kept as short as possible. No maximum outage duration or number of outages is stated.",
+   "question": "What is the longest permitted power outage on the harbour network, and how many outages may the contractor take? Are weekend windows the only permitted times?",
+   "kind": "unclear",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "notify the Departmental Representative 48 hours before the scheduled time of interruption of the electrical or mechanical systems services",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 5,
+   "title": "Existing utilities to be kept running during the works",
+   "detail": "Section 01 14 00 says the contractor must maintain the existing utility services and give personnel and vehicles access. The package does not list which existing services (power to the boats, water to the service stations, lighting) must stay live.",
+   "question": "Please list the existing utility services (power, potable water, lighting, service stations) that must stay live during the works, and the stage at which each may be cut over.",
+   "kind": "missing",
+   "trade": "Electrical / plumbing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "Maintain the existing utilities services and provide personnel and vehicles with access to the work site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 5,
+   "title": "Existing lighting control: must keep working for the unaltered wharf",
+   "detail": "The electrical notes say the existing lighting contactor must keep controlling the lighting in the part of the wharf not touched by the works. No drawing shows which lights stay on, or the temporary control during the changeover.",
+   "question": "Which lights and which control circuit must stay in service during the works, and what temporary control does the contractor provide during the changeover?",
+   "kind": "unclear",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 30,
+     "quote": "LIGHTING INCLUDED IN THE PART OF THE WHARF NOT TOUCHED BY THESE WORKS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "turn": 5,
+   "title": "Existing conduits: reuse or abandon not identified",
+   "detail": "The new electrical plan labels several existing conduits, but does not say which are reused for the new wiring and which are abandoned in place, capped or removed.",
+   "question": "Which existing conduits and pulling boxes are to be reused for the new circuits, and which must be abandoned, capped or removed? Please mark them on the plan.",
+   "kind": "unclear",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 32,
+     "quote": "CONDUITS EXISTANTS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "turn": 5,
+   "title": "Existing standard crossties to be preserved: reuse not stated",
+   "detail": "The demolition detail says existing standard crossties are to be preserved. No drawing or spec says whether they are reused in the new cribs, returned to DFO, or stored.",
+   "question": "Are the preserved standard crossties to be reused in the new cribs, returned to DFO, or stockpiled? If reused, please give the count and the required condition.",
+   "kind": "unclear",
+   "trade": "Timber / demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 17,
+     "quote": "TRAVERSINE STANDARD À CONSERVER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "turn": 5,
+   "title": "Existing plastic fenders: remove, preserve or reinstall not clear",
+   "detail": "The demolition detail marks existing plastic fenders as to be removed and preserved. No spec section covers their removal, storage or reinstallation, and the removal item lists only plastic sheathing and building.",
+   "question": "Who removes and stores the existing plastic fenders, and are they reinstalled on the new cribs? If reinstalled, which fixings and location apply?",
+   "kind": "missing",
+   "trade": "Demolition / marine",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 17,
+     "quote": "DÉFENSE EN PLASTIQUE EXISTANT À RETIRER ET CONSERVER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "turn": 5,
+   "title": "Pre-work condition survey of existing structures: not scheduled",
+   "detail": "Section 31 23 33 requires a condition survey of the existing buildings and structures, to be carried out with the Departmental Representative. No date, record format or photo standard is given, so the contractor cannot plan for pre-existing damage claims.",
+   "question": "When is the joint condition survey of the existing wharves, building, lightposts and stone protection to be carried out, and what format is the record to be?",
+   "kind": "missing",
+   "trade": "General / demolition",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 167,
+     "quote": "Conduct, with Departmental Representative, condition survey of existing buildings, trees and other plants",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "turn": 5,
+   "title": "Buried utilities: locations 'for guidance only'",
+   "detail": "Section 31 23 33 says the size, depth and location of existing utilities are for guidance only and are not guaranteed. No utility locate plan for the harbour or approach is in the package, so the contractor cannot estimate protection or relocation.",
+   "question": "Is there a utility locate or as-built plan for the harbour, wharf approach and electrical routes? If not, who is responsible for locating utilities before excavation?",
+   "kind": "missing",
+   "trade": "Earthworks / utilities",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 168,
+     "quote": "Size, depth and location of existing utilities and structures as indicated are for guidance only. Completeness and accuracy are not guaranteed.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "turn": 5,
+   "title": "Diving: required by spec, but not shown in the scope",
+   "detail": "Section 01 35 29 sets diver-company staffing rules, including three persons and a stand-by diver. The drawings and scope do not say whether any diving is needed for the cribs, stone or dredging.",
+   "question": "Is any diving work required for this contract, for inspection, cribs, stone placement or sweeping? If yes, please give the expected diving tasks so the diving subcontract can be priced.",
+   "kind": "unclear",
+   "trade": "Marine / subcontract",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 39,
+     "quote": "The Contractor must ensure that the diver company has a minimum of three (3) persons including:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "turn": 5,
+   "title": "Welders: Canadian Welding Bureau validation required, welder list not given",
+   "detail": "Section 05 50 00 requires a letter validating the steel manufacturer and welders by the Canadian Welding Bureau, Division 2.1. The spec does not name the welding subcontractor or say how many certified welders are needed.",
+   "question": "Is a certified welding subcontractor required for the steel work, and how many CWB-certified welders must be named with the bid?",
+   "kind": "missing",
+   "trade": "Metals",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 146,
+     "quote": "Provide a letter of validation of the steel manufacturer and welders as evidence of certification by the Canadian Welding Bureau, Division 2.1.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "turn": 5,
+   "title": "Precast plant: certification required, plant not named",
+   "detail": "Section 03 41 00 says only precast elements from a CSA A23.4 certified plant will be accepted. The package does not say whether a plant is already named or whether the contractor must find one on the mainland.",
+   "question": "Is a specific precast plant to be used, or must the contractor propose one? Please confirm whether ferry transport from the mainland is expected.",
+   "kind": "unclear",
+   "trade": "Concrete / precast",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 139,
+     "quote": "Only precast elements produced by certified plants will be accepted.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "turn": 5,
+   "title": "Stone QC: a licensed geologist must be retained, not named",
+   "detail": "Section 35 31 24 requires the contractor to retain a Licensed Professional Geologist, and a full-time stone materials control supervisor, for the quarry and placement. The cost and the geologist's role are not priced in the bid form.",
+   "question": "Who is the licensed geologist to be retained for the stone source, and is their cost included in the stone unit prices?",
+   "kind": "missing",
+   "trade": "Marine / stone",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 216,
+     "quote": "retain the services of a Licensed Professional Geologist",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "turn": 5,
+   "title": "Biologist inspection of marine equipment required before mobilization",
+   "detail": "Section 01 35 43 requires a report, by a qualified biologist, certifying that the floating equipment is free of invasive species, before mobilization. No such inspection is priced in the bid form.",
+   "question": "Is the biologist inspection and report for the floating equipment included in the mobilization item, and is it a separate contractor cost?",
+   "kind": "missing",
+   "trade": "Environmental / marine",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 47,
+     "quote": "Report shall be produced by qualified biologist in the identification of benthic fauna",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "turn": 5,
+   "title": "Receptor sites: contractor selects, DFO approves, none named",
+   "detail": "Section 01 35 44 makes the contractor responsible for selecting the receiving sites for contaminated soil and sediment, with DFO approval before work starts. No site is named, so the trucking distance and disposal cost cannot be fixed.",
+   "question": "Does DFO have a preferred receiving site for contaminated sediments and treated wood? If not, please confirm the approval timeline so the bidder can price the haul.",
+   "kind": "unclear",
+   "trade": "Environmental / haulage",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 59,
+     "quote": "The Contractor is responsible for the selection of receptor sites",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "turn": 5,
+   "title": "Treated wood disposal: landfill must be approved by DFO, not named",
+   "detail": "Section 06 05 73 requires treated wood ends, waste and sawdust to go to a landfill approved by the Departmental Representative. No landfill is named and no approval procedure is given.",
+   "question": "Which landfill is approved for the treated wood and sawdust from the demolition, and what approval must the contractor obtain?",
+   "kind": "missing",
+   "trade": "Demolition / disposal",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 148,
+     "quote": "Send treated wood ends, waste and sawdust to a landfill site approved by the department representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "turn": 5,
+   "title": "Crib immersion: tools and equipment to hold cribs while immersed not specified",
+   "detail": "Section 31 53 13 says the contractor provides and keeps at its disposal the tools and equipment to hold the cribs in place while they are immersed. The type of vessel, mooring or tugs needed for immersion is not described.",
+   "question": "What marine plant (tug, barge, crane, mooring) does the owner expect for crib immersion and placement, and is any owner-supplied plant available?",
+   "kind": "unclear",
+   "trade": "Marine / timber cribwork",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 190,
+     "quote": "Contractor will provide and have at his disposal the necessary tools and equipment to hold the cribs in their place while they are immersed.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "turn": 5,
+   "title": "Rescue craft in the water every shift: who provides and operates it",
+   "detail": "Section 01 35 29 requires a rescue craft to be moored in the water and available for every shift, with a qualified operator. No drawing shows its position, and the bid form has no item for it.",
+   "question": "Is a rescue craft and qualified operator to be provided by the contractor for every shift, and is it priced in the general or marine work?",
+   "kind": "missing",
+   "trade": "Safety / marine",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 38,
+     "quote": "Ensure that a rescue craft is moored, in the water and available for every shift.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "turn": 5,
+   "title": "Transport Canada letter of compliance needed for every craft",
+   "detail": "Section 01 35 29 requires a Transport Canada letter of compliance for each craft used for transportation, rescue, inspection or other work before work starts. No craft is identified in the package.",
+   "question": "Which craft will the contractor use, and must they carry a Transport Canada letter of compliance before work starts? Please confirm whether DFO will provide the list of crafts.",
+   "kind": "unclear",
+   "trade": "Marine / safety",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 38,
+     "quote": "Obtain and submit to Departmental Representative a letter of compliance issued by Transport Canada for approval of any craft",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "turn": 5,
+   "title": "Municipal coordination: contact 10 days before start, cost not stated",
+   "detail": "Section 01 35 00 requires the contractor to contact the Municipality of the Iles de la Madeleine at least 10 days before starting work, to comply with municipal rules on transport of materials. The cost and the municipal fees are not addressed.",
+   "question": "Please confirm the municipal contact for transport rules and any permit or fee that the municipality charges, and whether DFO will pay it.",
+   "kind": "unclear",
+   "trade": "General / haulage",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 32,
+     "quote": "The Contractor shall contact the Municipality of Iles de la Madeleine, 10 days prior to commencement of work",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "turn": 5,
+   "title": "Cofferdam and shoring design: engineer for the contractor to engage",
+   "detail": "Section 31 23 33 requires the contractor to engage a qualified Quebec professional engineer to design and inspect cofferdams, shoring, bracing and underpinning. No cofferdam or shoring is drawn, and no subcontract is identified.",
+   "question": "Where are cofferdams, shoring or underpinning expected on this project? If none are needed, please confirm that the engineering requirement in section 31 23 33 does not apply.",
+   "kind": "unclear",
+   "trade": "Earthworks / temporary works",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 167,
+     "quote": "Engage services of qualified professional Engineer member of the Ordre des Ingénieurs du Québec to design and inspect cofferdams, shoring, bracing and underpinning required for Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "turn": 5,
+   "title": "Shop drawings: engineer's seal required, which items need it",
+   "detail": "Section 01 33 00 requires shop drawings to bear the stamp and signature of a Quebec professional engineer. The spec does not list which items need a sealed drawing, so the engineering cost cannot be estimated.",
+   "question": "Please list the items that need an engineer-sealed shop drawing (for example cribs, cleats, ladders, protector posts, service stations, concrete slabs and precast units).",
+   "kind": "missing",
+   "trade": "General / engineering",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 27,
+     "quote": "Submit shop drawings bearing stamp and signature of qualified professional engineer",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "turn": 5,
+   "title": "Weigh scale operators: contractor cost, no ticket format or scale location",
+   "detail": "Section 35 31 24 requires the contractor to provide weigh scale operators and pay all costs. The spec does not name the scale location or the weigh-ticket format, so the stone bid cannot allow for the weighing time.",
+   "question": "Where is the certified weigh scale for stone to be located, and does the contractor pay for the scale installation as well as the operator?",
+   "kind": "unclear",
+   "trade": "Marine / stone",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 215,
+     "quote": "The Contractor shall provide weigh scale operators and pay all costs involved.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "turn": 5,
+   "title": "Existing lightpost base left in place during works: no protection detail",
+   "detail": "The demolition note says the concrete base of the lightpost is to be left in place during the works. No protection, temporary support or marking is shown for it.",
+   "question": "How is the lightpost base left in place during the works to be protected, and who is responsible if it is damaged?",
+   "kind": "missing",
+   "trade": "Concrete / demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 15,
+     "quote": "LORS DES TRAVAUX LAISSER LA BASE DE BÉTON DU LAMPADAIRE EN PLACE",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

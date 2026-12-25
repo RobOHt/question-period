@@ -71,8 +71,8 @@ The sample, the prompts and the measures were written down in [`PROTOCOL.md`](PR
 - No estimator has checked any of this. The labels, the matches and the ratings come from models.
 - Bidders ask about what worries them and keep quiet about what gives them an edge. A point that nobody raised can still be right, and expensive.
 - The order by who pays follows the four buckets of [a post by Provision](https://provision.com/blog/how-to-triage-700-ai-flagged-conflicts). The post says that the answer depends on how you package the trades and what your scope letters say, and the model that filled the buckets knew neither. I also put missing sizes and products into the third bucket, which the post does not mention.
-- Some bidders clearly write their questions with the same kind of model, so a match is not always two minds arriving at the same point.
-- All {tenders} are federal jobs. None is a hospital or a tower.
+- Some of the bidders' questions read as if a model had helped to write them, so a match is not always two minds arriving at the same point.
+- All {tenders} are federal jobs, most of them repairs and replacements, and the largest package has {largest} drawing sheets.
 - Each package was read once. Another run would give a somewhat different list.
 {judge_words}
 

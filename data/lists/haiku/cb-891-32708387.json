@@ -1,0 +1,2738 @@
+{
+ "model": "claude-haiku-5-5",
+ "files": [
+  "Appendix-A_Contract-_NCC-039015.pdf",
+  "Drawings_English.pdf",
+  "NCC-DC-039015-NRFP_EN.pdf",
+  "Specifications_English.pdf"
+ ],
+ "cost_usd": 1.0109,
+ "seconds": 665,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Phases 1 and 2 dated 2026, but spec and RFP set other completion dates",
+   "detail": "Drawing 01 puts Phases 1 and 2 in 2026. Spec 01 11 00 requires substantial completion of Phases 1 and 2 by October 31, 2026, while the RFP sets final completion for October 31, 2027 and contract execution for November 2026.",
+   "question": "Which year governs Phases 1 and 2, and what is the substantial completion date for each phase? Please confirm whether the October 31, 2026 date in Section 01 11 00 still applies.",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "PHASES 1&2 (2026):",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 9,
+     "quote": "Contractor shall schedule work in order to achieve substantial completion of all site works (Phases 1 and 2) by October 31, 2026.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 20,
+     "quote": "Final Completion - October 31st, 2027",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Total wall length: drawn segments total about 220 m versus 280 m and 285 m stated",
+   "detail": "The drawn segment lengths add to roughly 220 m, but the spec describes about 280 m and the RFP describes 285 m. No drawing dimensions the recently reconstructed west wall, so the difference cannot be traced.",
+   "question": "What is the total length of wall to be reconstructed, and what is the length of the recently reconstructed west wall section that is shown but not dimensioned?",
+   "kind": "missing",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 7,
+     "quote": "(approximately 280m in total length)",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 18,
+     "quote": "totalling 285 meters in length",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "39.47m",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "19.96 m",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Segment lengths differ between the general arrangement and the reconstruction plan",
+   "detail": "Drawing 01 gives the north wall as 71628 mm and the east wall as 40637 mm. Drawing 06 gives the north wall as 70.88 m in the profile and 71.88 m on the plan, and the east wall as 39.47 m in the profile and 20.00 m on the plan.",
+   "question": "Which length is correct for each wall segment (north, east, south east of entrance, south west of entrance, west), and should the plan label or the profile length govern pricing?",
+   "kind": "conflict",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "±71628",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "±40637",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "±71.88 m",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "70.88m",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "±20.00 m",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Package describes six wall sections but drawings show five labelled segments",
+   "detail": "The RFP and spec 01 11 00 both describe six wall sections (NE, E, SE, SW, W, NW). The drawings label only north, east, south (east and west of the entrance) and west, and the wooden gate in spec item 56 is on a NW wall that no drawing shows.",
+   "question": "Please define the six wall sections on the drawings, including the NE, SE, SW and NW limits, and show where the wooden gate referenced in item 56 is located.",
+   "kind": "conflict",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 18,
+     "quote": "The wall is constructed in six (6) sections: two (2) on the north side, two (2) on the south side, one (1) on the east side and one (1) on the west side.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 10,
+     "quote": "each of the six wall sections (NE, E, SE, SW, W, & NW)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "SOUTH WALL, WEST OF ENTRANCE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Mortar product: premixed Sika bags on drawings and spec, NHL-5 batched on site in pay items",
+   "detail": "Drawing 09 and spec 04 03 05 13 require premixed SIKA HLM-500 C and prohibit traditional mortar. Spec 01 11 01 item 29 and RFP item 29 instead price on-site mixing and batching of NHL-5 and sand.",
+   "question": "Which mortar is required for the wall, pillar and repointing work: premixed Sika HLM-500 C, or NHL-5 batched on site? Please confirm which pay items carry the mortar cost.",
+   "kind": "conflict",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "SHALL BE A PRE-BLENDED MIX AS FOLLOWS: SIKA HLM-500 C SERIES",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 127,
+     "quote": "Traditional mortar is not permitted under this Contract.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 29,
+     "quote": "The supply and on-site mixing and batching of NHL5 and sand for mortar to be used in the reconstruction.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 40,
+     "quote": "inlcuding NHL-5 Mortar",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Pillar rebuild: stone or concrete, and new or salvaged stone",
+   "detail": "Drawing 01 and drawing 09 describe rebuilding stone pillars with new stones. Spec item 32 is titled Concrete Pillars using new masonry, and the RFP item 32 says salvaged stones.",
+   "question": "Are the entrance pillars to be built in stone or concrete, and are the facing stones new or salvaged? Please confirm the source and quantity of new stone required.",
+   "kind": "conflict",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "RECONSTRUCT STONE PILLARS AND LIGHTING DUCTS AT ENTRANCE",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "STONE PILLAR SHALL BE REBUILT WITH NEW STONES TO MATCH EXISTING STONE SIZE AND COLOUR.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 31,
+     "quote": "Reconstruct Concrete Pillars using New Masonry",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 41,
+     "quote": "Reconstruct Concrete Pillars using Salvaged Stones, Copings, and Lighting Fixtures",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Missing referenced drawings 06A, 07A and 07B",
+   "detail": "Drawing 07 refers to drawing 06A for elevations, drawing 08 refers to drawing 07A for backfill, and drawing 09 refers to drawings 07A and 07B for footing geometry, reinforcement, excavation and insulation. The issued list has only sheets 01 to 09.",
+   "question": "Please issue drawings 06A, 07A and 07B, or confirm that the referenced footing, excavation and insulation details are contained elsewhere in the set.",
+   "kind": "missing",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "REFER TO ELEVATIONS ON DRAWING 06A",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "BACKFILL, SEE DRAWING 07A",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "SEE DRAWINGS 07A AND 07B FOR FOOTING GEOMETRY, REINFORCEMENT, EXCAVATION, AND INSULATION DETAILS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Garden public access: entrance closed and weekday closure conflict with accessibility requirement",
+   "detail": "Drawing 01 says the entrance is to be closed for the duration of construction, and drawing 02 says the garden is closed to all public on weekdays. The RFP requires the garden interior to remain accessible, and spec 01 52 00 limits the Friends of Maplelawn access to Sundays while drawing 02 says weekends.",
+   "question": "What public and volunteer access to the garden must be maintained during each phase, including whether the pillared entrance may be closed and which days the garden is open?",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "ENTRANCE TO BE CLOSED FOR THE DURATION OF CONSTRUCTION",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "WHILE CLOSED TO ALL PUBLIC ON WEEKDAYS, CONTRACTOR MAY REMOVE FENCING",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 22,
+     "quote": "Maplelawn garden interior must remain accessible during construction.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 77,
+     "quote": "FMG access shall dedicated to Sundays (any time).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Parking: 495 Richmond lot to be taken by contractor while Keg access must stay open",
+   "detail": "Drawing 02 says the parking owned by 495 Richmond is to be closed off and used by the contractor. The RFP requires Keg access and parking to remain available, and spec 01 11 00 prohibits access to 495 Richmond property without the NCC's written consent.",
+   "question": "Has written consent been obtained from the owner of 495 Richmond to close the parking lot for contractor use, and how many Keg parking spaces must remain available at all times?",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "PARKING OWNED BY 495 RICHMOND ROAD TO BE CLOSED OFF AND USED BY CONTRACTOR",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 20,
+     "quote": "must always be available, including parking",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 11,
+     "quote": "Access onto the property at 495 Richmond shall be prohibited until explicit written consent is provided by the NCC Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Phase numbering: drawing 02 assigns lane-closure phases differently from drawing 01",
+   "detail": "Drawing 02 allows the single lane closure only for Phase II (east and south walls) and says Phase I covers the west and north walls. Drawing 01 makes the north wall Phase 4 (2027) and the north part of the east wall Phase 3 (2027).",
+   "question": "Please confirm which wall segments are Phase 1 through Phase 4, and whether a Richmond Road lane closure is permitted for the north wall and the north part of the east wall.",
+   "kind": "conflict",
+   "trade": "traffic control",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "THE SINGLE LANE CLOSURE DEPICTED HEREIN SHALL ONLY BE PERMITTED FOR PHASE II WORK (EAST WALL AND SOUTH WALLS).",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "FOR PHASE I WORK (WEST WALL AND NORTH WALL), LANE CLOSURES, ENCROACHMENTS, ETC. OF RICHMOND ROAD SHALL NOT BE",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "PHASE 3: RECONSTRUCTION OF EAST WALL AT THE NORTH",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Pedestrian detour: bike lane route on drawing 02 conflicts with south-side route on drawing 03",
+   "detail": "Drawing 02 closes the northbound bike lane for two-way pedestrian use to reach 491 and 495 Richmond. Drawing 03 routes pedestrians to the south side, where it says there is no sidewalk, so a walking surface may be needed.",
+   "question": "Which pedestrian route is required, and if the south-side route is used, who provides and prices the temporary walking surface and any barriers where no sidewalk exists?",
+   "kind": "conflict",
+   "trade": "traffic control",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "TEMPORARILY CLOSE NORTHBOUD BIKE LANE AND USE FOR TWO-WAY PEDESTRIAN TRAFFIC",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "PEDESTRIANS SHALL USE BYRON LINEAR PARK GIVEN NO SIDEWALK PRESENT AT SOUTH OF RICHMOND ROAD",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Gas line: described as private pipe on one sheet and as a 200 mm main on another",
+   "detail": "Drawing 04 labels the line a private gas pipe and says its continuation toward Richmond Road is assumed and needs locates. Drawing 07 labels it an existing 200 mm gas main with unknown location, and no owner is named.",
+   "question": "Who owns the gas line (private or the gas utility), what is its size, and who will locate it before excavation along the south and east walls?",
+   "kind": "conflict",
+   "trade": "utilities",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "PRIVATE GAS PIPE",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "*ASSUMED CONTINUATION OF INDICATED GAS LINE PARALLEL TO EAST GARDEN WALL",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "EXISTING 200Ø GAS MAIN",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Utility relocations and burial shown on drawings but not priced in any pay item",
+   "detail": "Drawing 04 requires the contractor to retain Rogers to relocate a pedestal and supply a new permanent pedestal, and to bury the overhead Bell line during construction. The tender items list only general utility protection and no item for these relocations.",
+   "question": "Are the Rogers pedestal relocation, the new permanent pedestal and the Bell overhead line burial part of this contract, and which pay item should carry these costs?",
+   "kind": "missing",
+   "trade": "utilities",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "CONTRACTOR TO RETAIN ROGERS TO TEMPORARILY RELOCATE UTILITIES PEDESTAL",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "TO BE BURIED DURING CONSTRUCTION.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 38,
+     "quote": "Protection of Existing Utilties, Services, and Structures L.S. 1",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Irrigation: water source for construction is the line being capped, and capping responsibility differs",
+   "detail": "Spec 01 52 00 provides construction water through the existing garden irrigation system, while drawing 01 requires that system to be capped, cut and disposed of. Drawing 04 says the sprinkler lines are to be capped by others under a separate contract, but the RFP prices cutting and capping in item 53.",
+   "question": "Who caps the irrigation lines, and what water source should be used for mortar mixing and cleaning once the irrigation line is cut?",
+   "kind": "conflict",
+   "trade": "landscape",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 78,
+     "quote": "shall be provided through the existing irrigation system within the Garden.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "CAP, CUT, AND DISPOSE OF EXISTING IRRIGATION SYSTEM WITHIN TEMPORARY FENCING.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "TO BE CAPPED BY OTHERS UNDER SEPARATE CONTRACT",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 43,
+     "quote": "Cut & Cap Irrigation System",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Stone supply cost: item 29 says separate item, item 32 says included, allowance item 64 also",
+   "detail": "Spec item 29 says supplying new stone is covered under a separate item, while item 32 says new stone supply is included in that pillar item. The RFP allowance item 64 covers new limestone units, so the same stone could be priced twice or missed.",
+   "question": "Which item carries the supply of new limestone for the wall reconstruction and for the pillars, and does allowance item 64 cover pillar stone?",
+   "kind": "unclear",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 29,
+     "quote": "The cost for supplying new stone units is covered under a separate item.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 31,
+     "quote": "The cost for supplying new stone units shall be included in this item.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 44,
+     "quote": "Supply New Limestone Masonry Units (to Match Existing)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Mortar strength: spec gives two different 28-day ranges",
+   "detail": "Spec 04 03 05 13 section 2.02 gives 2 to 15 MPa at 28 days, while section 2.04 gives a minimum of 2 MPa and a maximum of 3 MPa at 28 days. The acceptance range cannot be set for testing or for the mortar mix.",
+   "question": "Which 28-day compressive strength range governs the mortar, 2 to 15 MPa or 2 to 3 MPa?",
+   "kind": "conflict",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 126,
+     "quote": "2 MPa to 15 MPa @ 28 days.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 127,
+     "quote": "Mortar compression strength minimum 2 MPa, maximum 3 MPa, cured for 28 days.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "RL-9 additive: scope and pay unit differ between drawing, spec and RFP",
+   "detail": "Drawing 09 applies RL-9 only to repointing the south face of the south walls. Spec 04 03 05 13 applies it to both bedding and pointing mortars where indicated. The Phase 1 and 2 price item is lump sum, while the Phase 3 and 4 item is priced each for 20 units along Richmond Road.",
+   "question": "Where is RL-9 required (south face only, or all bedding and pointing), and should pay item 47 be priced as a lump sum or per unit?",
+   "kind": "conflict",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "FOR THE MORTAR REPOINTING ON THE SOUTH FACE OF THE SOUTH WALLS, REPLACE WATER WITH RL-9 ADMIXTURE BY EDISON COATINGS, INC. - TO BE COLOUR MATCHED.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 126,
+     "quote": "Ice Minus 9 (RL-9) by Edison Coatings Inc. shall be used where indicated in the Contract Drawings for both bedding and pointing mortars.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 42,
+     "quote": "Alternative Surface Mortar Repointing with ICE MINUS 9 (RL-9) Additive",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 51,
+     "quote": "Alternative Surface Mortar Repointing with ICE MINUS 9 (RL-9) Additive along Richmond Road (PROVISIONAL)",
+     "state": "no such page"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Subdrain detail missing: pipe size, grades, invert and outlets not shown",
+   "detail": "Drawing 06 says subdrain grades are on subsequent drawings, and drawing 07 says subdrain details follow, but drawings 08 and 09 show subdrains only schematically. The spec sets a 150 mm pipe, but no drawing gives its size, slope, invert or outlet to the catch basins.",
+   "question": "Please provide the subdrain detail with pipe size, grades and invert elevations, outlet connection to each catch basin, and the rodent trap detail referred to in the pay items.",
+   "kind": "missing",
+   "trade": "drainage",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "REFER TO THE SUBSEQUENT DRAWINGS FOR PRECISE PLACEMENT AND GRADES OF SUBDRAINS",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "SUBDRAIN - LOCATION SHOWN SCHEMATICALLY",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 33,
+     "quote": "Supply and Install New 150mm Dia. Perforated Pipe Subdrain at Retaining Walls",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Survey drawing and separate tree/landscape plan referenced but not in the package",
+   "detail": "Drawing 01 refers to a separate tree and landscape plan, and drawings 04 and 06 refer to a survey for locations and existing elevations. The survey appendix is listed in spec 00 01 00 but was not supplied.",
+   "question": "Please issue the separate tree and landscape plan and the survey drawing with existing elevations, since they are needed to locate utilities, trees and grades.",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "** SEE SEPARATE TREE/LANDSCAPE PLAN FOR MORE INFORMATION",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "REFER TO THE SURVEY DRAWING FOR DETAILS.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 3,
+     "quote": "APPENDIX 6 – Topographic Survey of 529 Richmond Road, Farley, Smith & Denis Surveying Ltd., November 2021",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Dowel galvanizing: drawing 08 shows plain 15M dowels, drawing 09 requires hot-dip galvanized",
+   "detail": "Drawing 08 labels the 15M dowels at the top of the Type C wall and the pillar without the G prefix, while drawing 08 notes that G denotes hot-dip galvanized. Drawing 09 requires hot-dip galvanized dowels in the pillar core.",
+   "question": "Are the 15M dowels into the masonry walls and pillars galvanized, as drawing 09 requires, or plain bars as drawing 08 shows?",
+   "kind": "conflict",
+   "trade": "structural",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "15M DOWELS @ 300 c-c,",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "HOT-DIP GALVANIZED 15M DOWEL TO BE PLACED AT CENTER OF PILLAR CORE.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Property line: footing volumes split by City of Ottawa land but the line is not dimensioned",
+   "detail": "Drawing 07 shows a schematic property line between NCC and City of Ottawa land at the wall, with no dimension to the footing or stem. Pay items 26 and 27 price footing and stem concrete on City of Ottawa property, so the volume split cannot be checked.",
+   "question": "Please dimension the NCC and City of Ottawa property line relative to the existing wall face and the new footings and stems, so the City property concrete quantities can be determined.",
+   "kind": "missing",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "SCHEMATIC PROPERTY LINE (NCC/ CITY OF OTTAWA)",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 40,
+     "quote": "New Retaining Wall Footings on City of Ottawa Protperty",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 10,
+     "quote": "The property limits for NCC-owned property is indicated in the Contract Drawings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Balustrade at entrance priced but not designed in drawings or spec",
+   "detail": "The RFP prices a new painted wood balustrade beside the entrance pillars as a lump sum, and spec item 45 repeats only that it is to be constructed. No drawing shows its location, length, height, section or fixing, and drawing 01 shows only the stone pillars at the entrance.",
+   "question": "Please provide the balustrade drawing and specification, including length, height, section, material, finish and fixings, or confirm that it is not part of the contract.",
+   "kind": "missing",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 42,
+     "quote": "Construct New Painted Wood Balustrade at Entrance (beside Pillars)",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 35,
+     "quote": "This item deals with the construction of new painted wood balustrade at the entrance beside pillars.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "RECONSTRUCT STONE PILLARS AND LIGHTING DUCTS AT ENTRANCE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Testing costs: NCC pays for testing labs in spec 01 29 83 but contractor pays concrete testing",
+   "detail": "Spec 01 29 83 says the NCC will appoint and pay for testing laboratories unless the contract documents say otherwise. Spec 03 30 00 says the contractor bears all costs of concrete sampling and testing.",
+   "question": "Who pays for concrete and mortar testing and inspection: the NCC under spec 01 29 83, or the contractor under spec 03 30 00?",
+   "kind": "conflict",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 53,
+     "quote": "The NCC will appoint and pay for services of testing laboratories for various aspects of the work unless otherwise noted in the Contract Documents.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 109,
+     "quote": "The Contractor shall bear all costs associated with sampling and testing of concrete.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Design loads for retaining walls not stated on drawings",
+   "detail": "Spec 01 11 00 requires design loading to the Canadian Highway Bridge Design Code, and the RFP states reinforced concrete retaining walls are required at the east and south. The drawings give no surcharge, soil pressure or live load for the Richmond Road side, so the footing and stem design cannot be checked against them.",
+   "question": "Please state the design basis for the new retaining walls and footings, including surcharge from Richmond Road traffic, lateral earth pressure, soil bearing and any live load, to be used for pricing and for the engineer's design.",
+   "kind": "missing",
+   "trade": "structural",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 8,
+     "quote": "Design loading shall be in accordance with the Canadian Highway Bridge Design Code 2019 (CAN/CSA S6-19).",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "CONCRETE REINFORCED 'L'-SHAPED RETAINING WALL",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 18,
+     "quote": "reinforced concrete retaining walls will be required at the East and South",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 1,
+   "title": "Laydown area: drawing 02 site west of Keg conflicts with RFP parking lot and forested area",
+   "detail": "Drawing 02 designates the property west of the Keg as the contractor laydown area. The RFP shows the laydown in the granular parking lot in blue, and drawing 01 hatches that same area as a forested area. Spec 01 11 00 prohibits incursion onto naturalized areas except where the drawings indicate.",
+   "question": "Which area is the contractor laydown: the property west of the Keg shown on drawing 02, or the granular parking lot in the RFP? If it is the west property, is clearing of the forested area permitted and by whom?",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "THIS PROPERTY WEST OF THE KEG SHALL BE USED AS A CONSTRUCTION LAYDOWN AREA FOR THE CONTRACTOR.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 20,
+     "quote": "Contractor will be provided space for laydown area in granular parking lot shown in blue below:",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "FORESTED AREA",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 10,
+     "quote": "No incursion onto naturalized areas is permitted except where specifically indicated in the Contract Drawings",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Rebar standard: drawing cites CSA G40.18 while spec cites CAN/CSA G30.18",
+   "detail": "Drawing 08 gives the reinforcement grade as 400W to CSA G40.18:21. Spec 03 20 00 gives 400W deformed bars to CAN/CSA G30.18:21, so the bar standard the mill certificates must match is unclear.",
+   "question": "Which standard governs the galvanized reinforcing bar, CSA G30.18:21 as in the specification or G40.18:21 as on drawing 08?",
+   "kind": "conflict",
+   "trade": "rebar",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "ALL REINFORCEMENT SHALL BE 400W TO CSA G40.18:21.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 105,
+     "quote": "All reinforcing steel shall be grade 400W deformed bars to CAN/CSA G30.18:21",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Wall width: drawing says 610 mm to match existing, drawing 09 says 520 to 610 mm",
+   "detail": "Drawing 07 shows the reconstructed masonry wall as 610 mm to match existing. Drawing 09 gives the existing wall width as varying from 520 to 610 mm, so the new wall width at some locations is unclear.",
+   "question": "Should the reconstructed wall be built 610 mm wide throughout, or to the existing width at each location (520 to 610 mm)?",
+   "kind": "conflict",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "±610 MASONRY WALL (MATCH EXISTING)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "VARIES 520 TO 610",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Waterproofing membrane thickness: drawings say 1 inch, spec says 1.5 mm",
+   "detail": "Drawings 08 and 09 call for a 1 inch Blueskin membrane at the masonry and concrete interface and under capping. Spec 04 05 23 describes the product as 1.5 mm thick, so the quantity and product cannot both be right.",
+   "question": "Please confirm the Blueskin membrane thickness and width to be supplied, and whether the 1 inch on the drawings is a strip width.",
+   "kind": "conflict",
+   "trade": "waterproofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "SUPPLY AND INSTALL 1\" BLUESKIN WATERPROOFING MEMBRANE AT INTERFACE OF MASONRY AND CONCRETE",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 151,
+     "quote": "Rubberized asphalt: 1.5 mm thick, self-adhering.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Backfill lift thickness: 200 mm on drawing 07 notes, 150 mm in spec 31 23 10",
+   "detail": "Drawing 07 notes require granular A and granular B backfill in maximum 200 mm lifts. Spec 31 23 10 requires backfill in layers not exceeding 150 mm compacted thickness, so the compaction effort and time per meter differ.",
+   "question": "Should backfill be placed in 200 mm lifts as on drawing 07 or 150 mm lifts as in spec 31 23 10?",
+   "kind": "conflict",
+   "trade": "earthwork",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "COMPACTED TO 95% S.P.D.D IN MAXIMUM 200 mm LIFTS.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 166,
+     "quote": "Place backfill material in uniform layers not exceeding 150 mm compacted thickness up to grades indicated.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Topsoil and excavated soil reuse: spec 01 35 43 allows reuse, spec 31 23 10 forbids it",
+   "detail": "Spec 01 35 43 requires the excavated vegetal soil to be recuperated and used to rehabilitate the site. Spec 31 23 10 says all excavated soils are excess and shall not be left or reused within the project limits.",
+   "question": "May excavated topsoil be stockpiled and reused on site, and if so, what is the stockpile location and is it a separate pay item?",
+   "kind": "conflict",
+   "trade": "landscape",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 69,
+     "quote": "recuperate the excavated vegetal soil and use it to rehabilitate the site following construction completion.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 166,
+     "quote": "shall be considered excess material and shall not be left or re-used within the project limits.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Asphalt reinstatement thickness: drawing 06 assumes 90 mm, drawing 07 says existing thickness unknown",
+   "detail": "Drawing 06 reinstates Richmond Road asphalt on an assumed 50 mm SP-19 base and 40 mm SP-12.5 surface. Drawing 07 says the existing Richmond Road asphalt thickness is unknown, so the reinstatement depth may not match existing.",
+   "question": "What is the existing asphalt thickness along Richmond Road and at the north wall parking lot, so the reinstatement depth can be priced?",
+   "kind": "missing",
+   "trade": "paving",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "ASSUMED: 1 - 50mm SP-19 BASE COURSE,",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "(THICKNESS UNKNOWN)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Parking lot asphalt grade: PG58-34 in spec 31 12 16, PG64-34 in pay item 41",
+   "detail": "Spec 31 12 16 gives the parking lot binder course as PG58-34. Pay item 41 describes the SP-19 PG64-34 binder for both Richmond Road and parking lot areas.",
+   "question": "Which performance grade applies to the parking lot binder and surface courses, PG58-34 or PG64-34?",
+   "kind": "conflict",
+   "trade": "paving",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 155,
+     "quote": "Parking Lot binder course: Superpave 19.0mm, PG58-34 to City of Ottawa Standard F-3106.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 34,
+     "quote": "SP-19 PG64-34 HMA Binder Course (Richmond Road and Parking Lot Areas)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Utility pole owner: drawing 04 says Hydro Ottawa and Hydro One, spec says Hydro Ottawa",
+   "detail": "Drawing 04 labels one bell pole as owned by Hydro Ottawa and the pole to be temporarily supported at the west end of the Richmond frontage as owned by Hydro One. Spec 01 11 01 item 10 requires approval from Hydro Ottawa for the joint-use pole support.",
+   "question": "Which utility owner must approve the temporary support of each pole, Hydro Ottawa or Hydro One, and which pole does each apply to?",
+   "kind": "conflict",
+   "trade": "utilities",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "(OWNED BY HYDRO ONE)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "(OWNED BY HYDRO OTTAWA)",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 21,
+     "quote": "The Contractor shall be solely responsible to retain explicit approval of the utility owner (Hydro Ottawa) for their temporary support design.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Hydrovac: drawing requires it for confirmation, spec makes it provisional",
+   "detail": "Drawing 04 requires utility locations and depths to be confirmed on site and with hydrovac before excavation, which is routine work. Spec 01 11 01 item 13 prices hydrovac as a provisional item and excludes work where utility owners require it.",
+   "question": "Is hydrovac confirmation of all utilities a base-scope cost to be included in the lump sums, or is it provisional under item 13 at 26 hours (Phases 1 and 2) and 14 hours (Phases 3 and 4)?",
+   "kind": "conflict",
+   "trade": "utilities",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "ACTUAL LOCATIONS AND DEPTHS OF UTILITIES SHALL BE CONFIRMED ON SITE AND WITH HYDROVAC PRIOR TO EXCAVATION.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 22,
+     "quote": "This item shall not cover the use of hydrovac excavation where such excavations are required by utility owners",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Tree protection fence: spec requires HDPE, sketch shows wood slat snow fence",
+   "detail": "Spec 32 01 90.33 requires high density polyethylene fencing with 35 kN tensile strength and 1.2 m height. The sample sketch in the same section shows a wood frame with snow fence and wood posts, so the fence to be priced is unclear.",
+   "question": "Should tree protection fencing be the HDPE product in the specification, or the wood frame and snow fence shown in the sketch?",
+   "kind": "conflict",
+   "trade": "landscape",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 176,
+     "quote": "Tree protection fencing must be made of high density polyethylene with a tensile strength of 35 kN",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 180,
+     "quote": "WOOD SLAT SNOW FENCING ON 2x4 FRAMING OR APPROVED EQUIVALENT",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Endangered and protected trees not identified; tree inventory not supplied",
+   "detail": "Drawing 05 requires protection of endangered trees shown on the drawing, but no tree is labelled as endangered and the drawing says not all trees are shown. Spec 32 01 90.33 refers to tree diameters in a tree inventory that is not in the package, so the critical root zone fence distances cannot be set.",
+   "question": "Please identify which trees are endangered and must be protected, and provide the tree inventory with trunk diameters so the critical root zone fence line can be set.",
+   "kind": "missing",
+   "trade": "landscape",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "THE CONTRACTOR WILL BE RESPONSIBLE FOR PROTECTION OF THE EXISTING ENDANGERED TREES SHOWN ON THIS DRAWING.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 177,
+     "quote": "The diameters of each tree has been provided in the tree inventory.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Pay item 30 repointing: RFP prices per m2, spec describes payment per tonne of rebar",
+   "detail": "The RFP prices repointing the southwest wall as m2 for 100 units. Spec 01 11 01 item 30 gives payment per metric tonne of reinforcing steel, copied from the rebar item.",
+   "question": "Please confirm the unit of measure for repointing, m2 as in the RFP pricing form or per tonne as in the specification, and whether any backfill for the repointing section is measured separately.",
+   "kind": "conflict",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 40,
+     "quote": "Repoint Mortar on Interior / Exterior Face of Southwest Masonry Wall",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 30,
+     "quote": "Payment for this item shall be on a unit price basis per metric tonne of reinforcing steel placed based.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Pay item 31 coping: RFP prices each, spec prices per linear metre",
+   "detail": "The RFP pricing form lists 128 coping units at each for the Phases 1 and 2 reconstructed walls. Spec 01 11 01 item 31 measures payment per linear metre of coping placed, so the quantity basis is different.",
+   "question": "Should the coping installation be priced per unit (128 and 127 each) or per linear metre of coping as in the specification?",
+   "kind": "conflict",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 41,
+     "quote": "including Waterproofing and Caulking of Joints each 128",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 31,
+     "quote": "Payment for this item shall be on a unit price basis per linear meter of coping placed/installed.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Pay item 19 coping removal: RFP prices per metre, spec per each coping",
+   "detail": "The RFP pricing form lists existing coping removal as 107 m in Phases 1 and 2 and 121 m in Phases 3 and 4. Spec 01 11 01 item 19 measures payment per each unit of coping removed.",
+   "question": "Should coping removal be priced per linear metre (107 m and 121 m) or per each coping unit, and if per unit, what is the count?",
+   "kind": "conflict",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 39,
+     "quote": "Remove, Clean, and Salvage Existing Precast Concrete Copings m 107",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 25,
+     "quote": "Measurement for payment will be on a unit price basis per each unit of coping stone removed.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Pay item 50 root barrier: RFP prices in metres, spec measures square metres and also lump sum",
+   "detail": "The RFP pricing form lists the root barrier as 179 m. Spec 01 11 01 item 50 says measurement is per square metre of barrier supplied and installed, then says payment is a lump sum.",
+   "question": "Should the root barrier be priced per linear metre (179 m), per square metre, or as a lump sum, and what barrier depth should be assumed?",
+   "kind": "conflict",
+   "trade": "landscape",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 42,
+     "quote": "Install Root Barrier along Concrete Foundations m 179",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 38,
+     "quote": "Measurement for payment of this item shall be based on the square metre of root barrier supplied and installed.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Pay item 58 description copied from the benches item",
+   "detail": "Spec 01 11 01 item 58 is titled Reinstate Irrigation System with New Piping and Sprinkler Heads, but its description covers removal and reinstatement of wood benches and picnic tables. The actual irrigation reinstatement scope is therefore not described in the specification.",
+   "question": "Please provide the correct description of the irrigation reinstatement work, including new piping and sprinkler head quantities and the connection points.",
+   "kind": "missing",
+   "trade": "landscape",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 41,
+     "quote": "This item deals with the removal, salvaging, and reinstatement of existing wood benches and picnic tables",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Precast warranty: spec gives 60 months and 2 years for the same elements",
+   "detail": "Spec 03 45 00 section 1.07 extends the spalling and cracking warranty to 60 months in one clause and states a two-year warranty in the next. The coping warranty period is therefore unclear.",
+   "question": "What warranty period applies to the precast concrete copings, 60 months or 2 years?",
+   "kind": "conflict",
+   "trade": "precast",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 114,
+     "quote": "For spalling and cracking of precast elements 12 months warranty period prescribed is extended to 60 months.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 114,
+     "quote": "but for 2 years.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Stone density category to be set by NCC but not stated",
+   "detail": "Spec 04 03 43.16 requires the density category to be obtained from the NCC representative before stone is sourced. The density category is not stated in the drawings or specifications, so the stone supply cannot be priced to the right grade.",
+   "question": "Please provide the stone density category and the approved quarry sample references before bidders source replacement limestone.",
+   "kind": "missing",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 133,
+     "quote": "from the NCC Representative prior to sourcing stones.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Building code edition conflicts across drawings and specs",
+   "detail": "Drawing 01 cites NBCC 2015 as governing. Spec 01 11 00 cites National Building Code of Canada 2020, and spec 01 35 30 cites National Building Code 1995 Part 8 for construction safety.",
+   "question": "Which building code edition governs the work: NBC 2015 on the drawings, NBC 2020 in the general requirements, or NBC 1995 Part 8 for safety?",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "AND, WHERE APPLICABLE, NBCC 2015",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 8,
+     "quote": "National Building Code of Canada 2020",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 60,
+     "quote": "National Building Code 1995 Part 8",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "Precedence: contract says specifications govern drawings, spec 01 11 00 says most stringent applies",
+   "detail": "Appendix A clause 2 says specifications govern over drawings when they conflict. Spec 01 11 00 says that where there is conflict the contractor must assume the most stringent condition applies, which is a different rule.",
+   "question": "When the drawings and specifications conflict, does the specification govern as in Appendix A, or the most stringent requirement as in Section 01 11 00?",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "i. Specifications shall govern over drawings;",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "In the event of conflict or discrepancy, the Contractor must assume that the most stringent condition applies.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 2,
+   "title": "Bid security: spec requires sealed envelope, RFP requires surety letter",
+   "detail": "Spec 00 01 05 asks for a firm price quotation with required bid security in a separate sealed envelope, signed with corporate seal. The RFP is an emailed negotiated submission and asks for a surety letter of intent for bonds.",
+   "question": "Should bid security be provided as a sealed hard-copy envelope as in Section 00 01 05, or as the surety verification letter and e-bond stated in the RFP?",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 6,
+     "quote": "together with required bid security in the separate sealed opaque envelope",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 25,
+     "quote": "Provide a letter from a nationally recognized Surety Company stating intent to provide the following:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 2,
+   "title": "Storage of directory pylon sign: spec says on site, drawing 05 says NCC warehouse",
+   "detail": "Spec 01 11 01 item 57 says the existing 495 Richmond directory pylon sign is to be stored on site in a shelter. Drawing 05 says all plaques and signs are to be dismantled and stored at the NCC warehouse.",
+   "question": "Should the 495 Richmond directory pylon sign be stored on site or taken to the NCC warehouse at Woodroffe Avenue?",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 40,
+     "quote": "The existing directory pylon sign for 495 Richmond Road (exterior SE corner of garden) shall be stored on-site in a suitable shelter protected from damage.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "DISMANTLE AND STORE ALL PLAQUES AND SIGNS AT THE NCC WAREHOUSE AT THE GREENBELT RESEARCH FARM",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 2,
+   "title": "Temporary Keg signs: two locations on drawing 01, spec gives one sign to be sited later",
+   "detail": "Drawing 01 notes 10 and 12 require two temporary signs for The Keg, one on construction fencing on Richmond Road and one near the side road to 495 Richmond. Spec item 59 describes one temporary sign whose final location is subject to approval.",
+   "question": "How many temporary Keg signs are required, and are both the fence-mounted sign on Richmond Road and the side road sign included in item 59?",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "A TEMPORARY SIGN FOR THE KEG ACCESS SHALL BE PLACED CLOSE TO RICHMOND ROAD ON THE SIDE ROAD TO 495 RICHMOND ROAD.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 41,
+     "quote": "The sign shall be located at an area that provides similar or better visibility to the public.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 2,
+   "title": "Light standards: count not stated and pier removal or retention left open",
+   "detail": "Drawing 04 says the concrete piers for light standards are either protected and maintained or removed and reconstructed, without choosing. Pay item 9 is priced for 2 units in Phases 1 and 2 and not used for Phases 3 and 4, although drawing 04 shows light standards along the east wall.",
+   "question": "How many light standards are to be removed and reinstated, in which phase, and will the concrete piers be retained or removed and reconstructed?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "PROTECT AND MAINTAIN CONCRETE PIERS OR REMOVE AND RECONSTRUCT NEW CONCRETE FOUNDATIONS.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 38,
+     "quote": "Temporarily Decomission, Remove, Salvage, and Reinstate Street Lights Along East Wall each 2",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 2,
+   "title": "Richmond Road lane width: drawing gives 3.0 m and 3.5 m minimums",
+   "detail": "Drawing 02 says the existing 4.0 m asphalt width at the wall is to be reduced to a minimum of 3.0 m for unidirectional traffic. The same drawing elsewhere requires a minimum 3.5 m single driving lane northbound and southbound.",
+   "question": "What is the minimum temporary lane width to be maintained, 3.0 m or 3.5 m, and does the 3.5 m requirement apply to the entrance lane and the single lane closure?",
+   "kind": "conflict",
+   "trade": "traffic control",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "LANE WIDTH TO BE REDUCED TO A MINIMUM OF 3.0m TO MAINTAIN UNIDIRECTIONAL VEHICULAR TRAFFIC.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "PROVIDE MINIMUM 3.5m SINGLE DRIVING LANE NORTHBOUND AND SOUTHBOUND.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Root pad for construction vehicle access: no size, material or pay item",
+   "detail": "The drawings call for a root pad for all construction vehicle access, but give no size, thickness, material or extent. No pay item in the tender list prices a root pad.",
+   "question": "Please give the root pad size, thickness, material and extent of each access route, and confirm which pay item carries the cost of supplying, placing and removing it.",
+   "kind": "missing",
+   "trade": "landscape",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "PROVIDE ROOT PAD FOR ALL CONSTRUCTION VEHICLE ACCESS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Temporary holding beds: protection method and cost not defined",
+   "detail": "Drawing 02 requires all temporary holding beds to be protected throughout construction, but no drawing or spec gives the protection method, materials or area. The holding beds are shown on the tree plan only as typical boxes.",
+   "question": "How are the temporary holding beds to be protected (fencing, mulch, boards, or ground covers), what area does each cover, and which item prices it?",
+   "kind": "missing",
+   "trade": "landscape",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "TO BE PROTECTED THROUGHOUT DURATION OF CONSTRUCTION (TYP.)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "GARDEN BED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Tree root barrier or bridging: decision left to NCC after inspection",
+   "detail": "Drawing 05 says the use of a root barrier or bridging for protected trees will be evaluated by the NCC after further root inspection. The bidder cannot tell whether bridging or barriers will be required or which pay item applies.",
+   "question": "Will root barriers or bridging be required for any protected tree, and if so, which trees and by when will the NCC decide? Please confirm which pay item applies to bridging.",
+   "kind": "unclear",
+   "trade": "landscape",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "THE USE OF A ROOT BARRIER AND/OR BRIDGING SHALL BE EVALUATED BY",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Garden beds and topsoil areas: quantities not shown on drawings",
+   "detail": "The RFP prices 50 m3 of 600 mm topsoil for garden beds and a lump sum for 100 mm topsoil, seed and mulch elsewhere. The drawings label garden beds but do not dimension them or show the areas for the 100 mm topsoil.",
+   "question": "Please dimension the garden beds to receive 600 mm topsoil and the areas to receive 100 mm topsoil, seed and mulch, so the 50 m3 quantity and the lump sum can be checked.",
+   "kind": "missing",
+   "trade": "landscape",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 43,
+     "quote": "Reinstate Garden Beds with 600mm Top Soil m3 50",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "GARDEN BED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Stonedust pathway: route and length not shown on drawings",
+   "detail": "The RFP prices a 500 mm wide by 100 mm thick stonedust pathway at 51 m2 along the interior of the reconstructed wall. No drawing shows the pathway route, edging or limits, so the length cannot be checked against the area.",
+   "question": "Please show the stonedust pathway route with its start and end stations, and confirm whether the aluminum edging and stakes are to be installed along both sides.",
+   "kind": "missing",
+   "trade": "landscape",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 43,
+     "quote": "Construct New 500mm Wide x 100mm Thick Stonedust Pathway along Interior of Reconstructed Wall m2 51",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Masonry connectors and ties: spec calls for them as indicated, drawings show none",
+   "detail": "Spec 04 05 19 requires masonry connectors and stainless steel unit ties to be installed as indicated, and to tie masonry veneer to backing. The drawings show no ties or connectors for the rubble-core garden wall.",
+   "question": "Are any masonry ties, connectors or anchors required for the reconstructed walls and pillars, and if so, where and at what spacing?",
+   "kind": "unclear",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 149,
+     "quote": "Tie masonry veneer to backing",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Joint sealant and backer rod: no product or specification section",
+   "detail": "Drawing 09 calls for joints to be sealed and caulked with colour matching at capping and control joints, and spec item 31 refers to backer rod and caulking. No specification section gives the sealant product, backer rod size or joint tooling.",
+   "question": "Please specify the sealant product, backer rod size, and joint preparation for the capping, control and mortar joints, or confirm that a sealant specification will be issued.",
+   "kind": "missing",
+   "trade": "sealants",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "AND SEAL/CAULK WITH COLOUR MATCHING",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "City of Ottawa and OPSD standards referenced but not supplied",
+   "detail": "The drawings and specs cite City of Ottawa and OPS standards for sidewalk, curb, paving stones, barriers, subdrain and granular materials. Spec appendix 4 and 5 list them as referenced documents but the package does not include the drawings or specifications.",
+   "question": "Please provide the City of Ottawa standard drawings (including SC9.3, SC2 and SC1.1) and the OPSD and OPSS standards cited, or confirm that bidders should price to the current editions.",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "PER OTTAWA CITY STANDARD DRAWING SC9.3",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 3,
+     "quote": "APPENDIX 4 – City of Ottawa Standard Drawings and Specifications, City of Ottawa, Dates vary",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Traffic signs and signals: not shown, quantities left to bidder",
+   "detail": "Drawing 02 states that required signs and signals are not necessarily shown and must be per OTM Book 7. The RFP prices signage as a lump sum, so the bidder must count and locate signs with no drawing.",
+   "question": "Please provide a sign and signal layout, or confirm that the bidder must establish the sign count from OTM Book 7 at the bidder's risk within the lump sum.",
+   "kind": "missing",
+   "trade": "traffic control",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "ALL REQUIRED SIGNS AND SIGNALS ARE NOT NECESSARILY SHOWN WITHIN THIS DRAWING.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Traffic barrels and delineators: counts and spacing not dimensioned",
+   "detail": "Drawing 02 shows TC-54 barrels, TC-7 and TC-51c delineators as typical without counts, spacing or lengths. The spacing is left to OTM Book 7, so the number of barrels and delineators cannot be taken off.",
+   "question": "Please give the number and spacing of TC-54 barrels, TC-7 devices and TC-51c delineators for each closure, or confirm the bidder's takeoff governs.",
+   "kind": "missing",
+   "trade": "traffic control",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "TC-54 BARRELS",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "DELINEATORS (TYP.)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Modular construction fencing: total length and new supply not stated",
+   "detail": "Drawing 02 shows modular construction fencing schematically with no lengths, and the RFP item 2 prices reuse and relocation of existing Modu-Loc fencing with new debris netting. The package does not say how much new fencing, if any, must be supplied.",
+   "question": "What length of modular fencing is required in total, how much exists for reuse, and how much new fencing must the contractor supply?",
+   "kind": "missing",
+   "trade": "fencing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "MODULAR CONSTRUCTION FENCING, SHOWN SCHEMATICALLY ONLY (TYP.)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "Temporary street lighting: no design, power source or fixture layout",
+   "detail": "Spec item 11 requires temporary street lighting along the 495 Richmond entrance during shutdown of the existing lights, but gives no layout, fixture count or design. Spec 01 52 00 says the contractor provides its own electrical power.",
+   "question": "Please provide the temporary lighting layout, fixture count and power source, or confirm that the contractor designs it to the City lighting level at its own cost.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 21,
+     "quote": "implementation of temporary street lighting along the entrance to 495 Richmond Road",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 78,
+     "quote": "Contractor is to procure or provide their own source of electrical power.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "Entrance pillar lighting: wiring, duct sizes and fixture details not shown",
+   "detail": "Drawing 07 says to reuse existing lighting and reinstate lighting ducts, and pay item 12 prices decommissioning and reinstating wiring. No drawing or spec gives the duct size, cable type, circuit or fixture count for the two pillars.",
+   "question": "Please provide the lighting duct sizes, cable and circuit details, and fixture count for the entrance pillars, and confirm whether any new fixtures are required.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "REINSTATE LIGHTING DUCTS.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 38,
+     "quote": "Decomission & Reinstate Electrical Wiring for Lighting at Entrance Pillars L.S. 1",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 3,
+   "title": "Private underground power lines: location and owner not identified",
+   "detail": "Drawing 04 says private underground power lines must be protected and maintained, and that they are assumed to supply the light post, shed and other outdoor utilities. No location, depth, owner or circuit is shown, so the protection scope cannot be priced.",
+   "question": "Please locate and identify the owner and route of the private underground power lines, and confirm the protection method required.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "PRIVATE UNDERGROUND POWER LINES TO BE PROTECTED AND MAINTAINED DURING CONSTRUCTION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 3,
+   "title": "Temporary pole supports: no loads, reactions or design basis given",
+   "detail": "Spec item 10 and the drawings require the contractor to design temporary supports for the joint-use and brace poles. No pole load, reaction or foundation data is given, so the bidder cannot size the supports or price the design.",
+   "question": "Please provide the pole loads, wire tensions and any utility owner design criteria for the temporary supports, so the contractor's engineer can design them.",
+   "kind": "missing",
+   "trade": "structural",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 21,
+     "quote": "The Contractor shall be solely responsible for the design and implementation of any temporary supports.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 3,
+   "title": "Excavation shoring: method and pay item unclear",
+   "detail": "Drawing 02 requires vertical shoring designed, supplied and installed by the contractor for the wall excavation. Spec item 20 includes engineered supports for dismantling, but no item specifically prices the excavation shoring along the wall.",
+   "question": "Which pay item carries the excavation shoring along the wall, and what maximum excavation depth and lateral pressure should the shoring be designed for?",
+   "kind": "unclear",
+   "trade": "structural",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "VERTICAL SHORING SHALL BE DESIGNED, SUPPLIED AND INSTALLED BY THE CONTRACTOR",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 25,
+     "quote": "Any engineered support structures or procedures as required to safely dismantle the walls.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 3,
+   "title": "Silt fence: specified in spec, no drawing location or quantity",
+   "detail": "Spec 31 32 21 gives geotextile for silt fence as woven geotextile at least 1.0 m wide, but no drawing shows silt fence locations, and no pay item gives a length.",
+   "question": "Where and how long must silt fence be installed, and is it to be included in the environmental protection lump sum?",
+   "kind": "missing",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 171,
+     "quote": "Woven Geotextile having a width of 1.0m minimum",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 3,
+   "title": "Mock-up retention: unclear whether salvaged stone is recovered",
+   "detail": "Spec 01 43 00 says the approved mock-up may or may not remain in the finished work, and that if removed the contractor salvages units for reuse. The stone cost and count depend on this decision, which is not made.",
+   "question": "Will the approved mock-up remain in the finished work, and if not, where should the contractor store the salvaged units and at whose cost?",
+   "kind": "unclear",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 75,
+     "quote": "At the sole discretion of the NCC representative, the approved mock-up may or may not remain as part of the finished work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 3,
+   "title": "Stone storage area: spec refers to drawings that do not designate one",
+   "detail": "Spec 04 03 43.19 says salvaged stones are transported to a storage area designated in the contract drawings. No drawing shows a stone storage area, and the laydown area shown on drawing 02 is not identified as the stone storage.",
+   "question": "Please designate the storage area for salvaged stones, copings and rubble on the drawings, with its size and access route.",
+   "kind": "missing",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 137,
+     "quote": "Transport stones to be salvaged to storage area designated in the Contract Drawings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 3,
+   "title": "Footing step locations: approximate only, no schedule of steps",
+   "detail": "Drawing 08 says footing step locations are approximate and refers to the profile on drawing 06. No schedule gives the number, height or location of footing steps along each wall, which affects formwork and concrete quantities.",
+   "question": "Please provide a schedule of footing steps with station, step height and length for each wall segment.",
+   "kind": "missing",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "SEE ELEVATION PROFILE ON DRAWING 06 FOR APPROXIMATE LOCATIONS OF ELEVATION CHANGES",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 3,
+   "title": "Curing compounds: forbidden for footings in one spec, allowed with approval in another",
+   "detail": "Spec 03 30 00 says curing compounds are not permitted under any circumstances for footings and retaining walls. Spec 03 45 00 says curing compound is not permitted without approval, implying it can be used. The curing method for concrete cannot be fixed.",
+   "question": "Are curing compounds permitted for any footing, stem or sidewalk concrete, and if so, which concrete and under what approval?",
+   "kind": "conflict",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 109,
+     "quote": "Curing compounds shall not be permitted under any circumstances.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 114,
+     "quote": "Curing compound: not permitted without before approval of NCC Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 3,
+   "title": "Keg patio pavers in excavation limits: which pavers and where not shown",
+   "detail": "Spec item 56 requires removal, salvage and reinstatement of Keg outdoor dining pavers found within the wall excavation limits as indicated in the contract drawings. The drawings show the patio stone but do not mark which pavers fall inside the excavation limits.",
+   "question": "Please mark on the drawings which Keg dining area pavers lie within the excavation limits, and confirm the area in square metres to be removed and reinstated.",
+   "kind": "missing",
+   "trade": "landscape",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 40,
+     "quote": "found within the excavation limits for the wall, as indicated in the Contract Drawings",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 3,
+   "title": "Wooden gate between NW wall and restaurant: location and detail not shown",
+   "detail": "Spec item 56 requires the existing wooden gate between the NW wall and the restaurant to be removed, salvaged and reinstated on the new walls. No drawing shows the gate, its location, its hardware or how it is refixed to the new masonry.",
+   "question": "Please show the wooden gate location on the drawings, and provide the reinstatement detail including hardware, fixings and any new posts required.",
+   "kind": "missing",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 40,
+     "quote": "the existing wooden gate between the NW wall and the restaurant shall be removed, salvaged, and reinstated on the newly reconstructed walls.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 3,
+   "title": "Benches and picnic table: count and locations not shown on drawings",
+   "detail": "The RFP prices removal and reinstatement of wood benches and a picnic table, with a count of one in Phases 1 and 2 and two in Phases 3 and 4. Drawing 01 says benches are omitted from the drawings, so no bench locations are shown.",
+   "question": "Please show the location of each bench and the picnic table, and confirm the count for each phase.",
+   "kind": "missing",
+   "trade": "landscape",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 43,
+     "quote": "Remove, Salvage, and Reinstate Wood Benches and Picnic Table each 1",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "(BENCHES, BIKE RACKS, ETC.)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 3,
+   "title": "Qualified Person and soil management plan: cost not priced in any item",
+   "detail": "Spec 31 23 10 requires the contractor to retain a Qualified Person (QPESA) to prepare and oversee a soil management plan, waste quantity reports and receiving-site attestations, with $2M insurance. No pay item in the tender list covers the QPESA services or insurance.",
+   "question": "Which pay item covers the QPESA services, the soil management plan, waste quantity reporting and the errors-and-omissions insurance, or should bidders include these in the excavation rate?",
+   "kind": "missing",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 167,
+     "quote": "The Contractor shall retain the services of a Qualified Person (QPESA) to develop a Soil Management Plan",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Working hours: 7:00 to 16:30 weekdays only, but lane and Keg impacts run into evenings",
+   "detail": "Spec 01 11 00 limits construction to 7:00 to 16:30 Monday to Friday, and NCC staff are available only 08:00 to 16:30. The Keg is open until 21:00 to 21:30 on weekdays and Saturdays, so the bidder must know whether any night, weekend or extended-hour work is allowed for lane closures or wall work.",
+   "question": "Are any evening, Saturday or extended-hour works permitted for lane closures, excavation or concrete placement, and if so, what approvals and cost premiums apply?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 9,
+     "quote": "Construction works shall be done within the hours of 7h00 and 16h30 Monday to Friday",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Site start: Certificate of Authorization and NCC land access not yet defined",
+   "detail": "Spec 01 11 00 says site work cannot start until the contractor receives a copy of the Certificate of Authorization from the NCC, and land access authorization is separately provided by the NCC. No document or timing is given for either, so the mobilization date that the schedule depends on is not fixed.",
+   "question": "When will the Certificate of Authorization and the NCC land access authorization be issued after award, and what is the earliest mobilization date the NCC can allow?",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 9,
+     "quote": "Site work shall not commence until the Contractor has received a copy of the Certificate of Authorization from the NCC.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Tree removal window April to August conflicts with spring 2027 excavation and demolition",
+   "detail": "Spec 01 11 00 bars tree removal from April to August unless a biologist reviews it and the NCC authorizes it. The RFP schedules demolition and excavation for spring 2027, so tree stump removal and root work fall inside the restricted window.",
+   "question": "Will the NCC have the tree removals and any biologist review completed before April 1, 2027, or should the bidder allow for a biologist review and a delay to the excavation start?",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 9,
+     "quote": "No tree removals shall be allowed during the months of April to August unless reviewed by a qualified biologist and authorized by the NCC representative.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 20,
+     "quote": "Demolition Phase – Spring 2027",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Spec 01 11 00 still carries 2022 and 2023 start dates",
+   "detail": "Spec 01 11 00 says site work for 2022 and 2023 cannot start before May 1 of those years. These dates are from earlier tender cycles and do not match the 2026 and 2027 phases, so the earliest permitted start is unclear.",
+   "question": "Please confirm the earliest permitted start date for each phase and remove or correct the 2022 and 2023 dates in Section 01 11 00.",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 9,
+     "quote": "Site work for 2022 and 2023 work shall not commence prior to May 1, 2022 and May 1, 2023, respectively",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "Environmental Effect Evaluation and environmental appendices not in package",
+   "detail": "Spec 01 35 43 requires compliance with all conditions and mitigation measures in the NCC Environmental Effect Evaluation, and the spec lists the EEE and several environmental appendices as attached. None of these appendices is in the package, so the mitigation measures that drive the environmental lump sum cannot be read.",
+   "question": "Please issue the Environmental Effect Evaluation and the environmental appendices (EEE, environmental screening, tree inventory and test removal summary) that the specification cites.",
+   "kind": "missing",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 70,
+     "quote": "Comply with all conditions and mitigation measures described in the Environmental Effect Evaluation (EEE) prepared by the NCC.",
+     "state": "other page"
+    },
+    {
+     "file": 4,
+     "page": 3,
+     "quote": "APPENDIX 7 – Environmental Effect Evaluation (EEE), NCC",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Species at risk: stop-work and biologist costs not priced",
+   "detail": "Spec 01 35 43 requires all work to stop if a new individual of a species with particular status is found, and requires a biologist to be consulted for nesting birds. No pay item covers standby, the biologist or the protection measures that follow.",
+   "question": "Who engages and pays the biologist and the standby time if work stops for a species at risk, and which pay item carries that cost?",
+   "kind": "missing",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 70,
+     "quote": "works shall cease and the responsible authorities shall be notified",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 4,
+   "title": "Contaminated soil: work stops, but no cost or procedure for testing and disposal",
+   "detail": "Spec 01 35 43 says work must stop if contaminated soils are observed or suspected. The Gemtec results are referenced but not provided, and no pay item or procedure states who tests, who pays for the extra disposal, or how the schedule is affected.",
+   "question": "Please provide the Gemtec soil characterization results, and state who pays for additional testing, segregation and disposal if soil differs from the report.",
+   "kind": "missing",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 71,
+     "quote": "work must stop immediately and the Contractor must notify the NCC Representative.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 59,
+     "quote": "Refer to the results of the Soils Characterization Report",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 4,
+   "title": "Hazardous materials survey missing for caulking, paint and mortar removal",
+   "detail": "Spec 04 03 01 13 requires caulking removal with a heat gun and scraper and notes pigeon droppings are hazardous, but no hazardous materials survey for the old caulking, paint on signs and plaques, or the existing mortar is provided. The removal method and disposal cost depend on what is present.",
+   "question": "Please provide a hazardous materials survey for the caulking, paints, sealants and mortar to be removed, including any lead, asbestos or PCB testing, or confirm that none is required.",
+   "kind": "missing",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 122,
+     "quote": "Scrape surfaces with non-ferric scrapers to remove caulking.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 4,
+   "title": "Security clearance: which personnel and sites trigger Reliability status is unclear",
+   "detail": "Contract clause G.1 requires personnel with access to Protected A information, assets or sensitive work sites to hold Reliability status. The package does not say whether ordinary wall work in a public garden is a sensitive work site, which determines who must be cleared and how long clearance takes.",
+   "question": "Does the wall reconstruction work, or any part of the site, count as a sensitive work site under clause G.1, and if so, which personnel and roles must hold Reliability status before mobilization?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "must each hold a valid Reliability status.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 4,
+   "title": "Insurance: RFP points to an Annex C insurance schedule that the contract does not contain",
+   "detail": "The RFP says the insurance requirements are in Annex C of the Contract, but Appendix A has no insurance Annex C. The insurance terms are in Section H of Schedule 1, so the bidder has no separate insurance schedule to check against.",
+   "question": "Please confirm that the insurance requirements are those in Section H of Schedule 1 and correct the RFP reference to Annex C, or issue the missing Annex C.",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 25,
+     "quote": "Annex C – Insurance Requirements of the Contract (Appendix A)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 4,
+   "title": "Task Authorization form: contract points to Annex C, but the form is labelled Annex B",
+   "detail": "Appendix A clause I.1 says the Project Authority will issue Task Authorizations using the form in Annex C. The TA form in Appendix A is labelled ANNEX B, and Annex B is also the basis of payment in the same document.",
+   "question": "Which annex is the Task Authorization form, and please correct the cross-reference so the TA form can be reviewed with the contract.",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "The Project Authority will issue a Task Authorization using the form in Annex C, describing the required work.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "ANNEX B – TASK AUTHORIZATION FORM",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 4,
+   "title": "Pricing form: spec calls for NCC Tender Form not in package, RFP uses Appendix E",
+   "detail": "Spec 00 01 05 asks bidders to submit the executed firm price quotation on the attached Tender Form provided by the NCC, with a completed Pay Item List. The package does not include that tender form, and the RFP instead requires the Appendix E pricing form.",
+   "question": "Which pricing form is to be submitted, the Tender Form referred to in Section 00 01 05 or Appendix E of the RFP? Please issue the Tender Form if it is still required.",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 5,
+     "quote": "Submit one copy of executed firm price quotation on the attached Tender Form provided by the National Capital Commission",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 4,
+   "title": "Bonds: 50% labour and material and performance e-bonds required but not in spec",
+   "detail": "The RFP requires digital labour and material and performance e-bonds each at 50% of the contract price, plus a surety letter at submission. The specifications do not mention bonds, so the bonding cost and the timing of its issue after award are not stated.",
+   "question": "Are both the labour and material e-bond and the performance e-bond required at award, and does the NCC accept a bond fee in the bidder's price or does the bidder carry it separately?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 25,
+     "quote": "A digital Performance e-bond provided on Construction Act of Ontario (Form 32) in an amount equal to 50% of the value of the contract price",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 4,
+   "title": "Warranty periods: masonry 24 months, general 12 months, start point not the same",
+   "detail": "Spec 04 05 00 extends the masonry warranty from 12 months to 24 months. Spec 01 11 00 gives a 12-month warranty from satisfactory inspection of the work by the NCC representative, and spec 01 33 00 refers to CCDC 2 GC 3.11. The start date and period for each element are not consistent.",
+   "question": "Which warranty period and start date apply to the masonry, the copings, the planting and the site restoration, and does the 24-month masonry warranty start at NCC inspection or at completion?",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 144,
+     "quote": "For Work in this Section [04 05 00 - Common Work Results for Masonry], 12 months warranty period is extended to 24 months",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "for a period of twelve (12) months from satisfactory inspection of the work by the NCC Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 4,
+   "title": "Payment method and holdback not selected in Appendix A",
+   "detail": "Appendix A clause C.1 gives three payment options (single, monthly and milestone) and leaves them unselected. The holdback percentage in the monthly and milestone options is blank, so the cash-flow and retention cannot be priced.",
+   "question": "Which payment option will the NCC use, single, monthly or milestone, and what holdback percentage will be applied to progress payments?",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "Option 1: Single Payment",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "(b) holdback of [*insert holdback %*];",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 4,
+   "title": "Maximum contract amount and task authorization reserve are blank",
+   "detail": "Appendix A clause B.1 leaves the maximum contract amount and the amount reserved for Task Authorizations as blanks. The bidder cannot tell the value cap or how much of the scope may be issued on an as-required basis.",
+   "question": "What is the maximum contract amount including taxes, and what amount is reserved for Task Authorizations over the term?",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "shall not exceed [*insert maximum contract amount in words*] (CAD$[*insert amount in ##*])",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 4,
+   "title": "Project Authority and Supplier Representative left blank in Appendix A",
+   "detail": "Appendix A clause D names the Contracting Authority, but the Project Authority and the Supplier Representative are left as placeholders. The person who approves the technical content and who receives the Supplier's notices is not identified.",
+   "question": "Please name the Project Authority with title and email, and confirm who will be the NCC Representative under the specifications for day-to-day approvals.",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "[*insert name of Project Authority *]",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 4,
+   "title": "Contract term: end date blank in Appendix A but RFP says 12 months",
+   "detail": "Appendix A clause E leaves the expiry date and extension period blank. The RFP says the anticipated term is 12 months, while the spec completion date is October 31, 2027, so the contract end date is not set.",
+   "question": "What is the expiry date of the initial term, and is any extension option to be included given the final completion date in the specification?",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "until [*insert end date of initial term*]",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "The anticipated term of the resulting Contract is to be for a period of 12 months.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 4,
+   "title": "Task Authorization scope: which work is lump sum and which is by TA is not stated",
+   "detail": "Appendix A clause I.1 allows portions of the deliverables to be issued as Task Authorizations, each limited to CAD$100,000 and aligned with the contract scope. The package does not say which tender items, if any, are to be done by TA rather than in the lump sums.",
+   "question": "Which items or portions of work are intended to be issued as Task Authorizations, and which must be priced in the lump sums and unit prices?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "Each TA must align with the scope of this Contract.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 4,
+   "title": "Traffic control plan: 14-day review before mobilization, City approval timing not stated",
+   "detail": "Spec 01 11 01 item 4 requires a detailed traffic control plan at least 14 days before mobilization for NCC review and City of Ottawa approval. Drawing 02 also requires NCC approval of access before mobilization, but the City review period is not stated.",
+   "question": "How long will the City of Ottawa take to approve the traffic control plan, and will the NCC allow a mobilization date later than the 14-day NCC review if City approval is still pending?",
+   "kind": "unclear",
+   "trade": "traffic control",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 17,
+     "quote": "minimum fourteen (14) days prior to mobilization on site",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 4,
+   "title": "Sanitary facilities: required but no location or servicing given",
+   "detail": "Spec 01 52 00 requires the contractor to provide sanitary facilities for the workforce, but no drawing shows where portable toilets or a wash station may go. The site has no sanitary service shown on the utility drawings.",
+   "question": "Where may sanitary facilities be placed, and must they be portable units with service provided by the contractor?",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 77,
+     "quote": "Provide sanitary facilities for work force in accordance with governing regulations and ordinances.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 4,
+   "title": "Contractor parking: spec says drawings show it, drawings do not",
+   "detail": "Spec 01 52 00 says parking facilities for the contractor are indicated in the contract drawings. No drawing designates contractor worker or delivery parking, and the only parking shown is for the Keg and 495 Richmond.",
+   "question": "Where is contractor worker and delivery parking designated, and does it come from the Keg lot, the 495 lot or the laydown area?",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 77,
+     "quote": "Parking facilities for the Contractor are indicated in the Contract Drawings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 4,
+   "title": "Archaeologist monitoring: standby time for excavation not priced",
+   "detail": "Spec 01 11 00 requires one week notice before each excavation so the NCC archaeologist can monitor, and each of the six wall sections is treated separately. Waiting time for monitoring is not priced in any item.",
+   "question": "Who pays the standby time while the archaeologist schedules monitoring, and is it included in the excavation pay item or priced separately?",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 10,
+     "quote": "The Contractor shall provide minimum one (1) week notice prior to commencing any excavations",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 4,
+   "title": "Workers' compensation and H&S timing: three different deadlines",
+   "detail": "The RFP requires workers' compensation evidence within 5 days of request. Spec 01 33 00 requires WCB status immediately after award, and spec 01 35 30 requires the site H&S plan within 7 days after notice to proceed. The bidder cannot tell which date to plan to.",
+   "question": "Please confirm one deadline for the workers' compensation status and the site health and safety plan, measured from award or from notice to proceed.",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 22,
+     "quote": "within 5 days from receipt of request",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 57,
+     "quote": "Immediately after award of Contract, submit Workers' Compensation Board status.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "turn": 4,
+   "title": "Notice of Project to province: who files it and what it costs",
+   "detail": "Spec 01 35 30 requires the contractor to file a Notice of Project with the provincial authorities before starting work. No party is named to file it, and the fee and the consultant needed to prepare it are not stated.",
+   "question": "Will the NCC or the contractor file the Notice of Project, and does the contractor carry any fee or qualified person cost for it?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 58,
+     "quote": "File Notice of Project with Provincial authorities prior to commencement of Work.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "turn": 5,
+   "title": "Richmond Road lane closure: no duration given for any phase",
+   "detail": "Drawing 02 shows a westbound lane closure for the south wall work, but gives no start date, end date or maximum closure length. The phase schedule does not say how many weeks the closure may run.",
+   "question": "What is the maximum closure duration for the westbound lane and the single-lane closure per phase, and are there any restricted periods such as events or school hours?",
+   "kind": "missing",
+   "trade": "traffic control",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "PLAN - RICHMOND ROAD - WESTBOUND LANE CLOSURE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "turn": 5,
+   "title": "Bike lane closure: duration and reopening conditions not stated",
+   "detail": "Drawing 02 says the existing bike lane is to be closed for the duration of construction, and separately temporarily closes the northbound lane for pedestrian use. The package gives no reopening condition, no interim marking and no date.",
+   "question": "Until what date or milestone must the bike lane stay closed, and what interim pavement markings and signs are required when it reopens?",
+   "kind": "missing",
+   "trade": "traffic control",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "EXISTING BIKE LANE TO BE CLOSED FOR THE DURATION OF CONSTRUCTION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "turn": 5,
+   "title": "Bus stop: accessibility stated but no method or transit coordination given",
+   "detail": "Drawing 03 requires the bus stop to remain accessible during construction, and drawing 02 requires pedestrian access to the bus stop to be maintained. The package does not say how the stop or shelter is kept usable, or who coordinates with the transit operator.",
+   "question": "How is the bus stop and shelter to be kept accessible during each phase, and who coordinates any temporary stop relocation with the transit operator?",
+   "kind": "unclear",
+   "trade": "traffic control",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "BUS STOP TO REMAIN ACCESSIBLE DURING CONSTRUCTION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "turn": 5,
+   "title": "Keg electrical service: shut-off duration and owner coordination not defined",
+   "detail": "Drawing 04 says the 495 Richmond owner must temporarily shut off electrical service so the light standards can be removed. The package gives no shut-off duration, notice period or restoration requirement, and the Keg business impact is not addressed.",
+   "question": "How long will the electrical service be off, what notice must the owner receive, and who is responsible if the service must be restored early?",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "COORDINATE WITH OWNER (495 RICHMOND) TO TEMPORARILY SHUT-OFF ELECTRICAL SERVICE.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "turn": 5,
+   "title": "Catch basin covers: storage location and reinstatement responsibility not stated",
+   "detail": "Drawing 06 says the catch basin covers are to be removed, stored and reinstated. No storage location, protection method or reinstatement standard is given, and no pay item names the covers.",
+   "question": "Where should the catch basin covers be stored during construction, and who is responsible for their protection and reinstatement and for any damaged or missing cover?",
+   "kind": "missing",
+   "trade": "drainage",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "REMOVE, STORE, AND REINSTATE CATCH BASIN COVERS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "turn": 5,
+   "title": "Surface stones along walkway: stockpile location and reuse not stated",
+   "detail": "Drawing 06 requires the surface-level stones along the edge of the walkway to be removed and stockpiled before heavy machinery is used. No stockpile location, protection or reinstatement method is given, and no pay item names these stones.",
+   "question": "Where should the surface-level walkway stones be stockpiled, and are they to be reinstated after construction and by which pay item?",
+   "kind": "missing",
+   "trade": "landscape",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "REMOVE AND STOCKPILE SURFACE-LEVEL STONES ALONG EDGE OF WALKWAY PRIOR TO USE OF HEAVY MACHINERY.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "turn": 5,
+   "title": "Existing footings: extent, depth and type not shown",
+   "detail": "Drawing 01 requires excavation and removal of existing rubble stone footings, and the RFP prices hauling of existing reinforced concrete and rubble footings at 189 tonnes. No drawing shows where the existing footings are, how deep they go, or which are reinforced concrete.",
+   "question": "Please show the extent, depth and type of the existing footings for each wall segment, and state the basis of the 189-tonne hauling quantity.",
+   "kind": "missing",
+   "trade": "earthwork",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "EXCAVATE AND REMOVE EXISTING RUBBLE STONE FOOTINGS.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 39,
+     "quote": "Hauling and Disposal of Existing Reinforced Concrete and Rubble Masonry Footings tonne 189",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "turn": 5,
+   "title": "Salvage yield: basis for replacing unsuitable stone not stated",
+   "detail": "Spec item 29 allows the NCC representative to deem stones unsuitable for facing and to require them to be broken for rubble infill. No salvage rate, decision rule or count is given, so the new stone allowance and the masonry cost depend on an unknown reuse percentage.",
+   "question": "What percentage of salvaged facing stone is expected to be reused, and who decides which stones are unsuitable for facing and must be broken or replaced?",
+   "kind": "unclear",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 29,
+     "quote": "Where stones are deemed unsuitable for reuse as facing stones (by the NCC Representative), the Contractor may be required to break stone units into sizes suitable for use as rubble infill.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "turn": 5,
+   "title": "Ownership of removed materials: contractor property or NCC storage",
+   "detail": "Spec 01 74 19 says materials for removal become the contractor's property unless specified otherwise. Spec 04 03 43.19 and drawing 05 require salvaged stone, plaques and signs to be stored for NCC reuse or at the NCC warehouse, so the status of salvaged items is not settled.",
+   "question": "Do salvaged stone, copings, plaques and signs remain NCC property for storage and reuse, or do they become the contractor's property as spec 01 74 19 states?",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 94,
+     "quote": "Unless specified otherwise, materials for removal become Contractor's property.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "turn": 5,
+   "title": "Transport of plaques and signs to NCC warehouse: haulage responsibility not stated",
+   "detail": "Drawing 05 requires signs and plaques to be dismantled and stored at the NCC warehouse at 1740 Woodroffe Avenue. The package does not say who hauls them, who loads and unloads them, or who pays the transport.",
+   "question": "Who transports the dismantled plaques and signs to the NCC warehouse at 1740 Woodroffe Avenue, and who pays for loading, hauling and unloading?",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "DISMANTLE AND STORE ALL PLAQUES AND SIGNS AT THE NCC WAREHOUSE AT THE GREENBELT RESEARCH FARM LOCATED AT 1740 WOODROFFE AVENUE.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "turn": 5,
+   "title": "Owner-supplied products: none named, transport clause unused",
+   "detail": "Spec 01 61 00 says transportation costs of products supplied by the owner are paid by the owner. No product is named as owner-supplied anywhere in the drawings, specifications or the RFP.",
+   "question": "Does the NCC supply any products, such as the stone, copings, light fixtures or plaques, and if so, which items and where are they to be delivered?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 81,
+     "quote": "Transportation cost of products supplied by Owner will be paid for by Owner.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "turn": 5,
+   "title": "Utility-approved subcontractors: Bell approval required, no list of approved firms",
+   "detail": "Drawing 04 requires all temporary protection work for Bell utilities to be carried out by Bell-approved subcontractors. Spec 01 11 01 item 8 requires pre-approved subcontractors for work near utilities, but the package names no approved firms.",
+   "question": "Please provide the list of Bell-approved and other utility-approved subcontractors, and state the approval lead time so bidders can plan which trade must be sub-let.",
+   "kind": "missing",
+   "trade": "utilities",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "ALL TEMPORARY PROTECTION WORK RELATING TO BELL UTILITIES SHALL BE CARRIED OUT BY BELL-APPROVED",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 20,
+     "quote": "Retaining and using subcontractors pre-approved by utility stakeholders and owners",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "turn": 5,
+   "title": "Masonry specialists: foreperson and dismantler experience thresholds set but not sourced",
+   "detail": "Spec 04 05 00 requires a heritage masonry foreperson with at least three qualifying projects and 20 years as a mason. Spec 04 03 43.19 requires a dismantling foreperson with at least 10 years' experience. These thresholds limit who can bid the masonry work, and the package gives no list of qualifying firms.",
+   "question": "Will the NCC confirm the qualifying experience criteria for the masonry foreperson and dismantling foreperson before bidders are committed, and will a sub-trade be accepted if the bidder's own staff do not meet them?",
+   "kind": "unclear",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 144,
+     "quote": "minimum of three rehabilitation, reconstruction, or new construction projects",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 136,
+     "quote": "Minimum 10 years of successful experience in deconstruction of historic stone masonry.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "turn": 5,
+   "title": "Adjacent property condition survey: structures to be surveyed not named",
+   "detail": "Spec 01 11 01 item 7 requires a condition survey of property and structures that may be affected, including adjacent buildings and underground structures, by a third-party firm. The buildings to be covered, including the Keg, 491 and 495 Richmond, are not named.",
+   "question": "Please name the buildings, structures and underground features that must be included in the pre-construction condition survey, and confirm which party owns each.",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 19,
+     "quote": "Condition survey of property and structures that may be affected by the work, including locations and conditions of adjacent properties; buildings;",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "turn": 5,
+   "title": "Vibration monitoring: no limits, alarm levels or monitoring locations given",
+   "detail": "Spec 01 11 01 item 7 requires vibration monitoring for the whole contract by a third party. No peak particle velocity limit, alarm or stop-work level, or monitoring locations are given, so the monitoring scope and the work methods cannot be set.",
+   "question": "What vibration limits and alarm levels apply, at which locations are monitors to be installed, and what work methods must change when a limit is reached?",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 19,
+     "quote": "Vibration monitoring throughout the contract.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "turn": 5,
+   "title": "Groundwater and dewatering: water table level and discharge not stated",
+   "detail": "Spec 31 23 10 says excavations may extend below the groundwater table, and dewatering methods must be submitted. The package gives no groundwater level or dewatering rate and does not include the Gemtec geotechnical report that would set them.",
+   "question": "What is the groundwater level along each wall segment, and will dewatering and discharge be required, and if so, who pays for permits and discharge testing?",
+   "kind": "missing",
+   "trade": "earthwork",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 163,
+     "quote": "Excavations may extend below the ground water table",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "turn": 5,
+   "title": "Winter shutdown: open excavations and staging areas during stoppages not specified",
+   "detail": "Spec 01 52 00 lets the contractor close or relocate staging areas when work stops, with NCC approval, but gives no winter shutdown requirement. The package does not say what protection, backfill or maintenance is needed for open excavations and walls during a seasonal stoppage.",
+   "question": "What site protection, excavation closure and wall protection are required when work is stopped over winter, and does the NCC require a seasonal shutdown plan?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 78,
+     "quote": "When work on site is stopped for a period of time Contractor may with the approval of the NCC Representative close or relocate staging areas.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "turn": 5,
+   "title": "NCC hold points: inspection days at 25% and 60% completion not scheduled",
+   "detail": "Spec 04 05 00 requires the NCC representative to inspect each of the six wall segments before work, at 25% and 60% completion, and after cleaning. No notice period or timing is given, so the contractor cannot plan the sequence to avoid holding the crew.",
+   "question": "How much notice does the NCC need for each inspection hold point, and what is the maximum wait time the contractor should allow for each of the 25% and 60% inspections?",
+   "kind": "unclear",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 146,
+     "quote": "Twice during the progress of work, at 25% and 60% completion.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "turn": 5,
+   "title": "Mock-up approvals: notice and inspection waits not allowed for in the schedule",
+   "detail": "Spec 01 43 00 requires 7 days notice before each mock-up and 48 hours NCC inspection before proceeding. Spec 04 03 01 13 also requires written approval before cleaning test patches, which adds further waits that the schedule does not show.",
+   "question": "Should the contractor allow the 7-day notice and 48-hour inspection periods, plus the cleaning test approvals, as separate waits in the milestone schedule for each phase?",
+   "kind": "unclear",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 75,
+     "quote": "Allow 48 hours for inspection of mock-up before proceeding with work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "turn": 5,
+   "title": "Submittal review: five-day NCC review per submission not reflected in schedule",
+   "detail": "Spec 01 33 00 allows five days for NCC review of each submission, and submittals must be made before the work proceeds. With several submittals per trade and resubmission, the total review time is not set against the schedule dates in the RFP.",
+   "question": "Please confirm the number of submittals the NCC expects and whether a single batch review schedule will apply, so the contractor can plan the submittal sequence against the phase dates.",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 55,
+     "quote": "Allow five days for NCC Representative's review of each submission.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "turn": 5,
+   "title": "Product lead times: no supply dates set for stone, copings, or mortar",
+   "detail": "Spec 01 61 00 requires the contractor to review delivery requirements and anticipate supply delays for products immediately after signing, and spec 04 03 43.16 requires a confirmed stone lead time. No lead times or required on-site dates are stated for the stone, copings or mortar.",
+   "question": "What delivery dates must the stone, precast copings and mortar be on site, and what lead times has the NCC assumed for the Sika mortar and the new limestone?",
+   "kind": "missing",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 80,
+     "quote": "Immediately upon signing Contract, review product delivery requirements and anticipate foreseeable supply delays for any items.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "turn": 5,
+   "title": "Relics and archaeology: standby waiting for NCC instructions not priced",
+   "detail": "Spec 01 11 00 requires work to stop in any area where relics or archaeological items are found, and to wait for the NCC's written instructions before resuming. No pay item or waiting-time provision covers the standby.",
+   "question": "Who pays the standby time if relics or archaeological items are found, and is any waiting period allowed for NCC written instructions?",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "await NCC Representative’s written instructions before proceeding with work in this area",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "turn": 5,
+   "title": "Stone storage shed: spec requires a covered shed, no drawing or pay item",
+   "detail": "Spec 04 03 43.19 requires dismantled masonry units to be stored on wood platforms within a shed fully covered in polyethylene or better. No drawing shows the shed, and no pay item covers building or removing it.",
+   "question": "Who builds and removes the stone storage shed, where is it located, and which pay item carries its cost?",
+   "kind": "missing",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 137,
+     "quote": "within a shed fully covered under polyethylene or better",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 124,
+   "turn": 5,
+   "title": "Salvaged copings: NCC inspection decides reuse, reject count not priced",
+   "detail": "Spec 01 11 01 item 19 says salvaged copings are to be inspected by the NCC representative for suitability for reuse. Rejected copings are hauled off under item 22, but the count of rejects is not known, and the provisional new coping item 46 is priced for only 20 units.",
+   "question": "What number of existing copings is expected to be rejected and need replacement, and will NCC inspection occur before or after removal so bidders can price provisional item 46?",
+   "kind": "unclear",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 24,
+     "quote": "Salvaged precast concrete copings shall be inspected by the NCC Representative for determination of suitability for reuse.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 125,
+   "turn": 5,
+   "title": "Pre-dismantling photo record: NCC approval required before any removal, timing not set",
+   "detail": "Spec 02 22 50 says the detailed photographic record of the wall must be reviewed and approved by the NCC representative, and written approval obtained before any removal or dismantling. The approval period is not given, so the start of dismantling can slip with no fixed date.",
+   "question": "How long will the NCC take to review and approve the pre-dismantling photographic record, and can dismantling start on the NCC-approved sections while others are still under review?",
+   "kind": "unclear",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 99,
+     "quote": "This detailed photographic record must be reviewed and approved by the NCC Representative and written approval must be obtained by the Contractor before commencing any removals or dismantling.",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

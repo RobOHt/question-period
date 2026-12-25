@@ -23,7 +23,10 @@ def study(tmp_path, monkeypatch):
         kinds = ["conflict", "missing", "missing", "none"][: len(about)]
         write(
             tmp_path / "questions" / f"{ref}.json",
-            [{"id": n, "question": "q", "answer": "a"} for n in range(1, len(about) + 1)],
+            [
+                {"id": n, "question": "q", "answer": "a", "date": f"2026-{9 + n:02}-01"}
+                for n in range(1, len(about) + 1)
+            ],
         )
         labels = [
             {"id": n, "about": x, "kind": k, "gap": "", "why": ""}
@@ -85,6 +88,11 @@ def test_coverage(study):
     assert c["items"] == {"sonnet": 8, "haiku": 6, "blind": 4}
     assert c["items_matched"] == 3
     assert c["cost_usd"]["sonnet"] == 3.0
+    # The first question of each tender was answered in October and the others later.
+    assert {k: (v["questions"], v["hits"]["sonnet"]) for k, v in c["dates"].items()} == {
+        "before": (2, 2),
+        "after": (2, 0),
+    }
 
 
 def test_places(study):

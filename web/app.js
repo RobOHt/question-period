@@ -193,6 +193,17 @@ function findings(front) {
   $("figures").replaceChildren(...figures.filter(Boolean));
 }
 
+/** The reader has training data up to October 2026, so answers that came later cannot have been in it. */
+function dates(front) {
+  const { before, after } = front.coverage.all.dates;
+  const share = (part) => percent(part.hits.sonnet / part.questions);
+  $("dates").textContent = front.words.dates
+    .replace("{after}", share(after))
+    .replace("{late}", after.questions)
+    .replace("{before}", share(before))
+    .replace("{early}", before.questions);
+}
+
 /* The orders */
 
 function strips(front, order) {
@@ -444,6 +455,7 @@ async function start() {
   const pairs = await load("pairs").catch(() => []);
   if (pairs.length) showPair(pairs, 0);
   findings(front);
+  dates(front);
   ordersWords(front);
   orders(front);
   $("which").replaceChildren(

@@ -1,0 +1,2462 @@
+{
+ "model": "claude-haiku-5-5",
+ "files": [
+  "5P468-26-0072A - ITT.pdf",
+  "5P468-26-0072A - Integrity verification-en.pdf",
+  "5P468-26-0072A - Plans_Drawings.pdf",
+  "5P468-26-0072A - Specifications.pdf"
+ ],
+ "cost_usd": 1.3641,
+ "seconds": 669,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Lead paint basis: 2011 results are below the threshold the report cites",
+   "detail": "The 2011 LVM and Lab-Élite results give 0.008% lead or less, while the same report cites 0.5% by mass as the lead-paint threshold. Spec 02 83 12 nonetheless treats the paint as high-risk lead, and bid items 7.1 and 1.7 assume it. No leachate test has been done.",
+   "question": "Are the 2011 results still the basis for treating the existing paint as lead paint? If so, will you confirm the 0.5% threshold and the leachate classification, or issue a current paint sampling and leachate result before bidders price item 7.1 (175 m²) and the high-risk containment?",
+   "kind": "conflict",
+   "trade": "Painting and lead abatement",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 201,
+     "quote": "However, no leachate tests were conducted to determine whether the paint would be considered as hazardous material",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 224,
+     "quote": "ou 0.5% par masse",
+     "state": "picture only"
+    },
+    {
+     "file": 4,
+     "page": 224,
+     "quote": "Pont 4 : 0,008",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Which steel surfaces carry lead paint: upper part only or all steel",
+   "detail": "Drawing note 4 says the original coating on the upper part of the bridge contains lead. Spec 02 83 12 requires removing all layers of paint from the structure by abrasive blast. Item 7.2 (1698 m²) is priced as lead-free cleaning, so the split between items 7.1 and 7.2 is unclear.",
+   "question": "Is lead-paint removal limited to the upper portion shown on the drawings, or does it cover all existing steel? Please confirm the m² of steel to be treated as lead paint for item 7.1 and the m² treated as lead-free for item 7.2.",
+   "kind": "conflict",
+   "trade": "Painting and lead abatement",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "THE ORIGINAL STEEL COATING, LOCATED AT THE BRIDGE UPPER PART, CONTAINS LEAD.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 218,
+     "quote": "The Contractor must remove all layers of paint using abrasive blast cleaning.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 43,
+     "quote": "Note that some of the existing paint on the steel structure contains lead.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Blast method conflicts: abrasive blasting, high-pressure water, and no compressed air",
+   "detail": "Spec 02 83 12 calls for abrasive blast cleaning and a wet method, and bars compressed air in work areas. Spec 09 91 13.23 gives commercial abrasive blasting in one place and 35 MPa high-pressure water in another. The required method and abrasive are not settled, and they drive containment, waste and equipment cost.",
+   "question": "Which surface preparation method is required for the existing steel: abrasive blasting (and if so, what abrasive, given the silica limit), high-pressure water jetting, or both? Please confirm how compressed air is to be allowed for blasting in the containment.",
+   "kind": "conflict",
+   "trade": "Painting and lead abatement",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 210,
+     "quote": "The use of compressed air is prohibited in the work areas, except for compressed air required",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 293,
+     "quote": "Abrasive blasting – Commercial blast cleaning: to SSPC-SP 6.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 295,
+     "quote": "Perform this cleaning operation using high-pressure water at a minimum of 35 MPa",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Steel finish: spec says hot-dip galvanize, drawings say painted",
+   "detail": "Spec 05 12 33 requires a 610 g/m² hot-dip zinc coating on structural steel members. The drawings call the truss, orthotropic deck and other steel painted (350WT PEINT, 350A PEINT), and spec 09 91 13.23 prescribes paint systems for new steel. The finish determines the galvanizing or painting cost and the sequence of the work.",
+   "question": "Is the new structural steel (truss repairs, orthotropic deck, bike path steel) to be galvanized, painted, or both? If both, which elements get which finish?",
+   "kind": "conflict",
+   "trade": "Structural steel and painting",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 267,
+     "quote": "Galvanizing: Apply a hot-dip zinc coating of 610 g/m² in accordance with CAN/CSA G164, except as noted below.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 13,
+     "quote": "1. ORTHOTROPIC DECK: STANDARD CAN/CSA-G40.21M: 350WT PAINT.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 292,
+     "quote": "For new steel, apply a high-performance paint system",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Cofferdam and platform quantities exceed the front-wall lengths on the drawings",
+   "detail": "Bid items 1.3 and 1.4 are 13 m (north) and 15 m (south). The drawings show the north front wall at ±11000 and the south at ±11628, and spec 01 29 00 measures the item parallel to the front wall without compensation for returns. The bid quantities therefore do not match the drawings.",
+   "question": "Confirm the length of cofferdam and platform to be priced at each abutment: the front-wall length from the drawings, or the bid quantities of 13 m and 15 m (and if the latter, what extra length is intended)?",
+   "kind": "conflict",
+   "trade": "Temporary works and marine",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 30,
+     "quote": "Cofferdam and platform at North Abutment Lin. M. 13",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "±11000",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "±11628",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 26,
+     "quote": "measured parallel to the front wall without compensation for returns or system thickness",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Water method: independent of water level, yet cofferdams are priced and no design water level is stated",
+   "detail": "The drawings require a construction method independent of the water level, but spec 01 29 00 prices cofferdams and platforms at the abutments and says they may be needed. Drawing 8.6 gives navigation, autumn and winter water levels, but no cofferdam design basis or elevation of abutment work below water is given.",
+   "question": "Will the contractor be required to dewater or use cofferdams at the abutments? If so, what water level and cofferdam height should be designed for, and are cofferdams for the abutments in the scope or optional?",
+   "kind": "unclear",
+   "trade": "Temporary works and marine",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "THE CONTRACTOR'S CONSTRUCTION METHODOLOGY SHALL BE INDEPENDENT OF THE WATER LEVEL WITHIN THE CANAL.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 26,
+     "quote": "The contractor must plan a work method that is independent of the water level.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 11,
+     "quote": "The Contractor has this window of time to conduct the work under the bridge structure and at the abutments.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Deck expansion joint: drawing calls for a BEJS joint, no spec section exists",
+   "detail": "Drawing 13 refers to a 'JOINT BEJS' and says to see the specifications. No specification section covers that joint. Spec 01 29 00 describes the steel for 'fixed deck joints' in item 8.2, but item 8.5 prices replacing the joint with 'a gasket'. Spec 07 92 00 covers sealants only.",
+   "question": "Which deck joint system is required at the north and south abutments (fixed steel joint, BEJS expansion joint, or gasket seal)? Please issue the specification section for the joint and confirm the 18 lin. m quantity basis.",
+   "kind": "missing",
+   "trade": "Structural steel",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 13,
+     "quote": "JOINT BEJS VOIR DEVIS",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 45,
+     "quote": "The bid price also includes the steel elements that make up the new fixed deck joints at the North and South Abutments",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 48,
+     "quote": "replacement of the deck joint with a gasket at the North and South Abutments",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Weld inspection and field welding: radiographic vs UT/MT, and field welds not shown",
+   "detail": "Drawing 13 requires 100% ultrasonic testing of penetration welds and 100% magnetic particle testing of fillet welds. Spec 01 29 00 calls for radiographic inspection of optional welds. The drawing also says permanent deck welds are not permitted unless shown, yet spec 01 29 00 includes on-site welding of the orthotropic deck panels, which no drawing shows.",
+   "question": "Which NDT method applies to the welds (UT and MT per drawing 13, or radiographic per the bid specification)? Are any field welds on the orthotropic deck panels required, and if so, where are they shown?",
+   "kind": "conflict",
+   "trade": "Structural steel",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 13,
+     "quote": "100% ULTRASONIC TESTING OF ALL COMPLETE AND PARTIAL JOINT PENETRATION WELDS.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 46,
+     "quote": "Radiographic inspection of optional welded joints produced in the shop and",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 46,
+     "quote": "On-site welding of orthotropic deck panels;",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 13,
+     "quote": "PERMANENT WELDS ON THE ORTHOTROPIC DECK ARE NOT PERMITTED UNLESS THE WELD",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Site restoration: drawings specify hydroseeding and a U.S.G.A. substrate, spec forbids seeding",
+   "detail": "Drawing 3.2 allows rolled turf or hydroseeding over a U.S.G.A. substrate on MG-20 compacted base with geotextile. Spec 01 74 00 says seeding will not be accepted, and spec 01 77 00 calls for sod. No specification section covers the U.S.G.A. substrate, the MG-20 base, or the geotextile.",
+   "question": "Is restoration of the mobilization area to be sod or hydroseeding? Please issue the specification for the U.S.G.A. substrate, MG-20 base and geotextile, or confirm they are not in scope.",
+   "kind": "conflict",
+   "trade": "Landscape and site restoration",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "GAZON EN PLAQUES OU ENSEMENCEMENT HYDRAULIQUE /",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "SUBSTRAT U.S.G.A. (60% TERRE VÉGÉTALE ET 40% SABLE) /",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 174,
+     "quote": "Seeding will not be accepted.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Upper strut S380 replacement on drawing 23 has no bid item",
+   "detail": "Drawing 23 shows the top-chord S380 strut removed and replaced with a new S380x64, with temporary support and reinstalled connecting angles. Spec 01 11 00 lists upper horizontal bracing replacement as scope, but the bid form has no item for it and the lump sum table does not cover it.",
+   "question": "Where is the S380 strut replacement priced: in a bid item, in lump sum item 8.2, or in another item? If it is not priced separately, please confirm it is included in the lump sum.",
+   "kind": "missing",
+   "trade": "Structural steel",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 23,
+     "quote": "S380 EXIST. À ENLEVER ET REMPLACER PAR",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 9,
+     "quote": "Replacement of upper horizontal bracing",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 29,
+     "quote": "Pricing for work not accounted for in the Unit Price Table",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Guardrail sides: spec puts bike path on downstream, drawings put it upstream",
+   "detail": "Spec 01 11 00 says the cycle path guardrail is replaced on the downstream side and the sidewalk guardrail on the upstream side. The drawings show the bike path on the upstream side and the sidewalk on the downstream side, and the ladder to be reinstalled is on the upstream guardrail. Bid items 5.1 and 5.2 are both 42 lin. m, so the side affects which work is priced.",
+   "question": "Confirm which guardrail is the sidewalk guardrail (item 5.1) and which is the bike path guardrail (item 5.2), and on which side each is located.",
+   "kind": "conflict",
+   "trade": "Metal fabrications and guardrail",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 9,
+     "quote": "the replacement of the guardrail (downstream side)",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 13,
+     "quote": "TROTTOIR / SIDEWALK",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 13,
+     "quote": "AMONT / UPSTREAM",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 30,
+     "quote": "Bike path guardrail replacement Lin. M. 42",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Closure limits: des Seigneurs Street closure extents differ between sections",
+   "detail": "Spec 01 55 26 section 2.04 gives the long-term closure as between du Canal Street and des Bassins Street, but the work-instruction text says to close between Saint-Patrick Street and des Bassins Street. Appendix A repeats the du Canal limits. The closure length drives the traffic management lump sum and the detour quantities.",
+   "question": "Which limits govern the complete closure of des Seigneurs Street: Saint-Patrick to des Bassins, or du Canal to des Bassins?",
+   "kind": "conflict",
+   "trade": "Traffic control",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 137,
+     "quote": "A long-term complete closure of des Seigneurs Street (des Seigneurs bridge), between du Canal Street and des Bassins Street;",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 137,
+     "quote": "The Contractor must close des Seigneurs Street between Saint-Patrick Street and des Bassins Street",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 151,
+     "quote": "Complete closure of des Seigneurs Street between du Canal Street and des Bassins Street (bilingual signs)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Start date and access date conflict with navigation period",
+   "detail": "Spec 01 11 00 gives site access from October 5, 2026 and a 28-week window from the second Monday of October. BA06 gives the work start as October 12, 2026, which is Thanksgiving, the end of the navigation period on drawing 8.6. Water is not lowered until late October, so in-channel work and access timing are unclear.",
+   "question": "Is the contractor's site access date October 5 or October 12, 2026, and when does the in-channel work start given the navigation period on drawing 8.6?",
+   "kind": "conflict",
+   "trade": "General and schedule",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 27,
+     "quote": "within 28 calendar weeks from October 12, 2026",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 12,
+     "quote": "The Contractor will have access to the worksite as of October 5, 2026;",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 11,
+     "quote": "Navigation Period: from the Friday before Victoria Day until Thanksgiving;",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "1- NAVIGATION PERIOD: PREVIOUS FRIDAY OF THE QUEEN'S DAY TO MONDAY OF THE THANKSGIVING.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Deck width: 7290 mm on drawing 6, 7315 mm on drawings 12 and 14",
+   "detail": "Drawing 6 labels the orthotropic deck section as 7290. Drawings 12 and 14 give the deck width as 7315 (7 x 1045 and 13 spaces at 523 plus end clearances). The 25 mm difference changes the panel and curb layouts.",
+   "question": "Which transverse deck width governs the orthotropic panel fabrication: 7290 mm or 7315 mm?",
+   "kind": "conflict",
+   "trade": "Structural steel",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "7290 TABLIER ORTHOTROPE VOIR FEUILLET 12 /",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 12,
+     "quote": "7 x ±1045 = ±7315",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 14,
+     "quote": "7315",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Legend conflict on drawing 6: 'E' means existing and new stringers",
+   "detail": "The legend on drawing 6 gives E as existing and P as proposed. The work description on the same sheet uses E for NOUVEAUX LONGERONS (new stringers). The stringers to be replaced under bid item 4.2 cannot be identified from the legend.",
+   "question": "Are the stringers marked 'E' on drawing 6 new (proposed) or existing? Please confirm which letter code applies, and issue a corrected legend.",
+   "kind": "conflict",
+   "trade": "Structural steel",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "E = EXISTANT / EXISTING",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "E NOUVEAUX LONGERONS /",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Bike path bolt diameter: 5/8 in. in notes and details, 3/4 in. in one detail",
+   "detail": "Drawing 17's notes give 5/8 in. (16 mm) bolts in 19 mm holes, and details 17.5 and 17.6 match. Detail 17.3 on the same sheet calls for new 22 mm holes for 3/4 in. bolts.",
+   "question": "Are the new bike path bolts 5/8 in. (19 mm holes) or 3/4 in. (22 mm holes)? Please confirm which detail governs.",
+   "kind": "conflict",
+   "trade": "Structural steel",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 17,
+     "quote": "6-NOUV. TROUS Ø22 POUR BOUL. Ø3/4''",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 17,
+     "quote": "DIAMÈTRE / DIAMETER 5/8\" (16mm)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Orientation: spec says East/West for end diagonals, drawings say upstream/downstream",
+   "detail": "Spec 01 29 00 says the end-post reinforcements are on the East and West sides of the truss. Drawing 22 identifies the four end diagonals as upstream and downstream at L0-U1 and L9-U8. Bid item 2.1 (4 units) depends on which members are meant.",
+   "question": "Confirm that bid item 2.1 covers the four end diagonals identified on drawing 22 (L0-U1 and L9-U8, upstream and downstream), and not East/West members.",
+   "kind": "conflict",
+   "trade": "Structural steel",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 30,
+     "quote": "on the East and West sides.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 22,
+     "quote": "DIAGONALES D'ENTRÉE- L0-U1 (AMONT ET AVAL)",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 22,
+     "quote": "END DIAGONAL - L9-U8 (UPSTREAM )",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Diagonal L9-U8: upstream and downstream lengths differ on drawing 22",
+   "detail": "Drawing 22.2 (upstream L9-U8) dimensions the diagonal as 5738 with 41 spaces. Drawing 22.3 (downstream L9-U8) gives 4658 with 32 spaces. Drawing 22.1 shows 4658 for L0-U1 upstream and downstream. The trusses are symmetric, so the L9-U8 diagonals should match.",
+   "question": "Which length is correct for the L9-U8 diagonal reinforcement plates: 5738 (upstream) or 4658 (downstream)? Please confirm the plate length for the upstream L9-U8 member.",
+   "kind": "conflict",
+   "trade": "Structural steel",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 22,
+     "quote": "5738",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 22,
+     "quote": "4658",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Quantity basis unclear for anti-skid, curb plate and expansion joint",
+   "detail": "Bid item 8.3 anti-skid is 320 m², while the orthotropic deck plan area is about 7.315 m x 40.84 m ≈ 299 m². Item 8.4 curb is 88 m², which matches developed curb area rather than the plan width (620 mm). Item 8.5 expansion joint is 18 lin. m, against an 8.128 m deck width. The measurement basis is not stated in the bid form.",
+   "question": "Please confirm the measurement basis and the quantity intended for item 8.3 (anti-skid), item 8.4 (curb, plan or developed area, both sides) and item 8.5 (expansion joint length).",
+   "kind": "unclear",
+   "trade": "Structural steel and quantities",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 31,
+     "quote": "Supply and application of an anti-skid product Sq. M. 320",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 31,
+     "quote": "Curb replacement Sq. M. 88",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 31,
+     "quote": "Expansion joint Lin. M. 18",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 12,
+     "quote": "±40842 (134'-0\")",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Sculpture removal shown as 'by others' but spec says no third-party work",
+   "detail": "Drawing 3 shows a sculpture within the mobilization area to be removed by others. Spec 01 11 00 says there is no work carried out by third parties. The timing and the party responsible for removing it, and any access it requires, are unknown.",
+   "question": "Who removes the sculpture shown on drawing 3, when, and does the contractor have to coordinate with that removal?",
+   "kind": "unclear",
+   "trade": "General and site",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "SCULPTURE TO BE REMOVED (BY OTHERS)",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 10,
+     "quote": "WORK CARRIED OUT BY THIRD PARTIES",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Concrete grade: drawings specify XIV-R, spec performance criteria give class C-1",
+   "detail": "Drawing 8 specifies 35 MPa XIV-R concrete for the abutment repairs. Spec 03 30 00 sets the performance criteria with exposure class C-1 and a 10 mm maximum aggregate, and does not mention XIV-R. Bid item 6.3.6 is priced per m³ of XIV-R.",
+   "question": "Is the abutment repair concrete to be XIV-R as drawn, or C-1 under the performance spec? Please confirm the mix designation to price against.",
+   "kind": "conflict",
+   "trade": "Concrete",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "RÉSISTANCE À 28 JOURS : 35 MPA ET BÉTON DE TYPE XIV-R",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 243,
+     "quote": "Durability and class of exposure class: C-1.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Unresolved bracketed options left in several specification sections",
+   "detail": "Several specifications still show alternative options in square brackets: concrete pumping in 03 30 00, and the timing of the site-visit submittal in 07 92 00. Each changes what the contractor must include in the price.",
+   "question": "Please confirm the option to be applied in each bracketed clause: pumping of concrete (permitted or not, and under what acceptance), and the submission deadline for the sealant manufacturer's report.",
+   "kind": "unclear",
+   "trade": "Concrete and sealants",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 245,
+     "quote": "Pumping of concrete [not permitted] [permitted only after acceptance of equipment and mix].",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 284,
+     "quote": "[within five (5) working days following] [immediately after]",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Bird screen to be designed by contractor, with no specification or drawing",
+   "detail": "Drawing 16 shows a detachable bird screen under the deck, to be designed by the contractor. No specification section covers its material, load, fixing or who seals the design.",
+   "question": "Is the bird screen in the contractor's scope? If so, please confirm the design requirements, whether it must be sealed by an engineer, and whether it is included in a bid item.",
+   "kind": "missing",
+   "trade": "Miscellaneous metals",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 16,
+     "quote": "ÉCRAN ANTI-AIVIARE AMOVIBLE À CONCEVOIR PAR L'ENTREPRENEUR",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Detour route figures referenced in Appendix A are not in the package",
+   "detail": "Spec 01 55 26 says the detour routes are 'as shown in Appendix A', and the appendix lists Detour Routes 1 to 5 by title only. No detour plans or maps appear in the package, so the traffic management lump sum and detour signage cannot be checked against them.",
+   "question": "Please issue the detour route plans (Appendix A, Routes 1 to 5) and confirm whether they are the approved detours for bidding.",
+   "kind": "missing",
+   "trade": "Traffic control",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 137,
+     "quote": "set up detour routes as shown in Appendix A",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 151,
+     "quote": "Detour Route #1:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 1,
+   "title": "Stamping of new steel: spec prohibits stamping in one place and requires it in another",
+   "detail": "Drawing 4 requires new steel to bear a year stamp. Spec 05 12 33 says 'Do not use die stamping' and 'stamping is not permitted' in the marking clauses, but later requires the year to be stamped to a 2 mm depth with 20 mm digits.",
+   "question": "Is year stamping of new steel required, and if so, what method is permitted (stamping or another method)?",
+   "kind": "conflict",
+   "trade": "Structural steel",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "NEW STEEL COMPONENTS SHALL BE STAMPED WITH THE YEAR OF CONSTRUCTION.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 267,
+     "quote": "Do not use die stamping;",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 271,
+     "quote": "However, stamping is not permitted.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Guardrail pipe: drawing calls ASTM A53, spec calls CSA G40.20 tubing",
+   "detail": "Drawing 29 specifies DN32 pipe to ASTM A53 for the new guardrail. Spec 05 50 00 says steel tubing is to CSA G40.20/G40.21, and the guardrail notes on drawing 24 use CSA G40.21 300W or ASTM A500 for the HSS.",
+   "question": "Which standard governs the DN32 handrail pipe: ASTM A53 as drawn, or CSA G40.20/G40.21 as specified? Please confirm so the mill certificates can be priced.",
+   "kind": "conflict",
+   "trade": "Metal fabrications and guardrail",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 29,
+     "quote": "ASTM A53",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 281,
+     "quote": "Steel tubing: in accordance with CSA G40.20/G40.21.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Bolt galvanizing standard differs between spec sections",
+   "detail": "Spec 05 50 00 2.01.6 galvanizes bolts to ASTM A153. Spec 05 50 00 2.03.1.1 and spec 05 12 33 apply CAN/CSA G164 at 460 g/m² for bolts and nuts. Two galvanizing standards for the same fasteners affect the supply quote.",
+   "question": "For the bolts, nuts and anchor rods, is the galvanizing to ASTM A153 or CAN/CSA G164 (460 g/m² for bolts)? Please confirm the single standard to be quoted.",
+   "kind": "conflict",
+   "trade": "Structural steel and fasteners",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 281,
+     "quote": "galvanized in accordance with ASTM A153/A153M.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 281,
+     "quote": "For bolts, nuts, and threaded rods, apply a hot-dip zinc coating of 460 g/m² in accordance with CAN/CSA-G164.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Bearing-seat anchors: drawing shows chemical anchors, spec prescribes grout dowels",
+   "detail": "Drawing 9 details the bearing-seat anchorage with Hilti HY-200 chemical anchors. Spec 03 30 00 requires inserting steel dowels into drilled holes and embedding them in shrinkage-compensating grout. The method and product drive the drilling and anchor cost.",
+   "question": "Is the bearing-seat anchorage to be chemical anchors (HY-200 or equivalent, per drawing 9) or grouted rebar dowels (per spec 03 30 00)? Please confirm.",
+   "kind": "conflict",
+   "trade": "Concrete",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 9,
+     "quote": "ANCRAGE CHIMIQUE HY-200 DE HILTI",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 246,
+     "quote": "Insert steel dowels made of high-adhesion steel rebar into the drilled holes and embed them thoroughly with shrinkage-compensating grout",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Hot-weather concrete threshold: 27°C in spec 03 30 00, 21°C in spec 04 03 05.21",
+   "detail": "Spec 03 30 00 requires protection from direct sun above 27°C. Spec 04 03 05.21 requires protection of repointed areas above 21°C. The abutment repairs combine concrete and repointing on the same work, so the two thresholds conflict.",
+   "question": "For the abutment work, which ambient temperature triggers hot-weather protection: 21°C for masonry and 27°C for concrete, or one threshold for both?",
+   "kind": "conflict",
+   "trade": "Concrete and masonry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 243,
+     "quote": "Protect concrete from direct sunlight when ambient temperature is above 27°C.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 255,
+     "quote": "When ambient temperature is above 21°C:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Cold-weather masonry: 0°C in spec 04 05 00, 10°C in spec 04 03 05.21",
+   "detail": "Spec 04 05 00 requires masonry above 0°C for 30 days after mortar placement. Spec 04 03 05.21 requires an ambient temperature of at least 10°C for 30 days in the cold season, with heated enclosures. Heating cost depends on which applies.",
+   "question": "What minimum temperature and duration apply to the cold-season repointing and curing: 0°C or 10°C, for 30 days in each case?",
+   "kind": "conflict",
+   "trade": "Masonry and heating",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 261,
+     "quote": "Maintain temperature of masonry above 0 degrees Celsius for at least thirty (30) days after the mortar is applied;",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 258,
+     "quote": "Once the repointing work is complete, maintain an ambient temperature of at least 10 °C for the periods indicated below:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Humid curing period: 7 days and 3 days in the same masonry section",
+   "detail": "Spec 04 03 05.21 section 1.08 requires humid cure for a minimum of 7 days. Section 3.04 requires the curing period to be at least three days. Both are in the same specification.",
+   "question": "What is the minimum humid-curing period for repointing: 3 days or 7 days?",
+   "kind": "conflict",
+   "trade": "Masonry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 255,
+     "quote": "Provide humid cure for a minimum of 7 days.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 257,
+     "quote": "The curing period must be at least three (3) days.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Pneumatic hammer allowed for concrete at face walls, prohibited on masonry without authorization",
+   "detail": "Spec 02 41 16 allows a hand-held pneumatic hammer up to 7 kg for concrete at the face walls and abutment foundations. Spec 01 73 00 prohibits pneumatic or impact tools on masonry structures without prior authorization. The concrete at the abutments sits against stone masonry.",
+   "question": "Is the 7 kg pneumatic hammer permitted for the abutment concrete demolition without authorization, or does the masonry prohibition in 01 73 00 apply? Please confirm the authorization route.",
+   "kind": "conflict",
+   "trade": "Demolition and masonry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 197,
+     "quote": "For the demolition of concrete at the face walls and the abutment foundations, use a hand-held pneumatic hammer weighing no more than 7 kg.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 172,
+     "quote": "Without prior authorization, it is prohibited to use pneumatic or impact tools on masonry structures.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Turbidity curtain: required before work in one clause, conditional in another",
+   "detail": "Spec 01 35 43 section 1.13 says the turbidity curtain must be installed before work begins and stay for the entire duration. Section 1.21 says the aquatic and drying sections apply only if cofferdams are used or the watercourse is drained. The curtain is required in all cases or only with cofferdams.",
+   "question": "Is a turbidity curtain required for all in-canal work, or only if cofferdams are used or the canal is drained? Please confirm, since it is a priced item.",
+   "kind": "conflict",
+   "trade": "Environmental",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 83,
+     "quote": "The turbidity curtain must be installed before work begins and must remain in place for the entire duration of the work",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 87,
+     "quote": "THE FOLLOWING SECTIONS APPLY ONLY IF COFFERDAMS ARE USED OR WATERCOURSE IS DRAINED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Lead paint removal: owner under separate contract or contractor under item 7.1",
+   "detail": "Spec 02 41 16 says hazardous materials will be removed by the owner under a separate contract or an amendment. Bid item 7.1 has the contractor price lead paint removal. The split of lead paint responsibility is not clear.",
+   "question": "Is the removal of lead-containing paint in the contractor's scope under bid item 7.1, or by the owner under a separate contract? Please confirm.",
+   "kind": "conflict",
+   "trade": "Painting and lead abatement",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 197,
+     "quote": "Hazardous materials will be removed by the Owner under a separate contract or an amendment to the work;",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 43,
+     "quote": "to compensate for all the costs of the lead paint removal work",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "High-strength bolts: drawings show type 1 galvanized, spec mandates TC bolts from one brand",
+   "detail": "Drawing 11 gives F3125 Grade A325 Type 1 galvanized bolts. Spec 05 12 33 requires tension control bolts from AMCAN Jumax in exposed connections. The bolt product and price differ.",
+   "question": "Do exposed connections require AMCAN Jumax tension control bolts as spec 05 12 33 says, or the F3125 Type 1 galvanized bolts shown on the drawings? Please confirm the product.",
+   "kind": "conflict",
+   "trade": "Structural steel and fasteners",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 11,
+     "quote": "NORME F3125 GRADE A-325 TYPE 1 GALV.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 267,
+     "quote": "Use Tension Control Bolts (TC Bolts) of grade ASTM A325M or ASTM A490M, manufactured by AMCAN Jumax, in exposed connections.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Orthotropic panels are 7315 mm wide but the transport width limit is 4.6 m",
+   "detail": "Drawing 14 gives the deck panel width as 7315 mm across the bridge. Spec 05 12 33 limits road transport width to 4.6 m. Panels as drawn cannot be delivered whole, so they must be split or delivered differently.",
+   "question": "Will the orthotropic panels be fabricated as whole 7.3 m wide units and transported under a special permit, or split into sub-panels for transport? Please confirm, since splitting changes the field joints.",
+   "kind": "conflict",
+   "trade": "Structural steel",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 14,
+     "quote": "7315",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 277,
+     "quote": "Width: 4.6 m;",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Panel 5 length: 2934 mm on drawing 12, 2924 mm on drawing 14",
+   "detail": "Drawing 12 labels orthotropic panel 5 as 2934 mm. Drawing 14 gives panel 5 as 2924 mm. The 10 mm difference is the gap allowance, but the drawings do not state which is the cut length.",
+   "question": "Is panel 5 cut to 2934 mm or 2924 mm? Please confirm which is the fabrication length.",
+   "kind": "conflict",
+   "trade": "Structural steel",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 12,
+     "quote": "2934",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 14,
+     "quote": "2924",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Repointing quantity: unit is linear metre, but no north-abutment limits are dimensioned",
+   "detail": "Bid item 6.4 is 150 lin. m of repointing, and spec 01 29 00 pays per linear metre. Drawing 10 shows repointing limits at the south abutment only. Drawing 8 shows repointing at the north abutment with no limit line or dimension.",
+   "question": "Please give the repointing limits for the north abutment and confirm whether the 150 lin. m is the measured length along the joints or the wall length.",
+   "kind": "missing",
+   "trade": "Masonry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 31,
+     "quote": "Repointing Lin. M. 150",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 42,
+     "quote": "price payable on the basis of a price per linear metre (lin. m.) of masonry repointing",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "LIMIT OF MASONRY REPOINTING WORKS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Paving stones and gravel path in the work area with no restoration spec",
+   "detail": "Drawing 2 shows paving stones and a gravel path inside the work area, along with lawn. No specification section covers protecting, removing or restoring the paving stones or gravel path. Spec 01 29 00 includes general site restoration only.",
+   "question": "Are the paving stones and gravel path to be protected, removed and reset, or restored in kind? Please issue the restoration requirements or confirm they are not affected.",
+   "kind": "missing",
+   "trade": "Landscape and site restoration",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "PAVÉS / PAVING STONES",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 24,
+     "quote": "Restoration of the site, i.e.:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Appendix 2 (integrity provisions) not in the package",
+   "detail": "The bid form says Appendix 2 is attached as a separate PDF. The file supplied under that name contains only a loading message and no provisions. Bidders cannot check the integrity forms that must be submitted at closing.",
+   "question": "Please reissue Appendix 2 (Integrity Provisions) with the contents, so bidders can complete it before closing.",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 32,
+     "quote": "This document is attached as a separate pdf.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "If this message is not eventually replaced by the proper contents of the document",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Sealed drawings promised at award; tender drawings show blank seal block",
+   "detail": "Spec SI14 says the successful contractor receives sealed and signed drawings. The tender set has a blank seals block and says it must not be used for construction. Bidders cannot tell whether the tender drawings are the sealed versions.",
+   "question": "Will the tender drawings be sealed and signed before closing, or only the award set? Please confirm which set is the contract drawing set.",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 14,
+     "quote": "The successful Contractor will be provided with one electronic copy of the sealed and signed drawings",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 1,
+     "quote": "THIS DOCUMENT MUST NOT BE USED FOR CONSTRUCTION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Sealant and installer warranty periods conflict with the one-year warranty",
+   "detail": "Spec 07 92 00 gives a manufacturer warranty of three years and an installer warranty of two years on the joint sealant. Spec 01 78 00 calls for a one-year overall warranty of construction. The warranty term affects the bid price.",
+   "question": "What warranty period applies to the joint sealants and the masonry repointing: one year, two years, or three years, and is it in addition to the general construction warranty?",
+   "kind": "conflict",
+   "trade": "General and joint sealants",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 286,
+     "quote": "These documents warrant that the sealant product will not leak, crack, crumble, melt, shrink, sag, or lose adhesion",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 191,
+     "quote": "include one-year overall warranty of construction.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Cross-reference errors in spec sections",
+   "detail": "Several spec sections point to section numbers that do not exist in the table of contents, or to the wrong section. Examples: 03 20 00 cites 03 01 00 for formwork, 05 12 33 cites 01 33 00 for masonry, and 05 12 33 cites 01 74 11 for cleaning. 01 29 00 also cites 07 74 19 for waste.",
+   "question": "Please confirm the correct section numbers for formwork, masonry, cleaning and waste management, so the scope references can be read as intended.",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 232,
+     "quote": "Section 03 01 00 – Concrete Formwork and Accessories",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 263,
+     "quote": "Section 01 33 00 – Common Work Results for Masonry",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 275,
+     "quote": "Section 01 74 11 – Cleaning.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 38,
+     "quote": "section 07 74 19 – Waste Management and Disposal",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Rebar overlap: spec allows 600 mm lap, drawing forbids overlapping bars",
+   "detail": "Spec 03 20 00 requires a minimum 600 mm overlap between bars connected after work in phases, unless the drawings say otherwise. Drawing 8 says no overlapping of horizontal or vertical rebars is permitted unless otherwise indicated. The drawings do not indicate laps.",
+   "question": "Where are rebar laps permitted on the abutments, and do the phase joints require 600 mm laps? Please confirm, since lap length changes the rebar quantity.",
+   "kind": "conflict",
+   "trade": "Concrete reinforcing",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 235,
+     "quote": "apply a minimum overlap length of 600 mm between bars to be connected following work carried out in several distinct phases.",
+     "state": "other page"
+    },
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "NO OVERLAPPING OF HORIZONTAL OR VERTICAL REBARS IS PERMITTED, UNLESS OTHERWISE INDICATED.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "Access point at Saint-Patrick Street: spec says east end, drawing shows west side",
+   "detail": "Spec 01 55 26 places the second access point at the eastern end of the bridge at Saint-Patrick Street. Drawing 3 shows Rue Saint-Patrick on the west side of the canal, with the locked access road on the east side.",
+   "question": "On which side of the canal is the second access point at Saint-Patrick Street, and does the locked access road on drawing 3 serve as an access point?",
+   "kind": "conflict",
+   "trade": "Traffic control",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 143,
+     "quote": "The second access point is located on the opposite side, at the eastern end of the bridge (at Saint-Patrick Street).",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "RUE SAINT-PATRICK / SAINT-PATRICK STREET",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 2,
+   "title": "South abutment plan dimensions do not match the elevation dimensions",
+   "detail": "Drawing 10 gives the south abutment plan as 12528 mm. The elevation's segments add to 11628 mm, which is 900 mm short. The plan includes a leading 900 mm segment not shown in the elevation.",
+   "question": "Is the 900 mm segment at the south abutment plan part of the front wall, or a wing wall outside the repair? Please confirm the front-wall length used for the cofferdam and repointing.",
+   "kind": "conflict",
+   "trade": "Masonry and cofferdam",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "±12528",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "±11628",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 2,
+   "title": "No steel weight schedule for kg-priced repair items",
+   "detail": "Bid item 2.2 (repairs to chords, diagonals, posts and gussets) is priced per kilogram, with 1261 kg given. Spec 01 29 00 pays it per kg. The drawings give section sizes and plate sizes but no bill of material or weights, so the kilogram quantity cannot be checked.",
+   "question": "Please issue a steel bill of materials with weights for the item 2.2 reinforcements, or confirm that bidders should calculate the kilogram quantity from the drawings.",
+   "kind": "missing",
+   "trade": "Structural steel",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 30,
+     "quote": "Repairs - Bottom and upper chords, diagonals, posts and gusset Kg 1261",
+     "state": "not found"
+    },
+    {
+     "file": 4,
+     "page": 31,
+     "quote": "The price listed in item 2.2 of the Bid Form is a price per kilogram (kg)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 3,
+   "title": "Concrete blocks in the legend with no location, size or disposition",
+   "detail": "The drawing 2 legend lists concrete blocks as a symbol, but no block is dimensioned, located or assigned as to be removed, kept or supplied. Spec 01 29 00 puts construction concrete barriers in the traffic item, so the blocks may be the same barriers.",
+   "question": "Are the concrete blocks on drawing 2 existing blocks to be removed or kept, or new concrete barriers to be supplied by the contractor? Please give the location, size and count.",
+   "kind": "missing",
+   "trade": "Concrete and traffic barriers",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "BLOC DE BÉTON / CONCRETE BLOCKS",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 49,
+     "quote": "The construction site concrete barriers required to hermetically close the bridge in the construction site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 3,
+   "title": "Remains shown near the bike path with no treatment or responsibility",
+   "detail": "Drawing 2 marks 'VESTIGES / REMAINS' in the work area near the east bank, with no description, dimension or instruction. Appendix A of spec 01 35 43 says work must stop if structural remains are found, but the drawing does not say whether the remains are to be kept, protected or removed.",
+   "question": "What are the remains marked on drawing 2, and are they to be protected in place, recorded, or removed? Who takes responsibility for any archaeological monitoring?",
+   "kind": "missing",
+   "trade": "Site and archaeology",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "VESTIGES / REMAINS",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 95,
+     "quote": "If cultural resources (i.e., structural remains and/or artifact concentrations) are encountered, cease work in the immediate area",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 3,
+   "title": "Electrical and utility items shown but not assigned, sized or specified",
+   "detail": "Drawing 2 shows an overhead electrical line, buried electrical conduit at approximate locations, two existing conduits to be protected, lamp posts, junction boxes and manholes. No specification section covers electrical work, and none of these items has an owner, depth, relocation or protection detail. Spec 01 11 00 requires protection of active utilities but gives no method.",
+   "question": "Who owns and who will relocate or protect each utility shown on drawing 2 and drawing 10, and what protection method is required? Please give the depths of the buried conduits and confirm whether any lamp post or manhole must be moved.",
+   "kind": "missing",
+   "trade": "Electrical and utilities",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "LIGNE ÉLECTRIQUE AÉRIENNE",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "2-CONDUITS EXISTANTS À PROTÉGER /",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "LAMPADAIRE / LAMP POST",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 19,
+     "quote": "Protect, relocate or maintain operational status of existing utility services that are active.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Drain to be protected on drawing 8 but sealed in spec 01 35 43",
+   "detail": "Drawing 8 says the existing drain at the north abutment is to be protected. Spec 01 35 43 says to seal drainage pipes and sumps near the work. Sealing a drain blocks it; protecting it keeps it open. The two instructions give different work and different site drainage.",
+   "question": "Is the existing drain at the north abutment to be sealed during the work (per spec 01 35 43) or kept open and protected (per drawing 8)? If sealed, what temporary drainage must be provided?",
+   "kind": "conflict",
+   "trade": "Environmental and drainage",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "EXISTING DRAIN TO BE PROTECTED",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 80,
+     "quote": "Seal drainage pipes and sumps near the construction site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Centering device shown at the south abutment with no disposition",
+   "detail": "Drawing 10 marks a 'BÉQUILLE CENTRALE / CENTERING DEVICE' on the south abutment elevation and section. The drawing does not say whether it is to be kept, removed, replaced or used to support the work. No specification section describes it.",
+   "question": "Is the centering device on the south abutment to be kept, removed or replaced? If it must support the work, what load and temporary support are required?",
+   "kind": "missing",
+   "trade": "Masonry and temporary works",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "BÉQUILLE CENTRALE / CENTERING DEVICE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Stone wingwalls shown with no repair scope",
+   "detail": "Drawing 10 shows existing stone walls ('MURETS DE PIERRE EXISTANTS') at both ends of the south abutment, and drawing 8 shows a similar wall at the north. No drawing or specification section says whether these walls are repaired, repointed, protected or left alone.",
+   "question": "Are the existing stone walls shown on drawings 8 and 10 in the repointing scope, or are they only protected? If repaired, please give the limits and the repair method.",
+   "kind": "missing",
+   "trade": "Masonry",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "MURETS DE PIERRE EXISTANTS / EXISTING STONE WALLS",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "MURET DE PIERRE EXISTANT /",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Minimum demolition depth: 10 mm on drawing 9, 180 mm on drawing 8",
+   "detail": "Drawing 9 gives the demolition at the overlay as '10 MIN.', while drawing 8 gives the concrete demolition depth as 'PROF. / DEPTH MIN. ±180mm'. The two minimums are for the same overlay repair and differ by a factor of 18.",
+   "question": "What is the minimum depth of concrete demolition at the abutment overlay repairs: 10 mm (drawing 9) or 180 mm (drawing 8)?",
+   "kind": "conflict",
+   "trade": "Concrete demolition",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 9,
+     "quote": "DÉMOLITION 10 MIN.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "PROF. / DEPTH MIN. ±180mm",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Unsound concrete zones at the south abutment not dimensioned",
+   "detail": "Drawing 10 shows 'ZONE DE BÉTON NON SAIN / UNSOUND CONCRETE AREA' at the south abutment but gives no extent or depth. Bid item 6.3.1 is priced per m² of demolition, so the unsound area that is priced cannot be checked.",
+   "question": "Please dimension the unsound concrete areas at the south abutment and state how the demolition area under item 6.3.1 will be measured.",
+   "kind": "missing",
+   "trade": "Concrete demolition",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "ZONE DE BÉTON NON SAIN / UNSOUND CONCRETE AREA",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 30,
+     "quote": "Concrete demolition Sq. m. 20",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Shim thickness and existing plate thickness left to site measurement",
+   "detail": "Drawing 17 says new shim thickness is to be verified on site and that the existing plate (PL. 10) is to be measured on site. No shim thickness, shim count or plate size is given, so the steel fabricator cannot price the shims.",
+   "question": "Please give a nominal shim thickness range and a count for the bike path stringer connections, and confirm whether the fabricator or the installer measures and supplies the shims.",
+   "kind": "missing",
+   "trade": "Structural steel",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 17,
+     "quote": "PL. 10 EXIST. À MESURER AU CHANTIER /",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 17,
+     "quote": "THICKNESS OF NEW SHIMS SHALL BE VERIFIED ON SITE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Curb colour and paint not assigned for the galvanized curb",
+   "detail": "Drawing 13 says the curb is galvanized 350W steel. The colour list in spec 09 91 13.23 covers repaired steel, the orthotropic deck and the bike path plate, and guardrails, but not the curb. It is not clear whether the galvanized curb is painted at all.",
+   "question": "Is the galvanized curb to be painted, and if so in which colour and system? If it is left unpainted, please confirm.",
+   "kind": "unclear",
+   "trade": "Painting",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 13,
+     "quote": "2. OTHER STEEL (INCLUDING CURB): STANDARD CAN/CSA-G40.21M: 350W GALVANIZED.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 291,
+     "quote": "Bike path deckdeck plate: green, no.14109;",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "Guardrail brackets and tube guardrails covered by two spec sections",
+   "detail": "Spec 05 50 00 lists the angle bracket and tube guardrails as its scope. Spec 01 29 00 prices the same steel elements under the sidewalk bracket item, including fabrication and painting. It is not clear which section, or which bid item, carries the bracket and guardrail work.",
+   "question": "Which section and which bid item cover the sidewalk bracket and the tube guardrails: spec 05 50 00, spec 05 12 33, or bid items 3.1 and 5.1/5.2?",
+   "kind": "conflict",
+   "trade": "Metal fabrications",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 279,
+     "quote": "Angle bracket;",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 279,
+     "quote": "Tube guardrails.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 33,
+     "quote": "Supply, fabrication, handling, transportation, dating of steel elements",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Access road lock held by the owner, gate and key not assigned",
+   "detail": "Drawing 3 says the access road is currently restricted by a chain and padlock installed by the owner, and that it must be kept clear for emergency services and the owner. Spec 01 56 00 requires a lockable gate for trucks, but does not say who supplies the chain, lock or key for this road.",
+   "question": "Who supplies and maintains the gate or chain on the access road, who keeps the key, and does the contractor need to remove the owner's chain to reach the work?",
+   "kind": "unclear",
+   "trade": "Site access and traffic",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "UNE CHAINE ET UN CADENAS DU PROPRIÉTAIRE LIMITENT PRÉSENTEMENT L'ACCÈS AU CHEMIN D'ACCÈS.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 157,
+     "quote": "Provide at least one (1) lockable access gate for trucks",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Guardrail to preserve shown with no protection method",
+   "detail": "Drawing 5 and drawing 7 mark sections of guardrail 'TO PRESERVE' at the middle of the bridge. The work includes grinding and welding next to these rails, but no specification section says how the preserved guardrail is to be protected or repaired if damaged.",
+   "question": "How is the preserved guardrail at the centre of the bridge to be protected during the deck and steel work, and who repairs it if damaged?",
+   "kind": "missing",
+   "trade": "Metal fabrications and guardrail",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "GARDE-CORPS À CONSERVER / GUARDRAIL TO PRESERVE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Deck drain holes shown, no outlet or piping",
+   "detail": "Drawings 15 and 16 show 24 mm drain holes at the low points of the orthotropic deck and the drip-edge details. No drain outlet, piping, or discharge point is shown, so the water from the deck has no defined path.",
+   "question": "Where does water from the orthotropic deck drain discharge, and what drain outlet or piping is required? Please confirm whether a drain outlet is in the steel or drainage scope.",
+   "kind": "missing",
+   "trade": "Structural steel and drainage",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 15,
+     "quote": "Ø24 TROU DE DRAINAGE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "Temporary support for strut replacement described without size or load",
+   "detail": "Drawing 23 says to install a temporary support system parallel to the strut being replaced. No size, load, capacity or drawing for that system is given. Spec 05 12 33 says the temporary shoring must be designed and sealed by an engineer, so the cost depends on a design the bidder must supply.",
+   "question": "Is the temporary support for the S380 strut replacement to be designed by the contractor, and what loads and supports should be assumed? Please state whether the temporary support is included in bid item 1.5 or the lump sum.",
+   "kind": "missing",
+   "trade": "Temporary works and structural steel",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 23,
+     "quote": "INSTALLER UN SYSTÈME DE SUPPORT TEMPORAIRE PARALLÈLLE À LA POUTRE DU",
+     "state": "picture only"
+    },
+    {
+     "file": 4,
+     "page": 271,
+     "quote": "document describing all temporary shoring, support, and bracing devices and structures",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "Joint gap on the bike path shown with no sealant specified",
+   "detail": "Drawing 17 shows a 3 mm joint gap between bike path plates. No sealant or joint treatment is named, and spec 07 92 00 covers exterior sealants only in general terms.",
+   "question": "Does the 3 mm joint on the bike path plates need a sealant, and if so which product and joint treatment?",
+   "kind": "missing",
+   "trade": "Joint sealants",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 17,
+     "quote": "JOINT / GAP 3 mm",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 284,
+     "quote": "Exterior joint sealants.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 3,
+   "title": "Weld backing: steel or ceramic plate with no selection or removal responsibility",
+   "detail": "Drawing 16 shows a backing plate under the deck joint welds, marked as continuous steel or ceramic, 8 x 40 mm, to be removed at the end of welding. The drawing gives no choice rule, and no section assigns the removal or the disposal.",
+   "question": "Which backing is to be used, steel or ceramic, and who supplies and removes it? Is the removal included in the welding price?",
+   "kind": "unclear",
+   "trade": "Structural steel welding",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 16,
+     "quote": "PL. 8x40 ACIER CONTINUE OU CÉRAMIQUE",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 16,
+     "quote": "CONTINOUS STEEL OR CERAMIC PLATE 8x40",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 3,
+   "title": "Roughening of concrete and surface profile required, no spec section",
+   "detail": "Drawings 8 and 9 call for concrete to be roughened ('BÉTON À BOUCHARDER') and for a minimum surface profile of CSP 7 after demolition and cleaning. Spec 03 30 00 gives no roughening method or surface profile standard, and 03 10 00 does not cover it.",
+   "question": "Please issue the method and acceptance criterion for bouchardage (roughening) and the CSP 7 surface profile, or confirm it is included in the concrete repair price.",
+   "kind": "missing",
+   "trade": "Concrete repair",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "BÉTON À BOUCHARDER / CONCRETE TO ROUGHEN",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 9,
+     "quote": "AFTER DEMOLITION AND CLEANING, MIN. SURFACE PROFILE OF CSP 7",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 4,
+   "title": "Working hours and noise limits are not defined",
+   "detail": "Spec 01 55 26 says the contractor must be available to work at any time, seven days a week. Spec 01 11 00 requires compliance with City of Montreal noise restrictions but names no hours. Spec 01 35 43 sets impact-noise limits without saying when they apply, so a bidder cannot price night or weekend work or the noise controls.",
+   "question": "What are the permitted working hours on weekdays, weekends and nights, and which City noise bylaw hours and limits apply to this site? Please confirm whether night or weekend work is allowed without a separate permit.",
+   "kind": "unclear",
+   "trade": "General and site",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 138,
+     "quote": "The Contractor must be available to work at any time, seven (7) days a week.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 15,
+     "quote": "The Contractor must respect City of Montreal municipal noise pollution restrictions;",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 82,
+     "quote": "Repetitive impact noise on the job site must not exceed the following noise limits",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 4,
+   "title": "Permit fees for the City occupation: which bid item carries them",
+   "detail": "Spec 01 55 26 says the contractor must include the permit fees in the traffic item, but the permit cost depends on location, space and duration, which are not yet known. The occupation permits for lane closures and site access also appear in the general items.",
+   "question": "Are the City permit fees for public-property occupation to be priced under item 9.1 (traffic), item 1.1 (site mobilization), or elsewhere? Please give the expected permit scope so the fees can be estimated.",
+   "kind": "unclear",
+   "trade": "Traffic control and permits",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 136,
+     "quote": "include the permit fees in the price submitted under the",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 4,
+   "title": "Canadian Navigable Waters Act approval for temporary works not assigned",
+   "detail": "Spec 01 11 00 forbids installing any temporary structure under the bridge or in the canal without first submitting a work notice under the Canadian Navigable Waters Act. Who prepares and files the application, and how long approval takes, is not stated, while the schedule and temporary access works depend on it.",
+   "question": "Who prepares and submits the Canadian Navigable Waters Act work notice, what is the expected approval time, and is the cost of preparing it included in the temporary access items?",
+   "kind": "missing",
+   "trade": "Temporary works and approvals",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 16,
+     "quote": "Installation is forbidden without first submitting a work notice application for approval under the Canadian Navigable Waters Act.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 4,
+   "title": "DFO letter of advice referenced but not supplied",
+   "detail": "Spec 01 35 43 Appendix A requires compliance with the mitigation measures in the DFO letter of advice, and spec 01 35 43 refers to the Fisheries Act and fish-habitat windows. The letter of advice is not in the package, so the in-water restrictions and mitigation cannot be priced.",
+   "question": "Please issue the DFO letter of advice and any fish-habitat or work-window authorization for this project, or confirm there is none.",
+   "kind": "missing",
+   "trade": "Environmental",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 97,
+     "quote": "with the mitigation measures outlined in the DFO Fish and Fish Habitat Protection Program",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 4,
+   "title": "Testing responsibility and cost not assigned by test type",
+   "detail": "Spec 01 45 00 makes the contractor responsible for all required tests for concrete, steel and paint, and the owner may retain its own agency. It does not say which party pays for weld NDT, bolt-tension verification, paint dry-film readings, mortar testing or the Charpy tests. The cost of each test is a price item.",
+   "question": "For each test type (weld NDT, bolt tension verification, paint dry-film thickness, mortar and concrete tests, Charpy tests), who performs it and who pays? Please confirm which tests are owner-retained.",
+   "kind": "unclear",
+   "trade": "Testing and inspection",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 116,
+     "quote": "The Contractor is responsible for conducting all required tests to ensure compliance with contractual requirements (concrete, steel, and paint).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 4,
+   "title": "Security: personnel, hours and scope not defined",
+   "detail": "Spec 01 52 00 makes the contractor hire reliable security personnel to monitor the site after hours and on days off. The number of guards, shifts, patrols and whether the bridge, containment and mobilization area need separate security are not stated.",
+   "question": "What security level is required (number of guards, hours, patrols, monitoring of the containment and lead-paint waste) for the full project duration?",
+   "kind": "missing",
+   "trade": "Security",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 124,
+     "quote": "The Contractor is responsible for hiring reliable security personnel to monitor the construction site",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 4,
+   "title": "Insurance: no builder's risk, pollution or professional cover specified",
+   "detail": "Annex B specifies only commercial general liability limits of $5,000,000 per occurrence and $10,000,000 aggregate. The package does not require builder's risk on the existing structure, pollution liability for the lead paint and waste work, or professional liability for the contractor-designed temporary works.",
+   "question": "Beyond the commercial general liability in Annex B, are builder's risk, pollution liability or professional liability insurance required? If so, please state the limits, since they must be priced.",
+   "kind": "missing",
+   "trade": "Insurance",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 48,
+     "quote": "The policy must have the following minimum limits:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 4,
+   "title": "Bid, performance and payment bond amounts not stated",
+   "detail": "The bid form requires bid security under GI08 and refers to SC06 for types and amounts of contract security, but no percentages or dollar amounts are given in the package. Bidders cannot size the bid bond, performance bond or labour and material payment bond.",
+   "question": "What bid security amount and what performance and labour and material payment bond amounts apply to this contract?",
+   "kind": "missing",
+   "trade": "Bonds and financial",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 28,
+     "quote": "The Bidder must enclose bid security with its bid in accordance with GI08",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 24,
+     "quote": "Remove and Replace GC9.2.2. with the following",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 4,
+   "title": "Weather delays: no extension in one clause, extension in another",
+   "detail": "Spec 01 11 00 says the PCA will not grant a deadline extension for weather unfavourable to the work. Spec 01 55 26 says that where a closure is cancelled by the owner for force majeure, which includes weather, the deadline is extended one day per day cancelled. The rule for weather days affecting the critical path is not clear.",
+   "question": "Are weather-related days, including closures cancelled for snow or ice, eligible for a deadline extension, or does the 'no extension for weather' rule in spec 01 11 00 apply?",
+   "kind": "conflict",
+   "trade": "General and schedule",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 137,
+     "quote": "In return, the deadline is extended by one (1) day for each day of cancellation",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 15,
+     "quote": "The PCA will not grant a deadline extension due to weather conditions that are unfavourable to carrying out the work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 4,
+   "title": "Winter shutdown: whether site security, heat and protection are paid during the break",
+   "detail": "The 28-week period includes a two-week holiday break from December 21, 2026 to January 3, 2027. The spec does not say whether the site stays enclosed, heated or secured during the break, or whether protection of new concrete and paint over the break is paid.",
+   "question": "During the December 21 to January 3 shutdown, must the containment, heating, protection of curing concrete and paint, and site security be maintained, and is that cost in the schedule items?",
+   "kind": "unclear",
+   "trade": "General and winter protection",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 11,
+     "quote": "including the two (2) weeks of holiday break from December 21, 2026, to January 3, 2027",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 27,
+     "quote": "including the construction industry holiday shutdown period.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Temporary power and water: no point of connection shown",
+   "detail": "Spec 01 51 00 requires the contractor to arrange and pay for a temporary electrical connection and a temporary potable water supply, and not to connect to the owner's systems. No drawing shows an available power or water point, and the cost of a new service depends on distance and the utility.",
+   "question": "Is there an existing electrical or water point on or near the site that the contractor may use, and if not, where should the new connections come from and who has to pay the utility?",
+   "kind": "missing",
+   "trade": "Temporary utilities",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 119,
+     "quote": "The Contractor must provide and pay for the temporary electrical connection used for lighting",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Parking: no construction parking, but two spaces required for the owner's office",
+   "detail": "Spec 01 52 00 says parking on the construction site is not permitted. The same spec requires the contractor to provide two parking spaces at all times for the Ministry Representative's office within 100 m of the site. The location of those spaces is not given.",
+   "question": "Where are the two Ministry parking spaces to be located, and does the no-parking rule apply to them?",
+   "kind": "conflict",
+   "trade": "General and site",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 124,
+     "quote": "Parking on the construction site is not permitted so as not to hinder the performance of the Work.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 125,
+     "quote": "provide two (2) parking spaces at all times",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Bus stop relocation: scope and payment not assigned",
+   "detail": "Spec 01 55 26 requires the contractor to coordinate with the STM to relocate bus stops 53722 and 53723 before the start of work. The spec does not say who pays the STM, who designs the relocation, or whether the cost is in the traffic item.",
+   "question": "Who relocates the STM bus stops 53722 and 53723, who pays any STM charge, and is the relocation priced in the traffic item or a separate item?",
+   "kind": "unclear",
+   "trade": "Traffic control and transit",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 137,
+     "quote": "The Contractor must coordinate with the STM to relocate bus stops 53722 (Bus Route 71 North) and 53723 (Bus Route 71 South) prior to the start of work;",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Approval needed to fix new holes in existing members, timing not stated",
+   "detail": "Spec 01 11 00 says authorisation from the Ministry Representative is needed before any installation or fixing on an existing structure. The drawings show many new bolt holes and fixings to be drilled in existing chords, stringers and gussets, but the approval process and lead time are not stated.",
+   "question": "What is the approval procedure and lead time for drilling new holes and fixings in the existing steel, and does the Ministry Representative need to approve the drilled locations on site?",
+   "kind": "unclear",
+   "trade": "Structural steel",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 18,
+     "quote": "Authorisation from the Ministry Representative must be obtained prior to any installation (fixing, etc.) on an existing structure.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "Holdback percentage not stated",
+   "detail": "Spec 01 77 00 says the holdback is paid after substantial performance 'in accordance with the contractual agreement', but the package gives no holdback percentage or release terms. Bidders cannot price the cash-flow effect.",
+   "question": "What holdback percentage is retained from progress payments, and on what conditions is it released?",
+   "kind": "missing",
+   "trade": "Payment and cash flow",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 183,
+     "quote": "submit application for payment of holdback amount in accordance with the contractual agreement.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Payment period undefined in the progress payment clause",
+   "detail": "Supplementary condition SC03 ties the progress claim and the 28-day payment to 'the expiration of a payment period'. The package does not define the length of a payment period, so the cash-flow timing cannot be priced.",
+   "question": "What is the length of a payment period for progress claims (monthly, biweekly, or other)?",
+   "kind": "missing",
+   "trade": "Payment and cash flow",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 21,
+     "quote": "On the expiration of a payment period, the Contractor shall deliver to Canada",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 4,
+   "title": "Survey responsibility and timing stated in three places",
+   "detail": "Spec 01 11 00 requires a joint photographic and topographic survey within five business days after mobilization. Spec 01 29 00 requires the contractor to do a photo and video survey at the start. Spec 01 71 00 requires surveys by a licensed surveyor in NAD83. It is not clear whether one survey or two is required, or who pays the surveyor.",
+   "question": "Does the contractor engage the licensed surveyor and pay for the topographic survey, the photo and video record, or both, and are these one survey or separate ones?",
+   "kind": "conflict",
+   "trade": "Survey",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 15,
+     "quote": "The Contractor must proceed, jointly, with the Ministry Representative, to a photographic and a topographic survey",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 25,
+     "quote": "The Contractor must carry out a photo and video survey at the beginning of the project",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 167,
+     "quote": "Surveys must be conducted using the NAD83 (NSRS) – Spatial Reference.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 4,
+   "title": "Forms: spec lists Annex F and G, but the package has Annex D and E",
+   "detail": "The bid package names Annex G as the supplier eligibility form and Annex F as the Canadian content form in the Special Instructions. The forms actually included are Annex D (Canadian content) and Annex E (supplier eligibility). Bidders cannot be sure which forms to submit at closing.",
+   "question": "Which forms must be submitted at closing: Annex D and E as included, or Annex F and G as named in the special instructions? Please reissue the correct forms.",
+   "kind": "conflict",
+   "trade": "Bid forms",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "Annex G - Declaration- Supplier Eligibility Attestation Form and Annex F Canadian Content Attestation Form",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "ANNEX “D” CANADIAN CONTENT ATTESTATION FORM (required at solicitation closing)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 4,
+   "title": "Labour cost breakdown required for Canadian content, no form lines filled",
+   "detail": "The Canadian content form requires a line-item breakdown of labour costs for natural persons in Canada and total labour cost for the work. The form has only example rows, and the Combined Price Form does not show labour separately. Bidders have no defined breakdown to fill in.",
+   "question": "What breakdown of labour cost by bid item is required at closing, and does it follow the Combined Price Form items? Please confirm the line items to be completed.",
+   "kind": "missing",
+   "trade": "Bid forms and pricing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 51,
+     "quote": "please provide a line-item breakdown of the bid proposal and indicate the corresponding Canadian Value-Added",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 4,
+   "title": "Price breakdown may be requested before award, with no format given",
+   "detail": "The bid and acceptance form reserves Canada's right to request a price breakdown before award. No format or level of detail is given, so bidders cannot tell whether a breakdown must be prepared now to protect the lump-sum prices.",
+   "question": "What level of price breakdown may be requested before award, and should bidders prepare it now, in what format?",
+   "kind": "unclear",
+   "trade": "Bid forms and pricing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 27,
+     "quote": "Canada reserves the right to request a price breakdown prior to award.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 4,
+   "title": "Pre-mobilization approvals not reflected in the start date",
+   "detail": "Spec 01 11 00 requires several approvals before mobilization: the temporary access shop drawings, the environmental protection plan, traffic signage plans, and a CNESST notice ten days ahead. Their review times are stated, but the package does not show whether the October start date allows for them.",
+   "question": "Does the October start and access date allow for the review and approval of the temporary access drawings, the EPP and the signage plans, and for the CNESST notice? If not, which date governs mobilization?",
+   "kind": "unclear",
+   "trade": "General and schedule",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 14,
+     "quote": "Immediately upon receipt of approvals for the Shop Drawings of the Temporary Access Systems and the Environmental Protection Plan (EPP)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 5,
+   "title": "Existing condition is only illustrative; no inspection report for the steel",
+   "detail": "The general notes say the site condition report is provided for illustrative purposes only, and the drawings show section loss and paint condition without measurements. Bidders have no inspected record of the existing steel, chords, gussets or bearings to price the repairs against.",
+   "question": "Please issue the inspection or condition report for the superstructure and abutments, with measured section loss and the extent of corrosion at the members to be repaired, or confirm that none exists.",
+   "kind": "missing",
+   "trade": "Structural steel and condition assessment",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "THE SITE CONDITION REPORT IS PROVIDED FOR ILLUSTRATIVE PURPOSES ONLY.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 5,
+   "title": "Area of section loss needing epoxy repair is only an estimate of 1 m²",
+   "detail": "Drawing 19 says the epoxy product for areas of significant section loss is applied at the Ministry's request, and asks bidders to consider 1 m² for estimation. The actual area depends on the condition found on site, so the epoxy cost is an open allowance.",
+   "question": "Is there an allowance for epoxy repair of section loss, and if so, what area should be priced? Please state whether a unit price or a per-m² allowance applies.",
+   "kind": "unclear",
+   "trade": "Structural steel repair",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 19,
+     "quote": "CONSIDER 1 SQUARE METER FOR ESTIMATION PURPOSES.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 5,
+   "title": "Hidden masonry deterioration: no allowance for extra repairs",
+   "detail": "Spec 04 03 05.21 says the contractor reports in writing if more deteriorated masonry is found, and then needs instructions for repair and replacement. No bid item or unit rate covers extra masonry repair beyond the quantities shown.",
+   "question": "If additional deteriorated masonry is found during repointing, is there a unit rate or allowance to be used, and how will it be measured and paid?",
+   "kind": "missing",
+   "trade": "Masonry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 255,
+     "quote": "if additional areas of deteriorated masonry are revealed during work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 5,
+   "title": "Salvageable demolished items: who keeps, stores and delivers them",
+   "detail": "Spec 01 52 00 requires storing demolition materials that are salvageable. Spec 01 29 00 requires the access door to be delivered to the Ministry Representative. The package does not identify which removed items (guardrail posts, ladder, grating, bracket, existing steel members, access door) are to be kept, stored or delivered to Parks Canada.",
+   "question": "Which removed items are to be kept by Parks Canada, where should they be stored or delivered, and which are to be disposed of by the contractor?",
+   "kind": "unclear",
+   "trade": "Demolition and salvage",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 128,
+     "quote": "Store materials resulting from demolition activities that are salvageable.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 35,
+     "quote": "Removal of the access door and delivery of the door to the Ministry Representative;",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 5,
+   "title": "Pedestrian and tunnel routes to stay open: phasing and temporary walkways not shown",
+   "detail": "Spec 01 11 00 requires the pedestrian crossing at Canal Street, the crossing southwest of the bridge, and safe access to the tunnel on the north side to be kept open at all times. No drawing or phasing plan shows how these routes are kept open during each stage, or what walkway or barrier is required.",
+   "question": "Please show the pedestrian routes to stay open in each stage, and confirm whether temporary walkways, barriers or flaggers are required at the Canal Street crossing and the tunnel access.",
+   "kind": "missing",
+   "trade": "Traffic and pedestrian management",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 12,
+     "quote": "The pedestrian crossing at Canal Street and the pedestrian crossing southwest of the bridge must be maintained for users at all times",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 11,
+     "quote": "Safe access to the tunnel, on the north side, from the multi-use path north of the bridge must be maintained for users at all times.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 5,
+   "title": "Closure durations for the bridge and bike path ramps not stated",
+   "detail": "Spec 01 11 00 says the bridge may be closed for the duration of the work, and that the north and south bike path ramps will be closed. No maximum closure duration per closure, and no limit on the number of closures, is given, so the detour and signage cost cannot be estimated.",
+   "question": "What is the maximum duration for each full closure of the bridge and each bike path ramp, and how many closures are expected?",
+   "kind": "missing",
+   "trade": "Traffic control",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 11,
+     "quote": "Des Seigneurs Bridge may be closed for the duration of the work",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 11,
+     "quote": "Closure of the North and South access ramps of the bike path (signage and detours will be required);",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 5,
+   "title": "Owner's continuing operations on the premises: what stays in use",
+   "detail": "Spec 01 11 00 says the Owner will occupy the premises outside the construction zones and continue its normal activities throughout the work. The package does not say what those activities are, which areas they use, or what events or access they need, so the contractor cannot plan around them.",
+   "question": "What are the Owner's normal activities and events on or beside the canal during the work, which areas do they use, and what access must the contractor allow?",
+   "kind": "unclear",
+   "trade": "General and site",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 18,
+     "quote": "The Owner will occupy the premises (areas outside of the construction zones) for the duration of the construction work",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 5,
+   "title": "Laydown area for the orthotropic panels and steel not defined",
+   "detail": "Spec 01 52 00 says Parks Canada makes a specific area available for site facilities and storage. Drawing 3 gives the mobilization area as roughly 30 m by 60 m. Orthotropic panels are 7.3 m wide and about 4.5 m long, and the steel is delivered in long members, but no laydown or storage layout for these is shown.",
+   "question": "Is the mobilization area on drawing 3 the only storage area available for the orthotropic panels and steel, and what laydown size and location must be provided for the panels?",
+   "kind": "missing",
+   "trade": "General and site logistics",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 122,
+     "quote": "Parks Canada makes a specific area of land available to the Contractor for the establishment of job site facilities",
+     "state": "other page"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "±60m",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 5,
+   "title": "Lead-waste container location: space to be allocated, not shown",
+   "detail": "Spec 02 83 12 says the waste container is placed within the space allocated by Parks Canada. No space for the lead-waste containers, transit compartment or staging is shown on any drawing, so the lead-paint work cannot be laid out or priced.",
+   "question": "Where is the space allocated for the lead-waste containers and the waste transit area, and what size is available?",
+   "kind": "missing",
+   "trade": "Painting and lead abatement",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 213,
+     "quote": "placed within the space allocated by Parks Canada.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 5,
+   "title": "Snow disposal location not identified",
+   "detail": "Spec 01 55 26 says snow from the construction zones is to go to Parks Canada land or to a location indicated by the Ministry Representative. No such location is shown on the drawings or in the package, and snow may be removed from the mobilization area, the access road and the bridge.",
+   "question": "Where is snow from the work zone to be placed, and is that location on Parks Canada land or elsewhere?",
+   "kind": "missing",
+   "trade": "Site and winter operations",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 145,
+     "quote": "To dispose of snow from the construction zones on Parks Canada land or at the location indicated by the Ministry",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 5,
+   "title": "Pre-discharge sites for wash water not identified",
+   "detail": "The environmental protection plan requires pre-discharge sites approved by Parks Canada for construction wastewater, including concrete curing, cleaning and washing. No site is named, so the wastewater treatment and disposal cost cannot be priced.",
+   "question": "Which pre-discharge sites has Parks Canada approved for the wastewater from cleaning, washing and concrete work, and what treatment is required before discharge?",
+   "kind": "missing",
+   "trade": "Environmental and wastewater",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 107,
+     "quote": "Pre-discharge sites approved by Parks Canada;",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 5,
+   "title": "Central island and canal walls: heavy equipment restricted, crane positions not given",
+   "detail": "Drawing 4 says no heavy equipment may be installed or operated near the canal walls or the central island without the Ministry Representative's approval. The central island is shown on drawing 2 but no access route to it, and no crane or lifting position at the banks, is given. The overhead electrical line on the east bank also limits crane reach.",
+   "question": "Is access to the central island required, and where may cranes or lifting equipment be placed on the banks or near the walls? Please show approved crane positions and the clearance from the overhead line.",
+   "kind": "unclear",
+   "trade": "Lifting and site access",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "NO HEAVY EQUIPMENT SHALL BE INSTALLED OR OPERATED IN THE VICINITY OF THE CANAL WALLS OR THE CENTRAL ISLAND WITHOUT THE APPROVAL OF THE MINISTRY REPRESENTATIVE.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "ÎLOT CENTRAL / CENTRAL ISLAND",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 5,
+   "title": "Use of the existing structure: prohibited in one clause, allowed with authorization in another",
+   "detail": "Spec 01 11 00 says the contractor may not, under any circumstances, use the existing structures for its work. Spec 01 52 00 allows use of existing structures for equipment if the Parks Canada manager authorizes it, with a calculation report. The two clauses conflict on whether the bridge can carry contractor loads.",
+   "question": "May the contractor use the existing bridge to carry equipment or material loads, under the authorization route in spec 01 52 00, or is use prohibited under spec 01 11 00?",
+   "kind": "conflict",
+   "trade": "Temporary works and lifting",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 18,
+     "quote": "The Contractor may not, under any circumstances, use the existing structures for their work.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 124,
+     "quote": "If the use of existing structures is planned:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "turn": 5,
+   "title": "Construction loads on the existing bridge: no capacity or limit stated",
+   "detail": "Spec 01 52 00 requires the contractor to verify the structural capacity of the existing bridge under CAN/CSA-S6 and to provide calculations for each piece of equipment. No maximum load, axle limit or permitted equipment weight is given, so the contractor cannot tell which equipment is feasible.",
+   "question": "What is the design or legal load limit of the existing bridge for construction equipment, and which equipment weights are already known to be acceptable?",
+   "kind": "missing",
+   "trade": "Temporary works and lifting",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 124,
+     "quote": "Verify the structural capacity of existing structures in accordance with the requirements of CAN/CSA-S6",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "turn": 5,
+   "title": "Single masonry contractor and mason certification required",
+   "detail": "Spec 04 03 05.21 requires a single masonry contractor for all masonry work, with masons who hold a certificate of competence and at least five years of experience. The package does not say whether the contractor's own masons qualify or whether a specialist subcontractor must be used.",
+   "question": "May the contractor use its own masons for the stone repointing if they meet the certificate and five-year requirement, or must a named specialist masonry subcontractor be used?",
+   "kind": "unclear",
+   "trade": "Masonry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 253,
+     "quote": "Use single Masonry Contractor for masonry work;",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 253,
+     "quote": "Masons must hold a certificate of competence and have a minimum of five (5) years of experience",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "turn": 5,
+   "title": "Welding fabricator must be Canadian Welding Bureau approved",
+   "detail": "Spec 05 12 33 requires fabrication and welding to be done by companies approved by the Canadian Welding Bureau under W47.1 Division 1. The package does not list any approved fabricator, and the shop capacity and approval status of bidders' shops are not known.",
+   "question": "Please confirm that the fabricator must hold current CWB approval for this work, and whether the contractor's own shop qualifies or a named fabricator is required.",
+   "kind": "missing",
+   "trade": "Structural steel fabrication",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 277,
+     "quote": "Have the fabrication and welding work performed by companies approved by the Canadian Welding Bureau",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "turn": 5,
+   "title": "Orthotropic deck manufacturer must have prior project experience",
+   "detail": "Spec 05 12 33 requires the orthotropic deck manufacturer to have completed a project of this type, with written proof given two weeks before manufacturing starts. The package does not say whether the manufacturer must be named at bid, or how the experience is to be documented.",
+   "question": "Must the orthotropic deck manufacturer be named at closing, and what evidence of prior orthotropic deck projects must be submitted with the bid?",
+   "kind": "missing",
+   "trade": "Structural steel and orthotropic deck",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 276,
+     "quote": "Ensure that the manufacturer of the orthotropic deck has previously completed a project of this type",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "turn": 5,
+   "title": "Anti-skid manufacturer's representative present at all stages: cost and count",
+   "detail": "Spec 09 91 13.23 requires a representative of the anti-skid manufacturer to be present at all stages of the application and to issue a written certificate with a ten-year warranty. The number of visits and whether the fee is in the bid item are not stated.",
+   "question": "How many manufacturer representative attendances are required for the anti-skid application, and is their fee included in bid item 8.3?",
+   "kind": "unclear",
+   "trade": "Painting and anti-skid",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 303,
+     "quote": "A representative of the anti-skid product manufacturer must be present at all stages of the application",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "turn": 5,
+   "title": "Lead abatement supervisors: training course and ratio requirements",
+   "detail": "Spec 02 83 12 requires supervising personnel to have completed a lead-paint removal course of at least two days, and one supervisor for every group of ten workers. The package does not say how many supervisors this implies for the crew size, or whether the course is provided by the contractor or the owner.",
+   "question": "How many workers are expected on the lead-paint removal crew, and which supervisors must hold the two-day course? Who pays for the training?",
+   "kind": "unclear",
+   "trade": "Painting and lead abatement",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 208,
+     "quote": "Submit documentation demonstrating that the supervising personnel have completed a course on the removal of lead-based paint coatings of at least two (2) days in duration",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "turn": 5,
+   "title": "Air monitoring for lead: who pays for the Professional's sampling",
+   "detail": "Spec 02 83 12 says the Professional monitors air quality from the start of work until the cleaning ends, with samples inside and outside the enclosures. The package does not say whether the sampling and laboratory analysis are paid by the owner or by the contractor.",
+   "question": "Who pays for the air sampling and laboratory analysis by the Professional, and how many sampling events are assumed?",
+   "kind": "unclear",
+   "trade": "Painting and lead abatement",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 220,
+     "quote": "The air quality must be monitored by the Professional from the beginning of the work until the completion of the cleaning operations.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "turn": 5,
+   "title": "Tree removal and pruning: none shown, but limits and permits required",
+   "detail": "Spec 01 35 43 limits tree removal to locations indicated or designated by Parks Canada and requires permits before removal. Drawing 3 shows trees along the banks and within the mobilization area, but none is marked for removal or pruning, and the permit and replacement obligations are not stated.",
+   "question": "Are any trees in or beside the mobilization area to be removed or pruned? If so, please mark them and state who obtains the permits and who pays any replacement.",
+   "kind": "missing",
+   "trade": "Landscape and site clearing",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 81,
+     "quote": "Limit the removal of trees to the locations indicated or designated by the Parks Canada Representative.",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

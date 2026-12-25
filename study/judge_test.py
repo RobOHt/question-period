@@ -40,8 +40,10 @@ def main(per_tender: int = 12, seed: int = 5) -> None:
         out += verdicts
     rows = [{**n, **v} for n, v in zip(names, out, strict=True)]
     save(DATA / "judge_test.json", rows)
+    asks, names_it = (sum(r[k] for r in rows) for k in ("asks", "names"))
     print(
-        f"{sum(r['holds'] for r in rows)} of {len(rows)} unmatched pairs hold, ${spent:.2f}", file=sys.stderr
+        f"{asks} of {len(rows)} unmatched pairs ask for the same and {names_it} name the gap, ${spent:.2f}",
+        file=sys.stderr,
     )
     print(json.dumps([r for r in rows if r["asks"]], indent=1, ensure_ascii=False))
 

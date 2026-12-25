@@ -1,0 +1,2620 @@
+{
+ "model": "claude-haiku-5-5",
+ "files": [
+  "26-58043_Annex Aii_Drawings.pdf",
+  "26-58043_Annex_Ai_Specifications.pdf",
+  "26-58043_Annex_Aiii_Project specific Designated Substances Report.pdf",
+  "26-58043_Notice of Proposed Procurement NPP - Publication d_un avis de projet de marche APM.pdf",
+  "26-58043_S77 Washroom Renovations_ITT.pdf"
+ ],
+ "cost_usd": 1.245,
+ "seconds": 735,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Which washrooms are in scope: two (1062, 1102) or four including basement 62 and 1067C",
+   "detail": "The specification and NPP describe two washrooms, but the designated substances report covers four, and the sequencing starts in the basement. The drawings show basement room 102/62 work, but there is no basement scope statement.",
+   "question": "Confirm the tender scope is only Washrooms 1062 and 1102. If basement Washroom 62 and Washroom 1067C are in scope, issue their drawings and specifications, and confirm the basement-first sequence in Section 01 10 00.",
+   "kind": "conflict",
+   "trade": "General / all trades",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "Work under this contract covers the refurbishment of two washrooms in the Council's Building S-77",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "The Contractor will begin the Work in the Basement level of the associated Washrooms of this Project",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "The Project Area included Washrooms #62, #1062, #1067C, and #1102.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Terrazzo floor: retain and refinish, or demolish and grind 6 mm",
+   "detail": "Drawing notes keep the existing terrazzo and clean and refinish it. Section 02 41 19.16 requires demolishing it with mechanical scraping and about 6 mm removal. The report suspects the terrazzo contains asbestos and could not sample it.",
+   "question": "Is the existing terrazzo to remain and be cleaned and refinished, or removed and ground down? If it is ground, who tests it for asbestos first, and what is the asbestos handling procedure?",
+   "kind": "conflict",
+   "trade": "Flooring / terrazzo",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "9. EXISTING TERRAZZO FLOOR TO REMAIN. EXISTING SURFACE TO BE CLEANED AND REFINISHED PER TTMAC GENERAL CLEANING AND MAINTENANCE GUIDELINES.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 38,
+     "quote": "Demolish existing terrazzo floor finishes.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 15,
+     "quote": "Terrazzo flooring, throughout the project areas",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Asbestos abatement scope and who performs it is not in the package",
+   "detail": "The report finds asbestos parging debris and says concealed ACM may be behind walls in 1062 and 1102, and it calls for Type 2 precautions and abatement specifications. Section 02 41 19.16 excludes asbestos abatement, and Section 26 05 05 says hazardous substances are removed under a separate contract. No abatement specification is included.",
+   "question": "Will NRC's separate contractor perform the asbestos and lead abatement before this contract starts, or is it in this scope? Provide the abatement specification the report refers to, and state the schedule and the handover point.",
+   "kind": "missing",
+   "trade": "Hazardous materials abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 32,
+     "quote": "This section does not include the following: .1 Removal of hazardous materials or asbestos abatement.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 18,
+     "quote": "asbestos abatement specifications prepared in accordance with the National Master Specification (NMS) format for inclusion in tender documentation.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 227,
+     "quote": "Hazardous substances will be removed by Departmental Representative under a separate contract or as a change to Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Plaster in Washroom 1102 not sampled before ceiling and wall removal",
+   "detail": "The report says original plaster may be behind drywall in 1102 and 1062 and recommends more sampling before any plaster is disturbed. Drawing notes remove the plaster ceiling and the wall tile, and no 1102 plaster sample is listed.",
+   "question": "Provide the asbestos results for plaster in Washroom 1102, or confirm that no plaster will be disturbed. If sampling is still needed, state when it will be done before tender closing.",
+   "kind": "missing",
+   "trade": "Hazardous materials / demolition",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 15,
+     "quote": "BCE anticipates that original plaster may be present behind drywall finishes in Washrooms #1062, #1102, and #1067C.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXISTING LIGHT TROUGH, SUSPENDED PLASTER CEILING AND ALL ASSOCIATED ELEMENTS TO BE REMOVED.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Salvage: demolition says no salvage, but other documents salvage and reuse items",
+   "detail": "Section 02 41 19.16 says all demolition material leaves site with no salvage. Section 02 42 00 lists lighting fixtures and doors with hardware for salvage or reuse. Drawing note 1 keeps stall hardware for reuse, while Section 02 41 19.16 says door hardware and marble belong to NRC.",
+   "question": "Which items are salvaged, reused or kept by NRC (stall hardware, door hardware, marble partitions, lighting fixtures), and which are disposed of? Confirm the governing clause and where salvaged items are delivered.",
+   "kind": "conflict",
+   "trade": "Demolition / hardware",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 36,
+     "quote": "All material from demolition shall be removed from site immediately with no salvage, selling, sorting or burning permitted on site",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "marble partitions, door hardware, brass thresholds",
+     "state": "other page"
+    },
+    {
+     "file": 2,
+     "page": 42,
+     "quote": "Lighting fixtures for salvage and re-installation",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "RETAIN EXISTING HARDWARE FOR RE-USE ON NEW STALL DOORS.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Room numbers conflict: basement is 62 in some places and 102 in others",
+   "detail": "The basement washroom is called 62 in the report and in one ceiling title, but 102 in other ceiling and plumbing notes. The mechanical riser titles also show rooms 1022, 1024A and 1142, which do not match the 1102 and 1062 risers they label.",
+   "question": "Confirm the room numbers: is the basement washroom 62 or 102? Which room do the riser details titled 1022/1024A and 1142 refer to, and do they show Washrooms 1102 and 1062?",
+   "kind": "conflict",
+   "trade": "Plumbing / architectural",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "NEW CEILING ROOM 62",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "CEILING REMOVALS ROOM 102",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PROVIDE NEW SANITARY DRAIN PIPING AND ACCESSORIES IN ROOM 102",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "ROOM 1142 DOMESTIC WATER, SANITARY DRAIN & VENT RISERS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Existing ceiling is plaster in one note and gypsum board in another; removal extent undefined",
+   "detail": "Note 7 removes a suspended plaster ceiling in the 1102 room, while note 20 removes a suspended gypsum board ceiling in the same ceiling-removal area. Note 20 also leaves the extent to be decided on site with mechanical.",
+   "question": "Which ceiling exists in the removal area, plaster or gypsum board? Give the extent of removal in dimensions or on a plan, and confirm who decides it.",
+   "kind": "conflict",
+   "trade": "Drywall / ceilings",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXISTING LIGHT TROUGH, SUSPENDED PLASTER CEILING AND ALL ASSOCIATED ELEMENTS TO BE REMOVED.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXISTING SUSPENDED GYPSUM BOARD CEILING TO BE REMOVED TO FACILITATE MECHANICAL WORK. EXTENT AND LOCATION TO BE COORDINATED ONSITE WITH MECHANICAL DIVISION.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Washroom 1062: marble partitions kept or plastic laminate partitions replaced?",
+   "detail": "Note 8 on the 1062 plan removes the existing plastic laminate stall. The 1062 elevation note says existing marble partitions remain, and a separate note calls for a new plastic laminate partition. The package does not say which partitions stay in 1062.",
+   "question": "In Washroom 1062, which stall partitions are retained (marble) and which are removed and replaced with plastic laminate? State the number of stalls and doors in each case.",
+   "kind": "conflict",
+   "trade": "Toilet partitions",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXISTING PLASTIC LAMINATE STALL INCL. BRACING, DOOR AND ALL ASSOCIATED ELEMENTS TO BE REMOVED.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "15. NEW PLASTIC LAMINATE TOILET STALL. REFER TO SHEET 6962-A04 FOR MORE INFORMATION.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "6. EXISTING MARBLE STALL PARTITIONS TO REMAIN.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Stall support posts: restore existing posts or supply new laminate posts?",
+   "detail": "Note 3 on the stall detail says the support posts and flanges are cleaned and restored in place. Note 10 says new laminate posts and flanges are supplied to match existing. Both are on the same sheet.",
+   "question": "Are the existing stall support posts and flanges restored in place, or replaced with new laminate posts? Confirm for each washroom.",
+   "kind": "conflict",
+   "trade": "Toilet partitions",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "3. STALL SUPPORT POSTS AND FLANGES. POSTS AND FLANGES TO BE CLEANED AND RESTORED IN PLACE.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "10. NEW LAMINATE STALL SUPPORT POSTS AND FLANGES. TO MATCH EXISTING.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Stall door sizes not scheduled; widths are to be surveyed on site",
+   "detail": "The stall door sizes are shown as varying to suit existing openings, with a site-dimension note. Only one door (the 762 x 2084 door) is on the door schedule, and no stall door schedule exists with sizes, hardware or finish.",
+   "question": "Issue a stall door schedule with a size for each door, or confirm the bidder must survey each opening. Also give hardware and finish for each stall door.",
+   "kind": "missing",
+   "trade": "Doors / partitions",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "585 +/- VARIES TO SUIT EXISTING OPENING",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "NEW SOLID WOOD DOOR DIMENSIONS TO SUIT OPENINGS AND TO MATCH EXISTING DOOR WIDTHS AND HEIGHTS",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "NEW SOLID CORE WOOD DOOR c/w HARDWARE GROUP H1",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "No specification section for new birch stall doors or toilet compartments",
+   "detail": "The drawings call for new solid birch panel stall doors, laminate partitions and support posts. The specification table of contents has no toilet compartment or stall section, and Section 10 28 00 covers only accessories.",
+   "question": "Which specification section governs the new birch panel stall doors, partitions, posts and hardware? If none, provide the section.",
+   "kind": "missing",
+   "trade": "Toilet partitions",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "NEW SOLID BIRCH PANEL STALL DOORS. DOORS TO BE HUNG IN LOCATIONS OF REMOVED DOORS USING EXISTING MOUNTING HARDWARE AND FASTENINGS.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "Section 10 28 00 – Toilet and Bath Accessories",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Drawing notes refer to sheets A05 and A08, which are not in the set",
+   "detail": "Note 10 on sheet A01 refers to sheet 6962-A05, and the notes on sheet A04 say they apply to sheet A08. Neither sheet is in the drawing list or the package.",
+   "question": "Provide sheets 6962-A05 and A08, or confirm that the A04 notes apply to sheet A04 and where the A05 details are.",
+   "kind": "missing",
+   "trade": "All trades",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "REFER TO SHEET 6962-A05 AND SPECIFICATIONS FOR MORE DETAILS.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "DRAWING NOTES - SHEET A08",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Door H1 lock type: mortise lock on drawings, storeroom latchset in specification",
+   "detail": "The hardware group on the drawing lists a mortise lock. Section 08 71 00 specifies a storeroom latchset and does not list a mortise lock.",
+   "question": "Is the door hardware for H1 a mortise lock or a storeroom latchset? Confirm the exact model and keying for each door.",
+   "kind": "conflict",
+   "trade": "Door hardware",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "MORTISE LOCK",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 93,
+     "quote": "Latchset: Storeroom \"Yale\" AU-5305LN x 10B, keyed on approach side.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Kick plate: chrome on drawings, brass in specification, size not given",
+   "detail": "Drawing note 19 calls for a chrome kick plate with the size as indicated, but no size is shown on the door elevation. Section 08 71 00 calls for a 1.27 mm brass kick plate sized on the drawings.",
+   "question": "Is the kick plate chrome or brass, and what is its size? Give the dimensions on the drawing.",
+   "kind": "conflict",
+   "trade": "Door hardware",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "NEW CHROME KICK PLATE, FINISHED TO MATCH EXITING STALL DOOR HARDWARE, SIZE AS INDICATED.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 91,
+     "quote": "kick plate, 1.27 mm thick brass, sized as indicated on drawings",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Mirror attachment: z-clips in specification, scissor clips on drawings",
+   "detail": "Section 08 80 00 requires concealed z-type clips to set mirrors. Drawing note 8 on the shelf and mirror detail specifies concealed scissor clips.",
+   "question": "Are the mirrors fixed with concealed z-type clips or concealed scissor clips?",
+   "kind": "conflict",
+   "trade": "Glazing / accessories",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 96,
+     "quote": "Set mirrors with concealed ‘z’ type clips.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "8. CONCEALED SCISSOR CLIPS.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Mirror bottom height: 1100 mm in specification, about 1010 mm on drawings",
+   "detail": "Section 10 28 00 places the bottom edge of the mirror at about 1100 mm above finished floor. The mirror elevations dimension the mirror bottom at about 1010 mm.",
+   "question": "Confirm the mirror bottom edge height: 1010 mm as drawn, or 1100 mm as specified?",
+   "kind": "conflict",
+   "trade": "Accessories / glazing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 137,
+     "quote": "height of bottomedge of mirror from approximately 1100mm above finished floor",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Service sink SS1 is scheduled but not shown on architectural drawings",
+   "detail": "The mechanical drawings and fixture schedule show a molded stone mop sink (SS1) in Washroom 1102. The architectural plans and elevations do not show it, and note 21 removes the janitor closet door.",
+   "question": "Where exactly is SS1 located in Washroom 1102, and does it sit in the janitor closet? Provide its wall finish, blocking, tile, and clearance details.",
+   "kind": "missing",
+   "trade": "Plumbing / architectural",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "FIAT MSBID2424",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXISTING JANITOR CLOSET DOOR TO BE REMOVED. FRAME TO REMAIN.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Radiators, valves and radiator cabinets are referenced but not drawn",
+   "detail": "Controls and demolition notes refer to existing radiators, radiator control valves and thermostats, and Section 02 41 19.16 refers to radiation cabinets. The mechanical plans show no radiators, valves or heating piping.",
+   "question": "Provide the radiator locations, the valve and piping arrangement, and the radiation cabinets. State whether the cabinets are removed, reused or replaced.",
+   "kind": "missing",
+   "trade": "HVAC / heating",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 211,
+     "quote": "Associated existing hot water radiator control valve is closed.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 37,
+     "quote": "colour to match existing radiation cabinets",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "REMOVE EXISTING THERMOSTATS CONNECTED TO RADIATORS IN ROOMS 1062 AND 1102.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Thermostats by Ainsworth versus EMCS spec: who supplies, wires and programs",
+   "detail": "The mechanical note says the DDC thermostat and its wiring are by Ainsworth. The EMCS section requires a full system with an I/O point summary, but Section 25 90 01 has no point tables. The bid appendix lists only Divisions 22 and 26, so the HVAC and EMCS subcontractors are not identified.",
+   "question": "Who supplies, wires, programs and commissions the thermostats and the EMCS points? Provide the I/O point summary, and say whether Division 23 and 25 work is by this contractor or a named sub.",
+   "kind": "unclear",
+   "trade": "Controls (EMCS) / HVAC",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "NEW DDC-CONTROLLED THERMOSTAT, BY AINSWORTH, TO CONNECT TO EXISTING HOT WATER RADIATORS IN ROOMS 1102 AND 1062, TYPICAL OF 2.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 211,
+     "quote": "Input/Output Point Summary Tables for each system",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 54,
+     "quote": "6 Division 26",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Control cable type says 'specified on drawing' but no drawing specifies it",
+   "detail": "Section 26 05 21 says the control cable type is specified on the drawings. The electrical and mechanical drawings give no control cable type.",
+   "question": "Which control cable type applies to the 0-10 V dimming and sensor wiring and the EMCS control wiring? Give the type for each run.",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 236,
+     "quote": "Type : Specified on drawing.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "New exhaust ductwork has no specification section",
+   "detail": "Note 9 connects the new exhaust grilles to new exhaust ductwork, and the plans show duct sizes such as 14x12 and 24x12. The specification table of contents has no sheet metal or ductwork section and no duct insulation section.",
+   "question": "Which specification section governs the new exhaust ductwork, its gauge, sealing, supports and insulation? Provide the section or confirm the contractor's responsibility.",
+   "kind": "missing",
+   "trade": "HVAC / sheet metal",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "CONNECT TO NEW EXHAUST DUCTWORK.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "Division 23 – HEATING, VENTILATING AND AIR CONDITIONING (HVAC)",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Owner-supplied napkin bins and dispensers: delivery and mounting not defined",
+   "detail": "The specification says NRC supplies feminine napkin disposal bins and places one in each toilet compartment. The drawings show no napkin bins. The drawings also show owner-supplied soap dispensers, but there is no delivery or storage date.",
+   "question": "Where are the napkin bins mounted, when and where will NRC deliver the owner-supplied dispensers and bins, and who stores them and checks them on receipt?",
+   "kind": "missing",
+   "trade": "Accessories",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 135,
+     "quote": "Feminine napkin disposal bin: Supplied by Departmental Representative, installed as part of this Work.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 137,
+     "quote": "Feminine napkin disposal bin: one in each toilet compartment",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "NEW WALL MOUNTED SOAP DISPENSER, SUPPLIED BY CLIENT, INSTALLED AS PART OF THIS CONTRACT.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Accessibility layout, grab bars and urinal heights not shown; WC and urinal specs missing",
+   "detail": "The fixtures are described as ADA compliant and the specification refers to CSA B651 accessibility. The drawings show no accessible compartment, grab bars or urinal mounting height. The specification has no section for water closets or urinals, only Section 22 42 16 for lavatories and sinks.",
+   "question": "Provide the accessible compartment layout, grab bar locations, and urinal mounting height. Provide the specification for water closets and urinals, or confirm which section governs them.",
+   "kind": "missing",
+   "trade": "Plumbing / accessories",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 154,
+     "quote": "Physically handicapped: to comply with most stringent of either NBC or CAN/CSA-B651.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 153,
+     "quote": "COMMERCIAL LAVATORIES AND SINKS",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Security clearance level not identified in the Annex B copy",
+   "detail": "Section SC01 says the security requirement in Annex B applies, and the bidder must meet it. The Annex B copy does not show which screening level is required, so the cost and lead time for screened staff cannot be priced.",
+   "question": "Confirm the required personnel screening level (reliability, site access or higher) and whether unscreened workers may be used with escort.",
+   "kind": "unclear",
+   "trade": "General / security",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 49,
+     "quote": "The security requirement (Annex “B” Security Requirement Check List (SRCL) and related clauses) applies and form part of the Contract.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "must meet the mandatory security requirement as indicated in section SC01 of the Supplementary Conditions",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 1,
+   "title": "Existing GFCI receptacle L1036-4 has no removal or keep note",
+   "detail": "The demolition plan shows an existing GFCI receptacle labeled L1036-4 in Washroom 1102. The demolition notes cover only the lighting row and the sensor switch, and nothing says whether the receptacle stays, moves or is replaced.",
+   "question": "Is the existing GFCI receptacle L1036-4 to remain, be relocated, or be replaced? If it moves, where, and which circuit serves it?",
+   "kind": "unclear",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "L1036-4",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "DISCONNECT AND REMOVE EXISTING ROW OF LIGHTING FIXTURES WITH ASSOCIATED CIRCUIT WIRING.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "0-10 V control wire: stranded on electrical drawing, solid in controls spec",
+   "detail": "The lighting note calls for 18 AWG stranded copper twisted pair for 0-10 V. Section 25 30 02 requires analog input and output wiring to be shielded #18 minimum solid copper.",
+   "question": "Which conductor applies to the 0-10 V dimming and sensor control wiring: 18 AWG stranded as on E01, or shielded #18 solid as in Section 25 30 02?",
+   "kind": "conflict",
+   "trade": "Electrical / controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "PROVIDE 18AWG STRANDED COPPER TWISTED PAIR WIRING FOR 0~10V",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 209,
+     "quote": "Analog input and output: shielded #18 minimum solid copper.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Ceilings: spec calls for textured finish, drawings call for paint",
+   "detail": "Section 09 21 16 specifies an asbestos-free white texture coating and primer-sealer. Drawing note 16 says the new ceiling is painted to match the adjacent partitions.",
+   "question": "Is the new washroom ceiling finished with a textured coating (per Section 09 21 16) or painted (per drawing note 16)? Confirm the finish and the paint system.",
+   "kind": "conflict",
+   "trade": "Drywall / painting",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 99,
+     "quote": "Texture finish: asbestos-free standard white texture coating and primer-sealer",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "CEILING TO BE PAINTED TO MATCH ADJACENT PARTITIONS AT FLUSH LEVEL WITH ADJACENT.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Gypsum board thickness and type not specified for ceiling infill",
+   "detail": "Section 09 21 16 allows both 12 mm regular and 16 mm Type X board. The drawings for the new ceiling infill and walls do not say which board applies.",
+   "question": "Which gypsum board type and thickness applies to the new ceiling infill and the wall repairs: 12 mm regular or 16 mm Type X?",
+   "kind": "missing",
+   "trade": "Drywall",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 99,
+     "quote": "Standard board: to ASTM C1396/C1396M-14 regular, 12 mm thick and Type X,16 mm thick",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Single-manufacturer rule conflicts with mixed-brand fixture schedule",
+   "detail": "Section 22 42 16 requires fixtures and trim each to be one manufacturer's product. The fixture schedule lists Toto fixtures and trim, but the service sink faucet is American Standard and the sink is FIAT.",
+   "question": "Confirm the manufacturer for the service sink faucet and the sink. Is it acceptable to use different brands for SS1 and the other fixtures, or must all fixtures and trim be from one manufacturer?",
+   "kind": "conflict",
+   "trade": "Plumbing fixtures",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 154,
+     "quote": "Trim to be product of one manufacturer.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "AMERICAN STANDARD MODEL 8351076.002",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Waste diversion target: 90% project, 50% in one spec, 75% in another",
+   "detail": "Section 01 74 19 sets a project diversion target of 90%. Section 08 71 00 asks for calculations showing 50% recycled or salvaged, and Section 26 05 22 asks for 75%.",
+   "question": "What is the project diversion target that the waste and recycling reporting must demonstrate: 90%, 75% or 50%? Confirm the target that applies to the whole contract.",
+   "kind": "conflict",
+   "trade": "Waste management / all trades",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 28,
+     "quote": "Project Waste Diversion Target: 90%",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 90,
+     "quote": "demonstrating that 50% of construction wastes were recycled or salvaged.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 238,
+     "quote": "demonstrating that 75% of construction wastes were recycled or salvaged.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Deadline for alternative products: working days or calendar days",
+   "detail": "Section 01 10 00 requires written applications for alternatives no later than ten working days before tender closing. The tender instructions say ten calendar days before closing.",
+   "question": "Which deadline governs the written application for alternative products: ten working days (Section 01 10 00) or ten calendar days (the tender instructions) before closing?",
+   "kind": "conflict",
+   "trade": "Bid administration",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "not later than ten (10) working days before tender closing.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 13,
+     "quote": "at least ten (10) calendar days prior to the solicitation closing date.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Builder's risk policy may exclude asbestos: who bears asbestos loss",
+   "detail": "Annex C allows the builder's risk policy to exclude loss or damage caused by asbestos. With asbestos present and abatement by others, the package does not say who carries that risk.",
+   "question": "If asbestos is disturbed and causes loss or damage, who bears the cost under the contract: the contractor, or NRC? Will NRC insure the asbestos loss?",
+   "kind": "unclear",
+   "trade": "Insurance / risk",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 60,
+     "quote": "The policy may exclude or be endorsed to exclude coverage for loss or damage caused by asbestos, fungi or spores, cyber and terrorism.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "New DWV solder is tin-lead while report flags lead solder on pipes",
+   "detail": "Section 22 13 16.13 specifies tin-lead 50:50 solder for the sanitary and vent piping. The designated substances report says lead solder is presumed present on the existing copper pipes and must be handled as lead-containing.",
+   "question": "Should the new sanitary and vent joints be made with tin-lead 50:50 solder as Section 22 13 16.13 states, or with lead-free solder? Confirm the solder for each piping system.",
+   "kind": "conflict",
+   "trade": "Plumbing / hazardous materials",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 151,
+     "quote": "Solder: tin-lead, 50:50, type 50A, to ASTM B32.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Lead solder on copper pipes",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "No spec for handling mercury-containing lamps during removal",
+   "detail": "The report says mercury-containing lamps must not be broken and must be removed intact under hazardous waste rules. Section 26 05 05 asks for luminaires and devices to be removed and disposed of, with no mercury handling requirement.",
+   "question": "Does the contractor remove the fluorescent lamps intact and send them to a licensed mercury recycler, and who supplies that service? Confirm the handling requirement.",
+   "kind": "missing",
+   "trade": "Electrical demolition / hazardous materials",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 20,
+     "quote": "Mercury-containing devices must not be broken, punctured, or dismantled.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 228,
+     "quote": "Remove existing luminaires, electrical devices and equipment including associated conduits, boxes, wiring, and similar items unless specifically noted otherwise.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Specification refers to sections that are not in the package",
+   "detail": "Several sections cite others that are not provided, including Section 01 56 00 (temporary barriers), Section 01 61 00 (common product requirements) and Section 26 05 33 (raceway and boxes). The bidder cannot see the requirements these sections set.",
+   "question": "Please provide Sections 01 56 00, 01 61 00 and 26 05 33, or confirm that the requirements they cover are not part of this contract.",
+   "kind": "missing",
+   "trade": "All trades",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 36,
+     "quote": "Refer to Section 01 56 00 - Temporary Barriers and Enclosures for stud framing and gypsum board sheathing materials",
+     "state": "other page"
+    },
+    {
+     "file": 2,
+     "page": 216,
+     "quote": "Section 01 61 00 - Common Product Requirements.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 238,
+     "quote": "26 05 33 - Raceway and Boxes for Electrical Systems",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Door schedule cites detail 5/A02, which is not on sheet A02",
+   "detail": "The door and frame are keyed to detail 5/A02. Sheet A02 has details 1 through 4 only.",
+   "question": "Where is detail 5/A02 for the door and frame? Please issue it, or confirm the correct reference.",
+   "kind": "missing",
+   "trade": "Doors / frames",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "5/A02",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Door stop specified for tile, but the floor is terrazzo",
+   "detail": "Section 08 71 00 calls for a low profile dome door stop 'for tile'. The architectural finish legend shows the floor as existing terrazzo.",
+   "question": "Is the door stop intended for a terrazzo floor? Confirm the stop type and whether a threshold or floor fitting is needed.",
+   "kind": "conflict",
+   "trade": "Door hardware",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 93,
+     "quote": "Door stop: low profile dome for tile.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXISTING TERRAZZO FLOOR TO REMAIN.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Cylinder keying: NRC locksmith versus Lister Lock named in the spec",
+   "detail": "Section 08 71 00 says the contractor must have all cylinders keyed by the NRC bonded locksmith. The hardware schedule names Lister Lock for the Medeco cylinders.",
+   "question": "Who keys and supplies the cylinders: the NRC bonded locksmith (contractor pays) or Lister Lock as named in the hardware schedule? Confirm who pays.",
+   "kind": "conflict",
+   "trade": "Door hardware",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 92,
+     "quote": "Contractor will be responsible to have all cylinders keyed by NRC bonded locksmith on standing offer contract.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 93,
+     "quote": "Cylinders: Medeco, keyed to NRC key plan M19CA5 by Lister Lock.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "After-hours work: spec assumes off-hours, but who pays is unclear",
+   "detail": "Section 26 05 00 tells bidders to assume all electrical work is done after normal hours with equipment de-energized. Section 01 10 00 says the contractor covers the costs of off-hours work. The package does not say whether NRC pays for shutdowns or escorts.",
+   "question": "Confirm that all electrical shutdown work is priced for after-hours work by the contractor, and state who pays for the escort and any NRC staff time.",
+   "kind": "conflict",
+   "trade": "Electrical / general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 224,
+     "quote": "For purposes of quotation assume that all work is to be done after normal working hours and that equipment, installation, conductors and power panels are to be de-energized when worked upon.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "This Contractor is to cover all those related Costs pertaining to Off Hours Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Ventilation during sealant and painting: NRC arranges it or contractor pays",
+   "detail": "Section 07 92 00 says NRC arranges ventilation during sealant work. Sections 01 10 00 and 09 01 90.63 make the contractor bear the cost of temporary ventilation and heating.",
+   "question": "Does NRC run the building ventilation during sealant and paint work, or does the contractor supply temporary ventilation at its own cost?",
+   "kind": "conflict",
+   "trade": "General / painting / sealants",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 80,
+     "quote": "Departmental Representative will arrange for ventilation system to be operated on maximum outdoor air and exhaust during installation of caulking and sealants.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 115,
+     "quote": "Provide temporary ventilating and heating equipment where permanent facilities are not available",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Sanitary facilities for workers when both washrooms are out of service",
+   "detail": "Section 01 10 00 says the contractor must get permission to use the existing washrooms or provide its own facilities at its cost. With the two washrooms under renovation, no temporary facility location is shown.",
+   "question": "Will NRC provide any washroom for the crew while 1062 and 1102 are closed, or must the contractor provide a temporary facility? If the contractor provides it, where may it be placed?",
+   "kind": "unclear",
+   "trade": "General / temporary facilities",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "Obtain permission from the Departmental Representative to use the existing washroom facilities in the building or provide sanitary facilities, and bear all associated costs.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Seismic installation for pendants required on E01 but not in electrical spec",
+   "detail": "Note 1 on E01 requires seismic installation certified by a professional engineer. The electrical specifications and the ceiling sections do not state seismic bracing requirements for light fixtures.",
+   "question": "Who designs and certifies the seismic bracing for the pendant luminaires, and which specification section sets the requirement and the engineer's certification?",
+   "kind": "missing",
+   "trade": "Electrical / ceilings",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "PROVIDE SEISMIC INSTALLATION, CERTIFIED BY PROFESSIONAL ENGINEER.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 213,
+     "quote": "1 GENERAL",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Callouts 11 to 14 on the plumbing plan have no plumbing note",
+   "detail": "The 1102 plumbing plan carries callouts 11, 12, 13 and 14, and dimensions 315 and 1108. The plumbing notes run only to 10. Callouts 12 to 14 match architectural notes for the mirror and dispensers, so it is unclear which document they belong to.",
+   "question": "What do callouts 11 to 14 and the dimensions 315 and 1108 on the 1102 plumbing plan refer to? Confirm the scope item or issue the missing note.",
+   "kind": "unclear",
+   "trade": "Plumbing / architectural",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Domestic water piping insulation: plumbing note cites it, but it sits in HVAC spec",
+   "detail": "The plumbing new-work note requires domestic water piping insulation as specified. The only insulation section is 23 07 19, which is titled HVAC piping insulation. Section 22 11 16 does not mention insulation.",
+   "question": "Is the domestic hot, cold and recirculation piping insulation in this contract under Section 23 07 19 (HVAC) and priced by the plumbing or mechanical trade? Confirm the governing section.",
+   "kind": "unclear",
+   "trade": "Plumbing / insulation",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PROVIDE SANITARY DRAIN PIPING, DOMESTIC WATER PIPING, AND PIPING INSULATION AS REQUIRED AND AS SPECIFIED.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 179,
+     "quote": "HVAC PIPING INSULATION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "Colours not selected before bid: tile, laminate and paint",
+   "detail": "Wall tile colours are left to the Departmental Representative from the manufacturer's range. Laminate partition colour is also chosen by the Departmental Representative, and the paint colour schedule is issued after award. The bidder cannot price the finish selections yet.",
+   "question": "Will NRC select the tile, laminate and paint colours before bid closing and issue a colour schedule with the tender? If not, when will they be issued?",
+   "kind": "missing",
+   "trade": "Finishes (tile, laminate, paint)",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 108,
+     "quote": "selected by Departmental Representative from Manufacturer’s standard range",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 128,
+     "quote": "Departmental Representative will provide Colour Schedule after Contract award.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 76,
+     "quote": "As selected by the Departmental Representative from manufacturer’s samples.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 2,
+   "title": "WT3 black tile: 50 mm strip in spec, drawing shows a full tile course",
+   "detail": "Section 09 30 13 defines WT3 as a 50 mm black curved-edge trim tile. The elevation legend shows one row of top rounded-edge black tile, and the other tiles are 75 x 150 mm, so the course count and the top height do not show whether the black course is 50 mm or 75 mm.",
+   "question": "Is the black WT3 top course a 50 mm trim strip or a full 75 x 150 mm tile? Confirm the tile size and the course height at the 1219 mm top.",
+   "kind": "unclear",
+   "trade": "Ceramic tile",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 108,
+     "quote": "WT3 Curved edge wall trim tile: to CAN/CGSB-75.1, Type 5, 50mm size, glazed surface, solid black colour",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "1 ROW TOP ROUNDED EDGE BLACK TILE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 2,
+   "title": "Masonry cleaning: stone scope and marble partitions quantity not stated",
+   "detail": "Section 04 03 01.13 requires cleaning of all stone masonry in the contract area and mock-up approval. The drawings keep the marble partitions but give no count or area of stone to clean.",
+   "question": "Which stone surfaces are to be cleaned (marble partitions only, or walls and floors too), and what are the areas? Is the mock-up approval step in this contract?",
+   "kind": "missing",
+   "trade": "Masonry cleaning",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 57,
+     "quote": "Clean all stone masonry surfaces in Contract area to remove surface soiling present on stone surface",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "EXITING MARBLE STALL PARTITIONS TO REMAIN",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 2,
+   "title": "Corner guard locations not shown on the elevations",
+   "detail": "Note 3 calls for new stainless steel corner guards, and Section 05 50 00 says to install them where indicated. The elevations show the guard only as a callout at the door jamb, with no locations marked.",
+   "question": "Where are the new stainless corner guards located on each wall? Please mark them on the elevations with the count.",
+   "kind": "missing",
+   "trade": "Metal fabrications",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 61,
+     "quote": "Install corner guards in locations as indicated.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "NEW STAINLESS STEEL 50mm X 50mm L CORNER GUARD.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 2,
+   "title": "Wall access panels for flush valves: locations and sizes not shown",
+   "detail": "Plumbing note 1 calls for wall access panels for the flush valves. No drawing shows access panel locations, and Section 08 31 00 gives only the minimum size of 300 x 300 mm for hand entry.",
+   "question": "Where are the wall access panels for the urinal and water closet flush valves, and what size is each? Confirm which section governs them.",
+   "kind": "missing",
+   "trade": "Access doors / plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PROVIDE WALL ACCESS PANELS FOR FLUSH VALVES.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 87,
+     "quote": "For hand entry: 300 x 300mm minimum.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 2,
+   "title": "One-way mirror glass specified for washroom mirrors",
+   "detail": "Section 08 80 00 specifies one-way mirrored glass to CAN/CGSB-12.6, 6 mm thick, for the mirrors. One-way mirror is a transparent glass type and is not a normal washroom mirror.",
+   "question": "Is the washroom mirror to be standard mirror glass or one-way mirror glass as the spec says? Confirm the type and thickness.",
+   "kind": "unclear",
+   "trade": "Glazing / mirrors",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 95,
+     "quote": "One-way mirrored glass: to CAN/CGSB-12.6, 6mm thick.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Dust barriers required everywhere, but no location or layout shown",
+   "detail": "Section 01 10 00 requires dust barriers to stop debris spreading through the building. No drawing shows where barriers, enclosures or negative-pressure areas go, so the general trade cannot price the enclosure.",
+   "question": "Where are the dust barriers and temporary enclosures to be installed? Please mark them on a plan, or confirm the contractor sets them out.",
+   "kind": "missing",
+   "trade": "General / temporary enclosures",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "Erect dust barriers to prevent dust and debris from spreading through the building.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Temporary power and water points not located",
+   "detail": "The spec says a source of temporary power will be made available in the area, and the contractor distributes it. No drawing shows where the source or the water connection is, so the cable and distribution run cannot be priced.",
+   "question": "Where is the temporary power source and the temporary water connection, and what capacity and breaker size is available?",
+   "kind": "missing",
+   "trade": "Temporary services / electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "A source of temporary power will be made available in the area.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Staging, storage and waste container areas not designated",
+   "detail": "The spec requires temporary structures, storage and on-site dump containers to be placed in designated areas, but no drawing marks any staging, storage or waste bin area.",
+   "question": "Where are the designated storage, staging and dump container areas on site? Please mark them on a site plan.",
+   "kind": "missing",
+   "trade": "General / waste",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "Locate all temporary structures, equipment, storage, etc., to the designated areas.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "Provide on-site dump containers for collection of waste materials and rubbish.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Required material route through Door #11 not shown on drawings",
+   "detail": "Section 01 10 00 requires the contractor to use Door #11 (Visitors Parking area) for materials and personnel in the first phase. The drawings give no site or building route from that door to the washrooms, so access and protection cannot be priced.",
+   "question": "Please confirm the route from Door #11 to the basement and first floor washrooms, and whether the lift or stair is available for materials.",
+   "kind": "missing",
+   "trade": "General / site access",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "The Contractor is to utilize Door #11 (Visitors Parking area) for transportation of materials and personnel in this Phase.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Steel channel frames required by spec, not shown on any drawing",
+   "detail": "Section 05 50 00 calls for steel channel frames to openings as indicated, but no opening or frame is marked on the architectural or mechanical drawings.",
+   "question": "Which openings get steel channel frames, and what are their channel sizes? If none, please confirm this section does not apply.",
+   "kind": "missing",
+   "trade": "Metal fabrications",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 61,
+     "quote": "Install steel channel frames to openings as indicated.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Blocking shown in dashed lines, but loads and sizes not given",
+   "detail": "The drawings say the blocking supports anticipated loads, and a legend shows 13 mm plywood. The carpentry spec gives only a grade for concealed blocking. No load values or blocking sizes are stated for the grab bars, mirrors, counters or accessories.",
+   "question": "What loads must the blocking carry, and what thickness and species apply? Who designs the blocking and provides the load values?",
+   "kind": "missing",
+   "trade": "Rough carpentry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "BLOCKING TO SUPPORT ANTICIPATED LOADS.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "DENOTES EXTENT OF NEW 13mm PLYWOOD BLOCKING WITHIN PARTITION CAVITY TO SUPPORT ANTICIPATED LOADS.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 65,
+     "quote": "Concealed Blocking: Select Grade (SEL) Canadian Softwood Plywood).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Vanity counter support brackets required, none drawn; length not dimensioned",
+   "detail": "Section 06 40 00 requires heavy duty fixture attachments for wall mounted counters. The shelf section says the counter depth varies and refers to a plan, but the counter brackets and counter lengths are not shown.",
+   "question": "How many brackets and what type are needed for each vanity counter, and what is the counter length in each washroom?",
+   "kind": "missing",
+   "trade": "Architectural woodwork",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 72,
+     "quote": "Supply and install heavy duty fixture attachments for wall mounted counters.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "VARIES. REFER TO PLAN",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "Laminate partition top rail profile referenced but no detail drawn",
+   "detail": "Note 5 says the top rail profile matches the adjacent marble profile and requires a 6 mm joint at the rail connection. No section or detail shows the top rail profile or the joint.",
+   "question": "Please issue a detail of the partition top rail profile and the 6 mm joint with the marble, or state the profile to be used.",
+   "kind": "missing",
+   "trade": "Toilet partitions",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "TOP RAIL PROFILE TO MATCH ADJACENT MARBLE PROFILE.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Cove and bullnose tile trims required where indicated, none indicated",
+   "detail": "Section 09 30 13 requires cove and bullnose shapes where indicated and where required to complete the tile work. No drawing marks any trim shape, so the trim quantity cannot be priced.",
+   "question": "Which edges and corners take bullnose or cove trim, and what are the lengths? Please mark them on the elevations.",
+   "kind": "missing",
+   "trade": "Ceramic tile",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 108,
+     "quote": "Provide cove and bullnose shapes where indicated and required to complete tile work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Ceramic baseboard tile in the report, but no baseboard scope in drawings or spec",
+   "detail": "The designated substances report lists ceramic baseboard tiles and yellow mastic on grey baseboard tiles in the project areas. No drawing or specification says whether the baseboard tile is removed, retained or replaced.",
+   "question": "Is the ceramic baseboard tile removed, reset or replaced in the washrooms? If replaced, what tile and height apply?",
+   "kind": "unclear",
+   "trade": "Ceramic tile / flooring",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "Flooring Terrazzo, ceramic tiles, and ceramic baseboard tiles",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "New plumbing branch piping to fixtures not drawn; riser details are not to scale",
+   "detail": "The riser details are marked N.T.S. and show stacks only. No plan shows the new domestic water, sanitary and vent branches from the risers to the fixtures, so the piping quantity and routing cannot be priced.",
+   "question": "Please provide plan routing and sizes for the new domestic water, sanitary and vent branches from the risers to each fixture in 1062 and 1102.",
+   "kind": "missing",
+   "trade": "Plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "N.T.S.",
+     "state": "in pieces"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "Cleanouts called for as required, none located",
+   "detail": "Plumbing note 1 says to provide cleanouts as required, and the spec says to install them at locations required by code and as indicated. No cleanout is shown on any plan.",
+   "question": "How many cleanouts are required in each washroom and at which points? Please mark them on the plumbing plan.",
+   "kind": "missing",
+   "trade": "Plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PROVIDE CLEANOUTS AS REQUIRED.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 145,
+     "quote": "Install cleanouts at base of soil and waste stacks",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "Trap seal primer called for 'as indicated', none indicated",
+   "detail": "Plumbing note 5 requires a new trap seal primer for the 1102 floor drain, and the spec says to install primers for floor drains as indicated. No drawing shows the primer, its cold water tap or its drip line.",
+   "question": "Please show the trap seal primer location and the cold water tap for the 1102 and 1062 floor drains, with the drip line route.",
+   "kind": "missing",
+   "trade": "Plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 145,
+     "quote": "Install for floor drains and elsewhere, as indicated.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "NEW TRAP SEAL PRIMER",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 3,
+   "title": "Wall carriers and wall access panels called for, no supplier named",
+   "detail": "Plumbing note 2 and note 3 say the wall-mounted sinks and urinals come complete with wall carriers. The carriers are not in the plumbing spec, and it is unclear whether the plumber or the drywall or framing trade supplies and sets them.",
+   "question": "Who supplies and installs the wall carriers for the sinks and urinals, and who frames the carrier openings? Please confirm the trade and the carrier type.",
+   "kind": "unclear",
+   "trade": "Plumbing / framing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "COMPLETE WITH WALL CARRIERS.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 3,
+   "title": "Triangle symbols on the HVAC plan have no legend",
+   "detail": "The exhaust layout on the M01 mechanical plans shows solid triangle symbols in the ducts at both washrooms. The legend does not define them, so the damper or device type cannot be priced.",
+   "question": "What do the solid triangle symbols in the ductwork on the 1102 and 1062 HVAC plans represent? Please identify the device and provide its size.",
+   "kind": "unclear",
+   "trade": "HVAC / sheet metal",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 3,
+   "title": "Pendant pole lengths left to 'site instruction'",
+   "detail": "The new work note says to reduce the pole length as required per site instruction. No pole length or drop is given for any of the seven pendant luminaires, so the supply and cut length cannot be priced.",
+   "question": "What pole length or drop is required for each pendant at the 3137 mm ceiling, and who gives the site instruction for the cut length?",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "REDUCE POLE LENGTH AS REQUIRED PER SITE INSTRUCTION.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 3,
+   "title": "Lighting circuit to tie into not identified; panel schedules absent",
+   "detail": "The new work note says to provide wiring and connection to the existing lighting circuit, but no circuit number or breaker is given. The panel schedules and circuit directories for LP14-4 and LP27-4 are not in the package.",
+   "question": "Which circuit and breaker serve the new pendants and sensors in each washroom? Please issue the panel schedules for LP14-4 and LP27-4 and confirm the spare capacity.",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "PROVIDE WIRING AND CONNECTION TO EXISTING LIGHTING CIRCUIT.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 219,
+     "quote": "Provide neatly typed updated circuit directories in a plastic holder on the inside door of new or modified panelboards in the contract.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 3,
+   "title": "Demolition list names fire alarm and telephone systems that no drawing shows",
+   "detail": "Section 26 05 05 requires removal of the fire alarm system and of telephone and communication outlets and their cabling. No fire alarm device or telephone outlet is shown on the electrical or mechanical drawings, so the scope and the quantity of removals cannot be priced.",
+   "question": "Are there fire alarm devices, telephone outlets or communication cabling in the washrooms to be removed? If yes, please show them on the drawings and state whether the fire alarm contractor does the work.",
+   "kind": "missing",
+   "trade": "Electrical / fire alarm / communications",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 228,
+     "quote": "Disconnect and remove existing fire alarm system including associated conduits, boxes, wiring, and similar items unless specifically noted otherwise.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 3,
+   "title": "Silica and lead risk assessments required before work; no one is assigned",
+   "detail": "The report requires a site-specific silica risk assessment before any work starts, and a risk assessment for lead-containing materials. The spec and drawings do not say who prepares these assessments or who pays for them.",
+   "question": "Who prepares the site-specific silica and lead risk assessments before work starts, and is that cost in the contractor's price or NRC's?",
+   "kind": "unclear",
+   "trade": "Hazardous materials / general",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 19,
+     "quote": "A site-specific risk assessment must be completed prior to the initiation of work to determine the potential for worker exposure.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 3,
+   "title": "Vent and sanitary piping material open: copper or cast iron",
+   "detail": "Section 22 13 16.13 allows the above-ground sanitary and vent piping to be copper DWV or cast iron, and the drawings label the vents and stacks without a material. The bidder cannot tell which pipe material to price for the new branches.",
+   "question": "Which material applies to the new sanitary and vent branches in 1062 and 1102: copper DWV or cast iron? Please state it for each run.",
+   "kind": "missing",
+   "trade": "Plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 151,
+     "quote": "Above ground sanitary and vent Type DWV to: ASTM B306",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 3,
+   "title": "Exhaust balancing: full HVAC TAB spec or exhaust-only, and who pays",
+   "detail": "The mechanical note requires the total exhaust airflow to be balanced to 150 CFM and 200 CFM. Section 23 05 93 is written for full HVAC testing, adjusting and balancing, and its personnel and verification requirements apply to the whole system. The scope of the exhaust balancing and its cost are not stated.",
+   "question": "Is the exhaust balancing a full HVAC TAB under Section 23 05 93, or an exhaust-only balance? Who performs it, and is the verification in the TAB spec included in this price?",
+   "kind": "unclear",
+   "trade": "Testing, adjusting and balancing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "BALANCE TOTAL EXHAUST AIRFLOW TO 150 CFM AS INDICATED.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 174,
+     "quote": "TAB is used throughout this Section to describe the process, methods and requirements of testing, adjusting and balancing for HVAC.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 3,
+   "title": "Wiring method for new pendant and sensor circuits not stated",
+   "detail": "E01 shows new pendants and a sensor switch but gives no wiring method. Section 26 05 21 limits AC90 cable to specific conditions, such as recessed fixtures in suspended ceilings and vertical runs in hollow partitions, and says other cases use conduit or TECK.",
+   "question": "What wiring method applies to the new pendant and sensor circuits: EMT, TECK or AC90? Please state the method for each run.",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 235,
+     "quote": "Use AC90 (BX) cable only under the following conditions:",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 3,
+   "title": "Plumbing pipe supports: spec for plumbing hangers is in the HVAC section",
+   "detail": "Section 23 05 29 covers hangers and supports for HVAC piping only and refers plumbing piping spacing to the National Plumbing Code. Section 22 has no hanger section, so the plumbing hangers, rods and inserts are not specified.",
+   "question": "Which section governs the hangers and supports for the new domestic water and sanitary piping: Section 23 05 29 or the National Plumbing Code alone? Please confirm the hanger type and spacing.",
+   "kind": "unclear",
+   "trade": "Plumbing / hangers",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 166,
+     "quote": "Plumbing piping: to National Plumbing Code of Canada (NPC).",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 3,
+   "title": "Fire stopping and rated walls: none identified on drawings",
+   "detail": "Section 01 10 00 requires pipes and conduits through fire-rated walls and floors to be packed and sealed with fire stop. The drawings do not identify which walls or floors are fire-rated, and the fire stopping section (07 84 00) is not in the package.",
+   "question": "Which walls and floor slabs around the washrooms are fire-rated, and where do the new pipes and conduits pass through them? Please provide Section 07 84 00 or confirm the fire stop requirement.",
+   "kind": "missing",
+   "trade": "Fire stopping",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 14,
+     "quote": "Where cables, conduits and pipes pass through fire rated walls and floors, pack space between with compressed glass fibres and seal with fire stop caulking",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 3,
+   "title": "Core drilling locations for new piping not marked; floor scan not assigned",
+   "detail": "Section 01 10 00 requires new pipes through existing construction to be core-drilled, and plumbing note 7 says to scan the floor before coring. No core location is shown on any plan, and the scan is not assigned to a trade.",
+   "question": "Where are the core drill openings for the new floor drain and branch piping? Who performs the floor scan and at what cost?",
+   "kind": "missing",
+   "trade": "Plumbing / core drilling",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 14,
+     "quote": "Where new pipes pass through existing construction, core drill an opening.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "SCAN FLOOR BEFORE CORING TO CONFIRM PIPING LOCATIONS.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Phase handover: no dates or durations for basement and first-floor milestones",
+   "detail": "Section 01 10 00 makes the 1062 work start only after the basement washroom is accepted as complete, and the 1102 work after 1062 is accepted. No milestone dates or durations are given, so the schedule and the general conditions cost cannot be priced.",
+   "question": "What are the milestone dates or maximum durations for basement acceptance, 1062 acceptance and 1102 start? How long does NRC take to accept each phase?",
+   "kind": "missing",
+   "trade": "General / schedule",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "will be under Construction after it has been determined by the Departmental Representative that the Tasks in the Basement Level Washroom is complete.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Mandatory site visit time: EDT in tender, EST in the notice",
+   "detail": "The tender says the site visit is at 10:00 AM (EDT) on 15 and 16 June. The Notice of Proposed Procurement says 10:00 AM (EST). The difference is an hour and affects whether bidders who arrive on time are admitted.",
+   "question": "Is the mandatory site visit at 10:00 AM Eastern Daylight Time, as the tender says, or Eastern Standard Time, as the notice says?",
+   "kind": "conflict",
+   "trade": "Bid administration",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "There will be a site visit on 15 June 2026 and 16 June 2026 at 10:00 AM (EDT).",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "at 10:00 AM (EST)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Integrity list: names of subcontractors and suppliers required, format unclear",
+   "detail": "The tender requires a list of names for integrity verification that includes all information required by the policy. It does not say whether the list includes sub-subtrades, suppliers or key personnel.",
+   "question": "Which names must be listed for the integrity verification: only first-tier subcontractors and suppliers, or also sub-subcontractors and key personnel? Is a form provided?",
+   "kind": "unclear",
+   "trade": "Bid administration",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 9,
+     "quote": "a List of names for integrity verification that includes all information required by the Policy",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Builder's risk limit depends on declared value of owner-supplied materials, not stated",
+   "detail": "The insurance terms set the builder's risk limit at the contract value plus the declared value of material and equipment supplied by NRC. The package does not state any declared value, so the insured amount cannot be set.",
+   "question": "What is the declared value of the material and equipment NRC supplies to the site, such as the soap and paper dispensers and the toilet tissue dispensers?",
+   "kind": "missing",
+   "trade": "Insurance",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 60,
+     "quote": "The policy must have a limit that is not less than the sum of the contract value plus the declared value (if any) set forth in the contract documents of all material and equipment supplied by Canada",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "Six-year products liability coverage: cost and period not priced in the package",
+   "detail": "The supplementary conditions require the contractor to maintain products and completed operations coverage for six years after substantial performance. No allowance or premium basis is given.",
+   "question": "Is the six-year products and completed operations coverage to be included in the bid price, and does NRC accept a shorter period or a different premium basis?",
+   "kind": "unclear",
+   "trade": "Insurance",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 49,
+     "quote": "for a period of six (6) years beyond the date of the Certificate of Substantial Performance.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Holdback rate not stated; spec refers to holdbacks",
+   "detail": "The general conditions set progress payments at 90 percent, but the holdback percentage and its release conditions are not stated. Section 01 10 00 refers to the release of holdbacks.",
+   "question": "What holdback percentage applies to the progress claims, and when is it released?",
+   "kind": "missing",
+   "trade": "Payment / general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "prior to release of holdbacks",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 4,
+   "title": "Bilingual signs and nameplates: who translates and pays",
+   "detail": "Section 01 10 00 requires all signs and notices to be posted in both official languages, and identification to be bilingual. The drawings and specifications are in English only, and the cost of French text and translation is not assigned.",
+   "question": "Who supplies the French text and the bilingual signs, nameplates and labels, and who pays for translation?",
+   "kind": "unclear",
+   "trade": "General / signage / electrical nameplates",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 11,
+     "quote": "Ensure that all signs, notices, etc. are posted in both official languages.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 4,
+   "title": "Badges and special passes: who issues them and how long they take",
+   "detail": "Section 01 10 00 requires badges issued by the NRC Security Office and special written passes for any access outside normal hours. The time to obtain them and the fee, if any, are not stated.",
+   "question": "How long does NRC take to issue the security badges and the special passes, and is there any fee for them?",
+   "kind": "missing",
+   "trade": "General / access",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "All such persons must wear and keep visible identification badges as issued by the Security Office of NRC.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "At all other times, special written passes are required for access to the building site.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 4,
+   "title": "Escort and commissionaire costs: NRC pays one, contractor pays the other",
+   "detail": "Section 01 10 00 says NRC will provide and pay for commissionaires for off-hours work, but the contractor bears the costs of any escort. The package does not say which role applies to which work.",
+   "question": "Which persons are the NRC commissionaires and which are contractor escorts for off-hours work? Confirm the number of each and who pays for each.",
+   "kind": "conflict",
+   "trade": "General / off-hours",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "NRC will provide and pay for Commissionaires for this Off Hours Work if required.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "Contractor to bear the associated costs.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 4,
+   "title": "Riser shutdowns serve floors above; shutdown durations and occupant impact not stated",
+   "detail": "The mechanical riser details show the washroom risers running up through the second and third floors. Section 01 10 00 requires 72 hours notice for any shutdown, but does not say how long each shutdown may last or how the upper floors are kept in service.",
+   "question": "Which riser shutdowns affect floors above the washrooms, what is the maximum duration of each, and how are the upper floor services maintained during the shutdown?",
+   "kind": "missing",
+   "trade": "Plumbing / existing services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "THIRD FLOOR",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 14,
+     "quote": "allow minimum 72 hours notice",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 4,
+   "title": "Building permit fees: contractor tenders fees to municipality, amount not given",
+   "detail": "The general conditions require the contractor to tender the municipal building permit fees before starting work. The amount is not stated, and the electrical work also has a separate inspection fee and permit.",
+   "question": "What is the municipal building permit fee amount, and does NRC pay it or is it to be included in the bid? Who applies for each permit, including the electrical permit?",
+   "kind": "unclear",
+   "trade": "General / permits",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 19,
+     "quote": "the Contractor shall tender to a municipal authority an amount equal to all fees",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 213,
+     "quote": "Pay all fees required for the performance of the work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 4,
+   "title": "Authority inspections and acceptance certificates required; booking responsibility unclear",
+   "detail": "The specification requires all acceptance certificates and test reports from the authority having jurisdiction, and says the project is incomplete without them. It does not list which inspections are needed or who books them.",
+   "question": "Which inspections and certificates are required for the building, electrical and plumbing work, and who books and pays for each inspection?",
+   "kind": "missing",
+   "trade": "General / inspections",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 15,
+     "quote": "Obtain and hand to the Departmental Representative all acceptance certificates or test reports from authority having jurisdiction.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 4,
+   "title": "Water quality lab tests: who engages the lab and pays",
+   "detail": "Section 22 11 16 requires laboratory water-quality reports after disinfection and two samples for testing. The package does not say who engages and pays the laboratory or how many tests are expected.",
+   "question": "Who engages the testing laboratory and pays for the water-quality tests, and how many samples are expected?",
+   "kind": "missing",
+   "trade": "Plumbing testing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 150,
+     "quote": "Upon completion, provide laboratory test reports on water quality for Departmental Representative approval.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 4,
+   "title": "Soldered copper joints are hot work: permit, fire watch and cost not assigned",
+   "detail": "Section 01 15 45 treats soldering as hot work requiring a permit requested 72 hours in advance and a one-hour fire watch. The plumbing piping is copper, so solder joints are expected, but the bid does not say who pays for permits and fire watch.",
+   "question": "Will the contractor provide the 72-hour hot work requests and the fire watch for soldered joints, and is the cost in the plumbing price or NRC's?",
+   "kind": "unclear",
+   "trade": "Plumbing / fire safety",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 18,
+     "quote": "Prior to commencement of any \"Hot Work\" involving welding, soldering, burning, heating, use of torches",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 4,
+   "title": "Governing occupational health and safety regime: federal, Ontario or both",
+   "detail": "Section 01 10 00 cites Ontario Bill 208 for designated substances. The designated substances report cites both Ontario Regulation 278/05 and the federal Canadian Occupational Health and Safety Regulations. The bidder cannot tell which set of rules sets the asbestos and lead procedures.",
+   "question": "Which occupational health and safety regime governs the designated substance work: the federal Canada Labour Code regulations, Ontario regulations, or both? Which one sets the lead and asbestos procedures?",
+   "kind": "conflict",
+   "trade": "Hazardous materials / general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "Under the requirements of Bill 208 of the Ontario Ministry of Labour Occupational Health & Safety Act",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "Canadian Occupational Health & Safety Regulations (SOR/86-304)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 4,
+   "title": "Heritage building: required methods and constraints not stated",
+   "detail": "Section 01 10 00 requires the tasks to be performed in a federal heritage building, and the designated substances report says heritage materials must be kept in their state. The package does not state which heritage methods or materials are restricted.",
+   "question": "What heritage conservation requirements apply to the work: protected finishes, approved methods, and any materials that must not be disturbed? Who approves them?",
+   "kind": "missing",
+   "trade": "General / heritage",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "performing the required tasks within a Federal Heritage Building",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "maintaining the state of certain heritage materials",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 4,
+   "title": "Site office location, power and telephone not shown",
+   "detail": "The contractor must erect a temporary site office at its own expense, and NRC phones may be used only in an emergency. No drawing shows where the site office goes or how it connects to power and communications.",
+   "question": "Where may the site office be placed, and how is it connected to power and a telephone or data line? Please confirm whether NRC will provide a connection.",
+   "kind": "missing",
+   "trade": "General / temporary facilities",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "Contractor to erect a temporary site office at his own expense.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 4,
+   "title": "Late completion damages: no daily rate or formula set",
+   "detail": "The general conditions say the contractor pays NRC's salaries, costs and losses during delay, but no daily amount or cap is stated. The bidder cannot size the risk of a late finish.",
+   "question": "What is the daily or weekly amount of liquidated damages, or is there a cap on the damages for late completion?",
+   "kind": "missing",
+   "trade": "General / contract risk",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 38,
+     "quote": "the Contractor shall pay Canada an amount equal to the aggregate of",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 4,
+   "title": "Provincial sales tax on materials: included in price or recovered from NRC",
+   "detail": "The general conditions require the contractor to pay applicable provincial sales tax on taxable goods, including material incorporated in the work. The bid form says the price excludes applicable taxes, so it is unclear whether the tax is in the bid price.",
+   "question": "Is the provincial sales tax on the materials included in the bid price, or does NRC pay it separately as applicable taxes?",
+   "kind": "unclear",
+   "trade": "General / taxes",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 20,
+     "quote": "The Contractor must pay applicable provincial sales tax, ancillary taxes, and any commodity tax, on taxable goods or services used or consumed in the performance of the Contract",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 4,
+   "title": "TAB report in English only; manuals required bilingual",
+   "detail": "Section 23 05 93 requires the TAB report submitted in English. Section 01 10 00 requires two bilingual copies of the maintenance manuals, which would include the TAB report.",
+   "question": "Must the TAB report be in English only or bilingual as part of the maintenance manuals? Please confirm the language for each closeout document.",
+   "kind": "conflict",
+   "trade": "Testing, adjusting and balancing / closeout",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 177,
+     "quote": "in English in D-ring binders",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "Provide two (2) bilingual copies of maintenance manuals",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 4,
+   "title": "As-built drawings: who draws the architectural and electrical as-builts",
+   "detail": "Section 22 05 00 says NRC provides one set of mechanical drawings and the contractor transfers changes to them. Section 01 10 00 requires the contractor to mark one copy of the specifications and drawings as built, but does not say whether CAD as-builts are required for the architectural and electrical work.",
+   "question": "Must the contractor produce CAD as-built drawings for the architectural and electrical work, or only mark up paper sets? Confirm the format.",
+   "kind": "unclear",
+   "trade": "Closeout / drawings",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 139,
+     "quote": "Departmental Representative will provide 1 set of reproducible mechanical drawings.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "At least one (1) copy of specifications and drawings shall be marked by the Contractor to show all work \"As Built\"",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 4,
+   "title": "No review turnaround set for shop drawings and submittals",
+   "detail": "The general conditions say NRC reviews submissions within a reasonable time, and Section 01 10 00 requires shop drawings within two weeks of award. No review period is given, so the procurement lead times for fixtures and tile cannot be planned.",
+   "question": "How many working days does NRC allow for review of each shop drawing and sample submission?",
+   "kind": "missing",
+   "trade": "Submittals / general",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 23,
+     "quote": "within a reasonable time, review and respond to submissions made by the Contractor",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 4,
+   "title": "Exploratory openings before bid not permitted or not stated",
+   "detail": "The site conditions say the existing conditions at the pre-bid site review are maintained as far as practical, and the designated substances report says concealed materials cannot be sampled. The package does not say whether bidders may open walls or floors to check conditions during the site visit.",
+   "question": "Will NRC allow small exploratory openings in the walls and ceilings during the mandatory site visit, to check concealed pipes and wall conditions? If not, how will concealed conditions be treated?",
+   "kind": "unclear",
+   "trade": "General / site investigation",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 35,
+     "quote": "Conditions existing at time of Pre Bid Site Review will be maintained by Departmental Representative as far as practical.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 4,
+   "title": "Commencing work implies acceptance of existing conditions",
+   "detail": "Section 01 10 00 says that commencing work implies acceptance of existing conditions, while the general conditions allow an extra claim only for changed subsurface conditions. The package does not say how concealed hazardous or structural conditions found in the walls are treated.",
+   "question": "If concealed conditions are found behind walls or under the floor (hazardous materials, damaged pipes or structure), how are they priced and who carries the risk, given the statement that commencement implies acceptance?",
+   "kind": "unclear",
+   "trade": "General / contract risk",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "Commencement of work will imply acceptance of existing conditions.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "turn": 4,
+   "title": "Contract language: bid form language governs, not stated for bilingual submission",
+   "detail": "The tender says the contract language is the language of the bid form submitted. The notice and the tender both allow English or French, and the closeout documents are required in both.",
+   "question": "Will NRC accept the bid, the contract and the closeout documents in English, French or both? Please confirm the language of the contract documents for the award.",
+   "kind": "unclear",
+   "trade": "Bid administration / contract",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 14,
+     "quote": "The language of the contract documents is the language of the Bid and Acceptance Form submitted.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "turn": 5,
+   "title": "Items to be retained for reuse listed as blank; no condition record provided",
+   "detail": "Section 02 41 19.16 says items to be retained for reuse 'include, but are not limited to the following' and then lists nothing. It also requires the contractor to inventory and record the condition of items to be removed and reinstalled, but no record is in the package.",
+   "question": "Please list the items to be retained for reuse and provide the condition record for each, including the stall hardware, marble partitions and any lighting fixtures.",
+   "kind": "missing",
+   "trade": "Demolition / salvage",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 36,
+     "quote": "Items to be retained for re use in new construction include, but are not limited to the following:",
+     "state": "other page"
+    },
+    {
+     "file": 2,
+     "page": 37,
+     "quote": "Inventory and record the condition of items to be removed and reinstalled and items to be removed and salvaged.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "turn": 5,
+   "title": "Terrazzo floor moisture limit and test method not stated",
+   "detail": "Section 02 41 19.16 requires testing the floor moisture level before the new finish, but no moisture limit, test method or who performs the test is given. The terrazzo refinish cannot be priced without the acceptance limit.",
+   "question": "What moisture limit must the terrazzo floor meet before refinishing, what test method applies, and who carries out and pays for the test?",
+   "kind": "missing",
+   "trade": "Flooring / terrazzo",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 39,
+     "quote": "Test floor moisture level",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "turn": 5,
+   "title": "Patch and repair extents for demolition damage not quantified",
+   "detail": "The demolition spec requires patching and repairing all walls, floors and ceilings damaged during demolition, but the extent is not defined. The bidder cannot tell how much patching to allow, and the drawings do not mark repair areas.",
+   "question": "What is the expected extent of patching and repair of walls, floors and ceilings damaged in demolition? Can NRC state an allowance or area for each washroom?",
+   "kind": "missing",
+   "trade": "Demolition / patching",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 39,
+     "quote": "Patch and repair all walls, floor and ceilings damaged during demolition with material matching adjacent walls",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "turn": 5,
+   "title": "Existing services to remain in service not identified on the drawings",
+   "detail": "The demolition spec requires coordination and protection of existing services indicated to remain, but no drawing marks any service to remain. The bidder cannot tell which lighting circuits, water lines or exhaust branches must stay live.",
+   "question": "Which existing services must stay in service during the work, such as lighting circuits, water supplies and exhaust branches serving adjacent areas? Please mark them on the drawings.",
+   "kind": "missing",
+   "trade": "All trades / existing services",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 37,
+     "quote": "Coordinate existing services indicated to remain and protect them against damage during selective demolition operations.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "turn": 5,
+   "title": "Noise and vibration limits for adjacent occupied areas not stated",
+   "detail": "NRC occupies rooms next to the work, and the spec says demolition must not disrupt NRC operations and needs 72 hours notice of affecting activities. No noise, vibration or dust limits, or working windows for impact work, are given.",
+   "question": "What noise and vibration limits apply to the adjacent occupied areas, and which hours are available for demolition with impact tools?",
+   "kind": "missing",
+   "trade": "General / demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 35,
+     "quote": "Conduct selective demolition so that Departmental Representative's operations will not be disrupted.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "turn": 5,
+   "title": "Egress and corridor access during demolition: routes and closures not shown",
+   "detail": "The demolition spec requires maintaining access to means of egress, walkways, corridors and exits, and says no route may be closed without written acceptance. No drawing shows the egress routes, and no alternate route is given.",
+   "question": "Which egress routes and corridors must stay open past the washrooms during demolition, and what alternate route applies when a corridor must be closed?",
+   "kind": "missing",
+   "trade": "General / egress",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 35,
+     "quote": "Maintain access to existing means of egress, walkways, corridors, exits, and other adjacent occupied or used facilities:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "turn": 5,
+   "title": "Freight elevator availability and booking not stated",
+   "detail": "The demolition spec requires a schedule showing the use of the elevator and stairs, but the package does not say whether the freight elevator is available, how it is booked, or whether it must be protected.",
+   "question": "Is the freight elevator available to the contractor, how is it booked, and what protection does NRC require for it during material moves?",
+   "kind": "missing",
+   "trade": "General / material handling",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 34,
+     "quote": "Use of elevator and stairs.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "turn": 5,
+   "title": "On-site storage location for salvaged items not designated",
+   "detail": "The salvage table says salvaged lighting fixtures and carpet go to a Departmental Representative approved storage location on site, but no location is named. The bidder does not know where to move and store the salvaged items.",
+   "question": "Where is the approved on-site storage location for salvaged items, and how far is it from the washrooms? Who moves the items to it?",
+   "kind": "missing",
+   "trade": "Demolition / storage",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 42,
+     "quote": "Departmental Representative approved storage location on-site for future re-installation",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "turn": 5,
+   "title": "Owner-supplied materials: storage location not named, transport not assigned",
+   "detail": "Section 01 10 00 says the contractor accepts owner-supplied materials at their storage location and provides all transportation. No storage location is named, and the drawings do not show one.",
+   "question": "Where are the owner-supplied materials stored, such as the dispensers and bins? Who moves them to the washrooms, and when are they available?",
+   "kind": "missing",
+   "trade": "General / owner-supplied materials",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "Unless otherwise specified, accept owner-supplied materials at their storage location and provide all transportation as required.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "turn": 5,
+   "title": "Approved haulers and disposal facilities not named",
+   "detail": "Section 02 41 19.16 requires alternate-disposal materials to go to approved haulers listed in the construction waste management plan, and disposal facilities must be approved and listed. No list of approved haulers or facilities is in the package.",
+   "question": "Please name the approved haulers and disposal facilities NRC requires, or confirm the contractor proposes them in its waste management plan.",
+   "kind": "missing",
+   "trade": "Waste / demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 40,
+     "quote": "Transport material designated for alternate disposal using approved haulers listed in CWM Plan and in accordance with applicable regulations.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "turn": 5,
+   "title": "Lead waste leachate testing before disposal: cost and who tests",
+   "detail": "The designated substances report requires TCLP leachate testing of lead-containing materials before disposal, and says untested materials must be treated as hazardous. The package does not say who tests, who pays or how long the test takes.",
+   "question": "Who arranges and pays for TCLP leachate testing of the lead-containing waste before disposal, and what is the turnaround time?",
+   "kind": "missing",
+   "trade": "Hazardous materials / waste",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 19,
+     "quote": "Prior to disposal, all lead-containing materials must be evaluated for leachate toxicity using the Toxicity Characteristic Leaching Procedure (TCLP).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "turn": 5,
+   "title": "Utility shut-offs: contractor arranges with utility companies or NRC does",
+   "detail": "The demolition spec says the contractor arranges to shut off affected utilities with the utility companies. The general notes say shutdowns are coordinated with the departmental representative. The package does not say which party contacts the utility company or who pays any utility charge.",
+   "question": "Does the contractor deal directly with the utility companies for shut-offs, or does NRC? Who pays any utility fee or charge for a shut-off?",
+   "kind": "unclear",
+   "trade": "Existing services / utilities",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 38,
+     "quote": "Arrange to shut off affected utilities with utility companies.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "turn": 5,
+   "title": "Unknown existing service locations: survey not provided",
+   "detail": "Section 01 10 00 says the contractor must establish the location and extent of service lines in the area of work before starting. No service survey or locate of the existing lines is in the package, so the risk of hitting unknown services sits with the bidder.",
+   "question": "Will NRC provide a locate or survey of existing services in the washroom walls, floors and ceilings, or must the contractor locate them before pricing?",
+   "kind": "missing",
+   "trade": "Existing services / utilities",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "Before commencing work, establish location and extent of service lines in area of work and notify Departmental Representative of findings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "turn": 5,
+   "title": "Existing control devices to be reused: list and unit prices required in bid, none supplied",
+   "detail": "Section 25 05 01 requires the bid to list the existing field control devices to be reused, with a unit price for each. No device inventory is in the package, so the bidder cannot list or price them.",
+   "question": "Please provide the inventory of existing field control devices, such as thermostats and radiator valves, so the bid can list the reused devices with unit prices.",
+   "kind": "missing",
+   "trade": "Controls (EMCS)",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 192,
+     "quote": "List existing field control devices to be re-used included in tender, along with unit price.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "turn": 5,
+   "title": "Warning labels and emergency lighting labels: supplied by NRC, cost not clear",
+   "detail": "Section 26 05 00 says the warning and emergency lighting labels are available from NRC's Facilities Maintenance group in building M-19. The package does not say whether NRC supplies them free or the contractor buys them.",
+   "question": "Does NRC supply the emergency lighting and warning labels free of charge from building M-19, or must the contractor buy them? Please confirm the pickup arrangement.",
+   "kind": "unclear",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 217,
+     "quote": "These labels are available from NRC's Facilities Maintenance group in building M-19.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "turn": 5,
+   "title": "Olympia Tile named as the standard of acceptance: mandatory source or reference only",
+   "detail": "The tile spec gives Olympia Tile as the standard of acceptance for colour and dimension. The package does not say whether the named source is the only permitted supplier or only the reference for colour and size.",
+   "question": "Is Olympia Tile the mandatory supplier for the wall tile, or is it the reference for colour and size only? Please confirm which products the contractor may buy from.",
+   "kind": "unclear",
+   "trade": "Ceramic tile",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 107,
+     "quote": "Standard of Acceptance: Colour and Dimension by Olympia Tile.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "turn": 5,
+   "title": "Protective finish on resilient and terrazzo floors applied by NRC: who prepares the surface",
+   "detail": "Section 01 10 00 says the contractor cleans resilient flooring and prepares it for protective finish, and that the protective finish is applied by NRC. The terrazzo refinish has no stated sealer, so it is unclear who applies the final floor protection.",
+   "question": "Who applies the terrazzo protective finish or sealer, and does NRC do it after the contractor's surface preparation? Please confirm the product and the scope for the contractor.",
+   "kind": "unclear",
+   "trade": "Flooring / finishes",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "Protective finish applied by NRC.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "turn": 5,
+   "title": "Standing orders and site security rules not provided",
+   "detail": "The supplementary conditions require the contractor and its subcontractors to comply with all security measures, standing orders, policies and rules in force at the site. None of those documents is in the package.",
+   "question": "Please provide the site standing orders, security measures and rules that apply at 100 Sussex Drive, so their cost and time can be included in the price.",
+   "kind": "missing",
+   "trade": "General / site rules",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 50,
+     "quote": "The Contractor must comply and ensure that its employees and subcontractors comply with all security measures, standing orders, policies or other rules in force at the site where the Work is performed.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "turn": 5,
+   "title": "Fire alarm and sprinkler impairment: who schedules and how it is covered",
+   "detail": "The fire safety requirements forbid obstructing or shutting off fire protection equipment without NRC authorization, and require alternative measures during any temporary shutdown. The package does not say whether the washroom area is sprinklered or who arranges any impairment.",
+   "question": "Is the washroom area served by sprinklers or other fire protection equipment that could be affected? Who arranges any impairment notice, and what alternative measures does NRC require?",
+   "kind": "missing",
+   "trade": "Fire protection / general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 19,
+     "quote": "DO NOT OBSTRUCT OR SHUT OFF FIRE PROTECTION EQUIPMENT OR SYSTEMS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "turn": 5,
+   "title": "Parking and loading zones not designated",
+   "detail": "Section 01 10 00 restricts parking to designated areas and says all temporary structures and equipment go to designated areas, but the drawings show no parking, loading or staging zone.",
+   "question": "Where are the designated parking and loading areas for the contractor's vehicles and deliveries, and are any spaces reserved?",
+   "kind": "missing",
+   "trade": "General / site logistics",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "Restrict parking to the designated areas.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "turn": 5,
+   "title": "Masonry units to fill block openings supplied by NRC; quantity not stated",
+   "detail": "The demolition spec says NRC supplies matching masonry units to fill openings in block walls. The drawings show no block wall openings, so the quantity and location of the units NRC will supply are unknown.",
+   "question": "Are there any concrete block wall openings to be filled in this contract? If so, how many matching units will NRC supply and where are they stored?",
+   "kind": "unclear",
+   "trade": "Masonry / demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 38,
+     "quote": "Fill all openings in block walls with matching units supplied by Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "turn": 5,
+   "title": "Temporary winter heat: can the building system be used, and on what terms",
+   "detail": "Section 01 10 00 requires the contractor to furnish temporary heat, but says NRC may permit use of the permanent system on agreed terms. The package does not say whether the existing radiator system will be available in winter or what the terms are.",
+   "question": "Will NRC permit use of the permanent heating system for temporary heat during the winter work, and on what terms for fuel, protection and maintenance?",
+   "kind": "unclear",
+   "trade": "General / temporary heat",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "After award of contract, Departmental Representative may permit use of the permanent system providing agreement can be reached on:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "turn": 5,
+   "title": "Removed controls: storage and disposition direction not given",
+   "detail": "Section 25 05 01 requires removed controls not reused to be placed in approved storage for disposition as directed. No approved storage location or disposition direction is given.",
+   "question": "Where is the approved storage for removed controls, and who decides their disposition: NRC keeps them or the contractor disposes of them?",
+   "kind": "missing",
+   "trade": "Controls (EMCS) / removals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 194,
+     "quote": "Place in approved storage for disposition as directed.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 124,
+   "turn": 5,
+   "title": "Existing marble partitions: pre-cleaning condition record not required in package",
+   "detail": "Section 04 03 01.13 requires existing conditions to be recorded by photograph before and after cleaning, and asks for advice on potential complications. The package gives no baseline record of the marble partitions, so the bidder cannot tell which damage was there before the work.",
+   "question": "Will NRC provide a baseline condition record or photographs of the marble partitions before cleaning, and who prepares the before-and-after record?",
+   "kind": "missing",
+   "trade": "Masonry cleaning / stone",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 56,
+     "quote": "Record existing conditions, by means of photograph, before and after cleaning.",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

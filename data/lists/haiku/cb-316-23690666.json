@@ -1,0 +1,2649 @@
+{
+ "model": "claude-haiku-5-5",
+ "files": [
+  "26-58080 - Invitation to Tender - South Campus Watermain Replacement.pdf",
+  "26-58080 - Specifications - South Campus Watermain Replacement.pdf",
+  "26-58080_Drawings_Civil_EN.pdf",
+  "26-58080_Drawings_Landscape_EN.pdf",
+  "26-58080_Drawings_Mechancial_EN.pdf",
+  "26-58080_Drawings_Structural_EN.pdf"
+ ],
+ "cost_usd": 1.6463,
+ "seconds": 706,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Watermain pipe material: PVC on civil and mechanical sheets, stainless steel in Section 22 10 00",
+   "detail": "Civil note and mechanical sheet call the new main PVC (DR-18). Section 22 10 00 specifies 304L stainless steel for 75 mm and larger, with grooved couplings. The cathodic protection note also applies to metallic pipe.",
+   "question": "Confirm the material for the new watermain and the in-tunnel DCW piping: PVC DR-18 per the drawings, or 304L stainless steel per Section 22 10 00. State the joint type and whether cathodic protection applies.",
+   "kind": "conflict",
+   "trade": "Watermain / plumbing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "WATERMAIN MATERIAL TO BE CLASS 150 DR-18 AS PER CITY OF OTTAWA STANDARD MW-18.1.",
+     "state": "picture only"
+    },
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "NEW PVC WATERMAIN PIPING BY CIVIL",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 86,
+     "quote": "Stainless Steel Pipe: ASTM A312/A312M, Schedule 10, 304L stainless steel, for pipe sizes 75 mm and larger.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Divisions 31 to 33 specifications and several referenced sections are not in the package",
+   "detail": "The table of contents and the drawings rely on OPSS and on sections for excavation, backfill, asphalt, granular base and watermain work, none of which are included. Section 22 10 00 refers to sections 31 23 16.13 and 31 23 23.13, which are absent.",
+   "question": "Issue the missing specification sections (excavation, backfill, granular base, asphalt, watermain pipe, valves, hydrants, concrete) or confirm that OPSS governs and list any exceptions.",
+   "kind": "missing",
+   "trade": "Civil / watermain",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "Section 22 10 00 Plumbing Piping",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 88,
+     "quote": "Excavate to Sections 31 23 16.13 and 31 23 23.13 for work of this Section.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "MATERIALS OPSS 1001, 1003 & 1010.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Dewatering discharge cap of 7 L/s conflicts with estimated inflow of 550 to 1,100 L/s",
+   "detail": "Civil note limits discharge to 7 L/s. The hydrogeology memo estimates 550 to 1,100 L/s per metre of trench opened in the bedrock interface, and it gives a conductivity of 1.1 x 10-2 cm/s as 1.1 m/s, which is off by a factor of 10,000.",
+   "question": "Which governs: the 7 L/s discharge limit or the EXP inflow estimate? State the pumping capacity and discharge rate the contractor must design for, and correct the conductivity units in the hydrogeology memo.",
+   "kind": "conflict",
+   "trade": "Dewatering",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "THE DISCHARGE OF WATER SHALL NOT EXCEED THE MAXIMUM FLOW RATE OF 7 L/s.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 260,
+     "quote": "incoming water rates between 550 L/s and 1100 L/s will be encountered per metre of trench length opened",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 260,
+     "quote": "1.1 x 10-2 cm/s (1.1 m/s)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Discharge to storm sewer: drawings prohibit it while hydrogeology recommends the Ballard Drive catch basin",
+   "detail": "The civil dewatering note prohibits groundwater discharge to storm sewer unless NRC approves. The hydrogeology memo recommends discharge into the closest storm catch basin on Ballard Drive.",
+   "question": "Will NRC approve discharge to the Ballard Drive storm catch basin? If not, what discharge point, treatment and monitoring does NRC require?",
+   "kind": "conflict",
+   "trade": "Dewatering",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "GROUNDWATER DISCHARGE TO STORM SEWER IS PROHIBITED, UNLESS APPROVED BY NRC DEPARTMENTAL REPRESENTATIVE.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 260,
+     "quote": "the pumped water be discharged into the closest storm sewer catch basin, located along Ballard Drive.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Who prepares the EASR, dewatering plan and sewer use agreement is not assigned",
+   "detail": "The hydrogeology memo says an EASR and a dewatering plan by a qualified hydrogeologist are required, and that the contractor should enter the sewer use agreement. The civil notes make the contractor responsible for all dewatering but do not assign the EASR or the engineering report.",
+   "question": "Confirm who registers the EASR, engages and pays the hydrogeologist for the dewatering and discharge plans, and signs the City sewer use agreement.",
+   "kind": "unclear",
+   "trade": "Dewatering",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 260,
+     "quote": "an Environmental Activity Sector Registry (EASR) will be required to address this area.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "CONTRACTOR IS RESPONSIBLE FOR ALL DEWATERING, SUPPORT AND PROTECTION OF EXCAVATION.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 260,
+     "quote": "The Sewer Use Agreement should be entered into by the contractor responsible for the excavation and dewatering",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Explosives prohibited on drawings but the geotechnical report allows blasting with written instruction",
+   "detail": "The rock note bans explosives outright. The geotechnical report says blasting is not permitted without NRC written instruction and describes vibration monitoring and a blast methodology if blasting is done.",
+   "question": "Is blasting permitted? If yes, give the written-instruction process and vibration limits. If no, confirm hoe-ramming is the only rock method.",
+   "kind": "conflict",
+   "trade": "Excavation",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "EXCAVATE ROCK USING MECHANICAL METHODS. USE OF EXPLOSIVES IS PROHIBITED.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 112,
+     "quote": "blasting or other use of explosives is not permitted without receipt of written instructions by a Departmental Representative of the NRC.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Rock and common excavation quantities and the pay split are not given",
+   "detail": "Rock is defined by a 0.95 to 1.15 m3 bucket test, while the geotechnical report says all excavation should be assumed to be hoe-rammed. No rock volume, depth profile or payment basis is given, so the rock allowance cannot be priced.",
+   "question": "Provide estimated rock and common excavation volumes by segment and state whether hoe-ramming is paid as rock. Or confirm the work is lump sum with no separate rock payment.",
+   "kind": "missing",
+   "trade": "Excavation",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "CANNOT BE REMOVED BY MEANS OF HEAVY-DUTY MECHANICAL EXCAVATING EQUIPMENT WITH A 0.95 TO 1.15m3 BUCKET.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 112,
+     "quote": "Contractors should assume that all excavations will be carried out by hoe ramming.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Test pit allowance wording conflicts: an allowance for 30 pits versus no additional cost",
+   "detail": "The civil notes require an allowance for 30 test pits, then say test pits are at no additional cost to the contract. A bidder cannot tell whether the 30 pits are a priced allowance or included in the lump sum.",
+   "question": "Is the 30-test-pit allowance a priced cash allowance (state the amount), or is it included in the lump sum at no extra cost?",
+   "kind": "conflict",
+   "trade": "Investigation",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "CONTRACTOR TO CARRY AN ALLOWANCE FOR 30 TEST PITS.",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "AT NO ADDITIONAL COST TO THE CONTRACT",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Who pays for QA/QC testing, and the cash allowance amount is not stated",
+   "detail": "The civil notes say NRC will do QA testing and the contractor's designated lab does QC. Section 01 45 00 says the contractor retains and pays for testing under a cash allowance, but no allowance amount appears in the bid form.",
+   "question": "Confirm which tests are NRC QA and which are contractor QC and paid by the contractor, and state the cash allowance amount to be carried in the bid.",
+   "kind": "conflict",
+   "trade": "Testing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "NRC WILL COMPLETE QUALITY ASSURANCE TESTING AS REQUIRED.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 31,
+     "quote": "Cash Allowances for independent inspection and testing services to be retained and paid for by the Contractor.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Temporary water: Division 01 says NRC supplies it, civil note says the contractor provides it",
+   "detail": "Section 01 51 00 says NRC will provide continuous potable water for construction and the contractor pays for connection. The civil notes require the contractor to prepare a temporary water plan and install the temporary supply.",
+   "question": "Will NRC supply and meter temporary potable water at a named connection point? If not, who supplies it and who pays for installation and removal?",
+   "kind": "conflict",
+   "trade": "Temporary services",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 34,
+     "quote": "Departmental Representative will provide continuous supply of potable water for construction use.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "CONTRACTOR TO PROVIDE TEMPORARY WATER PLAN TO NRC REPRESENTATIVE FOR APPROVAL.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Watermain isolation zones 1 to 4 are referenced but not drawn on any plan",
+   "detail": "The sequencing note says isolation phases follow the zones specified below, and a legend shows Areas 1 to 4. No plan shows the area boundaries or the isolation order, and the limits are left to be set with NRC.",
+   "question": "Issue the plan showing the limits of Areas 1 to 4 and the required isolation and shutdown sequence, including the number of shutdowns allowed.",
+   "kind": "missing",
+   "trade": "Watermain / sequencing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "WATERMAIN ISOLATION PHASES TO BE IN ACCORDANCE WITH THE ZONES SPECIFIED BELOW.",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "EXACT LIMITS OF WATERMAIN PHASING AND SEQUENCING TO BE COORDINATED AND DETERMINED WITH NRC DEPARTMENTAL REPRESENTATIVE.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Civil sheets send tie-in details to a mechanical package that only shows tunnel penetrations",
+   "detail": "At least six civil stations say to refer to the mechanical drawing package for connections to existing watermain. The mechanical set has only tunnel penetration sheets for DCW, so these tie-in details are not in the package.",
+   "question": "Provide the mechanical or civil drawings for the connections at 1+099.8 to 1+103.3, 1+143.5, 11+048.2, 11+181.8, 11+397.9 and 3+078.4, or confirm these are civil scope with details to follow.",
+   "kind": "missing",
+   "trade": "Watermain / mechanical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "STATION 1+099.8 - 1+103.3 REFER TO MECHANICAL DRAWING PACKAGE.",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "STATION 11+048.2 - 11+052.2 REFER TO MECHANICAL DRAWING PACKAGE.",
+     "state": "picture only"
+    },
+    {
+     "file": 5,
+     "page": 2,
+     "quote": "CONNECT NEW DCW PIPING TO NEW CIVIL PROVIDED PVC PIPING TERMINATION USING SPECIFIED RESTRAINED COUPLING MEANS.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Tunnel invert elevations are unknown and the tunnel crossing detail is marked conceptual",
+   "detail": "The geotechnical report says the tunnel bottom elevation was not available. The crossing section is labelled conceptual only, and the under-stair tunnel elevation is only assumed. Without these, the crossing depth, separation and shoring cannot be priced.",
+   "question": "Provide tunnel invert and crown elevations along the alignment, dimensioned crossing and under-stair sections, and the minimum separation or set-back required.",
+   "kind": "missing",
+   "trade": "Excavation / shoring",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 96,
+     "quote": "The depth (elevation) of the bottom of the tunnels was not available",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 19,
+     "quote": "THIS DETAIL IS CONCEPTUAL ONLY AND DOES NOT REPRESENT ALL REQUIREMENTS",
+     "state": "picture only"
+    },
+    {
+     "file": 6,
+     "page": 1,
+     "quote": "EXISTING TUNNEL UNDER STAIRS ASSUMED ELEVATION",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Pipe bedding and cover compaction: 95% on drawings, 98% in the geotechnical report",
+   "detail": "The civil general notes require 95% SPMDD for bedding and cover. The geotechnical report says the bedding and cover should be compacted to a minimum of 98%.",
+   "question": "Which compaction governs pipe bedding and cover: 95% or 98% SPMDD?",
+   "kind": "conflict",
+   "trade": "Earthworks",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "PIPE BEDDING AND COVER TO BE COMPACTED TO A MINIMUM OF 95% SPMDD.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 114,
+     "quote": "The bedding and cover material should be compacted to a minimum of 98 percent standard Proctor maximum dry density (SPMDD).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Watermain end stations and lengths differ between the alignment table and the profile tables",
+   "detail": "A1 ends at 1+470.6 in the alignment table but at 1+471.60 and 1+473.10 in the profile. A2 ends at 11+428.3 in the table and 11+426.27 in the profile. Main D ends at 4+616.2 and 4+612.27. Main B is labelled a cap at 2+057.03 while fittings continue to 2+152.39.",
+   "question": "Confirm the controlling end stations for A1, A2, B and D, and whether B is capped at 2+057.03 as a temporary end or continues to 2+152.39. Confirm the pipe lengths to be priced.",
+   "kind": "conflict",
+   "trade": "Watermain quantities",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "Watermain – A1",
+     "state": "in pieces"
+    },
+    {
+     "file": 3,
+     "page": 13,
+     "quote": "FROM STATION 1+000 TO 1+040 & 1+090 TO 1+471.60",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 14,
+     "quote": "1,473.10",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 14,
+     "quote": "11,426.27",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 15,
+     "quote": "WATERMAIN CAP",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 18,
+     "quote": "4,612.27",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Main D shown as 150 mm on one sheet and 200 mm on another",
+   "detail": "The sheet for stations 4+300 to 4+400 labels D as 150 mm, with a 200 by 150 reducer, while the sheet for stations 4+380 onward labels it 200 mm. Pipe size drives the material count and the fittings.",
+   "question": "Confirm the nominal diameter of main D between each reducer and tee, and list the fittings and reducers to be supplied for it.",
+   "kind": "conflict",
+   "trade": "Watermain quantities",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 16,
+     "quote": "PROPOSED 150mm WM-D",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 18,
+     "quote": "PROPOSED 200mm WM-D",
+     "state": "in pieces"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Insulation thickness not scheduled by station, and the W22 formula needs depths not given",
+   "detail": "Insulation is required where cover is below 2.4 m, per City W22, from stations listed in a note. No thickness is given per station, and the W22 formula depends on cover depth, which the drawings do not tabulate.",
+   "question": "Provide insulation thickness for each station or the cover depths to use in the W22 formula, and confirm whether insulation is also needed at the tie-ins and crossings.",
+   "kind": "missing",
+   "trade": "Watermain insulation",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 13,
+     "quote": "*INSULATION PER CITY OF OTTAWA STD. W22 FROM STATION 1+000 TO 1+040 & 1+090 TO 1+471.60",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "FOR 150 - 400mm (NOMINAL DIAMETER) WATERMAINS, WHERE THE DEPTH OF COVER IS LESS THAN 2400mm",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Tree T0039 listed as Scots pine for removal but labelled butternut on the civil removals sheet",
+   "detail": "The landscape tree list says T0039 is a Scots pine to be removed. The civil removals sheet labels a butternut tree at the same location, and butternut is a species that normally needs protection and buffer measures.",
+   "question": "Confirm the species of T0039. If it is butternut, state whether it is to be removed or protected, and who obtains any species-at-risk permit.",
+   "kind": "conflict",
+   "trade": "Landscape / tree removal",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "T0039* Stantec Pinus sylvestris Scots Pine Good",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 18,
+     "quote": "BUTTERNUT TREE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Butternut trees and 25 m buffers appear on civil sheets but not in the tree inventory",
+   "detail": "The civil sheets show butternut trees near the works and a 25 m buffer, and the tree protection note requires a buffer around butternut trees. The landscape removal and compensation list does not include these trees, and the buffer's effect on access and staging is not stated.",
+   "question": "Confirm the butternut tree IDs and locations and whether they are removed or protected. State whether the 25 m buffer restricts access, staging, excavation or equipment, and whether a removal or protection permit is required.",
+   "kind": "unclear",
+   "trade": "Landscape / civil",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "ESTABLISH 25m BUFFER ZONE OF NATURAL VEGETATION AROUND BUTTERNUT TREES TO REDUCE THE LIKELIHOOD OF CONSTRUCTION DAMAGING THE CRITICAL ROOT ZONE OF THE TREE",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "25m BUFFER ZONE",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 12,
+     "quote": "BUTTERNUT TREE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Scope unclear: rehabilitation or replacement, and open cut or CIPP lining",
+   "detail": "The title and specification say watermain rehabilitation. The tender title says replacement. The geotechnical report says NRC is considering open cut, CIPP lining or both, but the drawings show only open-cut replacement and no CIPP details.",
+   "question": "Confirm the construction method for each main segment (open cut replacement, CIPP lining, or both) and which segments each applies to. If CIPP is possible, provide the lining specification.",
+   "kind": "unclear",
+   "trade": "Watermain scope",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "South Campus Watermain Replacement",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "Watermain Rehabilitation",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 96,
+     "quote": "NRC Canada is currently considering the open cut replacement option and the Cure-In-Place Pipe (CIPP) lining option or a combination of both methods",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Excess soil and rock volumes, disposal responsibility and reuse consent are not defined",
+   "detail": "The soil report estimates excess soil below 2,000 m3 but gives no breakdown by segment. It requires a reuse-site consent between the site owner and a Project Leader, and a reuse site must be identified before any soil leaves the site. The package does not say who is the Project Leader or who pays tipping and disposal.",
+   "question": "Give estimated excess soil and rock volumes by segment and salt-impacted or Table 2.1 and 4.1 category. Identify the Project Leader under O.Reg. 406/19, and state who signs reuse consent and pays tipping and haulage.",
+   "kind": "missing",
+   "trade": "Excess soil / haulage",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 177,
+     "quote": "the anticipated volume of excavated soil that may not be reused onsite, and that will become excess is below 2,000 m3",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 187,
+     "quote": "there must be written consent between the owner of the reuse site and the Project Leader",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 189,
+     "quote": "A reuse site needs to be identified, and all necessary documentation requirements fulfilled in accordance with O.Reg. 406/19 prior to off-site movement",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Drawings cite geotechnical and soil reports by dates that do not match the reports issued",
+   "detail": "The civil notes cite a geotechnical report dated September 4, 2025 and a soil report dated August 11, 2025. The package contains the geotechnical Final Report No. 3, dated April 22, 2026, which supersedes the February 2026 report, and a soil report dated February 17, 2026. Bidders need to know which reports govern.",
+   "question": "Confirm the governing geotechnical report (Final Report No. 3, April 22, 2026) and soil characterization report (February 17, 2026), and correct the drawing note references.",
+   "kind": "conflict",
+   "trade": "Investigation / all",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "GEOTECHNICAL INVESTIGATION REPORT, DATED SEPTEMBER 4, 2025",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "THE SOIL CHARACTERIZATION REPORT DATED, AUGUST 11, 2025",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 92,
+     "quote": "FINAL REPORT NO. 3 (Supersedes Final Report Dated February 11, 2026)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 174,
+     "quote": "February 17, 2026",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Security screening level is given as Secret or Reliability, and the SRCL level is not marked",
+   "detail": "The site-visit instruction requires a Secret or Reliability clearance, and the SRCL checklist has a screening-level field with the choice not visible in the package. Staff security level affects who can be on site and the cost of clearances.",
+   "question": "State the required personnel screening level for site work (Reliability or Secret), and confirm the SRCL entries for the screening level, document safeguarding and IT links.",
+   "kind": "unclear",
+   "trade": "Security / all",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "must hold a security clearance of (“Secret” / Reliability).",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 81,
+     "quote": "Personnel security screening level required",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Wrap-up liability limits and builder's risk values are left as TBD",
+   "detail": "Annex C shows the Wrap-Up General Liability limits as TBD and the Builder's Risk declared value is not stated. Insurance cost cannot be priced without these limits.",
+   "question": "Provide the Wrap-Up General Liability per-occurrence and completed-operations limits and the Builder's Risk declared value, or confirm the contractor's CGL limits apply.",
+   "kind": "missing",
+   "trade": "Insurance",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 85,
+     "quote": "$ (TBD) Each Occurrence Limit",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 85,
+     "quote": "$ (TBD) Completed Operations Aggregate Limit.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 1,
+   "title": "Electrical, compressed air and fire-alarm work is referenced but has no scope or drawings",
+   "detail": "The mechanical sheets require relocated wiring, conduit and compressed-air piping and a fire-alarm connection for the supervised valve. The package has no electrical or compressed-air specification and no drawing for these items.",
+   "question": "Confirm who supplies and installs the relocated wiring, conduit, compressed-air piping and the fire-alarm connection, and provide the drawings or scope for these items.",
+   "kind": "missing",
+   "trade": "Electrical / compressed air",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 2,
+     "quote": "RELOCATE AND PROVIDE NEW WIRING, CONDUIT, AND CA PIPING",
+     "state": "picture only"
+    },
+    {
+     "file": 5,
+     "page": 4,
+     "quote": "AND ASSOCIATED FIRE ALARM CONNECTION",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Warranty start date in Section 01 77 00 differs from the General Conditions",
+   "detail": "Section 01 77 00 starts the warranty and lien periods at NRC's acceptance of the substantial performance declaration. GC3.13 runs the 12-month rectification period from the date of Substantial Performance.",
+   "question": "Confirm the warranty start date: the date of Substantial Performance under GC3.13, or NRC's acceptance of the declaration under Section 01 77 00. Confirm which one governs the 12-month period.",
+   "kind": "conflict",
+   "trade": "Closeout / warranty",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 62,
+     "quote": "Commencement of Lien and Warranty Periods: date of Owner's acceptance of submitted declaration of Substantial Performance",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "within 12 months from the date of Substantial Performance",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Site meeting notice periods conflict within Section 01 31 19",
+   "detail": "Section 01 31 19 requires written notice of each meeting four days in advance in one place and ten days' notice in another.",
+   "question": "Which notice period applies to project meetings: four days or ten days?",
+   "kind": "conflict",
+   "trade": "Administration",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 14,
+     "quote": "Distribute written notice of each meeting four days in advance of meeting date to Departmental Representative.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 15,
+     "quote": "Notify parties minimum ten (10) days prior to meetings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Prescribed milestones referenced in Section 01 32 16.19 are not provided",
+   "detail": "The schedule section requires planning to prescribed milestones and a time frame, but no milestone list is in the package. It also uses 'Interim Certificate', a term the General Conditions do not define.",
+   "question": "Issue the prescribed milestones with dates, and confirm what 'Interim Certificate' means in relation to the Certificate of Substantial Performance.",
+   "kind": "missing",
+   "trade": "Schedule",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 17,
+     "quote": "Plan to complete Work in accordance with prescribed milestones and time frame.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 17,
+     "quote": "Interim Certificate and Final Certificate as defined times of completion are of essence of this contract.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Code editions conflict: NBC and NPC 2020 in Section 01 41 00, 2025 in Section 22 05 15",
+   "detail": "Section 01 41 00 applies the 2020 National Building and Plumbing Codes. Section 22 05 15 cites the 2025 editions of the same codes.",
+   "question": "Confirm the code editions that govern the work: NBC and NPC 2020 or 2025.",
+   "kind": "conflict",
+   "trade": "Plumbing / all",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 27,
+     "quote": "National Building Code of Canada (NBC)2020 including amendments up to the time of bid closing",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 79,
+     "quote": "National Plumbing Code of Canada 2025 (NPC).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Water piping standard: ASME B31.9 in Section 22 10 00, City F-4411 in the civil notes",
+   "detail": "Section 22 10 00 requires installation of water piping to ASME B31.9. The civil watermain notes require all works to follow City of Ottawa standard F-4411.",
+   "question": "Confirm the governing installation standard for the watermain: City of Ottawa F-4411 (open cut) or ASME B31.9, and whether both apply.",
+   "kind": "conflict",
+   "trade": "Watermain / plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 88,
+     "quote": "Install water piping to ASME B31.9.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "ALL WORKS TO ADHERE TO CITY OF OTTAWA STANDARD F-4411 - WATERMAIN CONSTRUCTION BY OPEN CUT.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Valve types are inconsistent across the spec, the civil details and the mechanical sheets",
+   "detail": "Section 22 10 00 specifies gate valves for 50 mm and larger and butterfly valves for shut-off. The civil sheets show valve and valve box assemblies and a post indicator valve. The mechanical sheets call for a supervised isolation valve that the spec does not describe.",
+   "question": "State the valve type, pressure class, operator and end connection for each valve location, and confirm whether the supervised isolation valve is supplied under Division 22 or elsewhere.",
+   "kind": "conflict",
+   "trade": "Valves",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 87,
+     "quote": "Gate Valves 50 mm and Larger: MSS SP-70, Class 125",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 89,
+     "quote": "Install butterfly valves for shut-off and to isolate equipment, part of systems, or vertical risers.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "OPEN DETAIL - POST INDICATOR VALVE",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 4,
+     "quote": "SUPERVISED ISOLATION VALVE",
+     "state": "in pieces"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Backflow prevention devices required by the spec are not shown on any drawing",
+   "detail": "Section 22 10 00 requires certification for backflow prevention devices, but no drawing shows a backflow preventer, its location, or its size.",
+   "question": "Confirm whether backflow prevention devices are required, where they go, and whether they are included in the bid.",
+   "kind": "missing",
+   "trade": "Plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 86,
+     "quote": "Provide certificate of compliance from authority having jurisdiction indicating approval of installation of backflow prevention devices.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Fire-stop requirement at tunnel penetrations conflicts with the elastomeric seal detail",
+   "detail": "Section 22 10 00 specifies 3-hour fire-stopping sealants. Section 22 05 00 requires fire-stopping at rated penetrations. The mechanical penetration detail specifies a modular elastomeric seal instead, and the mechanical sheets refer to NRC requirements that are not in the package.",
+   "question": "Confirm whether the tunnel wall penetrations are fire-rated and need 3-hour firestopping, or whether the elastomeric link seal alone is acceptable. Provide the NRC sealing requirements referred to on the mechanical sheets.",
+   "kind": "conflict",
+   "trade": "Firestopping / mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 87,
+     "quote": "rated for 3 hours to ASTM E814",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "MODULAR ELASTOMERIC SEALING SYSTEM WITH STAINLESS STEEL HARDWARE (LINK SEAL OR EQUIVALENT)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Insulation for domestic water piping is 25 mm in Section 22 07 19, but the civil W22 thickness depends on depth",
+   "detail": "Section 22 07 19 sets 25 mm insulation for domestic cold water at all pipe sizes. The civil W22 detail sizes insulation from the cover depth, which the drawings do not state for each station.",
+   "question": "Confirm which insulation thickness applies to the DCW piping in the tunnel and to the buried watermain.",
+   "kind": "conflict",
+   "trade": "Insulation",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 84,
+     "quote": "Domestic Cold-Water Supply (CWS)",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "THERMAL INSULATION FOR WATERMAINS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Exterior fasteners: hot-dip galvanized in Section 01 61 00, stainless steel in Section 01 73 00",
+   "detail": "Section 01 61 00 requires hot-dip galvanized fasteners and anchors for exterior work. Section 01 73 00 requires stainless steel anchors and fasteners for exterior work.",
+   "question": "Confirm the material for exterior fasteners and anchors: hot-dip galvanized or stainless steel.",
+   "kind": "conflict",
+   "trade": "Metals / fasteners",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 53,
+     "quote": "Use non-corrosive hot dip galvanized steel fasteners and anchors for securing exterior work",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 59,
+     "quote": "Provide stainless steel anchors and fasteners for securing exterior work;",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Erosion and sediment control: US EPA permit in Section 01 57 00, OPSS 805 in the civil notes",
+   "detail": "Section 01 57 00 requires the erosion and sediment control plan to follow the US EPA Construction General Permit and NPDES. The civil notes require erosion and sediment control to follow OPSS 805 and the Ontario rules.",
+   "question": "Confirm the regulatory basis for the erosion and sediment control plan: Ontario requirements (OPSS 805 and OPSD 219.110) or the US EPA permit cited in Section 01 57 00.",
+   "kind": "conflict",
+   "trade": "Environmental controls",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 45,
+     "quote": "Create and implement a site-specific erosion and sedimentation control plan (ESCP) in accordance with EPA, Construction General Permit",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "EROSION AND SEDIMENT CONTROL MEASURES TO BE CONSTRUCTED AS PER OPSS 805.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Stabilized construction entrance and vehicle wash-down area required but not drawn",
+   "detail": "Section 01 57 00 requires a stabilized gravel construction entrance and a vehicle wash-down area with a filtering system. The erosion and sediment drawings show only silt fence, straw bale and tree barrier.",
+   "question": "Confirm the locations of the stabilized construction entrances and the wash-down area, and whether they are required at every access point.",
+   "kind": "missing",
+   "trade": "Environmental controls / site",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 46,
+     "quote": "Establish a clean gravel pad at each construction entrance of sufficient length and depth to trap clay and excavation debris.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 21,
+     "quote": "STRAW BALE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Tree protection distance: 0.75 m from trunk on the civil notes, CRZ of DBH x 10 cm on the landscape sheets",
+   "detail": "The civil notes place tree enclosures a minimum of 0.75 m from the trunk. The landscape protection detail sets the critical root zone at DBH x 10 cm.",
+   "question": "Which tree protection distance applies: 0.75 m from the trunk or the critical root zone at DBH x 10 cm? Confirm the protection fence location for each tree to be kept.",
+   "kind": "conflict",
+   "trade": "Landscape / tree protection",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "SECURE ENCLOSURES A MINIMUM OF 0.75 METERS FROM THE TRUNK.",
+     "state": "picture only"
+    },
+    {
+     "file": 4,
+     "page": 4,
+     "quote": "THE CRZ IS CALCULATED AS DBH X 10cm",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Tree protection standard: OPSD 220.010 on the civil notes, City F7 fence on the landscape notes",
+   "detail": "The civil tree notes require the buffer to follow OPSD 220.010. The landscape general notes require tree protection to the City standard for a tree preservation fence, F7.",
+   "question": "Confirm the City standard for tree protection fencing: OPSD 220.010 or F7.",
+   "kind": "conflict",
+   "trade": "Landscape / tree protection",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "PER OPSD 220.010.",
+     "state": "picture only"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "TO CITY OF OTTAWA STANDARD DETAILS, TREE PRESERVATION PROTECTION FENCE, F7 (UNLESS NOTED OTHERWISE).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Handrail: reinstall 50 mm on one stair sheet, new 38 mm on another",
+   "detail": "The stair plan says to reinstall the existing 50 mm round steel handrail. The handrail detail shows a new 38 mm steel handrail with new posts.",
+   "question": "Confirm whether the handrail is the existing 50 mm round steel reinstalled, or a new 38 mm handrail to be supplied.",
+   "kind": "conflict",
+   "trade": "Structural / metals",
+   "evidence": [
+    {
+     "file": 6,
+     "page": 2,
+     "quote": "REINSTALL 50MM ROUND STEEL HANDRAIL",
+     "state": "picture only"
+    },
+    {
+     "file": 6,
+     "page": 5,
+     "quote": "NEW 38mmØ STEEL HANDRAIL",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Handrail height: 865 to 965 mm on the stair plan, 815 mm on the handrail detail",
+   "detail": "The stair plan gives handrail height as 865 to 965 mm above the nosing line. The handrail detail dimensions the post height as 815 mm and the overall height as 965 mm.",
+   "question": "Confirm the required handrail height above the nosing line and the dimension the detail controls.",
+   "kind": "conflict",
+   "trade": "Structural / metals",
+   "evidence": [
+    {
+     "file": 6,
+     "page": 2,
+     "quote": "865mm – 965mm ABOVE STAIR NOSING LINE",
+     "state": "picture only"
+    },
+    {
+     "file": 6,
+     "page": 5,
+     "quote": "0.815",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Droop beam at the upper landing is shown but has no detail or reinforcing",
+   "detail": "The stair elevation calls for a droop beam at the upper landing. No structural detail or reinforcing for the beam is in the stair sheets.",
+   "question": "Provide the droop beam detail with size, reinforcing and bearing, or confirm the beam is not required.",
+   "kind": "missing",
+   "trade": "Structural",
+   "evidence": [
+    {
+     "file": 6,
+     "page": 2,
+     "quote": "DROOP BEAM AT UPPER LANDING",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Existing structure labels conflict: EX. MH on the stair sheet, EX. VC on the civil sheet",
+   "detail": "The structural sheet labels the structure near the stairs as a manhole and gives a storm structure elevation of 93.17 m. The civil removals sheet labels the same location as a valve chamber and gives 93.23 m for the storm structure.",
+   "question": "Confirm the type and elevations of the existing structures at the stairs, and whether they are removed or kept.",
+   "kind": "conflict",
+   "trade": "Structural / civil",
+   "evidence": [
+    {
+     "file": 6,
+     "page": 1,
+     "quote": "EX. STMH T/G 93.17",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 11,
+     "quote": "EX. VC",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 11,
+     "quote": "EX. STMH T/G= 93.23m",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Hazardous materials survey and the referenced Section 02 81 00 are not in the package",
+   "detail": "The spec lists designated substances that may be encountered, including asbestos, lead and mercury. It refers to Section 02 81 00 for hazardous materials, but no survey or that section is included.",
+   "question": "Provide the designated substance and hazardous materials survey for the work area, and Section 02 81 00, or confirm the contractor must commission the survey.",
+   "kind": "missing",
+   "trade": "Hazardous materials",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "Acrylonitrile, Isocyanates, Arsenic, Lead, Asbestos, Mercury, Benzene, Silica",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 23,
+     "quote": "Section 02 81 00 - Hazardous Materials",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "NRC waste specification referenced in the civil notes is not attached",
+   "detail": "The civil notes say to refer to attached NRC waste specification documents. The package does not include them, so waste handling and disposal requirements cannot be priced.",
+   "question": "Provide the NRC waste specification documents referred to in the civil notes.",
+   "kind": "missing",
+   "trade": "Waste / haulage",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "REFER TO ATTACHED \"NRC WASTE SPECIFICATION\" DOCUMENTS.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 2,
+   "title": "Record drawings: blue-line set and CSV points in civil notes, PDF in Section 01 78 00",
+   "detail": "The civil notes require record information on blue-line opaque drawings and a CSV of points in PNEZD format. Section 01 78 00 asks for PDF drawings.",
+   "question": "Confirm the record drawing format: blue-line set and CSV points, PDF, or all of these.",
+   "kind": "conflict",
+   "trade": "Closeout",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "RECORD INFORMATION ON SET OF BLUE LINE OPAQUE DRAWINGS.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 65,
+     "quote": "Drawings: Provide PDF copies",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 2,
+   "title": "O&M manuals must be in English in one place and bilingual in another in Section 01 78 00",
+   "detail": "Section 01 78 00 requires electronic final O&M manuals in English. Later in the same section it requires bilingual maintenance manuals.",
+   "question": "Confirm whether the O&M manuals must be in English only or bilingual (English and French).",
+   "kind": "conflict",
+   "trade": "Closeout",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 64,
+     "quote": "electronic final copies of operating and maintenance manuals in English",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 66,
+     "quote": "Provide electronic, bilingual maintenance manuals upon completion of the work",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 2,
+   "title": "Template text in Division 01 does not match this project: Quebec, roofing, building management manual",
+   "detail": "Section 01 35 29.06 names a Quebec principal contractor, Section 01 15 00 covers roofing kettles and a roofing marshal, and Section 01 92 00 relates to a building management manual. None of these appear to apply to a buried watermain in Ontario.",
+   "question": "Confirm which fire, roofing, Quebec and building management provisions do not apply, so the bid excludes them.",
+   "kind": "unclear",
+   "trade": "General requirements",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 24,
+     "quote": "Contractor shall be the Principal Contractor as described in the Quebec Act Respecting Health and Safety code",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 11,
+     "quote": "Designated Roofing Marshall",
+     "state": "other page"
+    },
+    {
+     "file": 2,
+     "page": 72,
+     "quote": "portions of the Building Management Manual (BMM)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 2,
+   "title": "Owner-supplied materials are referred to in Section 01 61 00 but not listed",
+   "detail": "Section 01 61 00 covers transportation of products supplied by the owner, but the package does not say whether NRC supplies any materials, such as valves or pipe.",
+   "question": "Confirm whether NRC supplies any materials for this work. If so, list them with quantities and delivery points.",
+   "kind": "unclear",
+   "trade": "Procurement / materials",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 52,
+     "quote": "Transportation cost of products supplied by Owner will be paid for by Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 2,
+   "title": "Thrust restraint: concrete thrust blocks on the civil details, restrained joints in the spec",
+   "detail": "The civil details show concrete thrust blocks at bends and tees, and the civil notes call for thrust restraint to City standard F-4492. Section 22 10 00 specifies restrained couplings for the PVC-to-metal connection, with no thrust blocks.",
+   "question": "Confirm whether thrust blocks, restrained joints or both are required at bends, tees and dead ends, and provide the concrete thrust block quantities.",
+   "kind": "unclear",
+   "trade": "Watermain",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "THRUST RESTRAINT OF WATERMAIN AND FITTINGS TO BE INSTALLED IN ACCORDANCE WITH CITY OF OTTAWA STANDARD F-4492.",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 19,
+     "quote": "CONCRETE THRUST BLOCK",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 86,
+     "quote": "Coupling to be suitable to connect new civil provided PVC piping to new mechanical provided metal domestic water piping.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Concrete classes differ by sheet and no concrete specification is in the package",
+   "detail": "The stair sheet specifies 30 MPa, the civil walkway detail specifies 32 MPa, and a thrust block note on the watermain details calls for 20 MPa. No concrete section (mix, curing, testing) is included, so the concrete trade cannot tell which mix applies to each element.",
+   "question": "Confirm the concrete class for each element (stairs, walkways, thrust blocks, curbs, footings) and issue the concrete specification or confirm which standard governs.",
+   "kind": "conflict",
+   "trade": "Concrete",
+   "evidence": [
+    {
+     "file": 6,
+     "page": 2,
+     "quote": "CLASS OF CONCRETE SHALL BE 30MPa AT 28 DAYS",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "CONCRETE SHALL BE 32MPa CLASS C-2",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "CONCRETE FOR THRUST BLOCKS SHALL BE 20 MPa",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Stair footing shown without reinforcing or a dimensioned bearing detail",
+   "detail": "The stair plan calls out a new concrete footing for the stairs, but no footing reinforcing or bearing detail is shown on the structural sheets.",
+   "question": "Provide the footing reinforcing, dimensions and bearing or confirm the footing is plain concrete.",
+   "kind": "missing",
+   "trade": "Concrete / reinforcing",
+   "evidence": [
+    {
+     "file": 6,
+     "page": 2,
+     "quote": "NEW CONCRETE FOOTING FOR STAIRS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Stair drain has no outlet shown and no catch basin on the civil sheets",
+   "detail": "The stair sheet says the perforated drain pipe connects to the nearest catch basin, but no catch basin is shown near the stairs on the civil removal or servicing sheets. The owner of the outlet and the connection work is not assigned.",
+   "question": "Identify the catch basin for the stair drain, state who connects the drain to it, and show the connection on the civil sheets.",
+   "kind": "missing",
+   "trade": "Storm drainage / concrete",
+   "evidence": [
+    {
+     "file": 6,
+     "page": 2,
+     "quote": "CONNECT TO NEAREST CATCH BASIN",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Concrete stairs at the M-55 area: reinstate to original on one sheet, remove and replace on another",
+   "detail": "The civil removals sheet says to remove and replace the stairs and refer to the structural package. The civil servicing sheet says the concrete stairs and railings are to be reinstated back to original condition.",
+   "question": "Confirm whether the stairs are removed and replaced to the new structural design or reinstated to original condition.",
+   "kind": "conflict",
+   "trade": "Concrete / stairs",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 12,
+     "quote": "REMOVE AND REPLACE STAIRS. REFER TO STRUCTURAL DRAWING PACKAGE.",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 17,
+     "quote": "CONCRETE STAIRS AND RAILINGS TO BE REINSTATED BACK TO ORIGINAL CONDITION",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Existing signs removed, salvaged and reinstated, with no new locations or responsibility",
+   "detail": "The civil sheets call for signs to be removed, salvaged and reinstated, but no sign locations, posts or sign-shop work are shown. The sign work is not assigned to a trade.",
+   "question": "Confirm who removes and reinstalls signs, whether replacement posts or signs are needed, and where the signs go after construction.",
+   "kind": "unclear",
+   "trade": "Signage / traffic",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 9,
+     "quote": "SIGNS TO BE REMOVED, SALVAGED AND REINSTATED.(TYP.)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Streetlight removal and power cable replacement shown with no electrical scope",
+   "detail": "The civil removals sheet says to remove and salvage the existing streetlight, reinstate it after construction and replace power cable as required. No electrical drawing, cable size, or electrical scope is in the package.",
+   "question": "Confirm who removes, stores and reinstates the streetlight and who supplies and installs the replacement power cable, with the cable size and route.",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "REMOVE AND SALVAGE EXISTING STREETLIGHT. TO BE REINSTATED AFTER CONSTRUCTION. REPLACE POWER CABLE AS REQUIRED.(TYP.)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Four bollards shown for removal and also set per City standard F3",
+   "detail": "The removals sheet says four bollards are to be removed. The servicing sheet shows four bollards to be set per City standard F3. The package does not say whether they are removed and reset or replaced.",
+   "question": "Confirm whether the four bollards are removed and reset, replaced with new F3 bollards, or left in place, and who supplies any new bollards.",
+   "kind": "conflict",
+   "trade": "Site / precast",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "x4 BOLLARDS TO BE REMOVED",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 13,
+     "quote": "x4 BOLLARDS PER CITY STANDARD F3",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "Gas mains crossed by the watermain have no location, size or depth in the package",
+   "detail": "The civil sheets show several gas crossings, but no gas main location, size, depth or owner's support requirement is given. The notes say any gas main support must be done at the contractor's cost and the main fully exposed by hand digging or hydro excavation.",
+   "question": "Provide the gas main locations, sizes, depths and the gas utility's support requirements at each crossing, and confirm the contractor's cost to protect and support them.",
+   "kind": "missing",
+   "trade": "Excavation / utilities",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 13,
+     "quote": "GAS CROSSING",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "THE GAS MAIN SHALL BE FULLY EXPOSED AND CONTINUOUSLY SUPPORTED DURING CONSTRUCTION TO THE SATISFACTION OF THE GAS UTILITY OWNER.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Removal and adjustment quantities not scheduled for structures, valves, pipe and curb",
+   "detail": "The removal legend shows catch basin and manhole adjustments, valve boxes and chambers, hydrants, tree stumps, pipe and curb to be removed, but no counts or lengths are given. Abandoned pipe fill is required but not quantified.",
+   "question": "Provide removal and adjustment quantities for each symbol on the removal legend, including abandoned pipe length and fill volume.",
+   "kind": "missing",
+   "trade": "Demolition / removals",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "CATCHBASIN ADJUSTMENT",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "MANHOLE ADJUSTMENT",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Tree removal assigned to both civil clearing and the landscape scope",
+   "detail": "The civil notes put clearing and grubbing under OPSS 201, and the civil removals sheet shows tree stumps to be removed. The landscape tree removal list also assigns removal and compensation for the same trees.",
+   "question": "Confirm which trade removes trees and stumps, which one clears and grubs the civil alignment, and whether removal of the landscape-listed trees is in the landscape scope only.",
+   "kind": "conflict",
+   "trade": "Landscape / civil",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "Remove 3 Tree over 30cm DBH - 3:1",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "CLEARING AND GRUBBING MEASURES TO BE IN ACCORDANCE WITH OPSS 201.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Topsoil and sod area for disturbed landscape is not quantified",
+   "detail": "The civil notes require all disturbed landscape areas to be reinstated with 150 mm of topsoil and sod. The landscape drawings show tree planting only, and no sod or topsoil area is measured.",
+   "question": "Provide the topsoil and sod area by location, or confirm that the disturbed area is to be measured on site.",
+   "kind": "missing",
+   "trade": "Landscape",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "ALL DISTURBED LANDSCAPE AREAS TO BE REINSTATED WITH 150MM OF TOPSOIL AND SOD IN ACCORDANCE WITH OPSS 802 AND 803.",
+     "state": "picture only"
+    },
+    {
+     "file": 4,
+     "page": 2,
+     "quote": "EXISTING TREE TO REMAIN",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "Unit pavers to be removed, salvaged and reinstated with no replacement product named",
+   "detail": "The civil removals sheet says to remove, salvage and reinstate pavers. The paver detail gives the bedding and joint sand, but no paver product, replacement allowance or spare count is given.",
+   "question": "Identify the paver product and replacement allowance, and say who supplies replacement pavers for any broken units.",
+   "kind": "missing",
+   "trade": "Paving / landscape",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "REMOVE, SALVAGE AND REINSTATE PAVERS (TYP.)",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "BRUSH CLEAN POLYMERIC JOINT SAND INTO JOINTS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "Geotextile types differ between the subgrade and the trench base, and the sheets do not say which applies where",
+   "detail": "The notes call for a woven geotextile over the approved subgrade and a non-woven geotextile wrapping the sub-bedding. The walkway detail calls for a non-woven Class 1 geotextile. The package does not state where each type is used.",
+   "question": "Confirm the geotextile type and location for the subgrade, sub-bedding, walkway and bedrock voids, and provide a product name for each.",
+   "kind": "unclear",
+   "trade": "Earthworks / geosynthetics",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "APPROVED SUBGRADE TO BE COVERED WITH A WOVEN GEOTEXTILE PRIOR TO PLACEMENT OF GRANULAR SUB-BASE OF THE PAVEMENT STRUCTURE.",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "COMPLETELY WRAPPED IN A NON-WOVEN GEOTEXTILE",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "APPROVED NON-WOVEN CLASS 1 GEOTEXTILE AS PER MT-24.15",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 3,
+   "title": "In-tunnel pipe supports and hangers not shown on the mechanical sheets",
+   "detail": "New DCW piping runs through the tunnel, but the mechanical sheets show no hangers, supports or anchors. The plumbing spec has a hanger schedule, but no layout or support locations are given for the tunnel runs.",
+   "question": "Provide the support and hanger layout for the in-tunnel DCW piping, or confirm the supports are to follow the spec schedule at the contractor's design.",
+   "kind": "missing",
+   "trade": "Mechanical / plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 89,
+     "quote": "Pipe Hanger Schedule",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 3,
+   "title": "Core penetrations counted nowhere, and X-ray scans required per core without a cost owner",
+   "detail": "The mechanical sheets call for new cores and sleeves, and the plumbing spec requires an electromagnetic scan and supplemental X-ray before coring. No core count, size or location is given, so scan and X-ray work cannot be priced.",
+   "question": "Provide the number, size and location of each core penetration and confirm who arranges and pays for the scans and X-rays for each core.",
+   "kind": "missing",
+   "trade": "Coring / mechanical",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "PROVIDE NEW CORES AND SLEEVE C/W WATER STOP COLLARS",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 76,
+     "quote": "arrange and pay for supplemental X-ray examination as required",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 3,
+   "title": "Checkered steel cover plate for the low-level services has no size, support or responsible trade",
+   "detail": "The mechanical sheet calls for a new checkered steel cover plate or step over the existing low-level services, with a height of about 400 mm anticipated. No plate size, load rating, support detail or trade is assigned.",
+   "question": "Provide the cover plate size, load rating and support detail, and confirm whether it is supplied by the mechanical, metals or structural trade.",
+   "kind": "missing",
+   "trade": "Metals / mechanical",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 2,
+     "quote": "PROVIDE NEW CHECKERED STEEL COVER PLATE/STEP TO",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 3,
+   "title": "Existing high-pressure condensate piping to be re-configured with no scope or drawing",
+   "detail": "The mechanical sheet says to allow for re-configuration of existing high-pressure condensate piping at low level to clear the new DCW route. No drawing or scope gives the extent of the work or which trade does it.",
+   "question": "Confirm the scope and drawing for the condensate piping re-configuration, and who performs and pays for it.",
+   "kind": "missing",
+   "trade": "Mechanical / condensate",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "ALLOW FOR RE-CONFIGURATION OF EXISTING HIGH PRESSURE CONDENSATE PIPING",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 3,
+   "title": "Existing raised platform, stairs and railings to be removed temporarily with no drawing",
+   "detail": "The mechanical sheet says to coordinate temporary removal of the existing raised platform, stairs and railings with NRC to reach the DCW piping. No drawing shows the platform, and the removal, storage and reinstatement are not assigned.",
+   "question": "Provide the raised platform drawing with dimensions, and confirm who removes, stores and reinstates it.",
+   "kind": "missing",
+   "trade": "Metals / access",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "COORDINATE TEMPORARY REMOVALS OF EXISTING RAISED PLATFORM/STAIRS/RAILINGS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 3,
+   "title": "Plumbing specialties have no product section, though valves and valve boxes are required",
+   "detail": "Section 22 05 15 says Part 2 products are not used, yet the civil and mechanical sheets require valve boxes, post indicator valves and specialties. No product, model or standard is named for these items.",
+   "question": "Provide the product requirements for plumbing specialties and accessories, or confirm which section covers valve boxes and post indicator valves.",
+   "kind": "missing",
+   "trade": "Plumbing specialties",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 79,
+     "quote": "Part 2 Products – Not Used",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 3,
+   "title": "Site enclosure type unclear: plywood hoarding or 1.2 m snow fence",
+   "detail": "Section 01 56 00 requires plywood hoarding with lumber framing, and also a 1.2 m snow fence with a steel T-post enclosure. Section 01 57 00 requires lockable site fencing before excavation. The package does not say which applies where.",
+   "question": "Confirm which site enclosure applies to each part of the site, and whether plywood hoarding is required at all.",
+   "kind": "conflict",
+   "trade": "Site enclosure",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 42,
+     "quote": "Erect temporary site enclosures using 38 x 89 mm construction grade lumber framing at 600 mm centres",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 43,
+     "quote": "Erect temporary site enclosure using new 1.2 m high snow fence wired to rolled steel \"T\" bar fence posts spaced at 2.4 m on centre.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 48,
+     "quote": "provide temporary site enclosure fencing with lockable gates",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 3,
+   "title": "Handrail finish: hot-dip galvanized, then black coating or black powder coating",
+   "detail": "The stair handrail detail calls for hot-dip galvanized steel finished with a black industrial coating, or a black powder coating. The package does not say which finish applies or which coating system the contractor should price.",
+   "question": "Confirm the handrail finish: galvanizing with black epoxy or polyurethane coating, or black powder coating over galvanizing.",
+   "kind": "unclear",
+   "trade": "Metals / painting",
+   "evidence": [
+    {
+     "file": 6,
+     "page": 5,
+     "quote": "FINISHED WITH BLACK INDUSTRIAL COATING SYSTEM (EPOXY/POLYURETHANE OR EQUIVALENT) OR BLACK POWDER COATING",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 3,
+   "title": "Stair structural backfill and clear stone have no product or gradation",
+   "detail": "The stair section calls for structural backfill of crushed gravel compacted to 95% SPD and clear stone at the stair base. No gradation, material standard or product is given for either material.",
+   "question": "Provide the gradation and material standard for the structural backfill and clear stone at the stairs.",
+   "kind": "missing",
+   "trade": "Earthworks / stairs",
+   "evidence": [
+    {
+     "file": 6,
+     "page": 2,
+     "quote": "STRUCTURAL BACKFILL CRUSHED GRAVEL COMPACTED TO 95% SPD",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 3,
+   "title": "Watermain commissioning, disinfection and testing: no owner, lab or pressure test in the package",
+   "detail": "The civil notes require disinfection to AWWA C651 and MECP procedure and commissioning to City standard F-4491. No test pressure, test duration, sampling frequency, or which party pays for the lab results is given.",
+   "question": "State the test pressure and duration, the bacteriological sampling frequency, the lab responsibility and cost, and who witnesses the tests.",
+   "kind": "missing",
+   "trade": "Watermain commissioning",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "DISINFECTION OF ALL REPAIRS, RELOCATIONS, CONNECTIONS, PUBLIC WATERMAINS",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "WATERMAIN IS TO BE COMMISSIONED AS PER CITY OF OTTAWA STANDARD F-4491.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 3,
+   "title": "Painting and sealing of tunnel penetrations left to the Departmental Representative",
+   "detail": "The mechanical sheet says to paint or seal the penetrations as the Departmental Representative requires, but gives no coating system, colour or number of coats. Section 22 05 00 calls for priming and touch-up to match the original finish.",
+   "question": "Specify the coating system, colour and number of coats for the tunnel penetrations and pipe supports, and which trade applies it.",
+   "kind": "unclear",
+   "trade": "Painting / coatings",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 2,
+     "quote": "AND PAINT/SEAL AS PER DEPARTMENTAL REPRESENTATIVES REQUIREMENTS.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 76,
+     "quote": "Prime and touch-up marred finished paintwork to match original.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 4,
+   "title": "Bid form asks for one lump sum, but the package has no pricing schedule for the variable items",
+   "detail": "The Bid and Acceptance Form asks only for a Total Bid Amount. The General Conditions allow unit price arrangements and the package has rock, test pit, asphalt and removal items that are variable, but no unit price table or schedule of quantities is included.",
+   "question": "Confirm whether the bid is lump sum only, or whether the variable items must be priced separately on a unit price schedule. If the latter, issue the schedule and the quantities.",
+   "kind": "missing",
+   "trade": "All / estimating",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 68,
+     "quote": "for the Total Bid Amount of",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Working hours are on the meeting agenda but are not defined anywhere",
+   "detail": "The project meeting agenda lists working hours as a topic, and the work restriction section says interruptions should be after occupants' normal hours, preferably on weekends. No permitted working hours, noise limits or weekend restrictions are stated.",
+   "question": "State the permitted working hours for trenching, dewatering, noisy work and tunnel work, and whether weekend and night work are allowed without extra cost.",
+   "kind": "missing",
+   "trade": "General / schedule",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "Carry out interruptions after normal working hours of occupants, preferably on weekends.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 14,
+     "quote": "Working Hours",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Provincial sales tax on materials: bid excludes applicable taxes, General Conditions make the contractor pay PST",
+   "detail": "The bid is stated excluding applicable taxes, and the General Conditions say the contractor pays provincial sales tax on materials incorporated into the works. The package does not say whether that PST is to be included in the bid total.",
+   "question": "Confirm whether provincial sales tax on materials incorporated into the work is included in the bid price or excluded from it.",
+   "kind": "conflict",
+   "trade": "Estimating / tax",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 26,
+     "quote": "The Contractor must pay applicable provincial sales tax, ancillary taxes, and any commodity tax",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "Applicable Taxes” means the Goods and Services Tax (GST), the Harmonized Sales Tax (HST), and any provincial tax",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Building permit fees: the contractor must tender fees to the City, but the bid excludes development charges",
+   "detail": "The General Conditions require the contractor to tender an amount equal to lawful building permit fees to the municipal authority before work starts. The bid instructions say no municipal development or redevelopment charges are to be included. It is not stated whether a building permit applies to this watermain work, or whether the permit fee is in the bid.",
+   "question": "Confirm whether a City building permit is required for this work, and whether its fee is to be included in the bid or tendered by the contractor under GC1.8.3.",
+   "kind": "unclear",
+   "trade": "Permits",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 26,
+     "quote": "Prior to the commencement of the Work at the site, the Contractor shall tender to a municipal authority an amount equal to all fees and charges that would be lawfully payable",
+     "state": "other page"
+    },
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "The Bidder shall not include any monies in the bid amount for special municipal development, redevelopment or other fees or charges",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Incoterms and delivery point are left blank on the cover page",
+   "detail": "The cover page leaves the Incoterms choice blank and gives the destination as 1200 Montreal Road. The package does not say who unloads, insures or carries risk for materials delivered to site, or which delivery terms apply.",
+   "question": "Confirm the delivery terms (plant, destination or other) and who pays freight, unloading and risk of loss for materials delivered to the site.",
+   "kind": "unclear",
+   "trade": "Procurement / logistics",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "Incoterms Plant-Usine: Destination: Other-Autre:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "Two-envelope procedure: the bid is one email, but the technical and financial parts are not defined",
+   "detail": "The notice says the bid follows a two-envelope procedure, and the evaluation section reviews the technical bid before the financial bid. The submission section requires a single email under 10 MB with no zip files. The package does not say which documents go in which envelope or how the financial bid is split.",
+   "question": "Confirm the contents of the technical envelope and the financial envelope, and how each is to be submitted within the single email format.",
+   "kind": "unclear",
+   "trade": "Bid submission",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "This Bid shall be submitted following a “two-envelope” procedure.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "Section/attachment One “Technical Bid” will be reviewed prior to the price component of the Financial Bid.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Canadian Materials certification timing conflicts: with the bid or afterwards, and the data report due after award",
+   "detail": "The solicitation says the Canadian Materials certification should be submitted with the bid but may be submitted afterwards. The contract clause requires an estimate of steel, wood and aluminum quantities within 30 days of award, and a report with each progress claim.",
+   "question": "Confirm whether the Canadian Materials certification must be submitted with the bid, and whether the material estimate is due within 30 days of award or with the first claim.",
+   "kind": "conflict",
+   "trade": "Materials / procurement",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "The certification should be submitted with the bid but may be submitted afterwards.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 64,
+     "quote": "Within 30 days of Contract award, the Contractor must submit a report to Canada detailing the estimated quantity and value of steel, wood products, and aluminum materials",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 4,
+   "title": "Subcontractor listing form names only the watermain division",
+   "detail": "Appendix 2 asks for subcontractors and suppliers for each division of the work, and the disqualification clause applies. The form lists only one division, named WATERMAIN. The package does not say whether the other trades such as concrete, plumbing, mechanical, electrical or landscape must be listed.",
+   "question": "Confirm which divisions of the work must be listed in Appendix 2 with named subcontractors and suppliers, and whether own-forces work must be shown.",
+   "kind": "unclear",
+   "trade": "Bid forms / subcontracting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 70,
+     "quote": "NOTES: WATERMAIN",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 4,
+   "title": "Security and bond forms are referenced only by hyperlink, not included in the package",
+   "detail": "The Application for Registration, the bid bond form, the performance and payment bond forms and the integrity declaration are cited only by web address. The bid cannot be completed as an approved form without them, and the bid bond must be on an approved form.",
+   "question": "Provide the AFR, bid bond (PWGSC-TPSGC 504), performance bond (505) and labour and material payment bond (506) forms in fillable format, or confirm the web versions are the ones to be used.",
+   "kind": "missing",
+   "trade": "Bid forms / bonding",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "Bid Bond (form PWGSC-TPSGC 504)",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 76,
+     "quote": "https://www.canada.ca/content/dam/pspc-spac/documents/national-security-defence/di-afr-eng.pdf",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 4,
+   "title": "Escort costs after normal hours are the contractor's, with no rate or hours stated",
+   "detail": "The security section says personnel must be escorted in all areas after normal working hours at the contractor's cost, and that cancellation charges apply on short notice. No hourly rate, hours or expected escort count is given.",
+   "question": "State the security officer escort rate, the normal working hours and the expected number of after-hours escort hours, so the cost can be priced.",
+   "kind": "missing",
+   "trade": "Security / general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "Personnel must be escorted in all areas after normal working hours. Contractor to bear associated costs.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 4,
+   "title": "Six-year completed operations liability cover is required, with no cost or limits stated",
+   "detail": "The insurance terms require products and completed operations coverage on the general liability policy for six years after substantial performance. The certificate limits for that cover are not stated, and the cost of the extended period is not addressed in the bid.",
+   "question": "Confirm the completed operations limits and the premium treatment for the six-year period, and whether it is included in the bid or a separate item.",
+   "kind": "missing",
+   "trade": "Insurance",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 62,
+     "quote": "The Contractor must be responsible to provide and maintain coverage for Products/Completed Operations hazards on its Commercial General Liability insurance policy, for a period of six (6) years beyond the date of the Certificate of Substantial Performance.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 4,
+   "title": "Late-completion damages: no daily rate or basis for Canada's costs is stated",
+   "detail": "The contract makes the contractor pay Canada's costs for late completion, including staff salaries and the cost of not being able to use the works, but no daily rate, cap or estimate of those costs is given. The bidder cannot price the risk.",
+   "question": "State a daily rate or cap for late-completion damages, or the basis Canada will use for its costs, so the exposure can be priced.",
+   "kind": "missing",
+   "trade": "Contract risk",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 43,
+     "quote": "If the Contractor does not complete the Work by the day fixed for its completion but completes it thereafter, the Contractor shall pay Canada an amount equal to the aggregate of",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 4,
+   "title": "Asphalt price adjustment needs tonnage, but no asphalt quantities are given",
+   "detail": "The asphalt price adjustment is calculated on the quantity of asphalt cement in tons, and the adjustment is paid monthly. The package gives no asphalt tonnage or job mix, so a bidder cannot estimate the exposure to the index or the risk over the 58 weeks.",
+   "question": "Provide the estimated asphalt cement tonnage by month or by segment, and the job mix to be used, so the adjustment can be estimated.",
+   "kind": "missing",
+   "trade": "Paving / estimating",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 63,
+     "quote": "PA = (IM - 1.05 IB) x quantity of asphalt cement in tons",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 4,
+   "title": "Utility locates and verification of existing services are placed on the contractor with no cost or method stated",
+   "detail": "The civil notes require the contractor to verify the locations and elevations of existing services before construction. The package says the size, depth and location of existing utilities are not guaranteed. It does not say who pays for private locates, or whether test pits are included.",
+   "question": "Confirm who arranges and pays for the locates and verification of existing services, and whether the test pit allowance covers this work.",
+   "kind": "unclear",
+   "trade": "Utilities / investigation",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "CONTRACTOR TO VERIFY LOCATIONS AND ELEVATIONS OF EXISTING SERVICES PRIOR TO ANY CONSTRUCTION.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 4,
+   "title": "Subsurface claim wording conflicts: no claim for ground variation on the civil notes, entitlement for changed conditions under GC6.2",
+   "detail": "The civil notes say the contractor shall not make any claim for extra cost due to ground conditions varying from those anticipated. The General Conditions give the contractor a claim for substantially different subsurface conditions, with notice in 10 days and a written claim after substantial performance.",
+   "question": "Confirm whether the General Conditions GC6.2 claim for changed subsurface conditions applies, or whether the civil wording excludes all ground claims.",
+   "kind": "conflict",
+   "trade": "Contract risk / subsurface",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "THE CONTRACTOR SHALL NOT MAKE ANY CLAIM FOR ANY EXTRA COST DUE TO ANY SUCH GROUND CONDITIONS VARYING FROM THOSE ANTICIPATED BY THE CONTRACTOR.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 45,
+     "quote": "If, during the performance of the Work, the Contractor encounters subsurface conditions that are substantially different",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 4,
+   "title": "Known contamination exceedances: unclear whether they are contaminated site conditions the contractor can claim",
+   "detail": "The soil report records CCME and excess soil exceedances, including arsenic, thallium, F2 hydrocarbons and SAR in some samples. The General Conditions give the contractor a claim for contaminated site conditions it was not aware of. The package does not say whether these known exceedances are excluded from that claim.",
+   "question": "Confirm whether the known exceedances in the soil report are excluded from the contaminated site condition claim under GC4.4, and who pays for management and disposal of the excess soil.",
+   "kind": "unclear",
+   "trade": "Environmental / excess soil",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "If the Contractor encounters a contaminated site condition of which the Contractor is not aware",
+     "state": "other page"
+    },
+    {
+     "file": 2,
+     "page": 184,
+     "quote": "BH25-5(0.8m-1.4m) Arsenic 12.5 12",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 4,
+   "title": "Notice periods for delay and claims differ across the General Conditions",
+   "detail": "The contractor must give notice of a changed subsurface condition within 10 days, of neglect or delay within ten working days, and of a dispute within 15 working days. The periods are not aligned, and a missed notice removes the claim.",
+   "question": "Confirm the notice periods for each type of claim, and whether the 10-day and ten-working-day notices run from the same trigger.",
+   "kind": "unclear",
+   "trade": "Contract administration",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 45,
+     "quote": "shall within 10 days of the date the changed subsurface conditions were encountered",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 49,
+     "quote": "within ten working days of the date the neglect or delay first occurred",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 53,
+     "quote": "within 15 working days after receipt of the decision or direction",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 4,
+   "title": "Template clauses marked not used or aimed at other trades remain in the ITT",
+   "detail": "The ITT contains clauses that are marked not used or are not relevant to this buried watermain work, including the floating plant registry for dredges and the elevator maintenance requirement. A bidder cannot tell whether any of these carry scope or cost.",
+   "question": "Confirm that the floating plant (GI06), elevator maintenance (SC05), limitation of liability (SC02) and other 'Not Used' or template clauses have no scope or cost for this contract.",
+   "kind": "unclear",
+   "trade": "Bid documents",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 63,
+     "quote": "ELEVATOR MAINTENANCE REQUIREMENT Not Used",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "Dredges or other floating plant to be used in the performance of the Work must be on",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 4,
+   "title": "Bid security may be submitted electronically (E-bond) or on paper, and the choice affects the bid",
+   "detail": "The bidder must choose electronic bond or paper security. Electronic bonds must be verifiable and paper security must reach the named office by closing time. The package does not say whether the bidder's choice affects the evaluation or the security amount.",
+   "question": "Confirm whether the bidder's choice between electronic and paper bid security changes any evaluation or the amount required, and where paper security must be delivered.",
+   "kind": "unclear",
+   "trade": "Bonding / bid security",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "Submit bid security in electronic format, in accordance with subsection 9 below",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 4,
+   "title": "Progress payment holdback is 95% or 90%, depending on whether a labour and material bond is furnished",
+   "detail": "Progress payments are 95% of the certified value if a labour and material payment bond is furnished and 90% if not. The package does not say whether the bond is required, so the cash flow cannot be set.",
+   "question": "Confirm whether a labour and material payment bond is required, or whether the 90% holdback basis applies to this contract.",
+   "kind": "unclear",
+   "trade": "Payment / bonding",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 40,
+     "quote": "95 percent of the value that is indicated in Canada's progress report if a labour and material payment bond has been furnished by the Contractor",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 4,
+   "title": "Freezing and wet bedding conditions stop underground pipe work, with no winter allowance in the schedule",
+   "detail": "The plumbing spec says underground piping must not be installed when the bedding is wet or frozen. The schedule is 58 weeks from notification, and the package does not state any winter working allowance or seasonal restriction for trenching and backfill.",
+   "question": "Confirm whether the schedule of 58 weeks includes winter, and whether any seasonal restriction applies to trenching, backfilling and paving.",
+   "kind": "unclear",
+   "trade": "Schedule / winter work",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 85,
+     "quote": "Do not install underground piping when bedding is wet or frozen.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 68,
+     "quote": "The Contractor must perform and complete the Work within 58 weeks from the date of notification of acceptance of the offer.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 4,
+   "title": "Geotechnical report is in the tender appendix, but the General Conditions do not warrant it",
+   "detail": "The geotechnical report is listed as Appendix A to the specification, but the General Conditions say Canada does not warrant the content of a subsurface report that does not form part of the tender and contract documents. The package does not state whether the report forms part of the contract.",
+   "question": "Confirm whether the geotechnical report, the soil characterization report and the hydrogeology memo form part of the contract documents, and whether Canada warrants their content.",
+   "kind": "unclear",
+   "trade": "Investigation / contract",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "Appendix A Geotechnical Investigation Report",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 46,
+     "quote": "Canada does not warrant the content expressed in any subsurface report available for the perusal of the Contractor that does not form part of the tender and contract documents.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 5,
+   "title": "Fire protection during watermain shutdowns: alternative measures not defined",
+   "detail": "The fire safety section forbids shutting off fire protection without authorization and says alternative measures will be prescribed when equipment is shut down. No hydrant or sprinkler outage plan, alternative supply, or fire watch is given for the shutdowns.",
+   "question": "State which hydrants and fire connections must stay in service during each shutdown, the alternative measures NRC requires, and who provides and pays for them.",
+   "kind": "missing",
+   "trade": "Fire protection / general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "When any fire protection equipment is temporarily shut down, alternative measures as prescribed by the departmental representative shall be taken",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 5,
+   "title": "Shutdown durations and the number of outages allowed are not stated",
+   "detail": "The work restrictions require 72 hours' notice for interruptions and say to keep them to a minimum. No maximum outage duration, number of shutdowns, or notice period for building water and fire supply is given.",
+   "question": "State the maximum duration of each water outage, the number of shutdowns allowed for each building and the notice NRC requires for each.",
+   "kind": "missing",
+   "trade": "Watermain / utilities",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "give Departmental Representative 72 hours of notice for necessary interruption of mechanical or electrical",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 5,
+   "title": "Building water services: reconnection and temporary supply during the works are not defined",
+   "detail": "The servicing sheet says to terminate the building water service one metre outside the wall, and to reconnect the water services with a coupling. No temporary supply, outage length, or building water pressure restriction is given for the buildings served.",
+   "question": "Confirm the building water service locations, whether a temporary supply is needed during the reconnection, and the maximum outage each building can accept.",
+   "kind": "missing",
+   "trade": "Plumbing / watermain",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 16,
+     "quote": "RECONNECT WATER SERVICES",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "turn": 5,
+   "title": "Hydrant schedule: which hydrants are removed and which stay in service is not listed",
+   "detail": "The removals legend shows a symbol for removing existing hydrants, and the civil sheets show proposed hydrant flanges. No schedule lists the existing hydrants, their status, or the replacement hydrant count.",
+   "question": "Provide a schedule of existing hydrants showing which remain in service, which are removed, and which are replaced, with the replacement count.",
+   "kind": "missing",
+   "trade": "Watermain / hydrants",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "REMOVE EXISTING HYDRANT",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "turn": 5,
+   "title": "Existing valves: condition, exercising and repair of valves that fail are not addressed",
+   "detail": "The civil notes require valves to operate per OPSS.MUNI 441 and open counter-clockwise. Nothing says that existing valves are to be exercised before use, what condition they are in, or who repairs or replaces a valve that will not operate.",
+   "question": "Confirm whether existing valves are to be exercised and inspected before the work, and who repairs or replaces a valve that fails.",
+   "kind": "unclear",
+   "trade": "Watermain / valves",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "VALVES TO OPERATE IN ACCORDANCE WITH OPSS.MUNI 441. ALL VALVES SHALL OPEN BY OPERATING IN A COUNTER CLOCKWISE DIRECTION.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "turn": 5,
+   "title": "Existing main condition: the Stantec risk and rehabilitation report is cited but not provided",
+   "detail": "The geotechnical report says the existing watermain has leaks and failures, and that the rehabilitation options come from a Stantec report. That report is not in the package, so the condition, leak history and priority of each main cannot be checked.",
+   "question": "Provide the Stantec South Campus Water Main Risk and Rehabilitation Plan and any leak or break history for the existing mains.",
+   "kind": "missing",
+   "trade": "Watermain / investigation",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 96,
+     "quote": "“South Campus Water Main Risk and Rehabilitation Plan”, dated February 27, 2025",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "turn": 5,
+   "title": "Tunnel network operational infrastructure: service, access and outage restrictions not stated",
+   "detail": "The geotechnical report says the watermain runs parallel to the tunnel network, which contains operational infrastructure. No tunnel access arrangement, service outage limits, or required occupant controls during the work are given.",
+   "question": "State the tunnel services that must stay in operation, the access NRC will give during work near the tunnel, and any limits on vibration, dust or entry.",
+   "kind": "missing",
+   "trade": "Tunnel / operations",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 96,
+     "quote": "The watermain also runs parallel with the NRC Canada tunnel network which contains operational infrastructure.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "turn": 5,
+   "title": "Sanitary and storm flows in the trench: bypass pumping and sewer shutdowns are not planned",
+   "detail": "The CCTV schedule covers a combined sewer length of 450 m along the works. No bypass, sewer shutdown, flow monitoring or plugging method is given for sewers crossed or uncovered by the trench.",
+   "question": "State whether sewer flows must be bypassed or plugged during the work, who arranges any bypass pumping, and what flows must be carried.",
+   "kind": "missing",
+   "trade": "Sewers / bypass",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 22,
+     "quote": "450m - Pipe Section - Combined Sewer",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "turn": 5,
+   "title": "Stockpile areas are to be designated by NRC, but none are shown on the drawings",
+   "detail": "The civil notes say to stockpile materials in areas designated by the NRC representative. The drawings show no stockpile, laydown or spoil area, and the excess soil and materials volumes are not given.",
+   "question": "Identify the stockpile and laydown areas NRC will allow, their size and surfacing, and whether the designation is made before award.",
+   "kind": "missing",
+   "trade": "Site logistics",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "STOCKPILE MATERIALS IN AREAS DESIGNATED BY NRC REPRESENTATIVE.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "turn": 5,
+   "title": "Site office, trailers, parking and compound are not located",
+   "detail": "The construction facilities section requires a site plan showing the fenced area, trailers and access, but the package contains no such plan. Parking is allowed only where directed, and no parking or compound location is shown.",
+   "question": "Identify the location and size of the contractor's compound, site office and trailers, and the parking areas NRC will allow.",
+   "kind": "missing",
+   "trade": "Site logistics",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 36,
+     "quote": "Parking will be permitted on site where directed by Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "turn": 5,
+   "title": "Temporary power for pumps, heat and work lighting is not addressed",
+   "detail": "Section 01 51 00 provides for temporary lighting and water but says nothing about temporary electrical power. Dewatering pumps, lighting, and any heating or ventilation for tunnel work will need a power source.",
+   "question": "State where temporary power is available, its capacity, and who supplies, connects and pays for it.",
+   "kind": "missing",
+   "trade": "Temporary services / electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 34,
+     "quote": "Provide and maintain temporary lighting throughout Project.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "turn": 5,
+   "title": "Ownership and storage of salvaged existing materials is not stated",
+   "detail": "The demolition section says demolished items become the contractor's property, except items to be reused or salvaged. The removals sheets call for salvaged pavers, the streetlight, fencing and site features, and the removal section asks for salvaged items to be delivered to NRC, but no list or storage location is given.",
+   "question": "Confirm which existing materials (pipe, valves, hydrants, fittings, pavers, fencing, site features) are NRC property to be delivered, where they are to be delivered, and which become the contractor's.",
+   "kind": "conflict",
+   "trade": "Demolition / salvage",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 77,
+     "quote": "Demolished items become Contractor's property and will be removed from Project site",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 37,
+     "quote": "Store materials resulting from demolition activities that are salvageable.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "turn": 5,
+   "title": "Site furniture and landscape features to be salvaged, with no storage location given",
+   "detail": "The removals sheet calls for the removal and salvage of landscape features such as tables, garbage cans and benches. No storage location, reinstatement location or condition record is provided for these items.",
+   "question": "Identify where salvaged landscape features are stored, who protects them and where they are reinstated, and whether any are to be returned to NRC.",
+   "kind": "missing",
+   "trade": "Landscape / site features",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "REMOVE AND SALVAGE ALL LANDSCAPING FEATURES (TABLES, GARBAGE CANS, BENCHES, ETC.)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "turn": 5,
+   "title": "River rock to be removed, salvaged and reinstated, with no storage location or quantity",
+   "detail": "The servicing sheet says the contractor is to remove, salvage and reinstate the river rock as needed. The quantity of rock, the storage location and the reinstatement depth are not given.",
+   "question": "Give the area and depth of river rock affected, where it is stored during the works, and the make-up material if any is lost.",
+   "kind": "missing",
+   "trade": "Landscape",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 16,
+     "quote": "CONTRACTOR TO REMOVE, SALVAGE AND REINSTATE RIVER ROCK AS REQUIRED",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "turn": 5,
+   "title": "Sediment in existing structures: cleaning and invert measurement not assigned",
+   "detail": "The existing catch basin note says the invert cannot be measured because of sediment in the structure. No note says who cleans the sediment, disposes of it, or measures the invert before tie-ins.",
+   "question": "Confirm who cleans and disposes of sediment in existing structures, and who measures the inverts needed for the tie-ins.",
+   "kind": "missing",
+   "trade": "Sewers / structures",
+   "evidence": [
+    {
+     "file": 6,
+     "page": 1,
+     "quote": "UNABLE TO MEASURE INVERT DUE TO SEDIMENT IN THE STRUCTURE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "turn": 5,
+   "title": "Detour roads for traffic are required 'as indicated' but none are indicated",
+   "detail": "The traffic section requires gravelled detours or temporary roads as indicated, to pass traffic around restricted areas. No detour, temporary road, or lane closure plan is shown on the drawings.",
+   "question": "Issue the detour and temporary road plan, the lane closure sequence, and the road widths, or confirm whether any detours are required.",
+   "kind": "missing",
+   "trade": "Traffic / temporary roads",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 40,
+     "quote": "Provide gravelled detours or temporary roads as indicated, to facilitate passage of traffic around restricted construction area:",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "turn": 5,
+   "title": "Building entrances and loading access during the works: protection and routes not drawn",
+   "detail": "Specifications require protective enclosures over building entrances and exits and access for personnel and vehicles to the buildings. The drawings show no protected routes, entrances or loading access, so the effect on building operations cannot be planned.",
+   "question": "Identify the building entrances, loading docks and emergency exits that must stay open, and the protection or route required for each.",
+   "kind": "missing",
+   "trade": "Access / site protection",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 42,
+     "quote": "Provide temporary protective enclosures over building entrances and exits to protect pedestrians.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "turn": 5,
+   "title": "Fence removal, salvage and reinstatement: type, length and gate locations not given",
+   "detail": "The civil sheet calls for the existing fence to be removed, salvaged and reinstated. No fence type, length, post detail, or gate position is given, and the condition of the fence is not recorded.",
+   "question": "Provide the fence type, length and gate positions to be salvaged and reinstated, and the condition record before removal.",
+   "kind": "missing",
+   "trade": "Fencing / site",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 9,
+     "quote": "FENCE TO BE REMOVED, SALVAGED AND REINSTATED.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "turn": 5,
+   "title": "Tunnel access and vent openings must stay open, with no route or access rule given",
+   "detail": "The removals and servicing sheets repeatedly show tunnel access and vent openings within the work zone. The package does not say whether NRC access to these openings must be maintained during the works, or what protection or routes are required.",
+   "question": "Confirm which tunnel access and vent openings must remain open for NRC access during construction, and the protection and route to be kept clear.",
+   "kind": "missing",
+   "trade": "Tunnel / access",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "TUNNEL ACCESS/VENT",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "turn": 5,
+   "title": "Specialist trades required by the drawings are not consolidated, with no qualifications given",
+   "detail": "The civil notes require a qualified tree care specialist for pruning, a professional engineer's stability assessment before excavation along the tunnel wall, and a reputable third-party pre-construction inspection firm. None of these is listed in the bid requirements or the scope of work.",
+   "question": "Confirm the specialist trades the contractor must engage (arborist, professional engineer, pre-construction inspection firm, geotechnical and hydrogeology support) and their qualification requirements, and who pays each.",
+   "kind": "missing",
+   "trade": "Specialist services",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "ALL TREE MAINTENANCE AND PRUNING SHOULD BE CARRIED OUT BY A QUALIFIED TREE CARE SPECIALIST",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "THE CONTRACTOR IS TO SUPPLY THE SERVICES OF A REPUTABLE THIRD PARTY FIRM EXPERIENCED IN PRE-CONSTRUCTION INSPECTIONS.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "turn": 5,
+   "title": "Registered land surveyor and licensed structural engineer are required but not identified",
+   "detail": "The survey section requires a registered land surveyor licensed at the place of the work to prepare the final survey. The construction section requires a structural engineer licensed at the place of the work for any change to existing structural elements. The package does not say which parties NRC expects the contractor to engage.",
+   "question": "Confirm whether the surveyor and structural engineer are contractor-engaged or NRC-engaged, and whether their fees are in the bid.",
+   "kind": "unclear",
+   "trade": "Survey / structural engineering",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 55,
+     "quote": "Surveyor Qualifications: Registered land surveyor, licensed to practice at the Place of the Work.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 57,
+     "quote": "Licensed Professionals: Engage a structural engineer licensed at the Place of the Work",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "turn": 5,
+   "title": "Tunnel DCW isolations: timing and means of service isolation to be coordinated on site, with no outage plan",
+   "detail": "The mechanical sheet says the timing and means of required service isolations for the in-tunnel DCW piping are to be coordinated on site with NRC. The package gives no isolation sequence, maximum outage or NRC operator responsibility.",
+   "question": "Confirm the isolation sequence for the in-tunnel DCW piping, the maximum outage allowed, and whether NRC operations staff perform the valve operations.",
+   "kind": "missing",
+   "trade": "Mechanical / tunnel",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 2,
+     "quote": "COORDINATE TIMING AND MEANS OF REQUIRED SERVICE ISOLATIONS ON SITE WITH NRC DEPARTMENTAL REPRESENTATIVE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "turn": 5,
+   "title": "Existing tunnel penetrations: condition and whether they are to be re-cored or kept are not recorded",
+   "detail": "The mechanical sheets show photographs of the existing east and west tunnel penetrations, with no condition assessment and no statement of which penetrations are reused and which are re-cored or sealed.",
+   "question": "Provide a condition assessment of the existing tunnel penetrations and confirm which are reused, re-cored, or sealed.",
+   "kind": "unclear",
+   "trade": "Mechanical / tunnel",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 2,
+     "quote": "EXISTING EAST TUNNEL PENETRATION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "turn": 5,
+   "title": "Existing high-level piping is described as in good condition, but no inspection record is given",
+   "detail": "The mechanical sheet describes the existing high-level DCW piping that stays in service as in good condition. No inspection, test or thickness record supports that statement, and the piping must stay in service during the work.",
+   "question": "Provide the inspection or test record for the high-level DCW piping that stays in service, or confirm that the contractor is to inspect it before the work.",
+   "kind": "unclear",
+   "trade": "Mechanical / existing condition",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 4,
+     "quote": "HIGH LEVEL PIPING IN GOOD CONDITION",
+     "state": "picture only"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2680 @@
+{
+ "model": "claude-haiku-5-5",
+ "files": [
+  "26-58148_Annex Ai_Drawings_U66 HVAC Upgrades_EN.pdf",
+  "26-58148_Annex Aii_Specifications_U66 HVAC Upgrades_EN.pdf",
+  "26-58148_ITT_U66 HVAC Upgrades_EN_Final.pdf",
+  "26-58148_NPP_U66 HVAC Upgrades_EN.pdf"
+ ],
+ "cost_usd": 1.2821,
+ "seconds": 759,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Frame sized for 16 kN of new equipment; ERU schedule shows 1458 kg",
+   "detail": "S-001 designs the frame for a 16 kN equipment outline and calls it the NEW AHU frame. The only scheduled unit that appears to sit on it is 66ERV01 at 1458 kg (about 14.3 kN), and the schedule has no AHU weight.",
+   "question": "Which unit does the S-001 frame carry, what is its operating weight including base frame, filters and water, and is 16 kN the design load bidders should price against?",
+   "kind": "conflict",
+   "trade": "Structural steel / mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "OUTLINE OF NEW EQUIPMENT. WEIGHT = 16 kN",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "1458",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "ERV location: lower roof, upper roof, or first floor?",
+   "detail": "The cover key plan places the new ERV on the lower roof and separately labels an upper roof unit replacement. Detail A01/1 is titled as a first floor location, while S-001 puts the frame on the roof of the 1978 addition.",
+   "question": "Confirm the roof and exact location of 66ERV01, the location of the upper roof unit replacement, and whether the title NEW ERV LOCATION (1ST FLOOR) on A01/1 is an error.",
+   "kind": "conflict",
+   "trade": "Mechanical / structural / roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "LOWER ROOF.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "UPPER ROOF UNIT REPLACEMENT",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "ERV LOCATION (1ST FLOOR)",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "ROOF OF THE 1978 ADDITION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Supply fan support: Room 029 ceiling or roof slab?",
+   "detail": "The architectural note says the new fan units hang from the ceiling, while the mechanical note says they hang from the roof slab. S-001 designs only the ERV frame, so no support design is shown for the three supply fans (137.9 kg each).",
+   "question": "From which structure are the supply fans hung, who designs and supplies the hangers and any added steel, and is any structural support for the fans included in the structural scope?",
+   "kind": "conflict",
+   "trade": "Mechanical / structural",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "NEW FAN UNITS SUSPENDED FROM THE CEILING. REFER TO MECHANICAL.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "SUSPEND FANS FROM THE ROOF SLAB USING FLEXIBLE CONNECTIONS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "No schedule for the replacement AHU; ERU and fans listed instead",
+   "detail": "The cover sheet calls Room 029 the location of the new AHU, and A01 demolishes 66AHU04. The mechanical schedule lists supply fans, one ERU and one exhaust fan, with no air handling unit showing casing, coil, filters, dimensions or weight.",
+   "question": "Provide the schedule and data for the new air handling unit that replaces 66AHU04, or confirm which listed units make up the replacement.",
+   "kind": "missing",
+   "trade": "Mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "ROOM 029 LOCATION OF NEW AHU",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "66SAF04, 66SAF05, 66SAF06",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Exhaust fan 66XAF128 has no size or FLA in the schedule",
+   "detail": "The schedule gives airflow, static pressure, voltage, HP and weight (610 kg) for 66XAF128 but no size row and no full-load amps. The fan reuses an existing roof curb, so the footprint and curb fit cannot be checked.",
+   "question": "Provide the overall dimensions and full-load amps for fan 66XAF128, and the existing curb and duct connection dimensions it must fit.",
+   "kind": "missing",
+   "trade": "Mechanical / roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "USF-36",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "INSTALL NEW FAN ON EXISTING ROOF CURB",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Exhaust fan disconnect: NEMA 3R in schedule, NEMA 4X on plan",
+   "detail": "The fan schedule remark calls for a NEMA-3R disconnect for 66XAF128, but the electrical callout for the same fan says NEMA 4X, and note 8 says NEMA TYPE 3R.",
+   "question": "Which enclosure rating applies to the 66XAF128 disconnect, NEMA 3R or NEMA 4X?",
+   "kind": "conflict",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "TOP-HORIZONTAL DISCHARGE, C/W NEMA-3R DISCONNECT SWITCH",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "60A, 600V, 3 POLE, NEMA 4X",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "(NEMA TYPE 3R) MOUNTED ON UNISTRUT SUPPORT",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Drawings call for NEMA 3R disconnects; spec requires Type 4X",
+   "detail": "Section 26 24 01 requires heavy-duty 600V Type 4X disconnects. The E02 drawings show NEMA 3R for the supply fan disconnects and for the ERV disconnect in note 6.",
+   "question": "Confirm the enclosure rating for the supply fan and ERV disconnects: NEMA 3R as drawn or Type 4X as specified.",
+   "kind": "conflict",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 160,
+     "quote": "Heavy-Duty, 600V, Type 4X",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "NEMA 3R",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Equipment voltage is 575 V on drawings but 600 V in the feeder schedule",
+   "detail": "The mechanical schedule and E02 give 575 V for the ERU and exhaust fan, while the feeder schedule lists 600 V for both 66ERV01 and 66XAF128. Breaker and cable selection depends on this.",
+   "question": "Confirm the nominal voltage for the 66ERV01 and 66XAF128 feeders, breakers and disconnects: 575 V or 600 V.",
+   "kind": "conflict",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "15A,575V,3φ",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "FEEDER SCHEDULE (COPPER)",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "575/3/60",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "ERV VFD supply: mechanical per E02, Division 26 per spec",
+   "detail": "Note 6 on E02 says the 66ERV01 VFD is supplied by mechanical and wired by electrical. Section 26 29 23 says the drive manufacturer supplies the drive, and E01 note 1 has Division 26 providing a VFD.",
+   "question": "Who buys, mounts and commissions the 66ERV01 VFD and bypass, and is it in the Division 26 VFD scope?",
+   "kind": "conflict",
+   "trade": "Electrical / mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "VFD (66ERV01) SUPPLIED BY MECHANICAL, WIRED BY ELECTRICAL",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 165,
+     "quote": "The drive manufacturer shall supply the drive and all necessary controls as herein specified.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "DIVISION 26 TO PROVIDE VFD - 575V,3HP,3.9A",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "BAS note calls the exhaust fan 66EXH128, not 66XAF128",
+   "detail": "The BAS sequence starts exhaust fan 66EXH128, but every other drawing and the VFD callout use 66XAF128.",
+   "question": "Confirm the exhaust fan tag is 66XAF128 and that the BAS sequence applies to that fan.",
+   "kind": "conflict",
+   "trade": "Controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "BAS SHALL START EXHAUST FAN 66EXH128 AT MINIMUM SPEED",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "VFD+REACTOR FOR 66XAF128",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Hot water piping: removed in demolition but insulated as existing",
+   "detail": "The demolition notes remove the hot water supply and return back to main and cap, yet the new-work notes say to insulate the existing hot water piping. The BAS sequence also relies on existing unit heaters, and no heat source for the new supply air is identified.",
+   "question": "Are the hot water supply and return serving 66AHU04 removed and capped, or retained and insulated? What supplies winter heating to the new supply fans and ERV?",
+   "kind": "conflict",
+   "trade": "Mechanical / plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "REMOVE HOT WATER HEATING SUPPLY AND RETURN PIPING BACK TO MAIN AND CAP.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "INSULATE EXISTING HOT WATER PIPING AS PER SPECS.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "BAS SHALL START EXISTING UNIT HEATERS.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Supply duct insulation: notes say both no insulation and insulate",
+   "detail": "Note 3 says no insulation is required for supply ductwork, while note 8 says to insulate supply ductwork as per spec. The spec's duct insulation schedule lists insulation for intake plenum and fresh air ducts only.",
+   "question": "Which supply ductwork is insulated, and to what thickness and vapour barrier?",
+   "kind": "conflict",
+   "trade": "Mechanical (insulation)",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "NO INSULATION REQUIRED FOR SUPPLY DUCTWORK.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "INSULATE SUPPLY DUCTWORK AS PER SPEC.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "HSS post fill: spray polyethylene foam or expanding polyurethane",
+   "detail": "A01 note 18 calls for spray polyethylene foam to fill the HSS posts, while S-001 design note 15 calls for expanding polyurethane insulation.",
+   "question": "Which foam product fills the HSS posts, and which applies at the holes drilled for blowing insulation?",
+   "kind": "conflict",
+   "trade": "Structural steel / insulation",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "FILL IN HSS POST FULL CAVITY WITH SPRAY POLYETHYLENE FOAM.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "FILL ALL HSS POST WITH EXPANDING POLYURETHANE INSULATION.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Existing roof build-up described two different ways",
+   "detail": "A01 lists 2-ply modified bituminous, 75 mm rigid, roofing membrane and metal deck with 89 mm Insulpave. S-001 lists 50 mm crushed stone, 75 mm rigid, 13 mm membrane and 89 mm asphalt-based insulation. The roof build-up determines removal and reinstatement work at the post penetrations.",
+   "question": "Confirm the existing roof build-up at the HSS post locations, including whether there is crushed stone ballast and a 2-ply modified bitumen membrane.",
+   "kind": "conflict",
+   "trade": "Roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "(E) 2 PLY MODIFIED BITUMINOUS",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "(E) METAL DECK WITH 89 MM INSULPAVE",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "50mm CRUSHED STONE",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "89mm ASPHALT BASED INSULATION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Roof Insulpave is ACM but was not sampled or quantified",
+   "detail": "A01 says the roof deck Insulpave is asbestos-containing, and S-001 requires roofing removed down to the beams at the post openings. The designated substance survey sampled only AHU #4 and Room 029 materials, so the roof material has no sample results or quantity.",
+   "question": "Provide sampling results or quantity for the roof Insulpave, state whether its removal at the HSS post openings is in the Contractor's scope, and identify who pays for the abatement.",
+   "kind": "missing",
+   "trade": "Abatement / roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "NSULPAVE IS ACM. FOLLOW ABATEMENT PROCEDURES.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "REMOVE EXISTING ROOFING MATERIAL DOWN TO TOP OF EXISTING BEAMS",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 246,
+     "quote": "Table 1 below presents the findings of bulk asbestos material samples collected from and applicable to the project areas",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Asbestos abatement: who performs it and under which section",
+   "detail": "Section 26 05 05 says hazardous substances will be removed by the Departmental Representative under a separate contract, but the abatement specifications are written for the Contractor. M01 says the hot water insulation is removed by an abatement subcontractor. The survey reports about 8 m² of friable AHU insulation in good condition plus under 1 m² in poor condition, which falls under the high-risk section.",
+   "question": "Who performs the asbestos removal for AHU #4, the Room 029 elbows and the roof material, the Contractor or a separate NRC contract? Which abatement section applies to each material?",
+   "kind": "conflict",
+   "trade": "Abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 145,
+     "quote": "Hazardous substances will be removed by Departmental Representative under a separate contract or as a change to Work.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 94,
+     "quote": "Comply with requirements of this Section when performing the following work:",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "BY ABATEMENT SUBCONTRACTOR",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 247,
+     "quote": "Approximately eight (8) square metres of this",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Duct smoke detector removed; no replacement or fire alarm scope shown",
+   "detail": "E02 note 2 removes the duct smoke detector in 66AHU04 and requires a fire alarm verification. No new duct smoke detector is shown for the new supply fans or ERV, and fire alarm Section 28 31 00 is referenced but not in the package.",
+   "question": "Do the new supply fans and ERV need duct smoke detectors and fire alarm connections? Provide Section 28 31 00 and state who performs the fire alarm verification.",
+   "kind": "missing",
+   "trade": "Fire alarm",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "CARRYOUT A FIRE ALARM VERIFICATION AFTER THE REMOVAL OF DUCT SMOKE DETECTOR",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 151,
+     "quote": "For fire alarm wiring refer to Section 28 31 00.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "ERV integral receptacle and lights: supply not scheduled",
+   "detail": "E02 notes 4 and 5 say the ERV receptacle and lights are supplied by mechanical and wired by electrical. The ERU schedule remarks do not list them, so the supply and quantity are unclear.",
+   "question": "Confirm who supplies the ERV integral receptacle and lights, with their voltage and part numbers, since the ERU schedule does not list them.",
+   "kind": "missing",
+   "trade": "Electrical / mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "(SUPPLIED BY MECHANICAL) INTEGRAL TO THE ERV",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "C/W BACNET CONTROLLER AND RESTRAINED SPRING ISOLATORS.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Motorized dampers and DP sensor have no power or control circuits",
+   "detail": "M01 calls for three motorized dampers with end switches and a differential pressure sensor, but the electrical drawings show no circuits for them. Section 23 33 15 says the damper actuator is supplied by the BAS subcontractor, and wiring responsibility is not stated.",
+   "question": "Who supplies and wires power and end-switch circuits for the 660x660 motorized dampers and the differential pressure sensor, and is it in the electrical scope?",
+   "kind": "missing",
+   "trade": "Controls / electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "MOTORIZED DAMPER WITH END SWITCH",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "PROVIDE DIFFERENTIAL PRESSURE SENSOR TO MONITOR PRESSURE DIFFERENCE",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 241,
+     "quote": "Operator: electronic actuator supplied by BAS sub-contractor.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "No controls specification or points list; BAS sub named",
+   "detail": "M01 states that all BAS work will be performed by Airtron and gives a named contact. The contents list has no Division 25 controls section, and no points list or sequence specification is included.",
+   "question": "Provide the Division 25 controls specification and points list, and confirm the BAS scope to be carried in the general contract.",
+   "kind": "missing",
+   "trade": "Controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "ALL BAS WORK SHALL BE PERFORMED BY AIRTRON",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "Section 26 29 23 Variable-Frequency Drive",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Mechanical specification sections for fans, ERU and grilles not issued",
+   "detail": "Section 23 05 00 requires submittals for the energy recovery unit, fans, grilles and insulation, but no specification sections for fans, ERU, air outlets or grilles appear in the contents or package.",
+   "question": "Issue specification sections for the supply fans, exhaust fan, energy recovery unit, grilles and filter boxes, or confirm the requirements for them.",
+   "kind": "missing",
+   "trade": "Mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 200,
+     "quote": "Energy Recovery Unit, Fans, Grilles, Insulation, Dampers, and Flexible Connections",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "Section 23 33 15 Dampers - Operating",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Wall painting: exterior masonry and ceiling scope unclear",
+   "detail": "A01 says the entire perimeter brick walls receive paint, referring to the specs. The repainting section covers only interior surfaces (clay masonry and galvanized metal), and A01 also notes peeling ceiling paint in Room 029 that the section does not name.",
+   "question": "Is the exterior face of the perimeter brick walls painted under this contract? Are Room 029 ceilings and the other wall finishes in scope, and with which colours and systems?",
+   "kind": "conflict",
+   "trade": "Painting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "ENTIRE MASONRY PERIMETER BRICK WALLS TO RECEIVE PAINT. REFER TO SPECIFICATIONS.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "WALL AND CEILING PAINT IS PEELING THROUGHOUT.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 134,
+     "quote": "Repaint the following interior surfaces using the designated MPI repainting system:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Seasonal verification period conflicts with March 31, 2027 completion",
+   "detail": "Section 01 91 31 requires a 6-month commissioning period for seasonal verification. The Bid and Acceptance Form requires completion before March 31, 2027.",
+   "question": "Does seasonal performance verification fall inside the March 31, 2027 completion date? If it falls after, say how it is to be scheduled and priced.",
+   "kind": "conflict",
+   "trade": "Commissioning / general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 192,
+     "quote": "6 months in Cx schedule for verification of performance in all seasons and wear conditions.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 56,
+     "quote": "The Contractor must perform and complete the Work before March 31, 2027.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Security clearance level not stated; SRCL left blank",
+   "detail": "SC01 says a security requirement applies through the SRCL, but it does not name a screening level. The Annex B form has the screening level field blank, so bidders cannot tell whether personnel need reliability status, secret or site access only.",
+   "question": "State the personnel screening level required for the work, and confirm whether the blank SRCL in Annex B is to be completed for bidders.",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 53,
+     "quote": "OPTION 1",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 63,
+     "quote": "10. a) Personnel security screening level required / Niveau de contrôle de la sécurité du personnel requis",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 1,
+   "title": "Insurance limits for Wrap-Up liability are TBD",
+   "detail": "Annex C lists a Wrap-Up General Liability policy with each-occurrence and completed operations limits shown as TBD, and it also lists Commercial General Liability limits. Bidders cannot price the insurance cost or know which policy applies.",
+   "question": "Provide the Wrap-Up General Liability limits, and confirm whether an NRC Wrap-Up policy or the Contractor's own CGL applies to this work.",
+   "kind": "missing",
+   "trade": "Insurance / general",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 66,
+     "quote": "(a) $ (TBD) Each Occurrence Limit; and",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Outdoor GFCI receptacle cover: Intermatic on drawing, Hubbell in spec",
+   "detail": "E02 note 9 calls for an Intermatic weatherproof cover on the roof receptacle, while Section 26 27 26 names Hubbell MM510C as the standard of acceptance for outdoor GFCI covers.",
+   "question": "Which manufacturer and model is the weatherproof cover for the roof GFCI receptacle: Intermatic as drawn or Hubbell MM510C as specified?",
+   "kind": "conflict",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "COMPLETE WITH INTERMATIC WEATHERPROOF COVER",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 163,
+     "quote": "Standard of acceptance: Hubbell MM510C.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Disconnects drawn non-fused, but spec requires fuses as indicated",
+   "detail": "The E01 legend shows the disconnect symbol as non-fused, while Section 26 24 01 says to install disconnects complete with fuses as indicated. No fuse type or size is indicated on the drawings.",
+   "question": "Are the fan and ERV disconnects fused or non-fused? If fused, provide fuse size and class for each.",
+   "kind": "conflict",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "DISCONNECT SWITCH (NON FUSED)",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 161,
+     "quote": "Install disconnect switches complete with fuses as indicated.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Spec drawing list omits E02 and uses different A01 title",
+   "detail": "Section 00 01 15 lists only E01 for electrical, but the drawing set includes E02 (Electrical Demolition and New Plans). It also gives the A01 title differently from the drawing sheet.",
+   "question": "Confirm E02 is part of the contract drawings and that the drawing list in Section 00 01 15 is corrected or superseded.",
+   "kind": "conflict",
+   "trade": "General / electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "DEMOLITION AND CONSTRUCTION FLOOR PLAN ENLARGEMENTS",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "DEMOLITION AND CONSTRUCTION PLAN ENLARGEMENT AND DETAILS",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "ELECTRICAL: DEMOLITION AND NEW PLANS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "No mechanical or electrical engineer of record identified",
+   "detail": "The seals page names only a structural engineer, for Division 05. The mechanical drawings, electrical drawings and Division 23 and 26 specifications require Ontario-licensed stamped shop drawings, but no engineer is named for those disciplines.",
+   "question": "Identify the mechanical and electrical design professionals of record responsible for review of shop drawings and the Division 23 and 26 work.",
+   "kind": "missing",
+   "trade": "Mechanical / electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "Responsible for Div. 05:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Roofing, sheet metal, sealant and firestop specs not issued",
+   "detail": "A01 calls for 2-ply modified bitumen flashing, 22 GA pre-finished flashing, caulking and backer rod, firestopping at infill panels and a proprietary modular curb. S-001 and Section 05 12 23 delegate roof reinstatement to the Contractor's engineer, but no Division 07 section for these materials is in the package.",
+   "question": "Issue the Division 07 specifications for roofing, flashing, sheet metal, sealants and firestopping, or state the performance requirements to be priced.",
+   "kind": "missing",
+   "trade": "Roofing / sheet metal / sealants",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "2-PLY MODIFIED BITUMEN MEMBRANE FLASHING, OVERLAP EXISTING MINIMUM 200 MM.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "CONTINUOUS BEAD OF CAULKING AND BACKER ROD AT PERIMETER OF LOUVRE.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 124,
+     "quote": "Design for the reinstatement of the roofing finish at all locations where penetrations were made for the HSS posts",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Galvanizing standard: ASTM A123 on S-001, CSA G164 in spec",
+   "detail": "S-001 calls for hot-dip galvanizing of shapes to ASTM A123 and hardware to ASTM A153. Section 05 12 23 calls for galvanizing to CAN/CSA-G164 with a 600 g/m2 minimum zinc coating.",
+   "question": "Which galvanizing standard and minimum zinc coating apply to the structural steel and hardware?",
+   "kind": "conflict",
+   "trade": "Structural steel",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "GALVANIZING AS INDICATED SHALL BE HOT DIPPED GALVANIZED TO ASTM A123/A123M-15 FOR SHAPES AND ASTM.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 125,
+     "quote": "Galvanize steel, where indicated, to CAN/CSA-G164, minimum zinc coating of 600 g/m2",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Seismic importance 'normal' but equipment must stay operational",
+   "detail": "S-001 lists the importance category as normal. Section 23 05 48 requires the ERU, supply fans and exhaust fan to remain operational during and after an earthquake, which normally calls for a higher importance factor.",
+   "question": "Confirm the importance category used for seismic restraint of the ERU and fans, and whether the frame and restraints are designed for post-earthquake operation.",
+   "kind": "unclear",
+   "trade": "Structural / mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "IMPORTANCE CATEGORY NORMAL",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 211,
+     "quote": "Following systems and/or equipment to remain operational during and after earthquakes:",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Exhaust damper spring return: 'No' on form, freezing winter design",
+   "detail": "The motorized damper commissioning form says Spring Return: No, while the ERU schedule gives an outdoor winter design of -27.2 °C. Section 23 33 15 does not state whether the outside air dampers must fail closed.",
+   "question": "Must the 660x660 outside air intake dampers be spring return to close on power loss at the winter design temperature, and if so, is this in the damper scope?",
+   "kind": "unclear",
+   "trade": "Dampers / controls",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 296,
+     "quote": "Spring Return:",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "-27.2 (-17.0) / -27.6 (-17.6)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Referenced sections missing from the package",
+   "detail": "Several specification sections refer to sections that are not in the package, including 01 10 00, 01 15 45, 02 41 19.16, 23 05 05, 26 22 19, 26 29 03, 26 29 10 and 00 10 00. Their requirements are unknown.",
+   "question": "Issue the referenced sections or confirm that none of their requirements apply to this work.",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 139,
+     "quote": "Refer to Sections 01 10 00 & 01 15 45.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 144,
+     "quote": "Section 02 41 19.16 - Selective Interior Demolition",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 162,
+     "quote": "Motors and controls to Sections 26 22 19, 26 29 03 & 26 29 10.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Panel L31 location undefined; feeding panels and MCCs not issued",
+   "detail": "Panel L31, which feeds the roof receptacle, has its location shown as RM-xx. It is fed from LD4, and panels L16 and MCC schedules are referenced but not included in the package.",
+   "question": "Give the location of panel L31 and provide the schedules for LD4, L16 and MCC#1 to MCC#3, or confirm the existing spare capacity for the new breakers.",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "RM-xx",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "LD4",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Room 029 existing luminaires and switch removal not addressed",
+   "detail": "The E02 demolition plan for Room 029 shows existing luminaires (EL3-06) and a wall switch, but no note says whether they are removed or kept. Section 26 05 05 removes existing luminaires unless the drawings note otherwise.",
+   "question": "Are the existing Room 029 luminaires and wall switch removed under this contract or kept, and if kept, what electrical work is needed to keep them?",
+   "kind": "unclear",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "EL3-06",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 147,
+     "quote": "Remove existing luminaires, electrical devices and equipment including associated conduits, boxes, wiring, and similar items unless specifically noted otherwise.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Unresolved bracketed placeholders in several specifications",
+   "detail": "Section 23 05 00 says submit [two] copies, Section 23 05 48 has a [950] kg isolator limit, Section 23 05 93 has a [90] day personnel submittal period, and Section 01 91 31 has a [3] month pre-commissioning period. The values are not confirmed.",
+   "question": "Confirm the values for the bracketed items: number of copies, isolator maximum load, TAB personnel submittal period and the pre-commissioning period.",
+   "kind": "missing",
+   "trade": "General / mechanical / commissioning",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 213,
+     "quote": "[950] kg",
+     "state": "other page"
+    },
+    {
+     "file": 2,
+     "page": 216,
+     "quote": "within [90] days of award of contract",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 188,
+     "quote": "[3] months",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "VFD spec: no external fuses allowed, yet bypass fuses required",
+   "detail": "Section 26 29 23 says VFDs that need external fuses are not acceptable and the base VFD must be listed without input fusing. Later, the bypass option requires VFD input fuses.",
+   "question": "Does the VFD package include input fuses in the bypass, and if so, are those fuses part of the listed package or supplied as separate branch protection?",
+   "kind": "conflict",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 165,
+     "quote": "VFDs requiring additional branch circuit protection are not acceptable.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 170,
+     "quote": "service (isolation) switch and VFD input fuses are required",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Commissioning equipment forms for ERU and VFDs not issued",
+   "detail": "Section 01 91 33 says the Departmental Representative will provide the Energy Recovery Unit and VFD commissioning forms, but only fan and damper forms are in the package. The ERU and VFD forms are needed for the performance verification scope.",
+   "question": "Provide the commissioning forms for the Energy Recovery Unit and the VFDs, or confirm the Contractor develops them under 01 91 33.",
+   "kind": "missing",
+   "trade": "Commissioning",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 195,
+     "quote": "Complete all forms missing information and provide all the required forms that are not attached but required for this project, including,",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Notice periods for Cx and TAB conflict between sections",
+   "detail": "Section 01 91 13 requires 21 days notice before starting commissioning, Section 01 91 31 requires 14 days, and Section 23 05 93 requires 7 days before TAB, while Section 01 91 31 gives 14 days for TAB.",
+   "question": "What notice period applies before starting commissioning and before starting TAB?",
+   "kind": "conflict",
+   "trade": "Commissioning / TAB",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 182,
+     "quote": "Notify Departmental Representative at least 21 days prior to start of Cx.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 191,
+     "quote": "Notification of intention to start Cx: 14 days before start of Cx.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 218,
+     "quote": "Notify Departmental Representative 7 days prior to start of TAB.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Verification sample sizes conflict: 50% in one section, 30% in another",
+   "detail": "Section 01 91 13 says critical systems will be verified up to 50% of reported results. Section 23 05 93 says the Departmental Representative will verify up to 30%.",
+   "question": "Which verification percentage applies to the ERU, supply and exhaust systems and to TAB reports?",
+   "kind": "conflict",
+   "trade": "Commissioning / TAB",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 182,
+     "quote": "Provide manpower and instrumentation to verify up to 50 % of reported results.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 219,
+     "quote": "Provide personnel and instrumentation to verify up to 30 % of reported results.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "TAB tolerance +10/-0% conflicts with ±10% commissioning tolerance",
+   "detail": "Section 23 05 93 sets HVAC TAB application tolerance at plus 10 percent, minus 0 percent. Section 01 91 13 sets performance verification tolerances at plus or minus 10 percent.",
+   "question": "Which application tolerance is used to accept the air balance on the supply, exhaust and ERU systems?",
+   "kind": "conflict",
+   "trade": "TAB / commissioning",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 218,
+     "quote": "HVAC systems: plus 10 %, minus 0 %.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 179,
+     "quote": "Except for special areas, to be within +/- 10% of specified values.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Two different staging schemes in Section 01 11 00",
+   "detail": "Section 01 11 00 lists three construction stages (preparatory and demolition, installation in operation, cutover) and also two occupancy stages (maintain service, transition and restoration). The two schemes do not match.",
+   "question": "Which staging scheme governs the sequence and the occupied-area requirements?",
+   "kind": "conflict",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "Stage 1 - Preparatory Work and Selective Demolition.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "Stage 1 - Maintain Service to Occupied Areas.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Owner occupancy areas referenced but not listed",
+   "detail": "Section 01 11 00 says designated areas for the Owner's occupancy are as follows, but the list is blank. Partial occupancy affects the phasing and the work the contractor must keep separate.",
+   "question": "List the designated areas for the Owner's partial occupancy and their handover dates.",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "Designated areas for Owner's occupancy are as follows:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "After-hours work assumed for pricing but normal hours stated",
+   "detail": "Section 26 05 00 says to assume all electrical work is done after normal working hours, while Section 01 14 00 gives normal hours as 8:00 to 16:30 and requires permission for any work outside them. The after-hours premium is not stated.",
+   "question": "Should the bid include the cost of all work after normal hours, or only shutdown work?",
+   "kind": "unclear",
+   "trade": "General / electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 142,
+     "quote": "For purposes of quotation assume that all work is to be done after normal working hours",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 17,
+     "quote": "Normal working hours on the NRC property are from 8:00 to 16:30 hours, Monday to Friday inclusive",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 2,
+   "title": "Which labour and safety jurisdiction governs the Contractor's role",
+   "detail": "Section 01 35 29.06 makes the Contractor the Constructor under the Ontario Occupational Health and Safety Act, while Section 02 82 00.03 requires notice to the Regional Office of Labour Canada, which falls under federal jurisdiction.",
+   "question": "Which jurisdiction's safety regime applies to the asbestos and other hazardous work, and who gives the required notices?",
+   "kind": "unclear",
+   "trade": "Abatement / general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 35,
+     "quote": "Contractor will be responsible and assume the role Constructor as described in the Ontario Occupational Health and Safety Act",
+     "state": "other page"
+    },
+    {
+     "file": 2,
+     "page": 99,
+     "quote": "Regional Office of Labour Canada.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 2,
+   "title": "Table of contents numbers do not match section content",
+   "detail": "The table of contents lists Section 23 05 93 as Hangers and Supports, but the section itself is Testing, Adjusting and Balancing. It also lists silica precautions as Section 02 83 00, but the silica section is numbered 02 89 00.",
+   "question": "Confirm the correct numbers and titles for the TAB and silica sections.",
+   "kind": "conflict",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "Section 23 05 93 Hangers and Supports for HVAC Piping and Equipment",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 216,
+     "quote": "NRC-CNRC TESTING, ADJUSTING AND SECTION 23 05 93",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 119,
+     "quote": "Section 02 89 00",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 2,
+   "title": "O&M manuals: final copies in English only or bilingual",
+   "detail": "Section 01 78 00 requires final operating and maintenance manuals in English, but another clause in the same section requires bilingual maintenance manuals.",
+   "question": "Are the final O&M manuals in English only, or bilingual in both official languages?",
+   "kind": "conflict",
+   "trade": "General / closeout",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 74,
+     "quote": "electronic final copies of operating and maintenance manuals in English",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 76,
+     "quote": "Provide electronic, bilingual maintenance manuals upon completion of the work",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 2,
+   "title": "Structural cross member count left to equipment supplier",
+   "detail": "S-001 says the Contractor must coordinate the number and location of intermediate cross members with the equipment supplier, and gives only a minimum of one. The count cannot be priced until the supplier is known.",
+   "question": "State the number and locations of the intermediate C150x16 cross members, or the supplier to be used so the count can be fixed.",
+   "kind": "missing",
+   "trade": "Structural steel",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "CONTRACTOR TO COORDINATE NUMBER AND LOCATION OF INTERMEDIATE CROSS MEMBERS WITH EQUIPMENT SUPPLIER.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "PROVIDE MINIMUM 1 CROSS MEMBER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 2,
+   "title": "Appendix 2 subcontractor list omits controls, fire alarm and abatement",
+   "detail": "Appendix 2 lists Divisions 05 to 09, 22, 23 and 26. It omits Division 02 (abatement and hazardous materials), Division 25 (controls) and Division 28 (fire alarm), which the drawings and specs also call for.",
+   "question": "Confirm which divisions must be listed in Appendix 2 and whether abatement, controls and fire alarm are to be listed or are NRC-held scope.",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 58,
+     "quote": "8 Div 26",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Base plates: two 20 mm plates in one detail, one plate in another",
+   "detail": "Frame detail 2 calls for two PL20x290x290 base plates per post, while the base plate detail shows a single 20 mm plate with the same bolt pattern. The steel fabricator cannot tell how many plates to price per post.",
+   "question": "Is each HSS post base one plate or two stacked plates, and what is the thickness of each?",
+   "kind": "unclear",
+   "trade": "Structural steel",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "(2)-PL20x290x290 BASE PLATES c/w 4-13mm DIA. BOLTS",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "20mm BASE PLATE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "HSS post lengths and frame height not dimensioned",
+   "detail": "The frame plan gives bay lengths but no post heights. The note only says to coordinate frame height with the equipment manufacturer, and the manufacturer's base frame is not in the package.",
+   "question": "Provide the HSS post lengths or the frame height to be used, and when the manufacturer's base frame data will be issued.",
+   "kind": "missing",
+   "trade": "Structural steel",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "COORDINATE REQUIRED FRAME HEIGHT WITH EQUIPMENT MANUFACTURER, MIN. 300 ABOVE FINISHED ROOF ELEVATION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Thermal break plates, washers and bushings not quantified",
+   "detail": "S-001 calls for structural thermal break plates, washers and bushings at the posts, and Section 05 12 23 gives the material thickness. No drawing gives the number, size, hole pattern or bolt sizes for these items.",
+   "question": "Give the quantity, plate size, hole layout and washer and bushing sizes for the structural thermal breaks at each post.",
+   "kind": "missing",
+   "trade": "Structural steel",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "PROVIDE STRUCTURAL THERMAL BREAK PLATE, WASHERS, AND BUSHINGS",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 125,
+     "quote": "Thickness: 3/4 inch (19.1 mm).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Supply fan filter boxes: no filter size, quantity or MERV",
+   "detail": "M01 calls for a filter box on each of the three supply fans, and the ERU remark gives MERV 13 filters. The supply fan filter size, number of filters and filter rating are not stated, and the commissioning form leaves filter size blank.",
+   "question": "Give the filter size, quantity, MERV rating and number of spare sets for the three supply fan filter boxes.",
+   "kind": "missing",
+   "trade": "Mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "PROVIDE THREE (3) NEW SUPPLY FANS C/W FILTER BOX",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 23,
+     "quote": "Two sets of filter media for each filter or filter bank in addition to final operating set.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Balancing dampers for ERV supply and exhaust not shown",
+   "detail": "M01 note 10 requires the ERV supply and exhaust airflows to be balanced by adjusting a damper on each grille, but no balancing damper is shown, scheduled or specified on the branch ducts.",
+   "question": "Are manual balancing dampers included on the ERV supply and exhaust branches? If so, give their size and location.",
+   "kind": "missing",
+   "trade": "Mechanical (sheet metal)",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "BALANCE EXHAUST AND SUPPLY OF 66ERV01 TO AIR FLOW INDICATED IN EQUIPMENT SCHEDULE BY ADJUSTING THE DAMPER ON EXHAUST AND SUPPLY GRILLE.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Condensate drain freeze protection not shown",
+   "detail": "M01 calls for a Ø25 condensate drain with a P-trap terminating 300 mm above the roof. The winter outdoor design is -27.2 °C, and no heat trace, insulation or freeze protection is shown for the drain or the ERU.",
+   "question": "Is heat tracing or insulation required on the condensate drain and any freeze protection for the ERU, and is it in the mechanical or plumbing scope?",
+   "kind": "missing",
+   "trade": "Mechanical / plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "TERMINATE DRAIN PIPE 300 MM ABOVE ROOF.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "-27.2 (-17.0) / -27.6 (-17.6)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Extent of exhaust ductwork removal not shown",
+   "detail": "M01 demolition note 8 says to remove part of the exhaust ductwork to suit the new fan. The length and location of duct to be removed, and the new transition, are not shown on the roof plan.",
+   "question": "Show the extent of exhaust duct to be removed and the new transition, or confirm it is to be field-determined.",
+   "kind": "missing",
+   "trade": "Mechanical (sheet metal) / roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "REMOVE PART OF THE EXHAUST DUCTWORK TO SUIT THE INSTALLATION OF NEW EXHAUST FAN.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "Unit heaters referenced but not shown or scheduled",
+   "detail": "The BAS sequence starts the existing unit heaters on winter low temperature. The unit heaters do not appear on any mechanical plan or schedule, and their location, size and control points are not given.",
+   "question": "Identify the existing unit heaters that the BAS starts, their location and capacity, and whether any work is needed on them.",
+   "kind": "missing",
+   "trade": "Mechanical / controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "BAS SHALL START EXISTING UNIT HEATERS.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Differential pressure sensor: no range or accuracy stated",
+   "detail": "M01 calls for a differential pressure sensor to hold the space at -10 Pa, but no range, accuracy or model is given. A reading accuracy of plus or minus 2 percent would be tighter than the control band.",
+   "question": "Give the range, accuracy and model of the differential pressure sensor, and state the accuracy required to hold -10 Pa.",
+   "kind": "missing",
+   "trade": "Controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "PROVIDE DIFFERENTIAL PRESSURE SENSOR TO MONITOR PRESSURE DIFFERENCE BETWEEN ROOM 020 (COMPRESSOR ROOM) AND OUTSIDE.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 179,
+     "quote": "Unless otherwise specified actual values to be within +/- 2 % of recorded values.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Fire separation penetrations: fire dampers and firestop assignment unclear",
+   "detail": "Section 23 31 13.01 requires breakaway joints and fire stopping where ducts pass a fire separation, while A01 says to seal the infilled wall with firestopping. No fire damper is shown on M01 and no trade is named for the duct penetrations.",
+   "question": "Are fire or smoke dampers required where the new and existing ducts pass the fire separations, and which trade supplies and installs the firestopping at those penetrations?",
+   "kind": "unclear",
+   "trade": "Mechanical / architectural",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 235,
+     "quote": "Install breakaway joints in ductwork on sides of fire separation.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "INFILL WALL WITH 18 GA GALVANIZED PANELS ON BOTH SIDE AND SEAL WITH FIRESTOPPING MATERIAL.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Supply and exhaust disconnects given to both mechanical and electrical",
+   "detail": "The mechanical fan schedule says each supply fan comes with a disconnect switch, and the electrical drawings also show a disconnect for each supply fan and the exhaust fan. Only one trade should price it.",
+   "question": "Who supplies the disconnects for the three supply fans and the exhaust fan, mechanical with the fan or electrical separately?",
+   "kind": "conflict",
+   "trade": "Mechanical / electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "C/W HOA SWITCH, DISCONNECT SWITCH, SPRING ISOLATORS, FILTER BOX WITH MERV 13 FILTERS",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "66SAF04 60A, 600V, 3 POLE, NEMA 3R",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "ERV feed: Teck cable on drawing, EMT conduit in the same note",
+   "detail": "E02 note 6 says to run Teck cable from the wall to the disconnect, while the roof feed callout says the incoming feed is in EMT conduit. The raceway type and support spacing for the roof run are not settled.",
+   "question": "Which raceway type applies from panel P2 to the ERV disconnect on the roof, Teck cable or EMT, and what support spacing?",
+   "kind": "unclear",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "RUN TECK CABLE FROM WALL TO THE DISCONNECT SWITCH.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "IN EMT CONDUITS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "Overload relay ratings not given for the new fan breakers",
+   "detail": "E02 note 3 says to supply new 30A-3P breakers, overload relays and accessories for the three supply fans, but no overload relay range is given. Relay sizing depends on the motor nameplate, which is not yet known.",
+   "question": "Give the overload relay range for each supply fan, and confirm whether the relay is to be sized from the approved nameplate.",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "NEW 30A-3P CIRCUIT BREAKERS, OVER LOAD RELAYS AND ALL REQUIRED ACCESSORIES",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 3,
+   "title": "Outdoor duct and plenum jacket type not shown",
+   "detail": "Section 23 07 13 requires an aluminum jacket on all outdoor ductwork insulation. M01 shows the outdoor air plenum and duct insulated, but does not say whether they are outdoors or what jacket they take.",
+   "question": "Are the outdoor air plenum and duct outdoors, and is the aluminum jacket required on them as specified?",
+   "kind": "unclear",
+   "trade": "Insulation",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 223,
+     "quote": "Aluminum: for all outdoor ductwork insulation.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "INSULATE PLENUM AND OUTSIDE AIR DUCT UP TO FLEXIBLE CONNECTIONS AS PER SPEC.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 3,
+   "title": "Fan vibration isolators: type and deflection not selected",
+   "detail": "The fan commissioning forms list spring vibration isolators, but no drawing or schedule gives the isolator type, static deflection or load for the supply fans, exhaust fan or ERU. The spec says isolator performance is as indicated.",
+   "question": "Give the isolator type, static deflection and rated load for each supply fan, the exhaust fan and the ERU.",
+   "kind": "missing",
+   "trade": "Mechanical / vibration control",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 284,
+     "quote": "Vibration Isolators",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 212,
+     "quote": "Size and shape of bases type and performance of vibration isolation as indicated.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 3,
+   "title": "Asbestos pipe insulation: extents and locations not shown",
+   "detail": "A01 note 7 says to remove canvas insulation throughout the piping, and the survey counts about 34 asbestos elbows and fittings in Room 029. The pipe runs, lengths and locations to be stripped are not shown on any plan.",
+   "question": "Show the pipe runs and fittings to be stripped of asbestos-containing insulation, with lengths and counts.",
+   "kind": "missing",
+   "trade": "Abatement",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "REMOVE CANVAS INSULATION IN PIPING THROUGHOUT. ELBOWS CONTAINS ASBESTOS.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 247,
+     "quote": "Approximately thirty-four (34) elbows and fittings were noted to be in good condition in the project area.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 3,
+   "title": "Mercury switch in the survey not located on the drawings",
+   "detail": "The survey says one control switch in the project area contains mercury, while the demolition notes only mention a pneumatic switch mounted on the wall. The device is not identified on any drawing.",
+   "question": "Which device contains the mercury, and is it to be removed under the hazardous materials scope?",
+   "kind": "unclear",
+   "trade": "Abatement / controls",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 248,
+     "quote": "Mercury is present in one (1) control switch within the project area.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "ABANDONED PNEUMATIC SWITCH MOUNTED ON THE WALL",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 3,
+   "title": "Temporary power and abatement power source not defined",
+   "detail": "Section 26 05 05 allows the main panel to be used for construction power, but no feeder or temporary distribution is shown. The abatement work also needs negative air units and 24-volt safety lighting, and no power source is given for them.",
+   "question": "Which panel and circuit supply temporary construction power and the abatement equipment, and who pays for the connection?",
+   "kind": "unclear",
+   "trade": "Electrical / abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 146,
+     "quote": "Leave main electrical distribution panel in place; panel can be used for temporary construction power",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 102,
+     "quote": "24-volt safety lighting and ground fault interrupter circuits on power source for electrical tools",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 3,
+   "title": "No lift route or crane access for the ERU and old AHU",
+   "detail": "The ERU is 1295x3521x946 mm and weighs 1458 kg, and the old AHU must be removed from Room 029. No rigging route, opening, hatch or crane position is shown, and A01 says an elevated work platform may be needed.",
+   "question": "Who plans the rigging route for the ERU and the removal of 66AHU04, and is a crane or elevated platform included in the contract?",
+   "kind": "missing",
+   "trade": "General / rigging / roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "AN ELEVATED WORK PLATFORM MAY BE REQUIRED TO SAFELY PERFORM THE WORK IN THIS AREA.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 45,
+     "quote": "Provide, operate and maintain hoists cranes required for moving of workers, materials and equipment.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "1295x3521x946",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 3,
+   "title": "New wall opening for ERV ductwork has no dimensions or framing",
+   "detail": "A01 says to make a new opening in the existing wall and to size it to the duct, but no opening size, header or lintel is given. The wall is an insulated metal wall on the drawing.",
+   "question": "Give the opening size and framing for the new ERV ductwork openings, and whether a header or lintel is needed.",
+   "kind": "missing",
+   "trade": "Architectural / structural",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "NEW OPENING IN EXISTING WALL. REFER TO DETAIL AND TO MECHANICAL DRAWINGS.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "OPENING TO SUIT DUCT SIZE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 3,
+   "title": "Sprinkler layout not shown where fans are suspended",
+   "detail": "The specification requires that the sprinkler system not be obstructed, and the supply fans are to be hung in Room 029. No sprinkler heads, drops or layout are shown, and no fire protection section is in the package.",
+   "question": "Is there a sprinkler system in Room 029 and the roof area, and if so, provide the layout to coordinate the fan hangers and ducts.",
+   "kind": "missing",
+   "trade": "Fire protection",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 20,
+     "quote": "sprinkler system",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 3,
+   "title": "Louver connection to new intake plenum not detailed",
+   "detail": "A01 says the existing exterior louver remains to connect the new outside air intake plenum, and refers to mechanical. M01 does not show the louver connection, and the louver's condition or free area is not given.",
+   "question": "Show the connection between the existing louver and the new intake plenum, and confirm the louver condition is acceptable to remain.",
+   "kind": "missing",
+   "trade": "Mechanical / sheet metal",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXTERIOR LOUVRE TO REMAIN TO CONNECT NEW OUTSIDE AIR INTAKE PLENUM. REFER TO MECHANICAL.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 3,
+   "title": "Paint colours P1 and P2 not assigned to room surfaces",
+   "detail": "Section 09 01 90.63 lists two colours, P1 and P2, but gives no schedule of which surfaces take which colour. Only the door and frame in Room 029 are named as P2 on the drawings.",
+   "question": "Give a finish schedule assigning P1 or P2 to each Room 029 surface and any other repainted surface.",
+   "kind": "missing",
+   "trade": "Painting",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 133,
+     "quote": "P1: Sherwin Williams Either White SW7014",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "PAINT THE INTERIOR OF THE DOOR AND FRAME P2. REFER TO SPECIFICATIONS.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 3,
+   "title": "Division 22 plumbing specs missing for HW removal and condensate",
+   "detail": "Appendix 2 lists Division 22 as a trade to be subcontracted, but no Division 22 specification is in the contents. The hot water cut-and-cap and condensate drain work have no written requirements.",
+   "question": "Issue the Division 22 specification or confirm which plumbing requirements apply to the hot water cap and the condensate drain.",
+   "kind": "missing",
+   "trade": "Plumbing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 58,
+     "quote": "6 Div 22",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "Section 23 05 00 Common Work Results for HVAC",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 4,
+   "title": "Long-lead equipment delivery dates not stated for ERU, fans and VFDs",
+   "detail": "Section 01 32 16.19 requires the schedule to show supplied equipment with long delivery times, and Section 01 61 00 requires foreseeable supply delays to be reported at contract signing. The package gives no lead times for the ERU, fans, VFDs or the bypass, so the March 2027 completion cannot be tested.",
+   "question": "Give the expected lead times and required delivery dates for the ERU, supply and exhaust fans, dampers and VFDs, so the schedule can be tested against the completion date.",
+   "kind": "missing",
+   "trade": "General / schedule",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 27,
+     "quote": "Supplied equipment long delivery items.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 55,
+     "quote": "review product delivery requirements and anticipate foreseeable supply delays for items",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Completion duration cross-referenced to 01 11 00, which gives none",
+   "detail": "Section 00 21 13 requires the Work to be done in 3 months, citing Section 01 11 00 for the duration. Section 01 11 00 gives no duration, and the Bid and Acceptance Form sets a fixed date of March 31, 2027.",
+   "question": "Confirm the completion requirement that governs: the 3-month period from award, or the March 31, 2027 date in the Bid and Acceptance Form.",
+   "kind": "conflict",
+   "trade": "General / schedule",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "Perform Work in 3 months within time stated in Section [01 11 00 Summary of Work].",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 56,
+     "quote": "The Contractor must perform and complete the Work before March 31, 2027.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Question deadline: 7 business days in SI02, October 26 in the key dates",
+   "detail": "SI02 says enquiries must be received no later than 7 business days before solicitation closing. The key dates list October 26, 2026 at 4 pm as the end of the questions period, which is closer to closing than 7 business days.",
+   "question": "Confirm the last date for written questions, so bidders know whether October 26 or the 7-business-day cut-off applies.",
+   "kind": "conflict",
+   "trade": "General / procurement",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "no later than 7 business days prior to the date set for solicitation closing",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "End of Questions and Answers period: October 26, 2026 at 4pm ET",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Pricing detail requested by ITT but the form asks for one total",
+   "detail": "General Instructions GI08 says bids must include all requested pricing details, but the Bid and Acceptance Form asks for a single total amount. No schedule of values, unit prices or breakdown is requested, though the progress claim and change pricing need one.",
+   "question": "Is a schedule of values or price breakdown to be submitted with the bid, and if so, in what format and by which items?",
+   "kind": "conflict",
+   "trade": "General / pricing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 14,
+     "quote": "including all requested pricing details",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 55,
+     "quote": "for the Total Bid Amount of",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Bonds and security required in Section 01 78 00 but not defined",
+   "detail": "Section 01 78 00 has a warranties and bonds clause requiring bonds executed by subcontractors and suppliers, but the Instructions, General Conditions and Bid and Acceptance Form do not state whether a bid bond, performance security or labour and material payment bond is required, or in what amount.",
+   "question": "State whether a bid security, performance bond or labour and material payment bond is required, and the amount and form of each.",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 78,
+     "quote": "WARRANTIES AND BONDS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "Departmental Representative and Technical Authority not named",
+   "detail": "General Condition GC2.1 says the Technical Authority is to be designated at award, and the notices and submittals go to the Departmental Representative. No name, address or contact is given in the package for that role.",
+   "question": "Name the Departmental Representative and Technical Authority, with contact details, to whom submittals, notices and RFIs go.",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 27,
+     "quote": "\"Technical Authority\" shall be recognized as the Departmental representative and designated at time of award of contract",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Owner-supplied products not stated; Owner transport costs referenced",
+   "detail": "Section 01 61 00 refers to transportation of products supplied by the Owner, and General Condition GC4.3 covers Canada-supplied material. The package does not say whether any equipment, such as the ERU, VFD or grilles, is Owner-furnished.",
+   "question": "Confirm whether any equipment or material is to be supplied by NRC, and if so, list it with delivery point and dates.",
+   "kind": "unclear",
+   "trade": "General / procurement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 56,
+     "quote": "Transportation cost of products supplied by Owner will be paid for by Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 4,
+   "title": "Winter work and temperature limits not reflected in the programme",
+   "detail": "Painting cannot proceed with ambient or substrate temperatures below 10 °C without written acceptance, and the ERU's winter design is -27.2 °C. The work runs into winter before the March 31, 2027 completion, and no heating or temperature plan is given.",
+   "question": "Is heated enclosure, temporary heat or a winter work plan included, and who pays for it, given the painting and roofing temperature limits?",
+   "kind": "unclear",
+   "trade": "General / painting / roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 133,
+     "quote": "ambient air and substrate temperatures are below 10 °C,",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "-27.2 (-17.0) / -27.6 (-17.6)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 4,
+   "title": "Temporary heat and ventilation during AHU cutover not specified",
+   "detail": "The work requires the existing AHU to remain in service until cutover, and the building must stay occupied. Section 01 56 00 mentions enclosing interior work for temporary heat, but no temporary heating or ventilation is shown for the outage period.",
+   "question": "Who provides temporary heating and ventilation to the occupied areas during the 66AHU04 outage and cutover, and for how long?",
+   "kind": "missing",
+   "trade": "Mechanical / general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 53,
+     "quote": "enclose building interior work for temporary heat.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "Stage 1 - Maintain Service to Occupied Areas.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 4,
+   "title": "Temporary lighting: 162 lx general, 323 lx for painting",
+   "detail": "Section 01 51 00 requires temporary lighting of not less than 162 lx on floors and stairs. Section 09 01 90.63 requires at least 323 lux on surfaces while painting. The package does not say which level the contractor must provide.",
+   "question": "Which illumination level must the contractor provide during painting and general construction, 162 lx or 323 lx?",
+   "kind": "unclear",
+   "trade": "General / painting",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 44,
+     "quote": "Ensure level of illumination on all floors and stairs is not less than 162 lx.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 132,
+     "quote": "Maintain a minimum lighting level of 323 Lux on surfaces during painting activities.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 4,
+   "title": "Existing services not located or surveyed",
+   "detail": "Section 01 11 00 requires the Contractor to establish the location and extent of service lines in the work area before starting and to notify the Departmental Representative. No service survey, utility plan or list of services to be interrupted is in the package.",
+   "question": "Provide the existing service locations and list the services to be interrupted (power, hot water, controls, fire alarm) for the Room 029 and roof work.",
+   "kind": "missing",
+   "trade": "General / existing services",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 14,
+     "quote": "Establish location and extent of service lines in area of work before starting Work. Notify Departmental Representative of findings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 4,
+   "title": "After-hours access: passes and escort requirements not defined",
+   "detail": "Section 01 14 00 says special written passes are required for access outside normal hours, and Section 01 52 00 makes the Contractor responsible for security. Who issues the passes, whether escorts are required and their cost are not stated.",
+   "question": "Who issues the after-hours passes, is an NRC escort required for the work, and is the cost of escorts in the contract?",
+   "kind": "unclear",
+   "trade": "General / security",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 17,
+     "quote": "At all other times, special written passes are required for access to the building site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 4,
+   "title": "Laydown, storage and parking areas not designated",
+   "detail": "Section 01 11 00 requires temporary structures, equipment and storage to be placed in designated areas, and Section 01 52 00 requires parking where directed. No site plan shows the laydown area, storage, crane pad or parking for the contractor.",
+   "question": "Identify the designated laydown, storage, crane pad and parking areas for the contractor, or the process to get them.",
+   "kind": "missing",
+   "trade": "General / site",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "Locate all temporary structures, equipment, storage, etc. to the designated areas.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 4,
+   "title": "Roofing permit from the airport authority: applicability and timing",
+   "detail": "Section 01 41 00 requires a weekly OMCIAA work permit request for any roofing work, submitted by noon on the Wednesday before. The package does not say whether this applies to the NRC roof, who pays the fee, or whether it adds to the roof schedule.",
+   "question": "Does the OMCIAA roofing permit apply to this roof, who pays the fee, and is it in the contractor's schedule?",
+   "kind": "unclear",
+   "trade": "Roofing / permits",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 38,
+     "quote": "Submit a weekly OMCIAA (Ottawa Macdonald-Cartier International Airport Authority) work Permit request for any roofing work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 4,
+   "title": "Roofing method not stated: torch-applied or cold applied",
+   "detail": "Section 01 15 00 sets torch-applied roofing rules, including a fire watch and a designated roofing marshall. The package does not say whether the new flashing and membrane are torch-applied, which determines the fire safety, hot work permit and fire watch scope.",
+   "question": "Is the roofing torch-applied or cold-applied, and if torch-applied, who provides the fire watch and thermal scanning?",
+   "kind": "unclear",
+   "trade": "Roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 21,
+     "quote": "Torch Applied Systems:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 4,
+   "title": "Designated substances survey dated December 2024",
+   "detail": "The designated substances and hazardous materials survey is dated December 17, 2024, nearly two years before the tender. The package does not say whether it has been updated or whether conditions have changed for the roof and Room 029.",
+   "question": "Has the designated substances report been reviewed or updated since December 17, 2024, and is it relied on for pricing the abatement?",
+   "kind": "unclear",
+   "trade": "Abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 243,
+     "quote": "December 17, 2024",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 4,
+   "title": "Asbestos liability insurance required but not in the insurance annex",
+   "detail": "Sections 02 82 00.02 and 02 82 00.03 require proof of the Contractor's asbestos liability insurance. Annex C lists only general, wrap-up and builder's risk coverage, and no asbestos or pollution policy.",
+   "question": "Is asbestos liability insurance a required policy, with what limits, and does it satisfy the insurance requirements in Annex C?",
+   "kind": "missing",
+   "trade": "Insurance / abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 86,
+     "quote": "Submit proof of Contractor's Asbestos Liability Insurance.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 4,
+   "title": "Hazardous materials found after award: who bears cost and delay",
+   "detail": "General Condition GC4.4 covers contaminated site conditions the contractor was not aware of, while the abatement sections require work to stop if undisclosed asbestos is found. The package does not say whether such finds are a change order, a time extension or contractor risk.",
+   "question": "If undisclosed asbestos is found during the work, is it treated as a change under GC4.4 with time and cost adjustment, or is it the Contractor's risk?",
+   "kind": "unclear",
+   "trade": "Abatement / general",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 36,
+     "quote": "If the Contractor encounters a contaminated site condition of which the Contractor is not aware",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 89,
+     "quote": "Notify Departmental Representative of asbestos-containing material discovered during Work and not apparent from drawings, specifications, or report pertaining to Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 4,
+   "title": "Decontamination facilities: water, drain and power not identified",
+   "detail": "Section 02 82 00.03 requires a shower room with hot and cold water at 40 to 50 °C, a wastewater filter system and connection to drains. No location, water source, drain point or power for the decontamination enclosures is shown.",
+   "question": "Where are the decontamination enclosures to be located, and which water, drain and power connections does NRC provide?",
+   "kind": "missing",
+   "trade": "Abatement / plumbing / electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 102,
+     "quote": "Provide piping and connect to water sources and drains.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 4,
+   "title": "Testing costs assigned to contractor and to NRC in different sections",
+   "detail": "Section 01 45 00 says the Contractor retains and pays for independent inspection and testing agencies, while Section 01 61 00 says the cost of testing that confirms conformance is borne by the Departmental Representative.",
+   "question": "Who pays for independent testing that confirms conformance: the Contractor, as in Section 01 45 00, or NRC, as in Section 01 61 00?",
+   "kind": "conflict",
+   "trade": "General / testing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 43,
+     "quote": "Contractor will retain and pay for independent inspection and testing agencies",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 55,
+     "quote": "Cost for such testing will be born by Departmental Representative in event of conformance",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 4,
+   "title": "Warranty period for ERU and fans not stated",
+   "detail": "The VFD section gives a 24-month warranty from certified start-up, while the general warranty is 12 months and the ERU, fan and damper warranty periods are not given. The extended warranty list required before completion cannot be built without those periods.",
+   "question": "State the warranty period for the ERU, supply and exhaust fans and dampers, and whether any is to exceed 12 months.",
+   "kind": "missing",
+   "trade": "General / warranty",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 174,
+     "quote": "Warranty shall be 24 months from the date of certified start-up.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 4,
+   "title": "Spare parts quantities deferred to sections not in the package",
+   "detail": "Section 01 78 00 says spare parts are to be provided in the quantities specified in the individual specification sections. The ERU, VFD and fan sections that would list the quantities are not in the package.",
+   "question": "Give the spare parts and special tools quantities for the ERU, fans, dampers and VFDs, which the individual sections would have specified.",
+   "kind": "missing",
+   "trade": "Mechanical / electrical / closeout",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 77,
+     "quote": "Provide spare parts, in quantities specified in individual specification Sections.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 4,
+   "title": "Mock-up room for repainting not designated",
+   "detail": "Section 09 01 90.63 requires a mock-up in a designated interior room to be prepared and repainted before the work, but no room is named. The mock-up cost and the room to be used are not in the package.",
+   "question": "Which room is to be the repainting mock-up, and does its cost fall within the painting price?",
+   "kind": "missing",
+   "trade": "Painting",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 131,
+     "quote": "Prepare and repaint mock-up designated interior room, surface, or item to specified requirements",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 4,
+   "title": "Structural calculations for cutting existing structure: who provides",
+   "detail": "Section 01 73 00 requires a written request, plus structural details and calculations by an Ontario engineer, before cutting or altering existing structural elements. The roof openings for the HSS posts and the Room 029 wall openings may trigger this, and S-001 does not state who provides the calculations.",
+   "question": "Are the structural calculations and details for the roof openings and the wall openings in the structural design, or does the Contractor's engineer provide them?",
+   "kind": "unclear",
+   "trade": "Structural / general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 61,
+     "quote": "Submit structural details and calculations performed by a professional structural engineer registered or licensed in Ontario, Canada.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 4,
+   "title": "Integrity verification forms referenced but not attached",
+   "detail": "Appendix 1 says the forms required for integrity verification are on a Canada.ca web page, and GI01 requires a list of names and, where a certification cannot be given, a declaration. The package does not include the forms, so the bidder cannot complete the list at bid closing.",
+   "question": "Confirm that the integrity forms on the referenced web page are the ones to be completed and submitted with the bid, and whether a copy will be issued with an addendum.",
+   "kind": "missing",
+   "trade": "General / procurement",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 57,
+     "quote": "The forms required for GI01 – Integrity Verification can be found here:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "turn": 5,
+   "title": "Ownership of removed equipment: salvage or disposal not stated",
+   "detail": "The demolition notes remove the air handling unit, the exhaust fan, ductwork, piping and controls, but do not say which items NRC keeps. Section 26 05 05 says demolished items become the Contractor's property unless indicated otherwise, and no mechanical or electrical list of items to be salvaged is given.",
+   "question": "Which removed items (66AHU04 and its components, 66XAF128, VFD, motors, grilles, dampers, controls) are NRC property to be salvaged or delivered, and where?",
+   "kind": "missing",
+   "trade": "General / demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 146,
+     "quote": "Demolished items become Contractor's property and will be removed from Project site",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "DISCONNECT AND REMOVE EXISTING EXHAUST FAN 66XAF128",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "turn": 5,
+   "title": "Shutdown duration and sequence for the AHU and exhaust fan swaps not stated",
+   "detail": "Sections 01 11 00 and 01 14 00 require notice and ask for interruptions to be kept as short as possible, but no outage duration, sequence or time of day is set for the removal of 66AHU04 or the exhaust fan swap.",
+   "question": "What is the maximum outage allowed for 66AHU04 and the exhaust fan, and in what sequence are the shutdowns to be scheduled?",
+   "kind": "missing",
+   "trade": "Mechanical / electrical / general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 14,
+     "quote": "Minimize duration of interruptions.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "turn": 5,
+   "title": "Which MCC and panel sections must be de-energized, and which loads stay on",
+   "detail": "Section 26 05 00 says NRC requires work on non-energized equipment and panels. The new breakers go into spare buckets on MCC#2 and MCC#3, but the drawings do not say whether other loads on those MCCs must stay in service during the work.",
+   "question": "Which MCC#2 and MCC#3 sections must be de-energized for the new breakers, and what outage is permitted for other loads on those MCCs?",
+   "kind": "unclear",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 142,
+     "quote": "NRC requires that work be performed on non-energized equipment, installation, conductors and power panels.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "WIRE TO EXISTING SPARE BUCKETS (3 NOS) ON MCC#3 (ROOM-003)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "turn": 5,
+   "title": "Condition of items to remain (roof curb, duct support, louver) not surveyed",
+   "detail": "M01 says the existing roof curbs and duct supports remain, and A01 says the existing louver remains. No condition survey is in the package, and Section 01 11 00 requires repair or replacement of altered existing work as directed by a 'Consultant', a role not defined.",
+   "question": "Provide a condition survey of the existing roof curb, duct supports and louver, and confirm who decides and pays for any repair to these items.",
+   "kind": "missing",
+   "trade": "Roofing / sheet metal / general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "EXISTING ROOF CURBS AND DUCT SUPPORT TO REMAIN.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "Repair or replace portions of existing work which have been altered during construction operations to match existing or adjoining work, as directed by Consultant.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "turn": 5,
+   "title": "Pneumatic control air: other users not identified",
+   "detail": "M01 requires removal of all control air tubing back to the main and capping. The package does not say whether the control air system or compressor serves other equipment that must stay in service.",
+   "question": "Does the control air main serve any other equipment or spaces that must stay in service, and where is the cap point?",
+   "kind": "unclear",
+   "trade": "Controls / mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "REMOVE ALL CONTROL AIR TUBING BACK TO MAIN AND CAP.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "turn": 5,
+   "title": "Existing space temperature sensors: count, location and condition unknown",
+   "detail": "The BAS sequence averages the readings of existing space temperature sensors, but the drawings do not show which sensors, where they are, or whether they are working or calibrated.",
+   "question": "Identify the existing space temperature sensors used for averaging, their locations and condition, and who recalibrates or replaces them.",
+   "kind": "missing",
+   "trade": "Controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "BY AVERAGING THE READINGS OF EXISTING SPACE TEMPERATURE SENSORS.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "turn": 5,
+   "title": "Hot water main shutdown and other areas served not stated",
+   "detail": "M01 says to remove the hot water supply and return back to the main and cap. The package does not say whether the main serves other areas, when the shutdown is allowed, or who isolates it.",
+   "question": "Who isolates the hot water main, when may it be shut down, and does it serve other areas that must stay heated during the shutdown?",
+   "kind": "unclear",
+   "trade": "Mechanical / plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "REMOVE HOT WATER HEATING SUPPLY AND RETURN PIPING BACK TO MAIN AND CAP.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "turn": 5,
+   "title": "Fire protection impairment for demolition and smoke detector removal",
+   "detail": "Section 01 15 00 says fire protection equipment may not be shut down without authorization, and that alternative measures must be taken during any shutdown. The package does not say whether the fire alarm or smoke detection in Room 029 must be impaired, or for how long.",
+   "question": "Will the fire alarm or smoke detection in Room 029 and the roof need to be impaired during the work, and for how long, and who provides the alternative measures?",
+   "kind": "unclear",
+   "trade": "Fire alarm / general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 20,
+     "quote": "When any fire protection equipment is temporarily shut down, alternative measures as prescribed by the departmental representative shall be taken",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "turn": 5,
+   "title": "Stairwell 028 and exit routes during Room 029 work not addressed",
+   "detail": "A01 shows Stairwell 028 beside Room 029, and Section 01 15 00 says building exit routes must not be obstructed. The drawings do not show how the stairwell and exit routes are kept clear while the wall opening and equipment are moved through the area.",
+   "question": "How are the stairwell and exit routes kept clear during the work, and are any alternate routes to be provided?",
+   "kind": "unclear",
+   "trade": "General / safety",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "STAIRWELL",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "Building exit routes must not be obstructed in any way without special permission from the Departmental Representative",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "turn": 5,
+   "title": "Passenger or freight elevator not designated for equipment moves",
+   "detail": "Section 01 52 00 says designated existing elevators are to be used for construction personnel and materials, and to be coordinated with the Departmental Representative. No elevator is named, and the equipment sizes are not checked against any elevator.",
+   "question": "Which existing elevator is designated for moving the ERU, fans, filters and removed AHU, and what is its car size and load limit?",
+   "kind": "missing",
+   "trade": "General / rigging",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 45,
+     "quote": "Designated existing elevators to be used by construction personnel and transporting of materials. Co-ordinate use with Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "turn": 5,
+   "title": "Owner storage areas: which rooms NRC uses for furnishings",
+   "detail": "Section 01 11 00 says the Owner will occupy designated areas for storing furnishings and equipment, but the areas are not identified. Contractor storage for removed and new equipment may conflict with those areas.",
+   "question": "Which rooms are designated for NRC storage, and can the contractor use any of them for equipment or removed materials?",
+   "kind": "unclear",
+   "trade": "General / site",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "Owner will occupy designated areas for purpose of storage of furnishings and equipment.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "turn": 5,
+   "title": "Washroom use: permission not confirmed",
+   "detail": "Section 01 52 00 says the contractor must get permission to use existing washrooms, and otherwise must provide sanitary facilities at its own cost. No decision on the washrooms is in the package.",
+   "question": "Will NRC permit the contractor to use the existing washrooms, and if not, where should the portable facilities be placed?",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 46,
+     "quote": "Obtain permission from the Departmental Representative to use the existing washroom facilities in the building.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "turn": 5,
+   "title": "Waste container locations and hauler not designated",
+   "detail": "Section 01 15 00 requires the contractor to consult the Departmental Representative on the location of waste containers and chutes before bringing them to site. No location or hauler is named, and the roof and Room 029 work may need separate containers.",
+   "question": "Where may the waste containers be placed for the roof and Room 029 work, and is a named hauler to be used?",
+   "kind": "unclear",
+   "trade": "General / waste",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "Consult with the Departmental Representative to determine an acceptable safe location for any containers and the arrangement of chutes etc.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "turn": 5,
+   "title": "Existing roof manufacturer's warranty: maintain or reissue",
+   "detail": "Section 01 78 00 requires warranty listings to include roofs, but the package does not say whether the existing roof has a manufacturer's warranty that the penetrations and reinstatement would affect, or whether a new one is required.",
+   "question": "Is there an existing roof manufacturer's warranty on the roof area affected, and must it be maintained or reissued after the penetrations are made?",
+   "kind": "missing",
+   "trade": "Roofing / warranty",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 79,
+     "quote": "Listing and status of delivery of Certificates of Warranty for extended warranty items, to include roofs and HVAC balancing.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "turn": 5,
+   "title": "Warranty contractor: bonded and licensed firm required, local service area",
+   "detail": "Section 01 78 00 requires the contractor to name a bonded and licensed company for warranty work, located in the local service area and continuously available. No such company is identified, and it is not known whether it may be a subcontractor.",
+   "question": "Is the warranty service company to be named at bid, and must it be a company located in the Ottawa area?",
+   "kind": "missing",
+   "trade": "General / warranty",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 74,
+     "quote": "Contact information for bonded and licensed company for warranty work action",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "turn": 5,
+   "title": "Roofing cut and patch: original installer required",
+   "detail": "Section 01 73 00 requires the original installer to perform cutting and patching for weather-exposed elements. The package does not identify the original roofing installer, so the roof reinstatement may be limited to one firm.",
+   "question": "Who is the original roofing installer for the existing roof, and is the roof reinstatement to be carried out by that firm?",
+   "kind": "missing",
+   "trade": "Roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 63,
+     "quote": "Employ original installer to perform cutting and patching for weather-exposed elements, moisture-resistant elements, and surfaces exposed to view.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "turn": 5,
+   "title": "Asbestos worker training certificates: which crews must hold them",
+   "detail": "Section 02 82 00.03 requires every worker in a high-risk operation to hold the Asbestos Abatement Worker Training Program certificate and supervisors in the ratio of one per ten workers. The package does not say whether NRC will accept the contractor's own crew, or whether a pre-qualified abatement firm is required.",
+   "question": "Must the abatement crew be a pre-qualified or NRC-approved firm, or may the contractor use its own trained workers with the certificates?",
+   "kind": "missing",
+   "trade": "Abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 97,
+     "quote": "Submit proof satisfactory to the Client Representative that every worker involved in a high-risk operation has successfully completed the Asbestos Abatement Worker Training Program.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "turn": 5,
+   "title": "Commissioning agent not named; qualifications not stated",
+   "detail": "Section 01 91 13 requires the contractor to submit the name of its Cx agent within four weeks of award, and Section 01 91 31 names a specialist Cx agency option. The package does not say who is qualified or whether NRC has an approved agent.",
+   "question": "Must the Cx agent be a named independent firm with specific qualifications, and is an NRC-approved agent to be used?",
+   "kind": "missing",
+   "trade": "Commissioning",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 175,
+     "quote": "Name of Contractor's Cx agent.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "turn": 5,
+   "title": "Circuit breaker certificate of origin: how and when to obtain",
+   "detail": "Section 26 24 01 requires three copies of a manufacturer's certificate of origin before any breakers are installed, and the 15A, 30A and 600V breakers fall within the rule. The bidder cannot tell whether the certificate must be obtained before ordering, and the breaker make is only given as Square D or match existing.",
+   "question": "Must the certificate of origin be submitted before the breakers are ordered, and which breaker series are to be used for the new fan and ERV circuits?",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 159,
+     "quote": "Prior to any installation of circuit breakers in either a new or existing installation, Contractor must submit three (3) copies of a certificate of origin",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "turn": 5,
+   "title": "TAB scope excludes existing branch ducts and grilles served by new fans",
+   "detail": "Section 23 05 93 lists the energy recovery unit and the supply and exhaust fans for TAB, but not the existing branch ducts and grilles that the new supply air will serve. Their balance is not covered.",
+   "question": "Are the existing branch ducts and grilles served by the new supply fans included in the TAB scope, or is only the equipment balanced?",
+   "kind": "unclear",
+   "trade": "TAB / mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 220,
+     "quote": "Supply and Exhaust Fans.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "turn": 5,
+   "title": "Cleaning of existing ductwork that remains in service not defined",
+   "detail": "Section 23 05 00 requires the vacuuming of ductwork, fans and energy recovery units, but does not say whether the existing ductwork that remains and connects to the new fans is to be cleaned.",
+   "question": "Is the existing ductwork that remains connected to the new supply and exhaust fans to be cleaned, and to what standard?",
+   "kind": "unclear",
+   "trade": "Mechanical (cleaning)",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 202,
+     "quote": "Vacuum interior of ductwork, fans, and energy recovery units.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "turn": 5,
+   "title": "Lead solder on removed hot water piping not addressed",
+   "detail": "The designated substances survey assumes lead in the soldered joints of copper piping. The hot water piping is to be removed at the main and capped, so lead solder may be disturbed, but the demolition notes do not mention the lead precautions for it.",
+   "question": "Are the soldered copper joints on the hot water piping to be cut under the lead precautions, and who handles the lead-containing waste?",
+   "kind": "unclear",
+   "trade": "Abatement / plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 248,
+     "quote": "On the soldered joints of copper piping.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "REMOVE HOT WATER HEATING SUPPLY AND RETURN PIPING BACK TO MAIN AND CAP.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "turn": 5,
+   "title": "BAS network connection and addresses not provided",
+   "detail": "The BAS work requires connection to the NRC network and BACnet addresses, but the package does not give network addresses, a port or a point of connection. Use of NRC phones is not permitted, and no connection plan is given.",
+   "question": "What network connection, IP addresses and BACnet device numbers does NRC assign, and where is the connection point?",
+   "kind": "missing",
+   "trade": "Controls",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 44,
+     "quote": "Use of NRC phones is not permitted unless in the case of an emergency.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "turn": 5,
+   "title": "Roof drain near the new frame not addressed",
+   "detail": "A01's roof section near the new frame shows a roof drain symbol (RD). No note says whether the drain is protected, relocated or affected by the new frame, the curb or the roofing work.",
+   "question": "Is the roof drain near the new frame to be protected, relocated or unaffected, and who checks its operation after the roof work?",
+   "kind": "unclear",
+   "trade": "Roofing / plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "RD",
+     "state": "picture only"
+    }
+   ]
+  }
+ ]
+}

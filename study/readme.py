@@ -73,6 +73,7 @@ def values(results: dict) -> dict:
         "quotes_picture": quotes.get("picture only", 0),
         "labels_agree": agree,
         "orders_table": "\n".join(rows),
+        "largest": max(t["sheets"] for t in load(DATA / "tenders.json")),
         "tests": tests(),
     }
     out["quotes_checked"] = sum(
