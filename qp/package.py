@@ -24,6 +24,7 @@ RICH_TEXT = 1000  # printed characters that make a second look at the small prin
 EDGE = 2000  # longest edge of a picture in pixels, a little under what the models can read
 TOKENS = 4784  # most tokens one picture can cost
 LEGIBLE_DPI = 86  # below this the notes on a sheet can no longer be read
+HEAVY = 400_000  # bytes, since a request with too many of them loses pictures on the way
 PLENTY_DPI = 150  # above this a page gets larger and not clearer
 
 # PDFium brings the whole process down, without a word, when two threads are in it at once.
@@ -136,8 +137,9 @@ def render(package: Package, page: Page, box: tuple[float, float, float, float],
         f"{package.files[page.file - 1]}|{page.number}|{box}|{page.width}|{EDGE}".encode()
     ).hexdigest()[:20]
     path = folder / f"{name}.png"
-    if path.exists():
-        return path
+    for known in (path, path.with_suffix(".jpg")):
+        if known.exists():
+            return known
     folder.mkdir(parents=True, exist_ok=True)
     x0, y0, x1, y1 = box
     width, height = fit((x1 - x0) * page.width, (y1 - y0) * page.height)
@@ -149,8 +151,12 @@ def render(package: Package, page: Page, box: tuple[float, float, float, float],
         picture = sheet.render(scale=width / ((x1 - x0) * points_wide), crop=crop).to_pil().convert("L")
         sheet.close()
         pdf.close()
+    picture = picture.resize((width, height))
     buffer = io.BytesIO()
-    picture.resize((width, height)).quantize(16).save(buffer, "PNG", optimize=True)
+    picture.quantize(16).save(buffer, "PNG", optimize=True)
+    if buffer.tell() > HEAVY:  # a scan, which is smaller as a photograph
+        path, buffer = path.with_suffix(".jpg"), io.BytesIO()
+        picture.save(buffer, "JPEG", quality=70, optimize=True)
     part = path.with_suffix(f".{os.getpid()}.part")
     part.write_bytes(buffer.getvalue())
     part.rename(path)

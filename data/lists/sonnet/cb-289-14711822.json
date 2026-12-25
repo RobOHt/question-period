@@ -1,0 +1,2029 @@
+{
+ "model": "claude-sonnet-5-6",
+ "files": [
+  "25-58241 - Tender Package English_1.pdf",
+  "5874 Drawing 1 of 9.pdf",
+  "5874 Drawing 2 of 9.pdf",
+  "5874 Drawing 3 of 9.pdf",
+  "5874 Drawing 4 of 9.pdf",
+  "5874 Drawing 5 of 9.pdf",
+  "5874 Drawing 6 of 9.pdf",
+  "5874 Drawing 7 of 9.pdf",
+  "5874 Drawing 8 of 9.pdf",
+  "5874 Drawing 9 of 9.pdf"
+ ],
+ "cost_usd": 2.658,
+ "seconds": 355,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Exterior guardrails: Fibergrate composite required, but details and schedules show welded steel",
+   "detail": "The general notes and the G910 comment require Fibergrate composite for exterior guardrails and toe boards. G910 is referred to welded steel details 22C/22D, T907 to a steel toe board detail, and no composite series, profile, colour or anchorage is given.",
+   "question": "Which guardrail and toe board marks are exterior? Please provide the Fibergrate product series, member sizes, post spacing and connections to the existing steel, or confirm that they are to be steel.",
+   "kind": "conflict",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "CONTRACTOR TO USE FIBERGRATE COMPOSITE STRUCTURES FOR EXTERIOR GUARDRAILS AND",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "EXTERIOR GUARDRAILS",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "WELD NEW GUARDRAIL",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Replacement ladders have only a concept detail; no design, sizes or anchorage",
+   "detail": "All scheduled ladders L501, L502, L601 and L602 are to be replaced, but the only detail is marked for concept only. It gives no connection details, cage construction or finish, although L501 and L502 are 7915 mm high with 10 and 8 connections.",
+   "question": "Please provide ladder design details (rails, rungs, cage or fall-arrest system, landings, connections and finish) for L501, L502, L601 and L602, or confirm that the contractor's engineer is to design them.",
+   "kind": "missing",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "(FOR CONCEPT ONLY)",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "REMOVE AND REPLACE ALL LADDERS IN SCHEDULE TO MEET",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Ladder work outside the ladder schedule is not defined",
+   "detail": "S23001 calls for a ladder to be cut at 2500 mm above the landing, and detail 25C requires a new ladder and bracing at the Level 2 exterior platform. Neither has a mark, and no height, bracing size or connection is given.",
+   "question": "Please give the scope, height, materials, bracing sizes and connections for the ladder to be cut at PF. 307 and the new ladder in detail 25C, including what closes or replaces the cut-off portion.",
+   "kind": "missing",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "LADDER TO BE CUT AT 2500mm",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "PROVIDE NEW BRACING FOR",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "New grating bar is 25 mm deep; existing grating shown as 35 mm",
+   "detail": "The general notes and detail 8 specify 25x3 mm bearing bars, while the toe board details show the existing grating as about 35 mm. Twenty full replacement panels would not sit flush or may not suit the span, and no grating finish or fastening is given.",
+   "question": "Please confirm the bearing bar size for the 20 replacement panels and the Level 1 infill, given the 35 mm existing grating, and state the material finish and fastening method.",
+   "kind": "conflict",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "NEW GRATING SHALL BE TYPE 30-102, WITH 25x3mm BEARING BAR SIZE",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "EXISTING 35mm± STEEL GRATE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Locations of the 20 damaged grating panels are not identified",
+   "detail": "S23002 asks for 20 full panels of average size 920x1460 mm, but shows only a few irregular hatched areas with no panel layout or individual sizes.",
+   "question": "Please mark each of the 20 panels on plan with its size, and state whether services or equipment over or under them must be moved.",
+   "kind": "unclear",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "REPLACE 20 DAMAGED FLOOR GRATES",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "100 'transverse channels': wrong or conflicting detail references, no size or length",
+   "detail": "The general notes refer the 100 transverse channels to section 28/S33000, while the schedule note refers to 26/S33000, which shows a top rail for G415 and G911. Detail 28 shows an L102x76x7.9 angle, not a channel, and gives no length.",
+   "question": "Please confirm the member to be priced for the 100 transverse supports (section size, average length, end connections and detail), and how a different installed quantity will be adjusted.",
+   "kind": "conflict",
+   "trade": "structural steel",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "PURPOSES (REFER TO SECTION 28/S33000).",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "ASSUME 100 TRANSVERSE CHANNELS FOR ESTIMATION PURPOSES. REFER TO SECTION 26/S33000.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "WELD NEW L102x76x7.9 (LLV) THE FULL LENGTH OF",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Size of the 285 channel stiffeners is not given",
+   "detail": "Detail 5C shows only a 7.9 mm thick stiffener, with no width, height, shape or weld size, although about 285 are to be priced.",
+   "question": "Please give the stiffener plate dimensions, material and weld requirements, and confirm which guardrail marks require one.",
+   "kind": "missing",
+   "trade": "structural steel",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "NEW 7.9mm THICK",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "APPROXIMATELY 285 CHANNEL STIFFENERS FOR ESTIMATION PURPOSES",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "T807, T808 and T809 shown on plan but scheduled as not used",
+   "detail": "S23002 tags T807 with G813, T808 with G819 and T809 with G820. The toe board schedule lists all three as NOT USED, so no length, detail or connected material is given.",
+   "question": "Are toe boards required at T807, T808 and T809? If so, please give the length, detail and connected material for each.",
+   "kind": "conflict",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "T808",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "NOT USED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Toe boards at RM. 209 conflict with schedule; marks T914 and T915 reused",
+   "detail": "At detail 24, S22002 tags toe boards T914 and T915, but schedule T915 is 4850 mm (the Level 4 roof length) and T914 is 2178 mm on L51x51 angle. Detail 24a instead shows an L127x89x6.4 toe board along G914 and G915.",
+   "question": "Please confirm the toe board section, length and mark at G914 and G915 by RM. 209, and correct the duplicate T914 and T915 tags.",
+   "kind": "conflict",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "T915",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "NEW L127x89x6.4 LLV TOE BOARD",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "4850.0",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "No details for guards and handrails on stairs",
+   "detail": "Stair guard marks are scheduled to channel details, but typical elevation B/S33000 shows only a level guard and its post note excludes stairs. No stair guard height, handrail or post layout is shown.",
+   "question": "Please provide the typical stair guard detail, including height, rails, post spacing and end connections, and state whether separate handrails are required.",
+   "kind": "missing",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "NOT APPLICABLE AT STAIRS, CONCRETE FLOORS AND",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "* APPLIES TO GUARDRAILS/TOE BOARDS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Schedules cite details that do not exist or are on other sheets",
+   "detail": "T711 cites 13/SS31000, which is a guardrail post detail, and G505 and G507 cite 10D/S31000, which does not exist. G401, G415 and G817 and others cite details on the wrong sheet, and many cite '5/S31000' or '1C' without a matching label.",
+   "question": "Please reissue the guardrail and toe board schedules with correct detail and sheet references, in particular for T711, G505, G507, G813, G817 and the G800 and G900 series.",
+   "kind": "conflict",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "13/SS31000",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "10D/S31000",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "23D/S32000",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Designated substances report is referred to but not included",
+   "detail": "The drawings direct bidders to a DSR report for designated substances, and the contractor must include all abatement in the price. The package has only the lead results in Section 02 83 00, with nothing on asbestos or silica locations.",
+   "question": "Please issue the designated substances report and state whether any asbestos-containing material, including pipe insulation, will be disturbed and who abates it.",
+   "kind": "missing",
+   "trade": "hazardous materials abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "CONTRACTOR TO REFERENCE DSR REPORT FOR ADDITIONAL INFORMATION REGARDING DESIGNATED",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "CONTRACTOR IS RESPONSIBLE FOR ALL REQUIRED ABATEMENT AND SAFETY PROTOCOLS, AND MUST BE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Who relocates live services that obstruct the new guards",
+   "detail": "Notes require temporary service relocation and removal and reinstatement of service supports, without saying whether the contractor or NRC does the work or pays. The affected services are not identified or sized.",
+   "question": "Please confirm who performs and pays for temporary relocation, shutdown and reinstatement of services, and identify the services and supports affected at each location.",
+   "kind": "unclear",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "TEMPORARY SERVICE RELOCATION AS",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "REMOVE AND REINSTATE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Completion date of May 4, 2026 conflicts with 12-week duration",
+   "detail": "The notice requires completion by May 4, 2026, while the specification gives 12 weeks, with no stated start point. The drawings also require all shop drawings approved and materials delivered before mobilization.",
+   "question": "Which governs, May 4, 2026 or 12 weeks, and from what date is the duration counted, given that review and fabrication must precede mobilization?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "Complete all work by May 4, 2026 After receipt of notification of acceptance of tender.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 35,
+     "quote": "Perform Work in 12 weeks within time stated in Section [01 11 00 Summary of Work].",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "APPROVED AS WELL AS HAVE ALL MATERIALS FABRICATED AND DELIVERED TO THE SITE, PRIOR TO THE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Working hours and hot work restrictions in the live boiler plant",
+   "detail": "Operations must stay fully active and the work involves extensive welding and grinding near boilers and services. The package does not say which areas need off-hours work, boiler outages or escorts, which the contractor would pay for.",
+   "question": "Can welding and grinding be done during normal weekday hours throughout? Please list any areas needing off-hours work, equipment shutdowns, escorts or extended fire watch.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "THE EXISTING BUILDING OPERATIONS ARE TO REMAIN FULLY ACTIVE AND UNIMPEDED DURING ALL",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 41,
+     "quote": "Personnel must be escorted in all areas after normal working hours. Contractor",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Paint colour and extent of repainting are unclear",
+   "detail": "New steel is to be painted yellow to match existing, but the lead survey identifies silver paint on the catwalks and ladder. It is also not stated whether existing steel to remain, or only new and disturbed areas, is painted.",
+   "question": "Please confirm the finish colour for guards, toe boards, ladders and grating, and whether any existing steel beyond weld and grind touch-up is to be painted.",
+   "kind": "conflict",
+   "trade": "painting",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "STRUCTURAL STEEL SHALL BE PAINTED YELLOW TO MATCH EXISTING.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "Silver paint applied to catwalk contains 6,010 ppm lead.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Phase numbers appear with no phasing plan",
+   "detail": "The roof plan is titled Phase 9 and the ladder schedule is headed Phase 5, but no phasing, sequence or area availability is described anywhere. Phasing would affect mobilization, access equipment and duration.",
+   "question": "Is the work to be phased? If so, please provide the phase boundaries, sequence, durations and any areas available only at certain times.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 1,
+     "quote": "PHASE 9 - PART PLAN - ROOF - LEVEL 4 - SOUTH - BUILDING M-6",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "PHASE 5",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Photos 78 and 79 cited for platform demolition are not issued",
+   "detail": "Detail 29D refers to Photos 78 and 79 for cutting the platform and ladder supports. The photo sheets end at Photo 77.",
+   "question": "Please issue Photos 78 and 79, or describe the platform and support members to be demolished, with sizes and any making good.",
+   "kind": "missing",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "REFER TO PHOTOS 78, 79",
+     "state": "found"
+    },
+    {
+     "file": 10,
+     "page": 1,
+     "quote": "PHOTOS #73-77",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "T610 and T612 are to be welded to nonexistent marks T218 and T219",
+   "detail": "The toe board comments require extending and welding to T219 and T218, which appear on no plan or schedule.",
+   "question": "Please identify the members that T610 and T612 extend to and weld to, and the added length.",
+   "kind": "conflict",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "T219",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "T218",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Misc. metals shop drawings to be sealed by NRC's representative",
+   "detail": "One note says miscellaneous metals shop drawings are sealed by the NRC Departmental Representative, yet the supplier designs them and the guard system note requires a professional engineer's seal. This affects who carries design and field review fees.",
+   "question": "Please confirm that the contractor's Ontario professional engineer is to design, seal and field review guards, ladders and connections, and state which connections are already designed by the consultant.",
+   "kind": "conflict",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "REVIEW. SHOP DRAWINGS ARE TO BE SEALED BY A NRC DEPARTMENTAL REPRESENTATIVE.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "DRAWINGS ARE TO INDICATE LOADING CONDITIONS AND ARE TO BE SEALED BY A PROFESSIONAL",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "New rail size differs between typical elevation and details 16C and 17C",
+   "detail": "Typical elevation B calls for HSS48x4.8 posts and rails unless noted, but details 16C and 17C, used for G701, G702, G704 and G705, show HSS42x3.2 without saying whether it applies to top rail, midrail or both.",
+   "question": "For G701, G702, G704 and G705, please confirm which members are new and whether they are HSS42x3.2 or HSS48x4.8.",
+   "kind": "unclear",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "ROUND HSS48x4.8 VERTICAL,",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "HSS42x3.2) TO COLUMN & ANGLE.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Drawings are titled Buildings M5 and M6; tender covers M-6",
+   "detail": "Every title block names Building M5, M6, while the specification and solicitation describe M-6 only and no M5 plans are issued.",
+   "question": "Please confirm that no work in Building M5 is included in this contract.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "NRC - BUILDING M5, M6",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "building M-6, located at 1200 Montreal Rd, Ottawa, Ontario",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 2,
+   "title": "No specification sections for steel, grating, composite guards or painting",
+   "detail": "The drawings are to be read with the project specifications and reject work not conforming to them, but the specification has only Divisions 00, 01 and 02. There are no product or execution requirements for the main trades beyond drawing notes.",
+   "question": "Will sections be issued for metal fabrications, gratings, composite guards and painting? If not, please confirm that the drawing notes are the complete product requirements.",
+   "kind": "missing",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "THESE NOTES, DETAILS AND DRAWINGS ARE TO BE READ IN CONJUNCTION WITH THE PROJECT",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 33,
+     "quote": "Section 02 83 00 Lead Precautionary Measures",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 2,
+   "title": "Lead results do not match the items being worked on",
+   "detail": "Section 02 83 00 reports paint on a tank platform, stairwells #1 and #2, catwalks and a ladder, with no sample locations. It gives nothing for the guardrails, toe boards or structural steel to be cut and welded, or for yellow paint.",
+   "question": "Please provide the lead survey with sample locations for M-6, and state whether guards, toe boards, grating supports and structural steel are to be priced as lead-containing.",
+   "kind": "unclear",
+   "trade": "hazardous materials abatement",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "Black paint applied to the platform at the top of the tank contains 273 ppm",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "STRUCTURAL STEEL SHALL BE PAINTED YELLOW TO MATCH EXISTING.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 2,
+   "title": "Extent of paint removal and lead controls for cutting and welding",
+   "detail": "The drawings require cutting, grinding and welding on painted steel throughout. The specification does not say how far back paint must be stripped, whether flame cutting is allowed, or what enclosure NRC expects in the operating plant.",
+   "question": "Must paint be removed before cutting and welding, and how far back? Are torch cutting and local HEPA-shrouded tools acceptable without full enclosures and shower facilities?",
+   "kind": "unclear",
+   "trade": "hazardous materials abatement",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 103,
+     "quote": "Powered tools equipped with HEPA dust collection systems.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 101,
+     "quote": "Worker Decontamination Enclosure System",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "REMOVE EXISTING POST. GRIND",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "6 m lead exclusion zone conflicts with fully active operations",
+   "detail": "The lead section keeps staff without protective equipment at least 6 m from abatement, while the drawings require plant operations to stay fully active and unimpeded. In a congested boiler house this may not be achievable during normal hours.",
+   "question": "Can NRC vacate or close a 6 m zone around lead work during normal hours? If not, what enclosure or off-hours arrangement should be priced?",
+   "kind": "conflict",
+   "trade": "hazardous materials abatement",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 100,
+     "quote": "6 metres of lead-abatement work areas.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "THE EXISTING BUILDING OPERATIONS ARE TO REMAIN FULLY ACTIVE AND UNIMPEDED DURING ALL",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "All removed material as lead waste conflicts with 90% diversion",
+   "detail": "Section 02 83 00 requires materials removed under it to be disposed of as lead-containing waste at a landfill, but also calls for leachate classification. Section 01 74 19 sets a 90% diversion target, and removed steel would be most of the waste.",
+   "question": "May painted steel guards, toe boards, ladders and grating be sent to a metal recycler, or must they be disposed of as lead waste?",
+   "kind": "conflict",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 105,
+     "quote": "Ensure that materials removed during the Work of this Section are",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 86,
+     "quote": "Project Waste Diversion Target: 90%.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Temporary protection and closures while existing guards are removed",
+   "detail": "NRC occupies the building throughout and access must not be restricted, yet existing guards on live catwalks and stairs are to be removed. The package does not say which routes may be closed or what temporary guarding NRC will accept.",
+   "question": "Which catwalks and stairs may be closed, how many at once and for how long, and what temporary guards or alternative access must be priced?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "Owner will occupy premises during entire construction period for execution of normal",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 71,
+     "quote": "open stair wells, open edges of floors and roofs to protect personnel and the public from",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "No provision for temporary electrical power",
+   "detail": "Section 01 51 00 covers heat, ventilation, lighting, telephone and water but says nothing about electricity. Welding sets, extraction units and HEPA equipment will need significant power.",
+   "question": "Will NRC supply power free of charge for welding and abatement equipment? If so, please give the voltage, capacity and connection points; if not, confirm the contractor must bring generators.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 66,
+     "quote": "Provide and maintain temporary lighting throughout Project.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 67,
+     "quote": "Departmental Representative will provide continuous supply of potable water for",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Fair wage schedule and labour conditions are not included",
+   "detail": "Labour Conditions and Fair Wage Schedule D is listed as N/A and not issued, yet the Articles make both contract documents and progress claims require a declaration of compliance. This affects labour rates.",
+   "question": "Do any Labour Conditions or fair wage rates apply? If so, please issue Appendix D and the schedule; if not, please delete the references.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "Labour Conditions and Fair Wage Schedule D",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 28,
+     "quote": "1.1.11 the document entitled Fair Wage Schedules for Federal Construction Contracts referred",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Security checklist is blank and cited under the wrong appendix",
+   "detail": "The notice requires DOS and Reliability Status and cites the checklist as Appendix D, but the checklist is listed as G and the issued form has no entries. It does not show whether unscreened or escorted workers are permitted.",
+   "question": "Please issue the completed security checklist and confirm the screening level for each firm and worker, including suppliers and short-duration trades, and whether escorted unscreened personnel are allowed.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "Security Requirements Checklist attached at Appendix “D”",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 148,
+     "quote": "SECURITY REQUIREMENTS CHECK LIST (SRCL)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Exterior fastener material: galvanized, stainless or carbon steel",
+   "detail": "Section 01 61 00 calls for galvanized fasteners for exterior work and also 304 stainless for exterior areas, and 01 73 00 requires stainless. Detail 24C specifies Grade 36 threaded rod anchors.",
+   "question": "Please confirm the material and grade of anchors, bolts and screws for exterior work, including the adhesive anchors in details 24a and 24C.",
+   "kind": "conflict",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 75,
+     "quote": "Use non-corrosive hot dip galvanized steel fasteners and anchors for securing exterior",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 79,
+     "quote": "Provide stainless steel anchors and fasteners for securing exterior work;",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "ANCHOR GR. 36.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Exposing connections behind cladding: extent and reinstatement unknown",
+   "detail": "The contractor is to expose connections that are beyond cladding, with consultant review to the base structure. No locations, quantity, cladding type or reinstatement are given.",
+   "question": "Please identify where connections are concealed, the cladding or insulation involved and who reinstates it, or give a quantity to carry.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "CONTRACTOR TO EXPOSE CONNECTION IF BEYOND CLADDING. AAR TO REVIEW TO BASE BUILDING",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Brick removal and making good at exterior guard not specified",
+   "detail": "Detail 24a requires local brick removal where a column flange lies behind the brick, to weld the rails. No extent, replacement masonry, flashing or sealing is described, and no masonry section is issued.",
+   "question": "At how many points should brick removal be carried, and what are the requirements for brick replacement, mortar, sealing and penetrations through the wall?",
+   "kind": "missing",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "LOCALLY REMOVE BRICK AND",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Making good the plywood floor and blocking is not detailed",
+   "detail": "The details and schedule require cutting the 19 mm plywood floor and removing blocking to reach the steel below. No patching, replacement blocking or support for cut edges is shown.",
+   "question": "Please detail reinstatement of the plywood and blocking around new posts, including any fire-resistance requirement.",
+   "kind": "missing",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "CUT EXISTING 19mm PLYWOOD FLOOR AND",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "CUT 19mm PLYWOOD AS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Cited NRC general and fire safety instructions are not issued",
+   "detail": "The drawings require compliance with General Instructions Ontario (Aug 2020) and General Fire Safety Requirements Ontario (May 2020). Neither is in the package, and Section 01 15 00 does not say it replaces them.",
+   "question": "Please issue both documents, or confirm that Section 01 15 00 and Division 01 replace them.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "CONTRACTOR TO REFER TO GENERAL INSTRUCTIONS ONTARIO AUG 2020 AND GENERAL FIRE SAFETY",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Referenced specification sections 01 47 15, 01 71 00, 02 81 00 missing",
+   "detail": "Health and safety submittals rely on Sections 01 47 15 and 02 81 00, and the final site survey certificate relies on 01 71 00. None is included, so the survey and hazardous materials obligations cannot be priced.",
+   "question": "Please issue these sections or delete the references, and state whether a final site survey certificate by a surveyor is required for this work.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 55,
+     "quote": "Submit WHMIS Safety Data Sheets (SDS) in accordance with Section 01 47 15 -",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 93,
+     "quote": "Submit final site survey certificate in accordance with Section 01 71 00 - Examination and",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Quebec Principal Contractor and CSST duties on an Ontario site",
+   "detail": "The safety section assigns Ontario Constructor duties but also Quebec Principal Contractor duties, limited to work zones, with filings to CSST. This leaves the contractor's site-wide responsibility unclear.",
+   "question": "Please confirm that only Ontario requirements apply, and whether the contractor is Constructor for its work areas only, given NRC staff and other contractors on site.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 57,
+     "quote": "Contractor shall be the Principal Contractor as described in the Quebec Act Respecting",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 56,
+     "quote": "Contractor will be responsible and assume the role Constructor as described in the",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Can safety coordinator, superintendent and lead supervisor be one person",
+   "detail": "The package requires a full-time superintendent, a safety co-ordinator on site who reports to the supervisor, a lead competent person and a lead supervisor in the work area. It does not say whether roles may be combined.",
+   "question": "May one qualified person act as superintendent, health and safety co-ordinator and lead competent person or supervisor?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 57,
+     "quote": "Be on site during execution of Work and report directly to and be under direction",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 96,
+     "quote": "person” must be on site at all times while lead abatement activities are in",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Sub-trade list due after closing or after award",
+   "detail": "Section 00 21 13 requires a complete sub-trade list within 72 hours after tender closing, while the solicitation requires subcontractors to be named within 72 hours of contract award.",
+   "question": "Which applies, and must subcontractors already hold Reliability Status when the list is submitted?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 36,
+     "quote": "Submit no later than 72 hours after tender closing, a complete list of sub trades for the",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "Within 72 hours of contract award, the General Contractor must name all of his sub-",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Deadline for bidder questions: ten days or seven",
+   "detail": "The solicitation closes enquiries ten calendar days before closing, while Section 00 21 13 allows them until seven days before.",
+   "question": "Please confirm the last date for submitting questions.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "All enquiries must be submitted in writing to the Contracting Authority or Representative no later than ten",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 35,
+     "quote": "Clarifications requested by Bidders must be in writing not less than seven days",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Manuals: English or bilingual, electronic or bound",
+   "detail": "Section 01 78 00 asks for electronic manuals in English, then for electronic bilingual manuals that are also bound in hard cover binders. Translation and printing costs differ.",
+   "question": "Are the final manuals to be English only or bilingual, and are printed bound copies required? If so, how many?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 91,
+     "quote": "manuals in English, incorporating any comments.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 92,
+     "quote": "Provide electronic, bilingual maintenance manuals upon completion of the work",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Wrong Ontario regulation cited for new guards and ladders",
+   "detail": "The drawings require new work to follow O. Reg. 214/91, Section 84, while the specifications cite O. Reg. 213/91 for construction projects. The reference governs guard and ladder design.",
+   "question": "Please confirm the regulation and section that new guardrails, toe boards and ladders must meet, including whether building code or industrial establishment requirements apply.",
+   "kind": "conflict",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "ONTARIO REGULATION 214/91, SECTION 84",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 57,
+     "quote": "Ontario Regulations for Construction Projects, O. Reg. 213/91.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Ownership of removed steel and its salvage value",
+   "detail": "General Condition 13 makes material and plant Crown property that cannot be removed without consent, and Section 01 52 00 refers to storing salvageable demolition material. It is not said what NRC keeps.",
+   "question": "Does NRC retain any removed guards, grating or ladders, and if so where are they to be delivered? If not, does the scrap become the contractor's property?",
+   "kind": "unclear",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 116,
+     "quote": "from the work site or used or disposed of except for the purposes of the work without the written",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 69,
+     "quote": "Store materials resulting from demolition activities that are salvageable.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "Project sign required with no size or content",
+   "detail": "A project sign is to be provided within three weeks of signing, but no design, size or wording is given, and other signs are prohibited.",
+   "question": "Is a project sign required for this interior repair work? If so, please provide its size, material, content and location.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 69,
+     "quote": "Provide and erect project sign, within three weeks of signing Contract, in a location",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 2,
+   "title": "Is any mechanical or electrical support or seismic bracing included",
+   "detail": "The general notes require the contractor's engineer to design, detail and inspect equipment and pipe supports and seismic braces, but no such items appear on the plans or in the summary of work.",
+   "question": "Please confirm whether any new pipe or equipment supports or seismic bracing are in scope; if so, identify and size them.",
+   "kind": "unclear",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "SUPPORTS FOR MECHANICAL AND ELECTRICAL EQUIPMENT, PIPES AND SEISMIC ARE TO BE DESIGNED AND",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "Work of this Contract comprises of the repairs and upgrades to the existing catwalk",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 3,
+   "title": "Is guard and ladder scope limited to the scheduled marks",
+   "detail": "One note tells the contractor to upgrade existing guardrails, toe boards and ladders to current standards, without limit. The schedules list only certain marks, and the photos show items, such as the exterior caged ladder, whose inclusion is not clear.",
+   "question": "Please confirm that the lump sum covers only the scheduled marks and items noted on plan, and that other non-compliant guards or ladders found on site will be changes.",
+   "kind": "unclear",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "CONTRACTOR TO UPGRADE EXISTING GUARDRAILS, TOEBOARDS, AND LADDERS TO CURRENT STANDARDS.",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 1,
+     "quote": "PHOTO #45",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 3,
+   "title": "No guardrail mark along toe board T506",
+   "detail": "T506, 7556 mm long at the PF. 206 edge, is shown as connected to a new HSS48x4.8 guardrail. No guardrail mark is tagged along it, and the adjacent G507 is only 4820 mm along the T505 run.",
+   "question": "Is a new guardrail required along T506? If so, please give its mark, length, detail and connected member.",
+   "kind": "missing",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "T506",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "7556.0",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 3,
+   "title": "Outlined areas above and below have no scope or marks",
+   "detail": "S23001 outlines platforms at a level above, and S23002 outlines the RM. 207 roof level below, but neither inset carries guardrail, toe board, ladder or grating marks.",
+   "question": "Is any work required in these outlined areas? If so, please provide marks, lengths and details.",
+   "kind": "unclear",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "LEVEL",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "RM. 207",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 3,
+   "title": "No gates or chains specified at ladder and stair openings",
+   "detail": "The photos show existing chains across openings in the guards. No detail or schedule says whether these openings receive self-closing gates, new chains or nothing.",
+   "question": "Are safety gates required at ladder and guard openings? If so, please list the locations, widths and gate type.",
+   "kind": "missing",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "PHOTO #2",
+     "state": "found"
+    },
+    {
+     "file": 6,
+     "page": 1,
+     "quote": "PHOTO #35",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "No post base detail for guards on concrete floors",
+   "detail": "The typical elevation's post note excludes concrete floors, and the only concrete base plate shown is for the guard at RM. 209. Photos show guards standing on what appears to be concrete.",
+   "question": "Which guard marks land on concrete, and what base plate, anchors and embedment apply to them?",
+   "kind": "missing",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "NOT APPLICABLE AT STAIRS, CONCRETE FLOORS AND",
+     "state": "found"
+    },
+    {
+     "file": 9,
+     "page": 1,
+     "quote": "PHOTO #66",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "New top rail size for G412, G415 and G911 not given",
+   "detail": "Detail 26C adds a welded top rail above existing square HSS50x50 posts and rail, but gives no section for the new rail or for the short post extensions.",
+   "question": "Please give the section and material of the new top rail and post extensions in detail 26C.",
+   "kind": "missing",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "WELD NEW TOP RAIL TO EXISTING",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "SQUARE HSS50x50",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Are 'new guardrail' segments included in the scheduled lengths",
+   "detail": "Several plan locations are drawn heavy and noted as new guardrail, including a short side of the Level 1 landing near G403. It is unclear whether these are added guards or part of the scheduled replacement lengths.",
+   "question": "Please confirm the mark and length for each segment noted 'NEW GUARDRAIL', and whether any is additional to the scheduled length.",
+   "kind": "unclear",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "NEW GUARDRAIL",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "2280.0",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Guard noted to remain may also be scheduled for replacement",
+   "detail": "At the small landing near G808 to G810, the plan notes an existing guardrail to remain and an existing angle, while the schedule calls for removal and replacement of G808, G809 and G810.",
+   "question": "Which part of the guard at this landing remains, and which of G808 to G810 is to be replaced?",
+   "kind": "unclear",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "TO REMAIN",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "19D/S32000",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Reattachment of lifted or cut-free grating not specified",
+   "detail": "Existing grating is to be lifted and its welds ground off to fit new toe boards, but no detail says how it is to be refastened. The amount of grating affected is not given.",
+   "question": "How is lifted grating to be refastened (weld size and spacing, or clips), and may damaged existing clips or panels be claimed as extras?",
+   "kind": "missing",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "AT GRATING, LIFT EXISTING GRATE WHERE",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "GRIND EXISTING WELDS TO EXISTING ANGLE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Adhesive anchor product, grout and substrates not identified",
+   "detail": "Details 24a and 24C call for adhesive-set rods with 181 mm and 162 mm embedment, but name no adhesive or grout. The brick depth is unknown and the 200 mm minimum slab depth is not confirmed.",
+   "question": "Please name the adhesive anchor system and bedding grout, confirm the wall and slab construction, and give the alternative if they are hollow or too thin.",
+   "kind": "missing",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "TO DETERMINE DEPTH OF BRICK",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "MIN. SLAB DEPTH = 200mm",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Guard post connection to wood beam at G710 is incomplete",
+   "detail": "Detail 15C fixes the post plate to a wood beam with #8 screws 38 mm long, without stating the number or grade. The schedule gives a 75x80 beam under 19 mm plywood, and the detail shows no blocking or reinforcement.",
+   "question": "Please confirm the screw type, length and number, and any blocking or beam reinforcement required to resist the post loads at G710.",
+   "kind": "unclear",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "CONNECTOR SCREW.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "75x80 DEEP",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "Weldability of old existing steel is not established",
+   "detail": "New guards are welded to existing members, including at least one shape from a 1911 catalogue and riveted built-up sections. No steel grade, test results or welding procedure basis is given.",
+   "question": "Please provide the grade or test data for the existing steel, and state who pays for coupon testing and any special welding procedure or bolted alternative.",
+   "kind": "missing",
+   "trade": "structural steel",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "SHAPES 1911)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "ASSUME ALL CONNECTIONS ARE WELDED CONNECTIONS.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Amount of weld testing and inspection to carry is unknown",
+   "detail": "The contractor pays for independent inspection, with non-destructive testing wherever the agency or engineer deems it necessary. No percentage, number of visits or anchor proof testing is stated.",
+   "question": "Please state the inspection frequency, the percentage of welds needing non-destructive testing and any anchor or guard load tests to be carried.",
+   "kind": "missing",
+   "trade": "testing and inspection",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "AGENCIES, TESTING COSTS TO BE CARRIED BY THE CONTRACTOR.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "NECESSARY BY THE TESTING AGENCY OR ENGINEER.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Who takes and pays for lead clearance wipe samples",
+   "detail": "Residual lead dust limits must be met and air may be sampled by the Departmental Representative, but the section does not say who collects and analyses the clearance wipe samples.",
+   "question": "Who takes and pays for the clearance wipe and final air samples, how many are expected, and do the limits apply where only local cutting and welding is done?",
+   "kind": "unclear",
+   "trade": "hazardous materials abatement",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 104,
+     "quote": "Residual lead dust concentration less than:",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 103,
+     "quote": "Representative may be on site to collect air samples either inside or outside of the",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Platform demolition cut level: Level 2 floor or Level 3",
+   "detail": "Detail 29D's note says to cut the platform and ladder supports at the underside of Level 3, but the detail labels the upper end as the underside of the upper Level 2 floor, PF. 206.",
+   "question": "Please confirm the upper cut elevation for the platform and ladder supports, and any capping or making good there.",
+   "kind": "conflict",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "GUARDRAIL AND AT U/S OF LEVEL 3.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "U/S OF UPPER LEVEL 2",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 4,
+   "title": "How concealed or differing existing conditions will be paid",
+   "detail": "Schedules describe existing members that the contractor must check and report where different, while the bid instructions bar claims for work found necessary except under GC35. The form takes one lump sum with no unit prices.",
+   "question": "Will existing members or conditions that differ from the schedules be paid as changes, and will NRC add unit prices for extra grating, stiffeners, supports and guard length?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 16,
+     "quote": "No after claim will",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "CONNECTED MATERIAL PER TABLE ABOVE REPRESENTS EXISTING STRUCTURE U/N. CONTRACTOR TO ADVISE WHERE SITE CONDITIONS DIFFER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 4,
+   "title": "Start within 3 days of award versus pre-start requirements",
+   "detail": "Work must be initiated within 3 days of award, but security screening, contract security, insurance, the safety plan and the notice of project all have later or open-ended timing.",
+   "question": "What must be done within 3 days of award, and may site work wait for clearances, insurance and safety plan review without counting against the contract time?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 35,
+     "quote": "Initiate Work within 3 days of receipt of notice of contract award.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 55,
+     "quote": "Submit site-specific Health and Safety Plan: Within 7 days after date of Notice to Proceed",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 4,
+   "title": "Security escort rate and when escorts apply",
+   "detail": "The contractor pays for escorts after normal hours, with minimum charges, but no hourly rate is given. A bidder cannot price any off-hours work.",
+   "question": "What is the current hourly escort rate, how many officers are needed per crew, and are escorts required after hours even for cleared personnel?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 41,
+     "quote": "Calculation of costs will be based on average hourly rate of security officer for",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 4,
+   "title": "Isolation of fire detection during welding and grinding",
+   "detail": "Fire protection systems may not be shut off without authorization, and alternative measures are prescribed by NRC at the time. It is not said who isolates detectors or provides the added fire watch.",
+   "question": "Will detection or sprinkler zones need isolating for hot work, who performs it and pays, and what alternative measures or fire watch beyond one hour should be priced?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 44,
+     "quote": "Do not obstruct or shut off fire protection equipment or systems, including but not limited",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 45,
+     "quote": "Provide a fire watch for a minimum of one hour after the termination of any hot work",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 4,
+   "title": "Is a building permit required, and what fee to carry",
+   "detail": "General Condition 14 requires the contractor to tender building permit fees to the municipality, and Section 01 41 00 requires it to pay permits. Neither says whether this federal repair work needs one.",
+   "question": "Please confirm whether a City of Ottawa building permit or fee payment applies, and if so who prepares the sealed permit documents.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 116,
+     "quote": "The Contractor shall, within 30 days after the date of the contract, tender to a municipal authority",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 59,
+     "quote": "obtain, and pay fees associated with permits, licenses, certificates, and approvals",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 4,
+   "title": "Warranty start: interim certificate or substantial performance acceptance",
+   "detail": "General Condition 32 runs 12 months from the Interim or Final Certificate. Section 01 77 00 starts warranty and lien periods on acceptance of a declaration of substantial performance, using CCDC terms and a Consultant.",
+   "question": "Please confirm the warranty start date and period, and whether any extended warranty applies to coatings or composite products.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 89,
+     "quote": "Commencement of Lien and Warranty Periods: date of Owner's acceptance of",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 125,
+     "quote": "date of the Interim Certificate of Completion;",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 4,
+   "title": "Documents required with the bid are listed inconsistently",
+   "detail": "Article 4 says only the tender form, reciprocal procurement declaration, any integrity form and bid security are required. The solicitation also requires a list of names for integrity verification, and allows DOS and WSIB proof with the tender.",
+   "question": "Please list every document that must accompany the bid, including whether the integrity list of names is required at closing.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 14,
+     "quote": "the only documents required to be submitted with the tender are the",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "a List of names for integrity verification that includes all information required by",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 4,
+   "title": "Reciprocal procurement declaration issued with unfinished template text",
+   "detail": "Annex H still has 'Insert, if applicable' brackets offering trading partner suppliers, and cites a clause 1.2 that is not in the package. The solicitation limits eligibility to Canadian Suppliers.",
+   "question": "Please issue a corrected Annex H, or confirm that bidders complete only the Canadian Supplier part and strike the bracketed text.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 152,
+     "quote": "{ Insert, if applicable: and to",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "Canadian Suppliers, as defined below, are eligible for this solicitation of offers.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 4,
+   "title": "Laydown, storage and fabrication areas are not identified",
+   "detail": "Temporary storage must be in designated areas, and the contractor pays for additional space, but no areas, sizes or indoor work space are shown.",
+   "question": "Please identify the laydown, trailer, shed, parking and on-site cutting or welding areas available, their sizes, and any charges.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "Locate all temporary structures, equipment, storage, etc. to the designated areas.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 68,
+     "quote": "Parking will be permitted on site where directed by Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 4,
+   "title": "Material access route and use of existing hoists",
+   "detail": "The contractor must provide all hoisting, but the upper platforms are congested. The package does not say which doors and routes may be used or whether NRC's monorail hoists are available.",
+   "question": "Which entrances and routes may be used for long steel and grating, and may the contractor use existing hoists or elevators, subject to what certification?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 68,
+     "quote": "Provide, operate and maintain hoists cranes required for moving of workers, materials",
+     "state": "found"
+    },
+    {
+     "file": 9,
+     "page": 1,
+     "quote": "PHOTO #61",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 4,
+   "title": "Other contractors working in the plant are not identified",
+   "detail": "The contractor must cooperate and coordinate with other contractors, but none is named. Extra cost is payable only if their presence could not reasonably have been foreseen.",
+   "question": "What other contracts or maintenance outages will occur in M-6 during the work period, in which areas and on what dates?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "Co-operate with other Contractors in carrying out their respective works and carry out",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 117,
+     "quote": "could not have been reasonably foreseen or anticipated by the Contractor when entering",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 4,
+   "title": "Is LEED-format waste reporting required",
+   "detail": "The waste report must meet LEED submittal requirements and include facility photographs, although nothing else says the project seeks LEED certification.",
+   "question": "Is LEED-format reporting required for this repair contract, or will NRC's tracking forms and weigh bills be sufficient?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 85,
+     "quote": "for this Project in a format acceptable to LEED submittal requirements and that",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 4,
+   "title": "Temperature and shelter requirements for exterior work",
+   "detail": "The work period falls partly in winter and early spring. A 10 °C minimum applies where construction is in progress, without saying whether exterior welding, anchoring and painting need heated enclosures.",
+   "question": "Are heated enclosures required for the exterior platform and guard work, or may it be scheduled for suitable weather, even after the main completion date?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 65,
+     "quote": "Maintain minimum temperatures of 10 °C in areas where construction is in progress.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 4,
+   "title": "Precedence: specifications govern, or the most stringent requirement",
+   "detail": "General Condition 1.4 says specifications govern over drawings, while Section 01 41 00 applies the more stringent requirement. Bidders need one rule to price the many differences between them.",
+   "question": "Where drawings and specifications differ, should bidders price the specification or the more stringent requirement?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 113,
+     "quote": "the Plans and Specifications, the Specifications govern;",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 59,
+     "quote": "stringent requirements shall apply.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 5,
+   "title": "Existing drawings and condition reports for the catwalk structure",
+   "detail": "Starting work implies acceptance of existing conditions, but no original structural drawings, inspection report or record of corrosion and damage is issued beyond photos and schedule notes.",
+   "question": "Please issue the original catwalk drawings and any condition assessment, and state whether corroded or damaged supporting steel found during the work is outside the contract price.",
+   "kind": "missing",
+   "trade": "structural steel",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "Commencement of work will imply acceptance of existing conditions.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 5,
+   "title": "Hot work beside natural gas piping and fuel-fired equipment",
+   "detail": "The photos show labelled natural gas piping next to guards. The package gives the general hot work permit but no gas isolation, gas monitoring or stand-off rules.",
+   "question": "Where welding or grinding is near gas or fuel piping, will NRC isolate and purge it and for how long, or what gas monitoring and protection must the contractor provide?",
+   "kind": "unclear",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 1,
+     "quote": "PHOTO #42",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 44,
+     "quote": "Prior to commencement of \"Hot Work\", review the area of hot work with the Departmental",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 5,
+   "title": "Required contractors for fire alarm, controls, gas and electrical work",
+   "detail": "Work on live services may be needed, but the package does not say whether NRC's service contractors or particular firms must be used for isolation, disconnection and reconnection.",
+   "question": "Must any named or incumbent contractors be used for fire alarm, sprinkler, controls, gas, steam or electrical work? If so, please name them and give their contacts.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 38,
+     "quote": "Where Work involves breaking into or connecting to existing services, give Departmental",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 5,
+   "title": "Who moves and stores items around the work areas",
+   "detail": "The photos show cabinets, drums, tools, covered equipment and other items beside and under guards and stairs. It is not said who moves, stores and returns them.",
+   "question": "Will NRC clear stored items and loose equipment before work in each area? If the contractor must, where are they to be stored?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "PHOTO #6",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "PHOTO #10",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 5,
+   "title": "Protection of operating equipment and floors below the work",
+   "detail": "Work is over boilers, piping, controls and occupied floors, with sparks, grindings and possible dropped items. The extent of netting, overhead decking or spark protection NRC expects is not defined.",
+   "question": "What overhead protection, spark containment and equipment covers are required, and which equipment is sensitive to dust or cannot be covered while running?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 58,
+     "quote": "Post warnings, in all instances where possible injury could occur such as Work",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 45,
+     "quote": "Contractor to provide fire blankets, portable fume extraction devices, screens or similar",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 5,
+   "title": "Cleaning of existing settled dust before work starts",
+   "detail": "Surfaces in the photos carry heavy dust and debris, which may contain lead. Nobody is assigned to clean them before workers disturb them or before clearance sampling.",
+   "question": "Will NRC clean platforms and structure before work starts? If not, please say what existing dust the contractor must test, clean and dispose of.",
+   "kind": "unclear",
+   "trade": "hazardous materials abatement",
+   "evidence": [
+    {
+     "file": 9,
+     "page": 1,
+     "quote": "PHOTO #65",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "or materials suspected",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 5,
+   "title": "Removal and reinstatement of pipe insulation near welds",
+   "detail": "Insulated steam and process pipes run close to guards and posts. The package does not say whether insulation may be removed for access or hot work, or who reinstates it.",
+   "question": "Who removes, protects and reinstates pipe or equipment insulation that obstructs the work, and what is its composition?",
+   "kind": "unclear",
+   "trade": "mechanical insulation",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "PHOTO #12",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 38,
+     "quote": "Protect, relocate or maintain existing active services.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 5,
+   "title": "Lockout, confined space and restricted area rules in the plant",
+   "detail": "Some work is in low areas and close to operating plant. No confined space inventory, lockout procedure or restricted zone is identified.",
+   "question": "Are any work locations designated confined spaces or subject to NRC lockout? Who issues permits, and who provides attendants and rescue provisions?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 56,
+     "quote": "Perform site specific safety hazard assessment related to project.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 5,
+   "title": "Plant-specific orientation and protective equipment requirements",
+   "detail": "An orientation is mentioned only for laboratory entry. Time and equipment needed for every worker to enter the boiler plant are not stated.",
+   "question": "What plant orientation, training certificates and monitoring or protective equipment does NRC require in M-6, and how long does orientation take?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 56,
+     "quote": "If entry to a laboratory is required as part of the work of the Contractor, a safety",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 5,
+   "title": "Noise and fume limits for grinding and cutting in occupied areas",
+   "detail": "Work must cause the least possible disturbance, but no noise, vibration or odour limits or quiet periods are given. Restrictions could move work off hours.",
+   "question": "Are there noise or fume restrictions, control rooms or quiet periods that limit when grinding, drilling and welding may be done?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 38,
+     "quote": "Execute work with least possible interference or disturbance to occupants building",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 5,
+   "title": "Are scheduled lengths reliable for pricing",
+   "detail": "Lengths are scheduled to the millimetre, but the contractor must verify all dimensions before fabrication. It is not said whether a remeasured difference changes the price.",
+   "question": "May bidders rely on the scheduled guard and toe board lengths, and how will differences found on site measurement be adjusted?",
+   "kind": "unclear",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "THE CONTRACTOR SHALL VERIFY ALL DIMENSIONS ON SITE BEFORE THE START OF FABRICATION.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 5,
+   "title": "Access to upper levels while ladders are out of service",
+   "detail": "The scheduled ladders are to be removed and replaced in an occupied plant. It is not said whether NRC needs access to the levels they serve during that time.",
+   "question": "Must temporary access be provided while each ladder is out, or may the areas it serves be closed, and for how long?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "REMOVE AND REPLACE ALL LADDERS IN SCHEDULE TO MEET",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 5,
+   "title": "Ground access and protection for the exterior platform work",
+   "detail": "The exterior platform is high on a metal-clad wall. Ground conditions, nearby equipment, road or parking closures and lift set-up space are not described.",
+   "question": "Where may a lift or scaffold be set up for the exterior platform, what may be closed below, and who repairs or protects the wall cladding and ground?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 1,
+     "quote": "PHOTO #45",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 71,
+     "quote": "Protect surrounding private and public property from damage during performance of",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 5,
+   "title": "Items supported from the platform to be demolished",
+   "detail": "The Level 2 platform, ladder and supports are to be demolished, but the package does not say what equipment, valves or services they support or give access to.",
+   "question": "Does anything attached to or reached from this platform need to be moved, resupported or given other access? If so, who does it?",
+   "kind": "unclear",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "DEMOLISH EXISTING",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 5,
+   "title": "Indoor storage and use of welding and cutting gases",
+   "detail": "Explosive or flammable materials may be stored only with authorization. It is not said whether gas cylinders may stay indoors or be taken to upper levels in the boiler plant.",
+   "question": "Are oxy-fuel or other gas cylinders permitted in M-6, where may they be stored, and must they be removed daily?",
+   "kind": "unclear",
+   "trade": "structural steel",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 73,
+     "quote": "Do not store flammable or explosive materials on site without the authorization of",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

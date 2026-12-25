@@ -140,7 +140,7 @@ function findings(front) {
       el(
         "p",
         {},
-        `Bidders asked ${c.questions} questions, and ${n} of them were about gaps in the documents. The same model wrote a second list from the title and the notice alone. Many questions come up on every job, such as when the power can be off and who pays for the permit, so it did well without reading anything.`,
+        `Bidders asked ${c.questions} questions, and ${n} of them were about gaps in the documents. The same model wrote a second list from the title and the notice alone. Many questions come up on every job, such as when the power can be off and who pays for the permit, so it did well without reading anything. It was also the shorter list. Cut at random to the same length, the list from reading would raise ${percent(hits.read_cut / n)}.`,
       ),
       bar([
         ["both", hits.both, "raised by both lists"],
@@ -439,6 +439,7 @@ function questionRow(t, q) {
 }
 
 async function start() {
+  if (new URLSearchParams(location.search).get("from") === "rfi-triage-lab") $("came").hidden = false;
   const front = await load("front");
   const pairs = await load("pairs").catch(() => []);
   if (pairs.length) showPair(pairs, 0);

@@ -43,6 +43,13 @@ await page.goto(url, { waitUntil: "networkidle" });
 const front = await page.evaluate(() => fetch("data/front.json").then((r) => r.json()));
 const pairs = await page.evaluate(() => fetch("data/pairs.json").then((r) => r.json()));
 
+// Readers who come from the earlier page are told about it, and others are not
+check("no notice for a direct visit", await page.locator("#came").isHidden());
+const second_visit = await context.newPage();
+await second_visit.goto(`${url}?from=rfi-triage-lab`, { waitUntil: "networkidle" });
+check("a notice for a visit from the earlier page", await second_visit.locator("#came").isVisible());
+await second_visit.close();
+
 // The top
 const all = front.coverage.all.gaps;
 const headline = await page.locator('[data-n="headline"]').textContent();

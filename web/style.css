@@ -106,6 +106,14 @@ h2 + .lede {
   box-shadow: 0 0 0 2px var(--ink);
 }
 
+/* For readers who come from the page this one replaces */
+.came {
+  margin: 0;
+  padding: 14px max(5vw, 18px);
+  background: var(--mark);
+  font-size: 0.98rem;
+}
+
 /* Top */
 .top {
   background: var(--green);

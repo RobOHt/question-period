@@ -1,0 +1,2103 @@
+{
+ "model": "claude-sonnet-5-6",
+ "files": [
+  "25-58282_EV Charging Stations Installation_Drawings_1 of 2.pdf",
+  "25-58282_EV Charging Stations Installation_Drawings_2 of 2_Electrical.pdf",
+  "25-58282_EV Charging Stations Installation_Tender Package.pdf",
+  "25-58282_Notice of Proposed Procurement NPP - Publication d_un avis de projet de marche APM.pdf.pdf"
+ ],
+ "cost_usd": 3.9889,
+ "seconds": 353,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Civil drawings are referenced throughout but are not in the package",
+   "detail": "Architectural notes send bidders to civil drawings for trenching, paving and sod reinstatement and the M-1B sidewalk extension, and electrical notes send them there for final charger locations. The drawing list has no civil sheets and the specification has no asphalt, curb, sod or earthworks sections.",
+   "question": "Please issue the civil drawings and site-work specifications. They should show trench routes, asphalt, curb, sod and sidewalk reinstatement build-ups and limits, and final charger locations.",
+   "kind": "missing",
+   "trade": "civil / sitework",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "REFER TO CIVIL FOR TRENCHING AND PAVING REINSTATEMENTS AT EXTERIOR UNDERGROUND CONDUIT RUNS.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "REFER TO CIVIL FOR NEW WORK.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "REFERS TO CIVIL PLAN FOR FINAL LOCATION.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Architectural notes say electrical is by others; electrical drawings require it",
+   "detail": "Every architectural plan note says 'ELECTRICAL BY OTHERS'. The package also includes electrical drawings and Division 26, which tell the contractor to provide panels, transformers, wiring and duct banks.",
+   "question": "Please confirm that all work on drawings 6749-E01 to E12 and in Division 26 is part of this contract, and that 'ELECTRICAL BY OTHERS' on A101 to A112 is to be disregarded.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "ELECTRICAL BY OTHERS.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "PROVIDE NEW SQ D NQOD PANEL WITH BREAKERS/LOCKOUTS AS SHOWN.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Underground conduit: fibreglass on electrical drawings, PVC on structural and specification",
+   "detail": "The single lines and E12/1 call for fibreglass conduit. S001, S201 detail 4 and Section 26 05 34 call for PVC underground.",
+   "question": "Which conduit material is to be priced for the underground runs: fibreglass or rigid PVC?",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "53MM FIBRE GLASS DUCT",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 15,
+     "quote": "INSTALL PVC ELECTRICAL CONDUITS AS PER ELECTRICAL DRAWINGS.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 164,
+     "quote": "Use rigid pvc conduit underground.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Trench depth and sand cover differ between E12 and structural",
+   "detail": "E12/1 shows a 600 mm minimum depth with 150 mm of sand around the duct. S001 and S201 require 750 mm under vehicle areas, 75 mm of bedding and sand to 300 mm above the conduits.",
+   "question": "Please confirm the minimum cover under vehicle and pedestrian areas and the sand bedding and cover thickness to be priced.",
+   "kind": "conflict",
+   "trade": "civil / electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "MIN. 600mm",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "150MM AROUND DUCT",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 15,
+     "quote": "750MM UNDER VEHICULES ACCESS AREAS.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 15,
+     "quote": "BACKFILL WITH SAND TO 300MM ABOVE CONDUITS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "U-89 duct bank calls for concrete encasement and missing detail E12/3",
+   "detail": "E08 note 3 requires a concrete encased duct bank per E12/2 and E12/3, but E12 has no detail 3. E12/2 is an above-ground building entry, and the other sites and structural detail 4/S201 use direct burial.",
+   "question": "Is the U-89 duct bank concrete encased or direct buried? If encased, please issue detail E12/3 with section, reinforcing and extent, and confirm whether the above-ground entry of E12/2 applies.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "PROVIDE CONCRETE ENCASED UNDERGROUND DUCTBANK ON UNDISTURBED SOIL.REFERS TO E12/2 AND E12/3.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 24,
+     "quote": "UTILITY \nTRENCH SEE \n4/S201",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Bollards: supplier, size and type are not given",
+   "detail": "S201 says bollards are 'by others', with one label saying the contractor installs them. No bollard product, size, height or finish appears, although anchor bolts for them are specified on the Level 3 pads.",
+   "question": "Who supplies the bollards for Level 2 and Level 3 stations, and does this contractor install all of them? If the contractor supplies them, please give size, height, base plate, finish and quantity.",
+   "kind": "unclear",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 28,
+     "quote": "BOLLARD BY OTHERS",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 28,
+     "quote": "BOLLARDS PROVIDED BY \nOTHERS TO BE INSTALLED BY \nCONTRACTOR",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "REFER TO STRUCTURAL FOR\nFOUNDATION/DUCTBANKS/BOLLARDS.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Who supplies charger anchor bolts and base plates is contradictory",
+   "detail": "S201 says anchors are by others and by the charger supplier, but also instructs the contractor to provide cast-in-place anchor bolts for Level 2 and Level 3 bases.",
+   "question": "Please confirm whether NRC or the contractor supplies the anchor bolts, templates and base plates for Level 2 pedestals and Level 3 chargers. If NRC, when will they be available for casting in?",
+   "kind": "conflict",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 28,
+     "quote": "PRE-FABRICATED \nANCHORS BY OTHERS",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 28,
+     "quote": "BASE PLATE AND ANCHORAGE \nBY EV CHARGING STATION \nSUPPLIER.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 28,
+     "quote": "PROVIDE (4) - 12.4 mm DIA CAST \nIN PLACE ANCHOR BOLTS WITH \n150 mm EMBEDMENT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Level 2 pedestal vertical reinforcing: 14-20M versus 15M",
+   "detail": "S201 detail 1 shows 14-20M verticals. Detail 5, the same foundation, calls for 15M vertical bars with no quantity.",
+   "question": "Please confirm the size and number of vertical bars in the Level 2 concrete pedestal.",
+   "kind": "conflict",
+   "trade": "concrete / reinforcing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 28,
+     "quote": "14-20M VERTICAL",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 28,
+     "quote": "15M VERTICAL BARS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Level 3 pad granular base: 200 mm or 500 mm",
+   "detail": "S201 detail 7 shows 200 mm of compacted granular base. S001 note 30 requires 200 mm of Granular A plus 300 mm of Granular B Type 2 under slabs.",
+   "question": "What granular build-up and excavation depth are required under the Level 3 charger pads?",
+   "kind": "conflict",
+   "trade": "civil / concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 28,
+     "quote": "PROVIDE 200 mm DEEP \nCOMPACTED GRANULAR BASE",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 15,
+     "quote": "300 MM OF GRANULAR 'B' TYPE 2 UNDER THE SLAB AREA",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Geotechnical reports cited by structural notes are not included",
+   "detail": "S001 says foundations are designed to two geotechnical reports, which are not in the package. The helical piles must be designed by the contractor, and no soil, rock or groundwater data is given.",
+   "question": "Please issue McRostie report SF-4674 and Houle Chevrier report 62739.10, and any soil or rock information for the other charger locations.",
+   "kind": "missing",
+   "trade": "foundations / helical piles",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 15,
+     "quote": "GEOTECHNICAL INVESTIGATION REPORT N: \nSF-4674 DATED FEBRUARY 8TH, 2001.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 15,
+     "quote": "62739.10 DATED MARCH 11TH, 2016.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "M-32 charger mounting height and mounting method disagree",
+   "detail": "E07 has the charger on a wall bracket at 1000 mm above ground, measured from its bottom. A108 and S201 show a new plate and HSS post, with 1500 mm on the elevation and 1560 mm on detail 6.",
+   "question": "Please confirm the M-32 mounting height and reference point, and whether the A108/S201 plate and HSS assembly replaces the 'wall bracket' on E07. If a bracket is also needed, who supplies it?",
+   "kind": "conflict",
+   "trade": "electrical / miscellaneous metals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "INSTALL ON \nWALL BRACKET AT 1000mm ABOVE GROUND FROM BOTTOM.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "1500",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "NEW GALVANIZED STEEL MOUNTING PLATE, HSS POST AND WALL MOUNTED TO CMU",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Extent of after-hours work and contractor-paid security escorts",
+   "detail": "Section 26 05 00 says to price all work after normal hours. Section 01 14 00 requires escorts after hours at the contractor's cost, and the project spans several buildings on three campuses.",
+   "question": "Does the after-hours assumption apply to all electrical work or only to shutdowns and work on energized equipment? Are paid escorts needed for that work, and at what rate and number per site?",
+   "kind": "unclear",
+   "trade": "general requirements / electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 126,
+     "quote": "For purposes of \nquotation assume that all work is to be done after normal working \nhours",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 42,
+     "quote": "Personnel must be escorted in all areas after normal working hours. Contractor \nto bear associated costs.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Supply of FLO gateways is not stated",
+   "detail": "Electrical notes say to install a gateway in each enclosure, but the stated NRC supply covers only the charging stations.",
+   "question": "Does NRC supply the FLO gateways and their accessories, or must the contractor buy them? If the contractor, please give model and quantity.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "INSTALL GATEWAY AS PER FLO INSTRUCTION.",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 38,
+     "quote": "installation of NRC supplied electric vehicle \ncharging stations",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Responsibility for FLO commissioning cost is not stated",
+   "detail": "Electrical notes require following FLO instructions for on-site commissioning, without saying who engages or pays FLO.",
+   "question": "Who arranges and pays for FLO on-site commissioning and activation of the Level 2 and Level 3 chargers?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "FOLLOW FLO INSTRUCTIONS FOR \nONSITE COMMISSION AND CABLE ENTRY",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "U-66 gateway enclosure has no wall and no supply shown",
+   "detail": "66EVEMS-1 is drawn in the parking island beside station #20, where there is no wall. The note calls for a wall-mount support and a 208 V to 120 V control transformer, but the single line shows no circuit or cable to it.",
+   "question": "What supports the U-66 enclosure (post and footing details), and which circuit, cable and conduit feed its control transformer?",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "PROVIDE GALVANIZED UNISTRUT WALL MOUNT SUPPORT AND NEMA 4 PVC JUNCTION BOX",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "500VA, SINGLE PHASE CONTROL TRANSFORMER WITH PRIMARY FUSES",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "M-20 asks for a Square D breaker in an Amalgamated panel",
+   "detail": "E04 requires a new Square D HLA breaker in existing panel P1, which is labelled as an Amalgamated type PD panel. A Square D breaker may not be listed for that panel.",
+   "question": "Please confirm the make and model of panel P1 and the breaker to be priced. If a listed breaker is not available, is a separate enclosed breaker or a panel replacement required?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "SMALGAMATED TYPE PD",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "PROVIDE NEW SQ D BREAKER IN EXISTING PANEL.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "U-62 station #21 feeder size reads '2/2' instead of #3",
+   "detail": "Station #21 circuits are labelled '2/2 CU', while the matching station #22 circuits on the same 100 A breaker size are 2#3.",
+   "question": "Please confirm the conductor size for the two circuits to station #21.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 11,
+     "quote": "2/2 CU, RWU90 + GND IN",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 11,
+     "quote": "2#3 CU, RWU90 + GND IN",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "'Horizontal aluminum cable' with seismic installation is undefined",
+   "detail": "Several electrical notes require 'horizontal aluminum cable' for TECK cable inside buildings. No tray or cable type, size or extent is given, and the specification calls for copper conductors.",
+   "question": "Does this note mean aluminum cable tray or ladder? If so, please give type, width, extent by building and seismic restraint requirements.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "PROVIDE HORIZONTAL ALUMINUM CABLE WITH SEISMIC INSTALLATION INSIDE BUILDINGS FOR TECK CABLE.",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 137,
+     "quote": "Circuit conductors: stranded copper",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Who pays for concrete testing and inspection",
+   "detail": "S001 says the owner hires and pays the concrete testing laboratory. Section 01 45 00 says the contractor retains and pays inspection and testing agencies.",
+   "question": "Which testing and inspection costs, including concrete, compaction, mill tests and helical pile installation monitoring, are to be carried by the contractor?",
+   "kind": "conflict",
+   "trade": "general contractor / testing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 15,
+     "quote": "HIRED \nAND PAID FOR BY THE OWNER.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 63,
+     "quote": "Contractor will retain and pay for independent inspection and testing agencies",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Designated substance report is not included",
+   "detail": "A002 requires the contractor to review a designated substance report, but none is issued. The work includes removing wall assemblies at M-32 and coring in several buildings.",
+   "question": "Please issue the designated substance report for the affected buildings and areas.",
+   "kind": "missing",
+   "trade": "general contractor / hazardous materials",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "Review designated substance report and take requisite precautions",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "M-55 North gateway lighting post and source circuit are not identified",
+   "detail": "The gateway is to be mounted on an existing lighting post and tapped to its 120 V circuit. The post, circuit, conduit length and whether the circuit is switched by photocell or timer are not shown.",
+   "question": "Please identify the post and lighting circuit, and confirm the circuit is continuously energized. If it is not, what supply is to be priced?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "TAP TO EXISTING 120V LIGHTING CIRCUIT.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "M-32 replacement siding thickness and match to existing are unclear",
+   "detail": "A002 gives an impossible sheet thickness of 0.0187 mm and names a Security Rib profile in Regent Grey. A108 infills an existing 38 mm metal cladding wall without saying the new siding must match it.",
+   "question": "Please confirm the gauge or thickness, profile depth and colour of the new M-32 siding, and whether it must match the existing cladding.",
+   "kind": "unclear",
+   "trade": "metal cladding",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "0.0187mm thick, Colour Regent Grey ID 8730",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "EXISTING 38MM METAL \nCLADDING",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Transformer tags are duplicated and inconsistent",
+   "detail": "T-1303 labels the M-55 East breaker (the transformer there is T-1302), the M-55 North transformer, and the U-70 plan transformer, which the U-70 single line calls T-1306.",
+   "question": "Please confirm the transformer tags and ratings for M-55 East, M-55 North and U-70.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "T-1302",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "T-1303",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "T-1306",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "T-1303",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Charger IDs L2-39 and L2-40 are used at both U-70 and U-66",
+   "detail": "The U-70 single line shows L2-37 and L2-38, but its site plan shows L2-39 and L2-40, which are also the U-66 IDs.",
+   "question": "Please confirm the charger IDs for U-70 station #19 for labelling and commissioning.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "70EVSE/L2-39",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "70EVSE/L2-37",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "66EVSE/L2-39",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 2,
+   "title": "Payment terms, general, insurance and contract security conditions are only in French",
+   "detail": "The English package attaches these conditions in French only, although its instructions say the English version prevails. Bidders cannot rely on an English text for retention, changes, delay costs, insurance or security.",
+   "question": "Please issue the English versions of documents B, C, E and F.",
+   "kind": "missing",
+   "trade": "general contractor / commercial",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 17,
+     "quote": "the English version will take precedence.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 191,
+     "quote": "Modalités de paiement",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 197,
+     "quote": "Conditions générales",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Electrical demolition section requires removing fire alarm, communications and lighting",
+   "detail": "Section 26 05 05 requires removal of existing luminaires, the fire alarm system, communication systems and telephone outlets. No drawing shows any of this, and the project adds EV chargers to occupied buildings.",
+   "question": "Please confirm that no fire alarm, communication, telephone or lighting removals are required. If any are, show their location and extent.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 130,
+     "quote": "Disconnect and remove existing fire alarm system including \nassociated conduits",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 38,
+     "quote": "installation of NRC supplied electric vehicle \ncharging stations",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Drawing list in the specification omits electrical sheet E11 (U-62)",
+   "detail": "Section 00 01 15 jumps from E10 to E12, but E11 for U-62 is included in the electrical drawing set.",
+   "question": "Please confirm that 6749-E11 is a contract drawing and that the U-62 electrical work is in the price.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 35,
+     "quote": "6749-E10 ELECTRICAL: U-66 SINGLE LINE AND SITE PLAN\n6749-E12 DUCT BANK AND EV BASE DETAILS",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 11,
+     "quote": "6749-E11",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Delivery, pickup point and storage of NRC-supplied chargers are not given",
+   "detail": "The contractor must unload, handle and store owner-supplied products within a 16-week contract. Neither the delivery date nor the location of the chargers and pedestals is stated.",
+   "question": "Where and when will NRC make the chargers, pedestals and accessories available? Will they be delivered to each site, or must the contractor collect and store them, and where?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 74,
+     "quote": "Transportation cost of products supplied by Owner will be paid for by Departmental \nRepresentative. Unload, handle and store such products.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "16-week duration refers to a section that does not state it",
+   "detail": "Section 00 21 13 cites Section 01 11 00 for the time, but 01 11 00 gives none. The notice speaks of deliverables received in 16 weeks, and no milestone or phasing is defined.",
+   "question": "Please confirm that 16 weeks from award is the date for Substantial Performance of all sites. Is time allowed for winter conditions or late delivery of owner-supplied chargers?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 36,
+     "quote": "Perform Work in 16 weeks within time stated in Section 01 11 00 Summary of Work.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "All deliverable must be received within 16 weeks of Contract Award.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Exterior fasteners: galvanized or stainless steel",
+   "detail": "Drawing A002 calls for hot-dip galvanized exterior fasteners and anchors. Sections 01 73 00 and 01 61 00 1.11 require stainless steel, while 01 61 00 1.10 says galvanized.",
+   "question": "Which material is required for exterior anchors and fasteners, including pedestal, bollard, wall plate and cladding fixings?",
+   "kind": "conflict",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "Use non-corrosive hot dip galvanized steel fasteners and anchors for",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 78,
+     "quote": "Provide stainless steel anchors and fasteners for securing exterior work;",
+     "state": "other page"
+    },
+    {
+     "file": 3,
+     "page": 75,
+     "quote": "Use No. 304 \nstainless steel for exterior areas.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Extent of hydro-vacuum excavation is not defined",
+   "detail": "E12 requires hydro-vacuum excavation 'in the area' of existing services. No services are shown on the drawings and no extent or quantity is given.",
+   "question": "Is hydro-vacuum excavation required for all trenches and foundations, or only within a set distance of located services? Please provide utility drawings or the length to be carried.",
+   "kind": "unclear",
+   "trade": "civil / excavation",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "PROVIDE HYDRO VACUUM EXCAVATION IN THE AREA.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 15,
+     "quote": "THE CONTRACTOR SHALL BE RESPONSIBLE TO VERIFY ALL EXISTING UTILITY LOCATIONS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "No basis for helical pile refusal or extra depth",
+   "detail": "S001 gives a 2.5 m tip depth for estimating only, with actual depth set on site. The tender is a single lump sum with no unit rate for added length, rock refusal or obstructions.",
+   "question": "Will piles deeper or shallower than 2.5 m, pre-drilling or alternative foundations on rock be adjusted by change order? If so, on what rate?",
+   "kind": "unclear",
+   "trade": "foundations / helical piles",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 15,
+     "quote": "FOR ESTIMATE PURPOSES, PILE TIP ELEVATION SHALL BE 2.5 M BELOW EXISTING GRADE.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 28,
+     "quote": "Unit Price Table",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Interrupting ratings of new breakers in existing panels are missing",
+   "detail": "The breaker specification leaves the minimum interrupting capacity blank. The single lines give frame types and trip settings for breakers in existing panels but no kA ratings.",
+   "question": "Please give the minimum interrupting rating for each new breaker in the existing 600 V and 120/208 V panels, and state whether series rating is acceptable.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 183,
+     "quote": "Circuit breakers to have minimum [ ] symmetrical rms \ninterrupting capacity rating.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "HLA,3P,LI",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Health and safety coordinator requirement and constructor role are unclear",
+   "detail": "Section 01 35 29.06 requires an on-site coordinator with heating plant and lead abatement experience, which does not match this scope. It also cites both Ontario constructor duties and Quebec principal contractor law, while work runs at many sites.",
+   "question": "Is a dedicated coordinator required, separate from the superintendent, and at each active site? Please confirm the required experience and that only Ontario constructor duties apply.",
+   "kind": "unclear",
+   "trade": "general requirements",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 57,
+     "quote": "welding, steel cutting, heating plant work environment and lead abatement.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 57,
+     "quote": "Contractor shall be the Principal Contractor as described in the Quebec Act",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 56,
+     "quote": "assume the role Constructor",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Governing building code and edition differ",
+   "detail": "S001 requires the 2024 Ontario Building Code. Section 01 41 00 requires NBC 2020, and A002 requires the NBC with amendments to bid closing.",
+   "question": "Which code and edition governs the design of contractor-designed items such as helical piles and seismic supports?",
+   "kind": "conflict",
+   "trade": "general contractor / engineering",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 15,
+     "quote": "2024 ONTARIO BUILDING CODE",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 59,
+     "quote": "National Building Code of Canada \n(NBC)2020",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Labour conditions and fair wage schedule marked N/A but made contract documents",
+   "detail": "The table of contents marks document D as not applicable and none is attached. The Articles of Agreement list both the Labour Conditions and the Fair Wage Schedules as part of the contract.",
+   "question": "Do any labour conditions or fair wage schedules apply? If so, please issue them.",
+   "kind": "conflict",
+   "trade": "general contractor / commercial",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "Labour Conditions and Fair Wage Schedule D\n(N/A)",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 26,
+     "quote": "Fair Wage Schedules for Federal Construction Contracts",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Building permit and municipal fee allowance is unclear",
+   "detail": "Section 01 41 00 requires the contractor to obtain and pay for permits. General condition CG14.1 has the contractor offer the municipality an amount equal to building permit fees on this federal work.",
+   "question": "Must the bid include a building permit or equivalent municipal fee? If so, for which sites and items of work?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 59,
+     "quote": "Contractor shall apply for, \nobtain, and pay fees associated with permits",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 201,
+     "quote": "offrir à l’administration municipale",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Network connection for the new digital meter is not shown",
+   "detail": "E01 requires a PM800 meter with an Ethernet port at M-16. No data cabling, network drop or building automation connection is shown or specified.",
+   "question": "Is network or BAS cabling, programming or integration for the M-16 meter in this contract? If so, please show the termination point.",
+   "kind": "unclear",
+   "trade": "electrical / communications",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "POWERLOGIC PM800 WITH ETHERNET PORT",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Ground rods or electrodes at charger pedestals are not defined",
+   "detail": "Section 26 05 28 refers to rod electrodes and grounding of service pedestals. The drawings and foundation details show no ground rods at any charger.",
+   "question": "Are ground electrodes required at Level 2 pedestals or Level 3 chargers? If so, please give the quantity per station, type and connection detail.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 145,
+     "quote": "Ground secondary service pedestals.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 146,
+     "quote": "Install rod or plate electrodes and make grounding connections",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "T-1310 transformer has no K-rating",
+   "detail": "Other harmonic mitigating transformers are marked K-13, but T-1310 for the U-89 Level 3 charger is not. The specification calls for K-rated units only as shown on the drawings.",
+   "question": "Is T-1310 required to be K-13 rated like the other transformers?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "CU, SHIELD",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "K-13, CU, SHIELD",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 169,
+     "quote": "KL-Rated Transformers as indicated on drawings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "A second selective demolition section belongs to another project",
+   "detail": "Section 02 41 19.16 appears twice. The second copy is largely headed M-6 Catwalk Repairs, project 5874, and states that hazardous substances are present, while the first says none are expected.",
+   "question": "Please confirm that the M-6 Catwalk Repairs version is withdrawn and that none of its requirements apply.",
+   "kind": "conflict",
+   "trade": "general contractor / demolition",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 104,
+     "quote": "M-6 Catwalk Repairs",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 107,
+     "quote": "Hazardous Substances are present in building to be selectively \ndemolished.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 97,
+     "quote": "It is not expected that Hazardous Substances will \nbe encountered in the Work",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Snow removal obligation has no defined areas",
+   "detail": "Section 01 52 00 requires snow removal during the work, on occupied campuses with many separate work areas. It does not say whether this covers only the fenced work zones or also lots and access routes.",
+   "question": "Please define the areas where the contractor must remove snow, and confirm that NRC continues to clear roads, parking lots and walkways outside the work zones.",
+   "kind": "unclear",
+   "trade": "general requirements",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 70,
+     "quote": "Provide snow removal during period of Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Operating manuals: English only or bilingual, electronic or bound",
+   "detail": "Section 01 78 00 asks for electronic manuals in English, then for electronic bilingual manuals that are also bound in hard cover binders.",
+   "question": "Are the manuals required in English only or in both official languages, and are hard copies needed?",
+   "kind": "conflict",
+   "trade": "general requirements",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 91,
+     "quote": "operating and maintenance manuals in English.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 92,
+     "quote": "Provide electronic, bilingual maintenance manuals upon completion of the work",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Project sign has no size, design or number",
+   "detail": "Section 01 52 00 requires a project sign but gives no content or size. It does not say whether one is needed per campus or site.",
+   "question": "Is a project sign required? If so, please give its size, content and the number of locations.",
+   "kind": "unclear",
+   "trade": "general requirements",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 69,
+     "quote": "Provide and erect project sign, within three weeks of signing Contract",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "Subtrade list due after closing or after award",
+   "detail": "Section 00 21 13 requires the subtrade list 72 hours after tender closing. The solicitation requires subcontractors to be named within 72 hours of contract award.",
+   "question": "Must all bidders submit a subtrade list 72 hours after closing, or only the successful bidder after award?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 36,
+     "quote": "Submit no later than 72 hours after tender closing, a complete list of sub trades",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "Within 72 hours of contract award, the General Contractor must name all of his sub-contractors",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 3,
+   "title": "EV parking signs and stall markings are not shown or assigned",
+   "detail": "The cover photo shows a sign at a charging stall, but no plan, detail or specification section shows EV signs, sign posts, pavement symbols or line painting.",
+   "question": "Are EV stall signs, posts, pavement markings and repainting of lines part of this contract? If so, please give types, sizes, quantities and locations.",
+   "kind": "missing",
+   "trade": "signage / pavement marking",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "",
+     "state": "seen"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "CENTER CHARGER ON PARKING SPACE DEMARCATION LINE.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 3,
+   "title": "M-16 re-feed of existing chargers #4 to #6 lacks cable and splice data",
+   "detail": "Existing circuits are to be rerouted from LD2 to L10X with splices and added wiring. The existing conductor and conduit sizes, the splice enclosure size and its location dimensions are not given.",
+   "question": "Please give the existing cable and conduit sizes for chargers #4 to #6, the splice box size and type, and whether the existing cables may be reused.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "RE-FEED EXISTING CIRCUIT TO #4,#5,#6 CHARGING STATIONS",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "PROVIDE SPLICES AND ADDITIONAL WIRING TO REROUTE EXISTING CIRCUITS FROM PANEL LD2 TO PANEL L10X",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 3,
+   "title": "M-16 panel P2: NQOD or I-Line, new or existing",
+   "detail": "The site plan tags P2 with note 1, a new NQOD panel. The single line shows P2 as a 400 A, 600 V I-Line panel tagged note 9, a new I-Line panel, and it is drawn under the 'existing' diagram.",
+   "question": "Please confirm that P2 is a new 600 V I-Line panel to be supplied, and confirm what note 1 on the plan applies to at P2 and L2.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "PROVIDE NEW SQ D NQOD PANEL WITH BREAKERS/LOCKOUTS AS SHOWN.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "PROVIDE NEW SQ D I-LINE PANEL WITH INTERIOR, RELOCATE EXISTING BREAKER FROM PD1 TO THIS PANEL.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 3,
+   "title": "Ground conductor sizes are not given on feeders and branch circuits",
+   "detail": "The single lines show '+GND' or give only the phase conductors in TECK cable, without ground conductor sizes. This applies to parallel secondary feeders and underground runs.",
+   "question": "Please give the ground conductor sizes, or confirm that they are to be sized to the Canadian Electrical Code minimum, including on long underground runs.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "2#3 CU, RWU90+GND IN 53mm",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "3#3 + GND IN EMT",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 3,
+   "title": "No gateway is shown for the Level 3 chargers at M-1C",
+   "detail": "Level 2 locations have a gateway enclosure and receptacle. E04 shows none for 20EVSE/L3-03, and none is shown at the two M-1B Level 3 chargers, which are away from the M-2 enclosure.",
+   "question": "Do the Level 3 chargers need gateways, enclosures or 120 V supplies? If so, please show locations and circuits.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "20EVSE/L3-03",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "02EVEMS-1",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Building entry detail for each charger site is not identified",
+   "detail": "E12 gives both an above-ground entry with pull box and flashing and an underground wall entry. Apart from U-89, the plans do not say which applies, and pull box, opening and flashing sizes are not given.",
+   "question": "For each site, please identify the above-ground or underground entry detail, and give the pull box size and flashing material and gauge.",
+   "kind": "unclear",
+   "trade": "electrical / envelope",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "TYPICAL ABOVE GROUND BUILDING ENTRY SECTION",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "NEW PULL BOX",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Waterproofing at duct wall entries has no product or trade",
+   "detail": "E12/4 requires waterproofing around the duct bank and each duct, plus drilled dowels. It names no product and gives no dowel size, spacing or quantity.",
+   "question": "Please specify the waterproofing product and extent and the dowel size and spacing, and confirm that dowels apply only to concrete-encased banks.",
+   "kind": "missing",
+   "trade": "waterproofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "APPLY WATERPROOFING AROUND EACH DUCT",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "DRILL AND DOWEL REBAR RODS 85MM INTO WALLS OF CONCRETE STRUCTURE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Trenches and piles near service tunnels have no cover or protection details",
+   "detail": "Architectural plans show service tunnels near trench routes and stations at U-62 and U-66. Neither the trench nor foundation details give tunnel depth, clearance or protection of tunnel waterproofing.",
+   "question": "Please give the tunnel roof depths where trenches or piles cross or approach them, the minimum clearances, and any protection or alternative foundation required.",
+   "kind": "missing",
+   "trade": "civil / foundations",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 14,
+     "quote": "",
+     "state": "seen"
+    },
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "TUNNEL",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Tree protection or removal along trench routes is not addressed",
+   "detail": "Plans show trench routes and stations close to existing trees, including a large canopy south of M-1C. No root protection, hand digging, pruning or removal requirement is given.",
+   "question": "Are any trees to be removed or pruned, and what root protection or excavation method is required near them?",
+   "kind": "unclear",
+   "trade": "landscaping",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "",
+     "state": "seen"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Level 2 pedestal height above grade and finish are not dimensioned",
+   "detail": "Detail 5/S201 gives a 400 mm pedestal depth but no projection above pavement, sidewalk or sod. 'Match existing curb' does not apply where there is no curb.",
+   "question": "Please give the top-of-pedestal elevation and exposed finish for curb, sidewalk and landscaped locations.",
+   "kind": "missing",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 28,
+     "quote": "CONCRETE PEDESTAL TO \nBE FINISHED TO MATCH \nEXISTING CURB",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "M-32 wall plate anchors: two bolts or four",
+   "detail": "Detail 3/S201 labels the plate flush with the facade with two bolts sized per a note that gives no size. The plate details show four 14.3 mm holes, and the CMU connection is labelled with four screw anchors.",
+   "question": "Please confirm the number, size and type of bolts for the charger-to-plate and plate-to-CMU connections.",
+   "kind": "conflict",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 28,
+     "quote": "(2) - BOLTS SIZE SEE \nNOTE.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 28,
+     "quote": "4-14.3 mm Ø \nHOLES",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "M-32 block wall reinforcing and grouting are only assumed",
+   "detail": "The wall-mount design assumes reinforced, fully grouted CMU. No one is assigned to verify this, and no alternative anchorage is given for hollow block.",
+   "question": "Who verifies the CMU construction, and what anchorage or block grouting is to be priced if the wall is hollow or unreinforced?",
+   "kind": "unclear",
+   "trade": "structural / miscellaneous metals",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 28,
+     "quote": "EXISTING CMU WALLS \nASSUMED TO BE \nREINFORCED AND SOLID \nGROUTED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "M-32 existing bumper removal and reinstatement is not stated",
+   "detail": "The new infill panel and bottom flashing sit directly behind the existing HSS bumper and brackets. The notes identify the bumper but do not say whether it is removed or worked around.",
+   "question": "Is the HSS bumper at M-32 to be removed and reinstated? If so, please give the extent and any new fixings or painting.",
+   "kind": "unclear",
+   "trade": "miscellaneous metals / cladding",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "EXISTING STEEL HSS BUMPER AND STEEL HSS SUPPORT BRACKET.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "M-55 East chargers appear to be fed from an emergency power panel",
+   "detail": "The new breaker for the EV transformer is in panel PP1, also labelled EPP1, which serves transfer switches and UPS loads.",
+   "question": "Please confirm that the M-55 East chargers are to be fed from PP1 (EPP1), or identify a normal-power source.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "PANEL PP1 (EPP1)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "U-89 shows an existing-looking Level 3 feed beside the new one",
+   "detail": "Panel P4 lists a 200 A feed to panel P6 labelled Level III EV charger, as well as a new T-1310 breaker for a Level III charger. Only one new Level 3 charger is shown at U-89.",
+   "question": "Please confirm whether P6 serves an existing charger or is affected by this work, and that the new charger is fed only from T-1310.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "LIII EV CHARGER",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "LEVEL III",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "U-62 panels L9X and L9Y: location and enclosure rating unclear",
+   "detail": "The single line places the panels in Room B01. The plans draw them outside the building footprint on the ground floor and site plan, not in the partial basement plan with T-1311.",
+   "question": "Where are L9X and L9Y installed, and what enclosure rating is required?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 11,
+     "quote": "ROOM B01",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 11,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "U-66 source panel reference points to the wrong sheet",
+   "detail": "E10 says LD1's transformer is fed from PD1 in Room 003 and refers to sheet E01. E01 covers M-16 and shows no such panel or room.",
+   "question": "Please identify the correct source drawing and confirm that no work is required at PD1 or T757 for the new L26 feed.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "SEE SHEET E01",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "IN ROOM 003",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "M-16 gateway enclosure refers to note 10, which does not exist",
+   "detail": "16EVEMS-2 is tagged note 10, but the E01 notes end with two items numbered 9 and have no note 10.",
+   "question": "Please confirm that the second note 9 on E01 is note 10 and applies to 16EVEMS-2, and whether a separate 16EVEMS-1 is part of this work.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "16EVEMS-2",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "PROVIDE GALVANIZED UNISTRUT WALL MOUNT SUPPORT AND NEMA 4 PVC JUNCTION BOX",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 4,
+   "title": "Temporary power during shutdowns is open-ended",
+   "detail": "The contractor must provide temporary services when directed, to keep critical building and tenant services running. The package does not say which buildings or loads are critical, or how long shutdowns of existing distribution panels may last.",
+   "question": "Which panel shutdowns need temporary power? Please give the loads, sizes and durations, the permitted shutdown windows, and whether temporary generation is to be carried in the price.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 39,
+     "quote": "Provide temporary services when directed by Departmental Representative to maintain \ncritical building and tenant services.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 126,
+     "quote": "Coordinate all shutdowns with Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 4,
+   "title": "Security screening timing and use of escorted unscreened workers",
+   "detail": "All personnel need Reliability Status, and subcontractors must hold it when named 72 hours after award. The package does not say whether the bidder must hold it at closing or whether unscreened workers may be escorted, and the checklist is blank.",
+   "question": "When must the contractor and subcontractors hold screening, and may unscreened trades or delivery crews work under escort? Please issue the completed security requirements checklist.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "All personnel that will be involved with the project must be security screened to RELIABILITY \nSTATUS level",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 235,
+     "quote": "May unscreened personnel be used for portions of the work?",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 4,
+   "title": "Sequencing and limits on closing parking stalls are not given",
+   "detail": "The owner occupies the premises throughout, and work is spread over many parking areas. No phasing, maximum number of sites open at once or limit on stall closures is stated.",
+   "question": "Are there limits on how many sites or stalls may be closed at one time, required site sequencing, or dates when any location is unavailable?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 38,
+     "quote": "Owner will occupy premises during entire construction period for execution of normal \noperations.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 4,
+   "title": "Road crossing and closure conditions are not stated",
+   "detail": "Some trench routes appear to cross drive aisles or driveways, for example at U-66. The package does not say whether open cutting or full closure is allowed, or what traffic control is required.",
+   "question": "May roads and driveways be open cut and closed? Please give the permitted hours, detour and flagging requirements, and any location needing directional drilling.",
+   "kind": "unclear",
+   "trade": "civil / traffic control",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "",
+     "state": "seen"
+    },
+    {
+     "file": 3,
+     "page": 69,
+     "quote": "Provide access and temporary relocated roads as necessary to maintain traffic.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 4,
+   "title": "Laydown and storage areas are not identified",
+   "detail": "Temporary structures and storage go in 'designated areas', and the contractor pays for any additional area needed. No areas are designated for any of the three campuses.",
+   "question": "Please identify the laydown, storage and contractor parking areas at each campus, and state whether NRC charges for them.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 38,
+     "quote": "Locate all temporary structures, equipment, storage, etc. to the designated areas.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 38,
+     "quote": "Obtain and pay for use of additional storage or work areas needed",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 4,
+   "title": "Disposal of surplus or contaminated soil is not addressed",
+   "detail": "Trenching and foundations will generate excavated material, but no soil quality information, reuse rule or disposal basis is given. S001 only says to advise the owner if toxic waste is found.",
+   "question": "May excavated soil be reused or left on campus, is any area known to be contaminated, and will handling of contaminated soil be paid as a change?",
+   "kind": "unclear",
+   "trade": "civil / excavation",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 15,
+     "quote": "IF TOXIC WASTE MATERIALS ARE FOUND, THE CONTRACTOR WILL ADVISE OWNER.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 4,
+   "title": "Declared value of NRC-supplied chargers is missing for insurance",
+   "detail": "Builder's risk cover must equal the contract value plus the declared value of Crown-supplied equipment. The package gives no value for the chargers and pedestals.",
+   "question": "Please state the declared value of the NRC-supplied chargers, pedestals and accessories to be insured.",
+   "kind": "missing",
+   "trade": "general contractor / insurance",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 230,
+     "quote": "Le montant de l’assurance doit égaler au moins la somme de la valeur du contrat plus la valeur déclarée",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 38,
+     "quote": "installation of NRC supplied electric vehicle charging",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 4,
+   "title": "Responsibility for defective or damaged NRC-supplied chargers is not stated",
+   "detail": "The contractor installs owner-supplied equipment and carries the general warranty. Receiving inspection, missing parts, manufacturer warranty claims and reinstallation labour are not addressed.",
+   "question": "Please confirm that NRC bears the warranty and replacement cost of its equipment, and state the receiving inspection procedure and who pays to remove and reinstall a faulty unit.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 74,
+     "quote": "Unload, handle and store such products.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 93,
+     "quote": "Respond in timely manner to oral or written notification of required construction warranty \nrepair work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 4,
+   "title": "Documents required with the bid are stated inconsistently",
+   "detail": "The notice to bidders says only the Tender Form and Bid Security are required unless otherwise specified. Elsewhere Annex H 'SHOULD' be included, an integrity name list must be provided, and WSIB may come later.",
+   "question": "Please list every document that must accompany the bid for it to be responsive.",
+   "kind": "unclear",
+   "trade": "general contractor / commercial",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "the only documents required to be submitted with the tender are the \nTender form and the Bid Security.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 9,
+     "quote": "Completed Annex “H” – Declaration – Reciprocal Procurement SHOULD be included with all bid \nsubmissions.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "a List of names for integrity verification",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 4,
+   "title": "Acceptable form of an emailed bid bond is not stated",
+   "detail": "Tenders are by email only and a bid bond must accompany them. The package forbids photocopies of bid security in the cheque paragraph but does not say whether a scanned paper bond is accepted.",
+   "question": "Is a scanned PDF of a signed and sealed bid bond acceptable by email, or must it be a verifiable e-bond or a mailed original?",
+   "kind": "unclear",
+   "trade": "general contractor / commercial",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 18,
+     "quote": "Bid security in the form of a bid bond or e-bond shall accompany each tender.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 18,
+     "quote": "Fax or Photocopies are NOT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 4,
+   "title": "Start within three days of award versus pre-start conditions",
+   "detail": "Work must start within 3 days of award, while contract security is due within 14 days, the safety plan within 7 and screening names within 72 hours.",
+   "question": "Does 'initiate work' mean administrative start only, and when may site work begin relative to security, insurance and screening approvals?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 36,
+     "quote": "Initiate Work within 3 days of receipt of notice of contract award.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Within fourteen (14) days after receipt of written notification of the acceptance of my/our \noffer, I/we will furnish contract security",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 4,
+   "title": "Temporary construction power is not stated as free or chargeable",
+   "detail": "Section 01 51 00 says NRC provides water but says nothing about electricity. The demolition section says an existing main panel can be used for temporary power.",
+   "question": "Will NRC provide construction power at no charge at each site, and from which connection points?",
+   "kind": "unclear",
+   "trade": "general contractor / electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 67,
+     "quote": "Departmental Representative will provide continuous supply of potable water for \nconstruction use.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 129,
+     "quote": "panel \ncan be used for temporary construction power",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Need for an engineered demolition plan on this small scope",
+   "detail": "Section 02 41 19.16 requires a demolition plan by a professional engineer, although it excludes exterior demolition. The only building removal shown is exterior wall panels at M-32.",
+   "question": "Is a professional engineer's demolition plan required for the M-32 wall openings and any coring? If not, please delete the requirement.",
+   "kind": "unclear",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 94,
+     "quote": "submitting a demolition plan prepared by a professional engineer employed by \nthe Contractor.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 94,
+     "quote": "Demolition of exterior building components or structural elements.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Manufacturer start-up supervision is required without saying for which equipment",
+   "detail": "Section 26 05 00 requires a factory service engineer to supervise start-up and instruct staff. It names no equipment, number of visits or duration.",
+   "question": "Which equipment, if any, needs factory-supervised start-up and training (chargers, transformers, panels or meter), and for how many visits?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 125,
+     "quote": "Arrange and pay for services of manufacturer's factory service \nengineer to supervise start-up of installation",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Other contracts working at the same sites are not identified",
+   "detail": "The contractor must coordinate with other contractors, and the health and safety section assigns constructor duties to this contractor for each work zone. No concurrent projects are named.",
+   "question": "Are other contracts planned at any charger location during this work? If so, please identify them, their timing and who is constructor where zones overlap.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 38,
+     "quote": "Co-ordinate work with other contractors.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 55,
+     "quote": "Principal Contractor role for each work \nzone location",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 5,
+   "title": "Whether existing M-16 chargers must stay in service",
+   "detail": "M-16 has existing chargers that are to be moved onto a new panel and transformer. The package does not say whether they must stay usable during the work or how long they may be off.",
+   "question": "May existing M-16 chargers #1 to #6 be taken out of service? If so, which ones, for how long, and is a temporary feed required?",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "RE-FEED EXISTING CIRCUIT TO #4,#5,#6 CHARGING STATIONS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 5,
+   "title": "Spare capacity of existing electrical systems is not confirmed",
+   "detail": "New transformers and breakers are added to existing distribution in many buildings. No load data, demand study or confirmation of usable breaker space is given.",
+   "question": "Has NRC confirmed capacity and physical space at every source panel and upstream service? If the contractor must verify by load monitoring or study, please say so and state the duration.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "PROVIDE NEW SQ D BREAKER IN EXISTING PANEL.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 5,
+   "title": "Coordination study, arc flash study and labels are not assigned",
+   "detail": "The drawings give some breaker settings and the specification asks that devices be set to required values. Neither says whether a coordination or arc flash study and updated labels are part of the work.",
+   "question": "Are short-circuit, coordination or arc flash studies and labels in this contract? If so, please provide the existing system data and study.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 124,
+     "quote": "Ensure circuit protective devices such as overcurrent trips, \nrelays and fuses are installed to required values and settings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 5,
+   "title": "Who switches and isolates existing distribution equipment",
+   "detail": "Work must be done de-energized and shutdowns coordinated, but the package does not say who performs switching, lockout of upstream high-voltage equipment or re-energization.",
+   "question": "Will NRC staff perform switching and isolation at no cost, or must the contractor engage qualified high-voltage personnel? How much notice is needed for each?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 126,
+     "quote": "NRC requires that work be performed on non-energized equipment",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 5,
+   "title": "Mandatory NRC contractors or service vendors are not identified",
+   "detail": "The work touches existing fire protection, building systems, metering and underground services. The package does not say whether any must be handled by a designated NRC vendor.",
+   "question": "Must any specific firm be used, for example for fire alarm, sprinkler, building automation, metering, locates or existing switchgear? If so, please name them and state the scope.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 38,
+     "quote": "Co-operate with other Contractors in carrying out their respective works",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 5,
+   "title": "Whether a FLO-certified installer is required",
+   "detail": "Chargers must be installed and commissioned following FLO instructions. The package does not say whether the installer must be certified or approved by FLO.",
+   "question": "Must the electrical contractor or installer be FLO certified, or must FLO perform any installation or start-up step? If so, please name the required firm or certification.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "FOLLOW FLO INSTRUCTIONS FOR \nONSITE COMMISSION AND CABLE ENTRY",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 5,
+   "title": "Interior cable routes, concealment and making good are not defined",
+   "detail": "Routes are left to a contractor site survey. It is not stated where cables may run exposed, which ceilings or walls must be opened, or what patching and painting is expected.",
+   "question": "May conduit and cable run exposed in all areas? Where finishes must be opened, what patching and painting is required, and can NRC indicate preferred routes?",
+   "kind": "unclear",
+   "trade": "electrical / finishes",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "CONTRACTOR TO PERFORM SITE SURVEY TO DETERMINE ACTUAL ROUTING.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 5,
+   "title": "Who clears rooms and walls where new equipment goes",
+   "detail": "New transformers, panels and disconnects are placed in existing shops, service rooms, corridors and tunnels. The drawings do not show whether stored items or equipment occupy those spaces or who moves them.",
+   "question": "Will NRC clear the equipment locations and access routes before work starts? If not, what items must the contractor move, store and reinstate?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "PROVIDE NEW HAMMOND DRY TYPE TRANSFORMER WITH 100MM HIGH HOUSE KEEPING PAD.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 5,
+   "title": "Floor capacity and delivery access for heavy transformers",
+   "detail": "New transformers weigh up to 1,140 kg and go into existing buildings, some in basements. No floor capacity, access route, door size or elevator use is given.",
+   "question": "Have the floors been verified for the new transformer and pad weights, and which doors, stairs or elevators may be used? If verification is by the contractor, please provide existing structural drawings.",
+   "kind": "missing",
+   "trade": "electrical / structural",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "WEIGHT: 1140kg",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 5,
+   "title": "Ventilation of rooms receiving new transformers is not addressed",
+   "detail": "Transformers up to 225 kVA are added to existing rooms. There are no mechanical drawings and no statement that existing ventilation can absorb the added heat.",
+   "question": "Is any ventilation or cooling work required in rooms receiving new transformers? Please confirm that there is no mechanical scope if none is required.",
+   "kind": "unclear",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 170,
+     "quote": "Ensure adequate clearance around transformer for ventilation.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "600-208Z/120,225KVA",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 5,
+   "title": "Access conditions in crawl space, shaft and tunnels",
+   "detail": "Routes pass a crawl space and exhaust shaft area at M-55 and service tunnels elsewhere. Confined-space classification, headroom, operating conditions and any attendant requirements are not given.",
+   "question": "Which work areas are designated confined spaces or restricted tunnels, what entry procedures and attendants apply, and may cable be run through or beside the M-55 exhaust shaft?",
+   "kind": "missing",
+   "trade": "electrical / health and safety",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "CRAWL SPACE",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "EXHAUST SHAFT",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 5,
+   "title": "Restrictions on noise, vibration and coring near laboratory operations",
+   "detail": "Buildings remain occupied and include research facilities. The package asks for least possible disturbance but gives no quiet periods, vibration limits or blackout dates.",
+   "question": "Are there buildings or periods where coring, hydro-vac, pile installation or other noisy or vibrating work is prohibited or restricted to off-hours?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 41,
+     "quote": "Execute work with least possible interference or disturbance to building operations",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 5,
+   "title": "Irrigation, site lighting cables and other buried private items not shown",
+   "detail": "Trenches and piles pass through landscaped areas and parking lots, and the contractor must restore anything disturbed. Irrigation lines and private lighting cables are not shown.",
+   "question": "Are there irrigation systems or private site lighting circuits at any location? If so, please provide record drawings and say who maintains and repairs them.",
+   "kind": "missing",
+   "trade": "civil / landscaping",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 15,
+     "quote": "IT IS THE CONTRACTOR'S RESPONSIBILITY TO RESTORE ALL \nDISTURBED AREAS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 5,
+   "title": "Cellular or network coverage for charger communications is not assigned",
+   "detail": "Gateways are required for the chargers, some beside or near basements and large structures. No one is assigned to verify signal strength or add antennas or data cabling.",
+   "question": "Has NRC or FLO verified communication coverage at each site? If boosters, antennas or network cabling are needed, are they in this contract?",
+   "kind": "unclear",
+   "trade": "communications",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "INSTALL GATEWAY AS PER FLO INSTRUCTION.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 5,
+   "title": "Items to be salvaged and returned to NRC are not listed",
+   "detail": "The salvage section lists generic office and mechanical items and leaves the list of items retained by the owner blank. It does not say what from this job NRC wants back.",
+   "question": "Are any removed items, such as breakers, cable, siding or metal, to be returned to NRC? If so, where must they be delivered?",
+   "kind": "unclear",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 113,
+     "quote": "Items salvaged by Contractor and retained by Owner include, but are not limited to:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 5,
+   "title": "Availability of washrooms at outdoor and multi-campus sites",
+   "detail": "Existing washrooms may be used only with permission, otherwise the contractor supplies facilities. Which sites have washrooms available is not stated.",
+   "question": "Will existing washrooms be available at every location and during after-hours work, or should portable units be priced?",
+   "kind": "unclear",
+   "trade": "general requirements",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 69,
+     "quote": "Obtain permission from the Departmental Representative to use the existing washroom \nfacilities in the building.",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

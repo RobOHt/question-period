@@ -5,11 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Question Period</title>
 <meta name="description" content="A test for AI that reviews construction drawings and specifications. The answer key is what bidders really asked on 28 closed Canadian tenders.">
+<meta property="og:title" content="Question Period">
+<meta property="og:description" content="An AI read 28 closed Canadian tenders as they were first issued. The answer key is what bidders really asked.">
+<meta property="og:image" content="https://roboht.github.io/question-period/card.png">
+<meta property="og:url" content="https://roboht.github.io/question-period/">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<p class="came" id="came" hidden>You followed a link to an earlier page of mine that ranked 738 conflicts. They were made up, and the ranking read the answer off the question, so I took it down on December 25, 2026. This page replaces it. <a href="https://github.com/RobOHt/rfi-triage-lab#readme">What was wrong</a></p>
 <header class="band top">
   <div class="wide">
     <nav aria-label="Sections">
@@ -26,6 +32,7 @@
 </header>
 
 <main>
+<noscript><p class="band">This page draws its numbers and lists with JavaScript. Everything it shows is also in the <a href="https://github.com/RobOHt/question-period">repository</a>.</p></noscript>
 <section class="band pairs" aria-label="Points the model raised before a bidder did">
   <div class="wide"><article class="pair" id="pair"></article></div>
 </section>

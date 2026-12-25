@@ -1,0 +1,2079 @@
+{
+ "model": "claude-sonnet-5-6",
+ "files": [
+  "25-58017 - M24 Ceiling Abatement - Tender Drawings - EN.pdf",
+  "25-58017 - M24 Ceiling Abatement - Tender Package - EN.pdf",
+  "25-58017_NPP.NoticeofProposedProcurement-AvisdeProjetdeMarché.APM_.pdf"
+ ],
+ "cost_usd": 2.8851,
+ "seconds": 381,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Who supplies the new ceiling tiles, and does Section 09 51 13 apply?",
+   "detail": "Section 01 14 00 says the Departmental Representative supplies the new tile. Section 09 51 13 gives a full product specification as if the Contractor buys it, and the drawing notes cover only removal and disposal.",
+   "question": "Please confirm whether NRC supplies all new ceiling tiles free of charge, including cut, waste and breakage allowance, with the Contractor installing only. If the Contractor supplies any, identify which and confirm that Section 09 51 13 governs.",
+   "kind": "conflict",
+   "trade": "acoustic ceilings",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 51,
+     "quote": "Contractor to re-instate ceiling with new ceiling tile",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 196,
+     "quote": "Pattern Designation: Medium Texture, square lay-in 1219x610.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "CEILING TILES TO BE REMOVED AND DISPOSED OF.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Is the existing T-bar grid kept, cleaned or replaced?",
+   "detail": "The drawings show only lay-in tiles being removed. Nothing states whether the suspension grid, which sits below asbestos-containing debris, stays and is decontaminated or is removed and replaced, or who pays for damaged members.",
+   "question": "Is the existing ceiling suspension grid to remain and be cleaned, or be removed and replaced? If replaced, please specify the grid system, and if retained, state how repair of defective grid is to be carried.",
+   "kind": "missing",
+   "trade": "acoustic ceilings",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "HATCHED ARE INDICATES APPROXIMATE ARE OF LAY IN",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 197,
+     "quote": "Install lay-in acoustical panels in ceiling suspension system",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Light fixtures in the removed ceilings are not shown or assigned",
+   "detail": "The survey reports fluorescent lighting in every corridor, but no drawing shows luminaires or their quantity. The specifications variously say to suspend electrical elements or to remove ceiling-mounted lights, without saying whether they are cleaned, reinstalled or replaced.",
+   "question": "For the luminaires and other ceiling-mounted devices (Magnesense sensors, signs, etc.) in each phase, are they to be temporarily supported, or removed, decontaminated and reinstalled, or replaced? Please give quantities and types and confirm which trade does this work.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 51,
+     "quote": "Electrical elements to be safely suspended.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 163,
+     "quote": "Remove ceiling - mounted objects such as",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 59,
+     "quote": "Fluorescent lighting",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Third floor return slot diffusers are removed with no replacement stated",
+   "detail": "M03 note 2 removes the return slot diffusers only, while note 3 provides new units for the supply slots. No return replacement is scheduled, and the first and second floor notes replace both supply and return.",
+   "question": "On the third floor, are the removed return slot diffusers to be replaced? If so, specify model, size and quantity; if not, state how the return openings in the new ceiling are to be finished.",
+   "kind": "missing",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "REMOVE EXISTING RETURN SLOT DIFFUSERS IN EACH PHASE AREA",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "DISCONNECT AND REMOVE EXISTING SUPPLY/RETURN DIFFUSERS IN EACH PHASE AREA.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Diffusers in Area 332 (Phase 3.4) are not tagged for replacement",
+   "detail": "M03 shows several ceiling diffusers on flexible ducts from FCU-1 inside Phase 3.4, but none carries a removal or replacement note. Only the slot location near room 328 is tagged, and the new units shown on M03 have no D2 tag.",
+   "question": "Are the existing ceiling diffusers served by FCU-1 in Area 332 to be removed, capped and replaced or reinstalled? Please confirm the type and quantity of new diffusers on the third floor, including whether every unit at note 3 is type D2.",
+   "kind": "unclear",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "FCU-1",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "PROVIDE NEW DIFFUSER, CONNECT NEW DIFFUSER TO EXISTING DUCTWORK.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Conduit sizes and fire alarm versus security runs are not identified",
+   "detail": "G01 requires red fire alarm and green security conduit \"as indicated\", but the plan shows identical lines with no system, size or number of conduits. The legend does not distinguish them.",
+   "question": "Please mark on G01 and G02 which runs are fire alarm and which are security, with the size and number of conduits in each run and the pull box sizes. Also identify the NRC-supplied cables to be pulled in each.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "PROVIDE CONDUIT SYSTEM AS SHOWN, COLOR AS",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "SECURITY. PULL NRC SUPPLIED CABLES THROUGHOUT,",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Third floor sheets show no new conduit or core locations",
+   "detail": "G05 and G06 are titled for new conduit and core drilling, and G06 carries the coring note, but no conduit, pull box or core tag appears on either plan.",
+   "question": "Is there any new conduit or core drilling on the third floor? If so, please reissue G05 and G06 with routes, sizes and core locations; if not, please confirm that G06 note 1 is to be deleted.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "CONTRACTOR TO CORE THROUGH EXISTING CORRIDOR",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "PA speakers: permanent removal or remove, protect and reinstate?",
+   "detail": "The drawing notes require speakers, wiring and conduit to be removed back to source. The high-risk asbestos section says to remove and protect speakers, which implies they go back.",
+   "question": "Please confirm that all PA speakers in the work areas are permanently removed, with wiring and conduit, and not reinstated. State where the source is, and whether speakers or circuits outside the work areas must stay in operation.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "DISCONNECT AND REMOVE EXISTING PA SPEAKERS C/W",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 165,
+     "quote": "Contractor to remove and protect equipment mounted within work areas (e.g., heat",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Who retains and pays the consultant for inspection and air testing?",
+   "detail": "The asbestos sections make the Contractor retain and pay an Environmental Consultant for all inspection and air sampling. The work sequence in 01 14 00 assigns pre-inspection, air monitoring and completion testing to the Departmental Representative.",
+   "question": "Please confirm whether the Contractor carries the cost of all inspection, PCM and clearance air sampling, or whether NRC performs and pays for any of it.",
+   "kind": "conflict",
+   "trade": "asbestos abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 167,
+     "quote": "Contractor shall carry all costs and shall retain an Environmental Consultant for all",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 51,
+     "quote": "Air-monitoring by Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Rooms sharing an open ceiling plenum with the corridors",
+   "detail": "The survey notes the ceiling space is open into room 105, offices 142-156 and room 219. The drawings do not include these rooms in any enclosure or phase.",
+   "question": "For rooms open to the corridor plenum (105, 142-156, 219 and any others), is the Contractor to build bulkheads or upper seals, or remove and replace ceilings and clean inside those rooms? Please show the required extent and confirm whether NRC will vacate them.",
+   "kind": "unclear",
+   "trade": "asbestos abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 57,
+     "quote": "Ceiling space open into offices (142-156)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 56,
+     "quote": "Ceiling space open into room 105 from corridor",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 58,
+     "quote": "Ceiling space open into room 219",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Who moves furniture and cubicles in Areas 332 and 160/172?",
+   "detail": "Area 332 has office furniture and cubicles and Phase 1.4 also has furniture. The asbestos section requires moveable furniture to be pre-cleaned and removed, but the drawings show none and do not say where it goes or who reinstates it.",
+   "question": "Will NRC remove and reinstate furniture, cubicles and their power and data connections in Areas 332 and 160/172? If the Contractor is to do it, please provide an inventory and the storage location.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 161,
+     "quote": "Pre-clean moveable furniture and carpeting within proposed work area",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 59,
+     "quote": "Office furniture throughout (including cubicles)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Room 229A referenced for conduit connection is not on the plans",
+   "detail": "G03 note 4 requires connection to an existing green conduit in room 229A, but the plan shows only room 229. The connection point and the end of the run cannot be located.",
+   "question": "Please identify room 229A and show on G03 the existing green conduit, the connection point and the location of the coiled cable.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "TO EXISTING GREEN CONDUIT IN ROOM 229A TO FORM A",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "229",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Riser and floor penetration between first and second floors not described",
+   "detail": "G01 shows a conduit up in room 116 and G02 shows a core there; G03 shows a conduit down at the security panel in 222A. The only coring note describes a gypsum and CMU wall, and G04 shows no matching floor core.",
+   "question": "Is the conduit up in room 116 the same as the conduit down in room 222A? Please give the floor construction, thickness, core size, sleeve and firestopping details, and the access and enclosure requirements inside rooms 116 and 222A.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "CONTRACTOR TO CORE THROUGH EXISTING CORRIDOR",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "",
+     "state": "seen"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "SEC PNL",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Core sleeves: permanent steel sleeve for future use or temporary seal?",
+   "detail": "The drawing notes call for a 25 mm steel sleeve for future conduit with firestopping. Section 01 14 00 calls for a temporary seal sleeve at conduit locations only, while G01 has new conduit being installed now.",
+   "question": "At each core, is the Contractor to leave an empty 25 mm steel sleeve or run the new conduit through it? Please confirm whether the sleeve and its firestopping are permanent, and the corridor wall fire rating to be matched.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "GYPSUM BOARD. PROVIDE 25mm DIA. STEEL SLEEVE FOR",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 51,
+     "quote": "Core drill and install temporary seal sleeve at",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Wireless sensors on the second floor have no instruction",
+   "detail": "G03 shows wireless sensor symbols in the Phase 2.5 corridor but its notes do not mention them. Only the third floor sheet says to remove them and hand them back, and no sheet says who reinstalls them.",
+   "question": "Are the second floor wireless sensors to be removed and handed to NRC as on the third floor? Please confirm whether the Contractor reinstalls any wireless sensors after the new tiles are placed.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "REMOVE WIRELESS SENSORS FROM THE CEILING AND",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Extent of fire alarm work and applicability of Section 28 31 00",
+   "detail": "The drawings require only temporary removal and reinstatement of heat detectors with a verification report. Section 28 31 00 refers to a new fire alarm system, integration into the M-1 monitoring station and factory-trained technicians.",
+   "question": "Please confirm that fire alarm work is limited to removing and reinstating existing heat detectors and verifying them, with no M-1 monitoring changes. State whether new junction boxes and flexible conduit per 28 31 00 are required at each detector.",
+   "kind": "unclear",
+   "trade": "fire alarm",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "TILE IS INSTALLED, DIV.26 TO REINSTALL HEAT",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 222,
+     "quote": "The new fire alarm system under this contract must communicate all",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Basement exit sign work has no hazardous material or access information",
+   "detail": "G07 replaces exit signs in the basement, but the scope is described as three floors of corridors, the survey areas do not include the basement and no phase or enclosure is assigned.",
+   "question": "Please confirm that basement exit sign replacement is in the contract, and state what asbestos precautions, working hours and phasing apply there.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "REPLACE EXISTING EXIT SIGNS WITH NEW PICTOGRAM",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 36,
+     "quote": "floors of corridors within the Council's Building M-24",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Is new fireproofing to be applied where existing is removed?",
+   "detail": "Fireproofing that interferes with conduits or mountings must be abated, and the sealer must be compatible with new fireproofing. No section or drawing specifies any new fireproofing.",
+   "question": "Is the Contractor to reinstate fireproofing on steel or other surfaces where it is removed? If so, please provide the specification, required rating and quantity to carry.",
+   "kind": "missing",
+   "trade": "fireproofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 161,
+     "quote": "with new fireproofing.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 159,
+     "quote": "Contractor shall not",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Is cleaning of ductwork and air handling units included?",
+   "detail": "Section 23 05 00 requires the interior and exterior of all systems to be cleaned, including vacuuming ductwork and air handling units. The mechanical drawings show only diffuser replacement, and no extent or units are identified.",
+   "question": "Is duct and air handling unit cleaning part of this contract? If so, identify the systems and lengths of duct to be cleaned; if not, please delete Article 3.02.",
+   "kind": "unclear",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 201,
+     "quote": "Vacuum interior of ductwork and air handling units.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "PROVIDE NEW DIFFUSERS, CONNECT NEW DIFFUSERS TO EXISTING DUCTWORK.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "No air balancing requirement for the new diffusers",
+   "detail": "New diffusers, some with opposed blade dampers, are connected to existing ducts, but no drawing or section says whether testing and balancing is required or gives air quantities.",
+   "question": "Is air balancing required after diffuser replacement? If so, please give the design or existing airflows and state whether pre-removal readings are to be taken and who performs them.",
+   "kind": "missing",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "C/W 3L COATED STEEL OPPOSED BLADE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Phases 1.3, 1.5 and 2.4 show no diffusers to replace",
+   "detail": "The mechanical notes apply to diffusers in each phase area, but no diffuser is tagged in Phases 1.3, 1.5 or 2.4. The survey reports vents and diffusers in ceiling tiles throughout.",
+   "question": "Please confirm that Phases 1.3, 1.5 and 2.4 contain no supply or return diffusers or grilles to be replaced, or mark them with types on M01 and M02.",
+   "kind": "unclear",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "PHASE 1.5",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "PHASE 2.4",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 59,
+     "quote": "Vents/diffusers in lay-in ceiling tiles throughout",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Mechanical sheets name a structural beam scope not shown elsewhere",
+   "detail": "The M sheets are titled \"Structural Beam + Ceiling Abatement\", while the other drawings and documents describe ceiling abatement only and contain no structural drawing.",
+   "question": "Is any structural beam work part of this contract? If so, please issue the structural drawings and specifications; if not, please confirm the M sheet title is an error.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "M-24 STRUCTURAL BEAM + CEILING",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "M-24 CEILING ABATEMENT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "May more than one phase be abated on the same weekend?",
+   "detail": "The drawings define 15 phases and the sequence allows one Thursday-to-Sunday cycle per enclosure, with completion by September 2026. Nothing says whether phases or floors may run concurrently.",
+   "question": "May more than one phase or floor be worked on the same weekend, and is there a required phase order or any blackout dates? Please also confirm whether all three air handling units are shut down every work weekend.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 51,
+     "quote": "Build Type 3 enclosure. To occur Thursday and Fridays.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 36,
+     "quote": "Complete all work by September 2026.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "ARRANGE FOR ALL THREE AIR HANDLING UNITS TO BE SHUT DOWN",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Who pays for after-hours escorts or commissionaires?",
+   "detail": "Section 01 10 00 says NRC provides and pays commissionaires for off-hours work, but also makes the Contractor bear escort costs, and 01 14 00 does the same. Most of the abatement is on weekends.",
+   "question": "Please confirm whether NRC or the Contractor pays for security escorts or commissionaires during evening and weekend work. If the Contractor pays, give the hourly rate and number required.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 39,
+     "quote": "Commissionaires for this Off Hours Work if required.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 52,
+     "quote": "Associated costs",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 1,
+   "title": "G03 and G05 drawing notes are headed as applying to G01 only",
+   "detail": "The notes on G03 and G05 are labelled for sheet G01 only, yet their note 4 differs from G01's and describes second and third floor work.",
+   "question": "Please confirm that the notes printed on G03 apply to G03 and those on G05 apply to G05, despite their \"Sheet G01\" headings.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "THESE NOTES APPLY TO DRAWING SHEET G01 ONLY",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "THESE NOTES APPLY TO DRAWING SHEET G01 ONLY",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Lock-down and settling periods do not fit the weekend window",
+   "detail": "The high-risk section requires two successive 24-hour settling periods and up to 16 hours for sealer to set. The schedule starts removal Friday evening and requires full reoccupation by 06:00 Monday.",
+   "question": "Are the 24-hour settling periods and 16-hour sealer period in 02 82 00.03 Article 3.3 required for each phase? If so, how is the weekend sequence to be met; if not, please state the clean-up and clearance procedure to price.",
+   "kind": "conflict",
+   "trade": "asbestos abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 166,
+     "quote": "After 24-hour period to allow for dust settling, wet clean these areas and",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 160,
+     "quote": "Ventilation system must be re-engaged in the building by 06:00 on Monday",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Ceiling tile removal: Type 2 or Type 3 procedures?",
+   "detail": "The survey says removing more than 2 m² of unbroken tiles is Type 2 work. The sequence calls for a Type 3 enclosure, and 02 82 00.03 applies high-risk procedures to more than 1 m² of friable material.",
+   "question": "Please confirm that all ceiling tile removal is to be priced as full Type 3 work, with showers and decontamination facilities, and identify any work that may be done under Type 2.",
+   "kind": "conflict",
+   "trade": "asbestos abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 64,
+     "quote": "or vibrated must be completed using Type 2 (Moderate-Risk) asbestos work procedures.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 51,
+     "quote": "Build Type 3 enclosure.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Reinstating tiles and devices: before or after air clearance?",
+   "detail": "Section 01 14 00 lists heat detector, exit sign, diffuser and tile reinstatement ahead of the completion inspection and testing. Section 02 82 00.03 places reinstatement after air sample results, and 09 51 13 requires inspection above the ceiling first.",
+   "question": "Please confirm the required order of clearance sampling, above-ceiling inspection and reinstatement, and whether reinstatement is done inside the Type 3 enclosure by asbestos-trained trades.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 51,
+     "quote": "Electrical sub-contractor to re-instate Heat detectors",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 160,
+     "quote": "Re-instatement and dismantling of work area subsequent to receipt of air",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 196,
+     "quote": "Do not begin installation of ceiling tile system until work above",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Quantity of fireproofing overspray and debris to carry",
+   "detail": "The asbestos sections say to assume up to 50 m² of overspray per phase, yet only interfering material and accessible debris are to be removed. It is unclear what quantity the lump sum must include.",
+   "question": "Is the Contractor to price removal of 50 m² of overspray in every phase, or only what directly obstructs conduits and supports? Please give the quantity to carry and how differences are adjusted.",
+   "kind": "unclear",
+   "trade": "asbestos abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 142,
+     "quote": "of the project shall be assumed to contain up to 50m2 of",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 159,
+     "quote": "fireproofing overspray and applications of fireproofing that would directly",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Technical proposal required, or only tender form and bid security?",
+   "detail": "The notice requires a technical proposal with five mandatory criteria. The evaluation and instruction pages say only the tender form and bid security need be submitted.",
+   "question": "Please confirm every document that must be submitted by closing, including the technical proposal (M1 to M5) and Annex H, and whether any may follow later.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "You are invited to submit one (1) electronic Technical Proposal and one (1) electronic Tender Form in",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "Unless otherwise specified, the only documents required to be submitted with the tender are the",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Fire protection measures while heat detectors are disconnected",
+   "detail": "Detectors are to be coiled up in the ceiling during abatement, and alternative protection is whatever the Departmental Representative later prescribes. A fire watch or temporary detection cannot be priced.",
+   "question": "What alternative fire protection is required while detectors are out of service, for how long, and who provides and pays for any fire watch or temporary detection?",
+   "kind": "unclear",
+   "trade": "fire alarm",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "CEILING TILE, COIL UP IN CEILING SPACE AND PROTECT",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 90,
+     "quote": "DOWN, ALTERNATIVE MEASURES AS PRESCRIBED BY THE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Are rigid plywood barriers required at each phase?",
+   "detail": "Section 02 82 00.03 requires framed barriers with 9 mm plywood to separate occupied areas. The drawings show no barrier locations, and the sequence describes enclosures built on Thursday and Friday.",
+   "question": "Are framed plywood hoardings required for every phase, or is polyethylene acceptable for weekend enclosures? If required, please show locations, fire rating and how exit routes are maintained.",
+   "kind": "unclear",
+   "trade": "asbestos abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 164,
+     "quote": "minimum thick plywood.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 51,
+     "quote": "To occur Thursday and Fridays.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Water and drain connections for showers and wash rooms not identified",
+   "detail": "The abatement section requires heated showers and a container washroom piped to water and drains. No drawing shows connection points, and temporary water is offered only \"if required\".",
+   "question": "Please identify the water supply and drain points available on each floor for decontamination units, and confirm whether hot water is available or must be generated by the Contractor.",
+   "kind": "missing",
+   "trade": "asbestos abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 163,
+     "quote": "piping and connect to water sources and drains.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 42,
+     "quote": "A source of temporary water will be made available if",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Can power in the ceiling space be shut off during wet removal?",
+   "detail": "The asbestos section requires electrical power to be shut off and temporary low-voltage lighting provided where water is used. The documents do not say which circuits can be de-energized or whether adjacent labs depend on them.",
+   "question": "Which panels and circuits passing through each phase can be shut down for the weekend, and who performs the lock-out? Is temporary power required for any equipment that must stay running?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 163,
+     "quote": "materials, shut off electrical power, provide 24-volt safety lighting and",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 166,
+     "quote": "Contractor to implement electrical lock-out and install temporary electrical",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Negative air discharge: outdoors or indoors?",
+   "detail": "The definition of negative pressure requires exhaust to the building exterior, but the same paragraph allows for exhausting indoors. Ducting outdoors from interior corridors affects cost.",
+   "question": "Must negative air units exhaust to the exterior for every phase? If so, please identify permitted discharge points; if not, confirm that DOP-tested units may exhaust inside the building.",
+   "kind": "unclear",
+   "trade": "asbestos abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 154,
+     "quote": "discharges this air directly outside work area to exterior of building.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 154,
+     "quote": "exhausting to interior or outdoors prior to work operations.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Extent and method of lead paint removal are not defined",
+   "detail": "Lead-containing paint is identified, but no drawing shows any surface to be stripped, and the permitted removal methods are left to the Departmental Representative's discretion.",
+   "question": "Is any lead paint removal required beyond disturbance at cores and fastenings? If so, give locations, areas and accepted methods so the work can be priced.",
+   "kind": "missing",
+   "trade": "asbestos abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 177,
+     "quote": "Method(s) at the sole discretion of the Departmental",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 62,
+     "quote": "Baby blue wall paint sampled in Room 232",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Two different firestopping methods are specified",
+   "detail": "Section 01 10 00 calls for compressed glass fibre and caulking to a CGSB standard. Section 07 84 00 requires ULC-listed firestop systems installed by a certified firestop contractor, with mock-ups.",
+   "question": "Please confirm which requirement governs the conduit and sleeve penetrations, and whether the certified firestop contractor, FCIA membership and mock-ups apply to this small quantity.",
+   "kind": "conflict",
+   "trade": "firestopping",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 47,
+     "quote": "and floors, pack space between with compressed glass fibres",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 189,
+     "quote": "Certified Firestop Contractor: company certified with one of",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Exit sign specification describes two different products",
+   "detail": "Section 26 53 00 specifies a new steel pictogram sign, then under \"Existing\" an aluminium sign with EXIT/SORTIE lettering. The drawings require new pictogram signs to replace the existing.",
+   "question": "Please confirm that all replacement signs are the pictogram type in Article 2.1.1 and that Article 2.1.2 requires no supply. Are any existing signs to be retained or modified?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 217,
+     "quote": "high reading EXIT and SORTIE.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "SIGN, FACING AND ARROW DIRECTION TO MATCH",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Exit sign power circuits are not indicated",
+   "detail": "Section 26 53 00 says to connect to emergency power circuits as indicated, but no drawing shows circuits or panels.",
+   "question": "Are the new exit signs to reuse the existing wiring and circuits? If any new emergency circuit or conduit is needed, please identify the panel, breaker and routing.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 218,
+     "quote": "Connect fixtures to emergency power circuits as indicated.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "REPLACE EXISTING EXIT SIGNS WITH NEW PICTOGRAM",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "D1 diffuser square neck versus round ductwork",
+   "detail": "The D1 schedule gives a 533 x 533 square neck, while M01 marks a 300 diameter duct at a D1 location. No transition or plenum is specified.",
+   "question": "Please confirm existing duct sizes at each D1 location and whether the Contractor is to provide square-to-round transitions, or revise the neck size.",
+   "kind": "conflict",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "533x533 (21\"x21\")",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "300ø",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Grid alterations for 600 x 600 diffusers in 2x4 ceilings",
+   "detail": "Both diffuser types are 600 x 600 lay-in units, while the ceiling is 2 ft x 4 ft. Nobody is assigned the added cross tees or cut half-tiles.",
+   "question": "Please confirm that the ceiling trade is to add cross tees and cut tiles at each new diffuser, and whether NRC supplies the cross tees with the tiles.",
+   "kind": "unclear",
+   "trade": "acoustic ceilings",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "600x600 (24\"x24\")",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 56,
+     "quote": "lay-in ceiling tiles",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Replacement HVAC filters are not specified",
+   "detail": "The abatement section discards filters as asbestos waste and the final clean-up says to replace filters. No filter locations, sizes or quantities are given.",
+   "question": "Which filters are to be removed and replaced in each phase? Please give sizes, ratings and quantities, or confirm that NRC supplies and installs replacements.",
+   "kind": "missing",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 163,
+     "quote": "After work area isolation, remove heating, ventilating, and air conditioning",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 48,
+     "quote": "this work, replace filters, etc.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Scope of resilient floor cleaning and preparation",
+   "detail": "Final clean-up requires all resilient flooring to be cleaned and prepared for a protective finish applied by NRC. It does not say which floors or what preparation, such as stripping.",
+   "question": "Is this limited to damp cleaning the vinyl tile in the work areas, or is stripping required? Please confirm the areas, and whether carpet and terrazzo need any special cleaning.",
+   "kind": "unclear",
+   "trade": "cleaning",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 48,
+     "quote": "Clean all resilient flooring and prepare to receive",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Waste diversion target: 90% or 75%?",
+   "detail": "Section 01 74 19 sets a 90% diversion target, while 02 81 00 requires calculations demonstrating 75%.",
+   "question": "Which diversion target applies, and is asbestos and other hazardous waste excluded from the calculation?",
+   "kind": "conflict",
+   "trade": "waste management",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 119,
+     "quote": "Project Waste Diversion Target: 90%.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 137,
+     "quote": "75% of construction wastes were recycled or salvaged",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "Required limit and form of asbestos liability insurance",
+   "detail": "Proof of asbestos liability insurance is required, but no limit or policy terms are given. The insurance conditions describe only general liability and builder's risk.",
+   "question": "What limit, coverage form and extension period are required for asbestos liability insurance, and may the abatement subcontractor carry it instead of the General Contractor?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 145,
+     "quote": "Submit proof of Contractor's Asbestos Liability Insurance.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 310,
+     "quote": "liability of not less than $2,000,000 inclusive for Bodily Injury and Property Damage for any one",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 2,
+   "title": "Spare ceiling tiles and maintenance materials quantity",
+   "detail": "Closeout requires spare parts and maintenance materials for products provided, but no section states quantities for tiles, diffusers or signs.",
+   "question": "Are any spare tiles, diffusers, exit signs or other maintenance materials required? If so, give the quantities and who supplies the spare tiles.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 133,
+     "quote": "Provide spare parts, maintenance materials and special tools of",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 2,
+   "title": "Earlier asbestos reports relied on are not included",
+   "detail": "The survey relies on 2007 Pinchin and 2011 Oakhill reports for ceiling tile and fireproofing results and did not resample them. Those reports are not in the package.",
+   "question": "Please issue the Pinchin and Oakhill survey reports, with sample locations and results, or confirm that bidders are to rely only on the Englobe summary.",
+   "kind": "missing",
+   "trade": "asbestos abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 55,
+     "quote": "Prepared by Pinchin Environmental.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 2,
+   "title": "Deadline for the subcontractor list conflicts",
+   "detail": "Section 01 10 00 requires the sub-trade list within 72 hours after tender closing. The security requirements say within 72 hours of contract award.",
+   "question": "Is the list of subcontractors due 72 hours after tender closing or 72 hours after award?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 38,
+     "quote": "Submit no later than 72 hours after tender closing, a complete",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 11,
+     "quote": "Within 72 hours of contract award, the General Contractor must name all of his sub-",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 3,
+   "title": "Conduit installed outside the hatched phase areas has no conditions",
+   "detail": "G03 runs the security conduit well into room 229, beyond the hatched patch at its door. No sheet gives that room's ceiling type, mounting height or asbestos precautions, or assigns the work to a phase.",
+   "question": "For conduit beyond the phase areas, particularly in room 229, please state whether it is exposed or above a ceiling, what abatement precautions and phase apply, and when the room is available.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "229",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "PROVIDE GREEN EMT IN CEILING SPACE FROM ROOM 229",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 3,
+   "title": "Size of green conduit and length of existing coiled cable",
+   "detail": "G03 requires green EMT from room 229 to the security cabinet and pulling an existing coiled cable, with no conduit size, cable type or cable length.",
+   "question": "What size is the green EMT from 229 to 222A, how many cables are to be pulled, and is the coiled cable long enough to reach the security panel without splicing?",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "EXISTING COILED CABLE FROM 229 TO 222A. FINAL",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Wall cores along the route to the security panel are not shown",
+   "detail": "G03 runs conduit from the corridor past room 221 to the panel in 222A through interior walls. G04 shows core tags only at the corridor wall by 221 and the doorway to 229.",
+   "question": "Please identify every wall the new conduit penetrates between the corridor and the panel in 222A, with construction, fire rating and whether coring, sleeve and firestopping are required.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "CONTRACTOR TO CORE THROUGH EXISTING CORRIDOR",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "How do the first floor conduit ends terminate?",
+   "detail": "G01 shows conduit runs ending near the exterior door at the west end of corridor 103 and in entrance 101, and a run toward the FACP in room 128. No box, fitting or device is described at these ends.",
+   "question": "Please state the termination at each conduit end on G01, including any box, device rough-in or connection to the FACP, and who makes the cable terminations.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "FACP",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Exit sign quantities of single and double face are not given",
+   "detail": "The legend distinguishes only ceiling and wall mounting. The specification refers to the drawings for single or double face, which they do not show, and arrows are to match existing.",
+   "question": "Please provide an exit sign schedule showing each location, single or double face, mounting and arrow direction.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 217,
+     "quote": "Single and double face (refer to drawings).",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "CEILING MOUNTED EXIT SIGN",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Smoke detectors reported in corridors are not on the drawings",
+   "detail": "The survey lists heat and smoke detectors throughout every phase. The drawings show and address only heat detectors, and several phases show none.",
+   "question": "Are there smoke detectors, or any other fire alarm devices, mounted in the ceilings to be removed? If so, please show them and state how they are to be protected, reinstated and verified.",
+   "kind": "conflict",
+   "trade": "fire alarm",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 59,
+     "quote": "Heat/smoke detectors throughout",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "FIRE ALARM HEAT DETECTOR",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Who removes diffusers and ceiling devices: abatement or trade subcontractors?",
+   "detail": "The sequence gives removal of diffusers, detectors, speakers and exit signs to the mechanical and electrical subcontractors. The high-risk section gives removal to the Contractor as part of asbestos removal.",
+   "question": "Please confirm whether mechanical and electrical tradespeople must remove ceiling items inside the contaminated enclosure, or whether asbestos workers may remove them.",
+   "kind": "unclear",
+   "trade": "asbestos abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 51,
+     "quote": "Mechanical sub contractor to remove diffusers per",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 165,
+     "quote": "Contractor to remove diffusers from ceilings with associated ductwork fully",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Extent of plenum cleaning and sealer application",
+   "detail": "Cleaning above the ceiling is only \"to the extent practicable\", yet sealer is to be applied to surfaces in the enclosure. The documents do not say whether deck, ducts, pipes and cables are all cleaned and coated.",
+   "question": "Please define which surfaces above the ceiling must be cleaned and which must receive slow-drying sealer in each phase, including around fireproofing that is not to be encapsulated.",
+   "kind": "unclear",
+   "trade": "asbestos abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 165,
+     "quote": "Full cleaning of all areas may not be possible",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 167,
+     "quote": "lock-down agent has been applied to surfaces within enclosure",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Ceiling patches inside rooms have no dimensions or access conditions",
+   "detail": "The plans hatch small ceiling areas inside rooms such as 116, 128, 221 and 229. They are undimensioned, and it is not stated whether each is enclosed separately or whether the room is vacated.",
+   "question": "Please confirm the size of each hatched area inside a room, whether it is included in the labelled phase area, and what enclosure and room availability apply.",
+   "kind": "unclear",
+   "trade": "asbestos abatement",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "221",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "Existing holes in corridor walls above ceiling: who repairs them?",
+   "detail": "The photographs record holes in drywall in the ceiling space. No drawing or section says whether these are to be patched or firestopped, although the walls may be fire separations.",
+   "question": "Are existing holes and unsealed penetrations above the ceilings to be patched or firestopped under this contract? If so, give quantities and the wall ratings.",
+   "kind": "unclear",
+   "trade": "drywall",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 267,
+     "quote": "Holes in drywall in",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 195,
+     "quote": "Penetrations through fire-resistance and smoke-resistance",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "No duct connection materials specified for new diffusers",
+   "detail": "New diffusers are to connect to existing ductwork, but no drawing or section specifies flexible duct, rigid duct, boots, sealant or insulation, or connection sizes at existing slot locations.",
+   "question": "Please specify the materials, sizes and lengths for connecting the new diffusers, especially where 200 mm inlet D2 units replace slot diffusers.",
+   "kind": "missing",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "PROVIDE NEW DIFFUSER, CONNECT NEW DIFFUSER TO EXISTING DUCTWORK.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 201,
+     "quote": "Store and protect diffusers from nicks, scratches, and",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "No return grille specified for return openings",
+   "detail": "M01 and M02 require supply and return units to be replaced and tag return symbols D1, but D1 is a two-way supply diffuser with a damper.",
+   "question": "Please confirm that return openings on the first and second floors are to receive type D1 with damper, or specify a return grille and give the count of each.",
+   "kind": "unclear",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "SUPPLY/RETURN DIFFUSERS",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "MODULAR LOUVERED FACE DIFFUSER",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Are there sprinkler heads in the ceilings?",
+   "detail": "The ceiling section requires coordination with sprinkler heads, but no drawing shows sprinklers and no sprinkler section is included.",
+   "question": "Please confirm whether any sprinkler heads penetrate the ceilings in the work areas. If so, show them and specify the work, shutdown and verification required.",
+   "kind": "unclear",
+   "trade": "sprinklers",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 197,
+     "quote": "such as light fixtures, diffusers, speakers, sprinkler",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "Security screening instructions referred to are not in the package",
+   "detail": "Section 01 10 00 bases personnel clearance on a section entitled Special Instructions to Tenderers, which is not included.",
+   "question": "Please issue the Special Instructions to Tenderers, or confirm that Reliability Status and a Designated Organization Screening as described in the general instructions are the complete requirements.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 38,
+     "quote": "in accordance with the requirements of the Section entitled",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "Federal heritage requirements are not identified",
+   "detail": "The building work is described as performed within a Federal Heritage Building, but no heritage elements, restrictions or approvals are stated.",
+   "question": "Is Building M-24 a designated heritage building? If so, identify protected finishes or elements and any restrictions on coring, fastening or replacement of ceilings and signs.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 43,
+     "quote": "Federal Heritage Building",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 4,
+   "title": "Exact completion date and expected start date",
+   "detail": "The notice says September 30, 2026, the specification only says September 2026, and the Articles of Agreement leave the date blank. No award or earliest start date is given, which fixes how many weekends are available.",
+   "question": "Please confirm the contract completion date to be entered in Article A2, the expected award date and the earliest weekend on which abatement may start.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 1,
+     "quote": "All the deliverables must be received on or before September 30, 2026.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 36,
+     "quote": "Complete all work by September 2026.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 29,
+     "quote": "[End Date of",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 4,
+   "title": "Which work may be done in normal hours?",
+   "detail": "The electrical section says to price all work as after hours. The abatement section allows enclosure set-up in regular hours, and its stated hours differ from NRC's normal working hours.",
+   "question": "Please list which activities (enclosure set-up, conduit, coring, devices, diffusers, tile installation) may be done in weekday working hours and which must be priced as evening or weekend work, and confirm the normal hours.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 211,
+     "quote": "For purposes of quotation assume that all work is to be",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 160,
+     "quote": "(Monday to Friday, 08:00 to 16:30).",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 38,
+     "quote": "Normal working hours on the NRC property are from 7:30 a.m.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 4,
+   "title": "Are floor tiles and mastic to be cored known to contain asbestos?",
+   "detail": "The survey records vinyl floor tiles in most phases but reports no sampling of floor tile, mastic or floor slab materials, although a floor penetration appears to be needed.",
+   "question": "Please provide asbestos test results for the floor tile, mastic and any other floor materials at core locations, or confirm they are to be treated as asbestos-containing.",
+   "kind": "missing",
+   "trade": "asbestos abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 56,
+     "quote": "Floor – vinyl floor tiles",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 55,
+     "quote": "The survey was non-destructive",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 4,
+   "title": "Access to rooms and washrooms while corridors are enclosed",
+   "detail": "Labs, offices and washrooms open onto the corridors being enclosed, and exits may not be obstructed without permission. The documents do not say whether these rooms are closed for the weekend.",
+   "question": "Will NRC vacate every room served by each phase corridor for the whole weekend? If anyone needs access, what temporary exit routes or tunnels must the Contractor provide?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 91,
+     "quote": "Building exit routes must not be obstructed in any way",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 43,
+     "quote": "normal research work to an absolute minimum.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 4,
+   "title": "Temporary power source and capacity for negative air units",
+   "detail": "A temporary power source is to be made available, but its location, voltage and capacity are not given. Each enclosure needs negative air units, lighting and tools.",
+   "question": "Please identify the temporary power source on each floor, with voltage, available amperage and distance, and confirm whether a generator is needed or permitted.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 42,
+     "quote": "A source of temporary power will be made available in the",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 4,
+   "title": "Delivery, storage and timing of NRC-supplied tiles and cable",
+   "detail": "The Contractor must collect owner-supplied materials from their storage location and transport them, but no location is given, nor when tiles and cable will be available.",
+   "question": "Where will NRC's ceiling tiles and cables be stored, when will they be available, and who carries any shortage, or damage found on receipt?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 40,
+     "quote": "Unless otherwise specified, accept owner-supplied materials",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 52,
+     "quote": "Departmental Representative shall provide required",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 4,
+   "title": "Declared value of owner-supplied materials for builder's risk insurance",
+   "detail": "The builder's risk amount must include the declared value of material supplied by NRC as set out in the contract documents, but no value is stated.",
+   "question": "What declared value of NRC-supplied ceiling tiles, cable and other materials is to be added to the builder's risk insurance amount?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 313,
+     "quote": "plus the declared value (if",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 4,
+   "title": "Which removed items are returned to NRC and which discarded?",
+   "detail": "Materials returned to the Owner must be delivered to a storage place. Apart from wireless sensors, no document says which removed devices NRC keeps, and they may be contaminated.",
+   "question": "Are any removed exit signs, speakers, diffusers or other items to be decontaminated and returned to NRC? If so, list them and the delivery location.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 40,
+     "quote": "Deliver to a storage place, as directed by the Departmental",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 4,
+   "title": "Required attendance of the asbestos consultant",
+   "detail": "The bidder must name a highly qualified consultant to monitor the work, but the documents do not say whether that person or a technician must be on site, or for how much of each shift.",
+   "question": "What on-site attendance is required from the named consultant and from technicians per work weekend, and may qualified staff under the consultant perform inspections and sampling?",
+   "kind": "unclear",
+   "trade": "asbestos abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "The Bidder must identify the asbestos Consultant who will be responsible for",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 51,
+     "quote": "room and outside the enclosure each work shift.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 4,
+   "title": "Is any Wi-Fi installation work part of the contract?",
+   "detail": "The specification headers read \"CHEXIT & WIFI\" and the survey used Wi-Fi location drawings, while the security checklist mentions only Chexit conduit. No drawing shows Wi-Fi work.",
+   "question": "Please confirm that no Wi-Fi conduit, cabling or device installation is included, or issue the Wi-Fi location drawings and requirements.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 225,
+     "quote": "CHEXIT & WIFI",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 55,
+     "quote": "M24 WIFI locations.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 317,
+     "quote": "M24 ACM Removal and Chexiit Conduit installation: Public Tender",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 4,
+   "title": "Does the warranty start at each phase handover?",
+   "detail": "Accepted areas are turned over for the building's use as work proceeds, but the General Conditions start the 12-month warranty from the completion certificates. The documents do not say how phased handover affects it.",
+   "question": "Does the warranty for each turned-over phase start at its acceptance, or only at the Interim Certificate for the whole work?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 36,
+     "quote": "found to be acceptable, Contractor to turn areas over for",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 294,
+     "quote": "within 12 months from the date of the Interim Certificate of Completion",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 4,
+   "title": "How is the bid bond to be delivered with an email bid?",
+   "detail": "Tenders are accepted by email only, yet bid security sent separately in original form goes to another office. It is not clear whether a scanned paper bond in the email is acceptable.",
+   "question": "Is a scanned copy of a paper bid bond emailed with the tender acceptable, or must a verifiable e-bond be used or the original be delivered before closing?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "Tenders are to be submitted by email only:",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 17,
+     "quote": "Bid security must be sent in his original form to",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "WHSCC certificate required for work in Ontario",
+   "detail": "Bidders must provide a WHSCC certificate, but the work is in Ontario, where workplace insurance is administered by the WSIB.",
+   "question": "Please confirm that a WSIB Clearance Certificate satisfies the WHSCC requirement.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "All Bidders must provide a valid WHSCC certificate with their Tender or prior to contract award.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Availability of the elevator for materials and asbestos waste",
+   "detail": "Workers and materials must use the building elevator, which is shared with occupants. No elevator is identified, and no hours or protection extent are given.",
+   "question": "Which elevator may be used for materials and sealed asbestos waste, is it available exclusively on work weekends, and where are the loading point and waste bin location?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 50,
+     "quote": "Use only elevators in building for moving workers and material.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 5,
+   "title": "Which lab exhaust and ventilation systems stay running?",
+   "detail": "Air handling units and adjacent plenum-connected ventilation are to be shut down, but nothing lists exhaust fans, fume hoods, fan coil units or lab systems that must keep operating.",
+   "question": "Please list the ventilation and exhaust systems that must stay in service and those to be shut down for each phase, and state who isolates and restarts each.",
+   "kind": "missing",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 161,
+     "quote": "shall include the shut-down of all adjacent ventilation systems on a given",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 50,
+     "quote": "Maintain existing services to building and provide for personnel",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 5,
+   "title": "Is temporary cooling or ventilation needed for critical rooms?",
+   "detail": "Weekend shutdowns run from Friday to Monday morning. The documents do not identify rooms that cannot go without ventilation or cooling that long.",
+   "question": "Are there server rooms, laboratories or other spaces needing temporary cooling or ventilation during each shutdown? If so, give loads and durations, and say who provides it.",
+   "kind": "missing",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "ARRANGE TO RE-ENERGIZE THE AHUS ON MONDAY",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 5,
+   "title": "Magnesense pressure and airflow sensors: keep, reconnect and recalibrate?",
+   "detail": "The survey reports sensors in tiles and ceiling space monitoring pressure, velocity and flow. No drawing shows them or says who disconnects, reconnects and checks them.",
+   "question": "Must any Magnesense sensors stay in service during the work? Who disconnects, reinstalls and recalibrates them, and must NRC's controls contractor be used?",
+   "kind": "missing",
+   "trade": "controls",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 59,
+     "quote": "Magnesense sensors in ceiling tiles and installed in ceiling space",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 5,
+   "title": "Is a specific fire alarm contractor or manufacturer mandatory?",
+   "detail": "Verification and any monitoring work call for manufacturer letters or factory-trained technicians. The monitoring software is named, but no required service firm is identified for this building.",
+   "question": "Must a particular fire alarm manufacturer or service contractor verify the reinstated devices? If so, please name it and give its contact.",
+   "kind": "unclear",
+   "trade": "fire alarm",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 222,
+     "quote": "by Chubb Edwards.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 223,
+     "quote": "manufacturer of the equipment stating that the equipment supplied under this contract has",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 5,
+   "title": "Who pays to replace existing detectors that fail or are damaged?",
+   "detail": "Existing heat detectors are to be reinstated and verified. Their present condition is not reported, and no allowance covers devices found defective.",
+   "question": "Are there known faults or troubles on the existing detectors, and will replacing those found defective at verification be paid as a change?",
+   "kind": "unclear",
+   "trade": "fire alarm",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "DETECTORS. PROVIDE VERIFICATION REPORT UPON JOB",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 5,
+   "title": "Temporary exit signs and emergency lighting during the work",
+   "detail": "Exit signs are removed and ceiling lights may be disturbed while exits must be maintained. No temporary exit signage or emergency lighting is specified.",
+   "question": "What temporary exit signs and emergency lighting are required from removal until reinstatement, and are existing ones to stay live?",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 51,
+     "quote": "speakers and exit signage per contract documents.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 162,
+     "quote": "Maintain emergency and fire exits from work area(s), or establish",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 5,
+   "title": "Existing cables above the ceiling: what stays live, and who supports them?",
+   "detail": "The photographs show conduit and services above the ceilings, but nothing states whether loose data, security or control cables exist, stay in service or need permanent support.",
+   "question": "Are there unsupported cables or devices resting on the tiles or grid? State which stay in service and whether the Contractor must permanently support or remove them.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 266,
+     "quote": "Piping, conduit and",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 5,
+   "title": "Are there abandoned services above the ceiling to remove?",
+   "detail": "Section 01 10 00 requires abandoned service lines to be removed as indicated, but the drawings indicate only the PA speaker system.",
+   "question": "Please confirm that no abandoned wiring, conduit, pipe or duct other than the PA system is to be removed.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 46,
+     "quote": "Remove any abandoned service lines as indicated on the",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 5,
+   "title": "Repairs to existing ductwork found damaged or leaking",
+   "detail": "New diffusers connect to existing ducts and the ducts are capped, but their condition is not described.",
+   "question": "If existing ducts, dampers or insulation are found damaged or contaminated, is repair excluded from the lump sum and paid as a change?",
+   "kind": "unclear",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "TEMPORARILY CAP THE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 5,
+   "title": "Who removes and reinstalls items on corridor walls?",
+   "detail": "Mirrors, clocks, caution signs and similar items are on the corridor walls that are to be covered in polyethylene. No party is assigned to move them.",
+   "question": "Will NRC remove and reinstall mirrors, clocks, signs, cabinets and other corridor items, or is this in the contract?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 59,
+     "quote": "Mirrors attached to walls below ceiling tiles",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 5,
+   "title": "Does the elevator stay in service during enclosed phases?",
+   "detail": "The elevator opens into corridor areas that are to be enclosed. Nothing says whether it is locked off at that floor or needs a vestibule.",
+   "question": "During phases enclosing the elevator doors, will the elevator be locked out from that floor, or must the Contractor build a sealed vestibule and keep it usable?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "",
+     "state": "seen"
+    },
+    {
+     "file": 2,
+     "page": 162,
+     "quote": "Seal off openings such as corridors, doorways, windows, skylights, and",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 5,
+   "title": "Storage, site office, parking and equipment left between weekends",
+   "detail": "The Contractor provides its own office and storage, but no area is identified, and it is not stated whether decontamination units or barriers may remain between weekends.",
+   "question": "Where may the Contractor place a site office, storage and vehicles, is there a charge, and may any equipment or enclosures remain in the building during the week?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 42,
+     "quote": "Contractor to erect a temporary site office at his own",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 47,
+     "quote": "Provide storage as required to protect all tools, materials,",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 5,
+   "title": "May building washrooms be used, or must they be provided?",
+   "detail": "One section says the Departmental Representative will assign washrooms, while another allows that the Contractor may have to provide facilities at its own cost.",
+   "question": "Please confirm whether existing washrooms will be available to workers, including on weekends, or whether portable facilities must be priced.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 50,
+     "quote": "Departmental Representative will assign sanitary facilities for",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 42,
+     "quote": "sanitary facilities, and bear all associated costs.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 5,
+   "title": "Noise and vibration limits for coring and fastening",
+   "detail": "Work is in a research building, and percussion tools need permission. No restricted hours or sensitive areas are identified.",
+   "question": "Are there vibration or noise sensitive labs, or restricted hours for coring and drilling, and may hammer drills be used for anchors?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 47,
+     "quote": "Do not use any kind of impact or percussion tool without first",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 5,
+   "title": "Required scanning method before coring",
+   "detail": "Walls and floors are to be scanned before coring, but the method is not stated. X-ray scanning requires clearing the area and costs more than radar.",
+   "question": "Is ground penetrating radar acceptable for scanning, or is X-ray required at any location? Are existing structural or embedded service drawings available?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "REPRESENTATIVE. SCAN WALL AND FLOOR BEFORE CORE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 5,
+   "title": "Other contracts running in the building at the same time",
+   "detail": "Sleeves are left for future conduit, but nothing says whether other contractors will work in M-24 during this contract.",
+   "question": "Will other NRC contractors be working in Building M-24 during this contract? If so, identify the work, areas, timing and who acts as Constructor.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "FUTURE CONDUIT. WHERE SLEEVE ABUTS ASSEMBLY",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 44,
+     "quote": "Arrange all work so as not to interfere in any way with other",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

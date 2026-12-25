@@ -7,16 +7,18 @@ later ones only an instruction, so the package is paid for once and read from th
 from __future__ import annotations
 
 import base64
+import io
 import json
 import math
 import os
-import struct
 import subprocess
 import tempfile
 import threading
 import time
 from dataclasses import dataclass, field
 from pathlib import Path
+
+from PIL import Image
 
 
 class ClaudeError(RuntimeError):
@@ -47,10 +49,7 @@ def weight(content: list[dict]) -> int:
     tokens = 0
     for part in content:
         if part["type"] == "image":
-            raw = base64.b64decode(part["source"]["data"][:64])
-            if part["source"]["media_type"] != "image/png":
-                continue
-            width, height = struct.unpack(">II", raw[16:24])
+            width, height = Image.open(io.BytesIO(base64.b64decode(part["source"]["data"]))).size
             tokens += min(4784, math.ceil(width / 28) * math.ceil(height / 28))
         else:
             tokens += len(part["text"]) // 8

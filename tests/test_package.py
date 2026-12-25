@@ -133,3 +133,14 @@ def test_many_threads_can_read_and_draw_at_once(tmp_path):
 
     with ThreadPoolExecutor(8) as pool:
         assert all(all(size > 0 for size in sizes) for sizes in pool.map(work, range(12)))
+
+
+def test_a_scan_is_kept_as_a_photograph(tmp_path, monkeypatch):
+    from qp import package as module
+
+    monkeypatch.setattr(module, "HEAVY", 100)
+    make_pdf(tmp_path / "a.pdf", [(17, 11, ["a scanned sheet"])])
+    package = read(tmp_path)
+    first = render(package, package.pages[0], (0, 0, 1, 1), tmp_path / "out")
+    assert first.suffix == ".jpg"
+    assert render(package, package.pages[0], (0, 0, 1, 1), tmp_path / "out") == first

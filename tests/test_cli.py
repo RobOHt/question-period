@@ -37,17 +37,43 @@ def test_an_rfi_log_as_key(tmp_path):
     assert cli.read_key(path) == [{"id": 1, "question": "Which pipe?", "answer": "PVC"}]
 
 
-def test_grade_counts_from_the_first_item_that_raises_a_question(monkeypatch):
-    verdicts = {1: {"why": "", "items": [30, 4]}, 2: {"why": "", "items": []}, 3: {"why": "", "items": [15]}}
-    monkeypatch.setattr(cli, "match", lambda questions, items, model: (verdicts, 0.0))
+def test_grade_keeps_what_the_second_look_keeps(monkeypatch):
+    runs = {1: {1: [30, 4], 2: [], 3: [15]}, 2: {1: [4], 2: [9], 3: []}}
+    monkeypatch.setattr(
+        cli,
+        "match",
+        lambda questions, items, model, seed: (
+            {q: {"why": "", "items": i} for q, i in runs[seed].items()},
+            0.1,
+        ),
+    )
+    seen = []
+
+    def second(pairs, model):
+        seen.extend((q["id"], i["id"]) for q, i in pairs)
+        said = {(1, 4): (True, False), (1, 30): (True, True), (2, 9): (False, False), (3, 15): (True, True)}
+        return [dict(zip(("asks", "names"), said[p], strict=True), why="") for p in seen], 0.2
+
+    monkeypatch.setattr(cli, "hold", second)
     questions = [{"id": n, "question": f"question {n}", "answer": ""} for n in (1, 2, 3)]
     items = [{"id": n, "title": f"item {n}", "detail": "", "question": ""} for n in range(1, 51)]
-    result = cli.grade(questions, items, model="none")
-    assert (result["raised"], result["questions"], result["items"]) == (2, 3, 50)
-    assert [r["place"] for r in result["rows"]] == [4, None, 15]
-    assert result["within"][10]["list"] == pytest.approx(1 / 3)
-    assert result["within"][20]["list"] == pytest.approx(2 / 3)
-    assert result["within"][40]["random"] < 2 / 3
+    result = cli.grade(questions, items, model="none", second="none")
+    assert seen == [(1, 4), (1, 30), (2, 9), (3, 15)]
+    assert (result["asks"]["raised"], result["names"]["raised"]) == (2, 2)
+    assert [(r["asks"], r["names"]) for r in result["rows"]] == [(4, 30), (None, None), (15, 15)]
+    assert result["asks"]["within"][10]["list"] == pytest.approx(1 / 3)
+    assert result["names"]["within"][10]["list"] == 0
+    assert result["names"]["within"][20]["list"] == pytest.approx(1 / 3)
+    assert result["cost_usd"] == pytest.approx(0.4)
     words = cli.show(result, items)
-    assert "2 of 3 questions are on the list of 50 items" in words
+    assert "2 of 3 questions are on the list of 50 items with what is wrong" in words
     assert "missed  question 2" in words
+    assert "item 30" in words
+
+
+def test_a_list_that_raises_nothing_is_graded_too(monkeypatch):
+    monkeypatch.setattr(cli, "match", lambda q, i, model, seed: ({1: {"why": "", "items": []}}, 0.0))
+    result = cli.grade(
+        [{"id": 1, "question": "a", "answer": ""}], [{"id": 1, "title": "b"}], model="", second=""
+    )
+    assert result["asks"]["raised"] == result["names"]["raised"] == 0

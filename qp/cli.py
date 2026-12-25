@@ -14,12 +14,13 @@ import sys
 from pathlib import Path
 
 from .key import extract, label, sources
-from .match import match
+from .match import hold, match
 from .order import expected_at_random, reached, share_within
 from .package import read
 from .review import review
 
 MODEL = "claude-sonnet-5-6"
+SECOND = "claude-opus-5-6"
 TITLES = ("title", "name", "issue", "finding", "summary", "subject")
 DETAILS = ("detail", "details", "description", "body", "text")
 ASKS = ("question", "rfi", "suggested question")
@@ -69,42 +70,66 @@ def read_key(path: Path) -> list[dict]:
     return asked
 
 
-def grade(questions: list[dict], items: list[dict], *, model: str) -> dict:
-    found, cost = match(questions, items, model=model)
-    matching = [found[q["id"]]["items"] for q in questions]
-    places = reached([i["id"] for i in items], matching)
-    return {
-        "questions": len(questions),
-        "items": len(items),
-        "raised": sum(bool(m) for m in matching),
-        "within": {
-            k: {
-                "list": share_within(places, k),
-                "random": sum(expected_at_random(len(items), len(m), k) for m in matching) / len(matching),
-            }
-            for k in (10, 20, 40)
-            if k < len(items)
-        },
-        "rows": [{**q, "place": p, "items": m} for q, p, m in zip(questions, places, matching, strict=True)],
-        "cost_usd": cost,
-    }
+def grade(questions: list[dict], items: list[dict], *, model: str, second: str) -> dict:
+    """Two judge runs collect the matches, and a second look decides which of them count."""
+    runs = [match(questions, items, model=model, seed=seed) for seed in (1, 2)]
+    by_id = {i["id"]: i for i in items}
+    pairs = [
+        (q, by_id[i])
+        for q in questions
+        for i in sorted({i for found, _ in runs for i in found[q["id"]]["items"]})
+    ]
+    verdicts, cost = hold(pairs, model=second) if pairs else ([], 0.0)
+    order = [i["id"] for i in items]
+    out = {"questions": len(questions), "items": len(items), "cost_usd": cost + sum(c for _, c in runs)}
+    rows = [dict(q) for q in questions]
+    for how in ("asks", "names"):
+        matching = [
+            [i["id"] for (p, i), v in zip(pairs, verdicts, strict=True) if p["id"] == q["id"] and v[how]]
+            for q in questions
+        ]
+        places = reached(order, matching)
+        out[how] = {
+            "raised": sum(bool(m) for m in matching),
+            "within": {
+                k: {
+                    "list": share_within(places, k),
+                    "random": sum(expected_at_random(len(items), len(m), k) for m in matching)
+                    / len(matching),
+                }
+                for k in (10, 20, 40)
+                if k < len(items)
+            },
+        }
+        for row, place in zip(rows, places, strict=True):
+            row[how] = place
+    return {**out, "rows": rows}
 
 
 def show(result: dict, items: list[dict]) -> str:
-    title = {i["id"]: i["title"] or i["question"] or i["detail"] for i in items}
+    title = [i["title"] or i["question"] or i["detail"] for i in items]
+    n = result["questions"]
     lines = [
-        f"{result['raised']} of {result['questions']} questions are on the list of {result['items']} items.",
+        (
+            f"{result['names']['raised']} of {n} questions are on the list of {result['items']} items "
+            "with what is wrong in the documents."
+        ),
+        f"{result['asks']['raised']} of {n} when general questions count as well.",
+        "",
         *(
             f"  first {k:>2} items  {v['list']:4.0%}   in random order {v['random']:4.0%}"
-            for k, v in result["within"].items()
+            for k, v in result["names"]["within"].items()
         ),
         "",
     ]
     for row in result["rows"]:
-        asked = " ".join(row["question"].split())
-        lines.append(f"{'#' + str(row['place']) if row['place'] else 'missed':>6}  {asked[:100]}")
-        if row["items"]:
-            lines.append(f"        {title[min(row['items'], key=lambda i: i)][:100]}")
+        place = row["names"] or row["asks"]
+        mark = f"#{place}" if place else "missed"
+        lines.append(f"{mark:>6}  {' '.join(row['question'].split())[:100]}")
+        if place:
+            lines.append(
+                f"        {title[place - 1][:100]}{'' if row['names'] else '  (a general question)'}"
+            )
     return "\n".join(lines)
 
 
@@ -160,7 +185,7 @@ def main(argv: list[str] | None = None) -> None:
         save(args.out, questions)
     else:
         questions, items = read_key(args.key), read_list(args.list)
-        result = grade(questions, items, model=args.model)
+        result = grade(questions, items, model=args.model, second=SECOND)
         print(show(result, items))
         if args.out:
             save(args.out, result)
