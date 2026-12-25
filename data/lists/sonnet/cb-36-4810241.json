@@ -1,0 +1,2528 @@
+{
+ "model": "claude-sonnet-5-6",
+ "files": [
+  "2024-03-01 EC Lab 167-167a IFT SPEC_E_Compiled.pdf",
+  "24-03-01 2374 ECCC Issued for Tender Compiled - Compilation des appels d_offres publiés par l_ECCC.pdf",
+  "Bid Solicitation 5000095366.pdf"
+ ],
+ "cost_usd": 2.104,
+ "seconds": 384,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Room 167a scope after Annex B deletions is inconsistent with drawings",
+   "detail": "Annex B deletes elevation 6/A2 and M2 new-work notes 2, 3 and 6. A1 note 37, the A2 plan, the E2 circuits, the M2 schedule and spec sink S2 still fit out 167a with a sink, eyewash and relocated dishwasher. Note 22 on A4 also still refers to elevation 6/A2.",
+   "question": "Please reissue the 167a scope on A1, A2, A4, M2, E2 and the specifications. State whether the counter, cabinets, sink S2, eyewash, DI/water/drain/vent piping, the relocated dishwasher and its power, and the other 167a power are all deleted, and whether door D1, partition P-1, flooring, paint and HVAC work remain.",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 28,
+     "quote": "Remove all cupboards, counters, cabinets, millwork, sink and eye wash station.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "EXISTING DISHWASHER TO BE REMOVED AND RELOCATED TO LAB 167a.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "RELOCATED LANCER DISHWASHER",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 113,
+     "quote": "S2 167a 760x400x",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Temporary dishwasher setup in Room 137 is not shown or designed",
+   "detail": "Annex B requires two existing dishwashers to run temporarily in Room 137, but no drawing shows that room or its services. Only water and drain are mentioned, although the dishwashers need power. A1 note 18 still says they remain in place.",
+   "question": "Please provide a plan of Room 137 showing the dishwasher location, and the source, size and route of water, DI, drain, vent, power and any exhaust. Confirm who disconnects, moves and reconnects the machines and whether the temporary services are removed afterwards.",
+   "kind": "missing",
+   "trade": "mechanical and electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 28,
+     "quote": "shall be relocated before demolition commences and shall have water and drain provisions installed in temporary location (Room 137).",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "EXISTING DISHWASHERS TO REMAIN. TYPICAL.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Designated substance report and hazardous material sections are not included",
+   "detail": "A0 refers bidders to a hazardous materials report, and the index lists Section 01 14 25 and Sections 02 81 01 to 02 89 00. None of them is in the package, yet the bid form asks for a hazardous material removal subcontractor.",
+   "question": "Please issue the designated substances/hazardous materials report and Sections 01 14 25, 02 81 01, 02 82 00.01, 02 82 00.02, 02 83 20, 02 85 00.01 and 02 89 00. Identify the materials, locations and quantities to be abated under this contract.",
+   "kind": "missing",
+   "trade": "hazardous materials abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "REFER TO HAZARDOUS MATERIALS REPORT AND SPECIFICATIONS FOR ALL DEMOLITION AND NEW WORK.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "Section 01 14 25 – Designated Substance",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 24,
+     "quote": "Hazardous Material Removal (Asbestos, etc.)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Card reader access at door D1 has no design or responsibility",
+   "detail": "The door schedule requires card reader access. E2 shows no reader, electric strike, contacts, conduit or power, and the D1 hardware set has a mortise lockset with no electrified hardware.",
+   "question": "For door D1, who supplies and installs the card reader, electric locking hardware, door contact, request-to-exit, cabling and head-end connection? Please identify the existing access control system and any designated vendor, and issue a door wiring detail and revised hardware set.",
+   "kind": "missing",
+   "trade": "electrical and security",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "PROVIDE CARD READER ACCESS.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 91,
+     "quote": ".2 (1) Lockset Mortise body-lever style. 630",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Fan coil units shown as new on architectural, existing on mechanical",
+   "detail": "A1 and A2 call for a new fan coil unit and ceiling framing to be cut for it. The mechanical drawings show FC-167 and FC-169 as existing and schedule no new unit.",
+   "question": "Is a new fan coil unit required? If so, please provide its tag, capacity, location, VRF piping, condensate, power and controls. If not, confirm that A1 note 30 and A2 note 55 are deleted.",
+   "kind": "conflict",
+   "trade": "HVAC",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "NEW FAN COIL UNIT. REFER TO MECHANICAL. TYPICAL.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "CUT AND REMOVE EXISTING GYPSUM BOARD AND CEILING FRAMING TO ALLOW FOR NEW MECHANICAL UNIT.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 11,
+     "quote": "FC-167(E)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Ceiling work: new gypsum layer or patch and paint only",
+   "detail": "A1 note 19 and A4 note 35 call for a new layer of gypsum board over the existing ceiling. A3 note 22 and A4 note 18 call only for patching, sanding and painting. A4 gives 13 mm board, while Section 09 21 99 specifies 16 mm.",
+   "question": "Is a new layer of gypsum board required on the existing ceiling? If so, please confirm which rooms, the full extent and the board thickness.",
+   "kind": "conflict",
+   "trade": "drywall",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "NEW LAYER OF 13mm GYPSUM BOARD. PAINTED FINISH.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "PREPARE FOR NEW LAYER OF GYPSUM BOARD. REFER TO NEW PLANS.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "EXISTING PAINTED GYPSUM BOARD CEILING TO REMAIN. PATCH, SAND, AND PAINT THROUGHOUT CEILING ASSEMBLY.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Contract duration: 20/22 weeks versus September to March window",
+   "detail": "Section 01 32 16 sets substantial completion at 20 weeks and final completion at 22 weeks after award. The solicitation allows work from September 1, 2026 to March 31, 2027, about 30 weeks.",
+   "question": "Which completion requirement governs: 20 and 22 weeks after award, or completion by March 31, 2027?",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 17,
+     "quote": "Project interim (substantial) completion; 20 weeks after award.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 17,
+     "quote": "The Contractor must perform and complete the Work between September 1st, 2026, and March 31st, 2027.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Off-hours windows and notice for noisy work disagree",
+   "detail": "Section 01 00 10 allows noisy work from 18:00 on weekdays with 48 hours notice. Section 01 14 00 requires 21:00 to 07:00 for cutting, coring, drilling and hot work with 5 days notice, and Section 02 41 99 requires 10 days notice.",
+   "question": "Please confirm the permitted hours for noisy and disruptive work, including weekends, and the single notice period that applies.",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "Carry out the following noise generating work during \"off hours\" Monday to Friday from 18:00 to 07:00 hours",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "after normal business hours i.e. Monday to Friday from 21:00 to 07:00 hours",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 76,
+     "quote": "Provide minimum 10 days notification to Departmental Representative for such work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Epoxy countertop on A4 conflicts with stainless-only casework specification",
+   "detail": "A4 notes 33 and 34 call for an epoxy countertop and backsplash in section 3/A4. Section 12 35 53.13 lists only stainless steel countertops and specifies no epoxy product.",
+   "question": "Which counters are epoxy resin and which are stainless steel? Please provide the epoxy material, thickness, colour and edge specification.",
+   "kind": "conflict",
+   "trade": "laboratory casework",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "PROVIDE EPOXY COUNTERTOP.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 111,
+     "quote": "TTST Stainless Steel, 1.3mm thick",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Stainless steel wall cladding lacks material specification and clear extent",
+   "detail": "Cladding is called up to 2100 mm, with extent by dashed line, but no gauge, grade, finish, backing or fixing is specified. The A5 legend also defines a floor-to-ceiling type (SSF), and the schedule shows SS on the north wall of 167.",
+   "question": "Please specify the stainless cladding (grade, thickness, finish, substrate, adhesive or fasteners, joints and trim). Confirm the walls and lengths covered and whether any is floor to ceiling.",
+   "kind": "missing",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "PROVIDE STAINLESS STEEL WALL CLADDING FROM FLOOR TO 2100 MM A.F.F., EXTENT OF STAINLESS STEEL INDICATED BY DASHED LINE.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "STAINLESS STEEL WALL CLADDING FLOOR TO CEILING",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Compressed air piping to fume hood has no size, route or specification",
+   "detail": "M2 note 8 requires two compressed air connections from an existing main. The plan and connection schedule give no size or main location, and there is no compressed air piping specification.",
+   "question": "Please show the existing compressed air main and tie-in point, and give the pipe size, material, valves, testing and cleaning requirements for the two fume hood connections.",
+   "kind": "missing",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "PROVIDE 2x COMPRESSED AIR CONNECTION TO FUME HOOD FROM EXISTING MAIN IN SERVICE CORRIDOR.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Fume hood and canopy exhaust duct: Type 316L or Type 304",
+   "detail": "Section 23 31 13.01 requires welded 316L stainless for fume hood and canopy exhaust. Section 23 31 13.02 requires Type 304 for exhaust ductwork. The drawings do not state the material or pressure class.",
+   "question": "Please confirm the stainless grade, pressure class and specification section for the new fume hood, canopy and general exhaust ductwork.",
+   "kind": "conflict",
+   "trade": "sheet metal",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 165,
+     "quote": "type 316 L stainless steel sheets with longitudinal joints.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 169,
+     "quote": ".2 To ASTM A480/A480M, Type 304.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Emergency shower drain and mixing valve location are unclear",
+   "detail": "M2 note 11 calls for sanitary and vent piping for the new emergency shower. The connection schedule gives the shower no sanitary size, and no floor drain or MV-2 cabinet location is shown.",
+   "question": "Is a floor drain required at the emergency shower? If so, show its location, size, trap priming and slab coring or floor work. If not, delete SAN and vent from note 11, and show where the MV-2 cabinet goes.",
+   "kind": "unclear",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "EXTEND DHW, DCW, SAN & VENT PIPING C/W ACCESSORIES FROM MAINS IN SERVICE CORRIDOR.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 135,
+     "quote": "Stainless steel cabinet c/w access door sized to enclose thermostatic mixing valve and all accessories.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Fume hood decommissioning section 02 41 20 is missing",
+   "detail": "The index lists Section 02 41 20 for decommissioning and removing fume hoods, but it is not in the specifications. The drawings only say to remove the existing hood.",
+   "question": "Please issue Section 02 41 20 and state whether the existing fume hood and exhaust duct need decontamination or testing before removal, who performs and pays for it, and whether any perchloric acid or radioisotope use is on record.",
+   "kind": "missing",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "Section 02 41 20 – De-Commissioning and Removal of General",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "REMOVE EXISTING FUME HOODS AND ASSOCIATED MECHANICAL AND ELECTRICAL WORK.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Sink S1 bowl size differs between A2 and specification",
+   "detail": "A2 note 5 calls for a double 400 x 400 mm sink. The specification sink schedule gives S1 as 400 x 500 x 380 mm deep.",
+   "question": "What are the bowl dimensions, bowl depth and number of bowls for sink S1?",
+   "kind": "conflict",
+   "trade": "laboratory casework",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "PROVIDE NEW DOUBLE 400 MM X 400 MM SINK",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 113,
+     "quote": "S1 167 400x500x",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Partition P-1 stud spacing: 600 mm or 400 mm",
+   "detail": "The P-1 wall type shows studs at 600 mm on centre, while Section 09 21 99 requires 400 mm.",
+   "question": "Which stud spacing applies to partition P-1?",
+   "kind": "conflict",
+   "trade": "drywall",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "92mm STEEL STUDS @ 600mm O.C.;",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "Place studs vertically at 400 mm on centre",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "No fire rating stated for partition P-1 or door D1",
+   "detail": "Section 09 21 99 says the partition assembly is fire resistance rated, but gives no rating. The P-1 legend and door schedule show none, and no listed assembly, firestopping rating or door label is identified.",
+   "question": "Are partition P-1, door D1 and its frame and vision glass fire rated? If so, state the rating and tested assembly, and whether P-1 must extend above the existing ceiling.",
+   "kind": "unclear",
+   "trade": "drywall and doors",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 93,
+     "quote": "Partition assembly to be non-combustible construction fire resistance rated.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "NEW PARTITION FROM FLOOR TO UNDERSIDE OF EXISTING GYPSUM BOARD CEILING ABOVE DROPPED CEILING.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "No grounding point shown for static dissipative flooring",
+   "detail": "Section 09 65 16 requires static dissipative flooring with copper strips connected to a grounding bar. The electrical drawings show no grounding bar or connection.",
+   "question": "Is static dissipative flooring required in both rooms? If so, show the grounding bar or connection points and confirm who installs the bonding conductor.",
+   "kind": "missing",
+   "trade": "flooring and electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "Install copper grounding strips per floor manufacturers printed instructions and connect to grounding bar.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 97,
+     "quote": ".5 Static Dissipative",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Seismic importance factor differs between mechanical and electrical",
+   "detail": "Mechanical seismic restraint is specified with I = 1.5 and electrical with I = 1.0 for the same building.",
+   "question": "Which seismic importance factor applies to the mechanical and electrical restraint design?",
+   "kind": "conflict",
+   "trade": "mechanical and electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 144,
+     "quote": ".1 I = 1.5.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 216,
+     "quote": ".1 I = 1.0 - All other buildings i.e.: Office & General Buildings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "New light fixtures: fluorescent on A2, LED on E2",
+   "detail": "A2 note 30 calls for a new fluorescent fixture. The E2 fixture schedule specifies an LED troffer.",
+   "question": "Confirm that all new fixtures are the LED type 1 scheduled on E2 and that no fluorescent fixtures are required.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "NEW FLUORESCENT LIGHT FIXTURE. REFER TO ELECTRICAL. TYPICAL.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "NEW 308mm X 1220mm BASKET TYPE LED TROFFER",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Make-up air valve tagged MUCV-511 and MUCV-514",
+   "detail": "The M1 schedule and M5 schematic show MUCV-511 serving 167a/168. The M3 plan tags the new 200 mm valve at that area MUCV-514.",
+   "question": "Is the new 50 L/s make-up air valve MUCV-511 or MUCV-514? Please confirm how many new make-up air valves are required.",
+   "kind": "conflict",
+   "trade": "HVAC and controls",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "MUCV-511",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "MUCV-514(N)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Security screening and escort cost responsibility are unclear",
+   "detail": "The SRCL says ECCC employees escort contractor personnel at all times and ticks no screening level. The specifications require a clearance for each person and charge the contractor for late escort requests based on a security officer's rate.",
+   "question": "Is any personnel clearance required before site access, and if so which level and processing time? Please confirm who provides escorts and that timely requested escorts, including off-hours, are at no cost to the contractor.",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 30,
+     "quote": "Contractor personnel will be escorted while onsite at facility by ECCC employees at all times",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "Personnel employed on this project will be subject to security check. Obtain clearance for each individual who will require to enter premises.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Laboratory drain piping material: polypropylene or borosilicate glass",
+   "detail": "Section 22 13 18 specifies both polypropylene and glass drainage without saying where each is used. The drawings show existing glass sanitary mains but no material for the new branches and vents.",
+   "question": "Which material is required for new laboratory waste and vent piping, and how are connections to the existing glass mains to be made?",
+   "kind": "unclear",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 132,
+     "quote": "Corrosion resistant laboratory drainage and vent system shall be manufactured from blue pigmented high impact, co-polymer polypropylene.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 132,
+     "quote": "Pipe to be UL Classified Borosilicate glass conforming to ASTM C1053",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "100ø GLASS SAN(E)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Price form referred to in QR01 is not in the solicitation",
+   "detail": "QR01 requires an Appendix 1 Price Form with the bid, but Appendix 1 in the solicitation is Integrity Provisions. BA03 asks only for a single total amount.",
+   "question": "Is there a separate price form? If so, please issue it; if not, confirm that the BA03 total bid amount is the only price required.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 11,
+     "quote": "accompanying APPENDIX “1” – Price Form including Bid Security.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 19,
+     "quote": "APPENDIX 1 - INTEGRITY PROVISIONS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 2,
+   "title": "E2 circuit numbers conflict with the revised panel 238 schedule",
+   "detail": "The new-work plan connects devices to circuits 238-23, 238-26 and 238-32/34. The panel schedule shows 23 and 32/34 as spaces, places 26 on a 30 A receptacle west of Lab 167, and shows fan coils on other circuits.",
+   "question": "Please issue a corrected plan and panel 238 schedule giving the circuit, breaker size and load for the devices now tagged 238-23, 238-26 and 238-32/34.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "238-32/34",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "CU-6 FAN COILS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Controls supplier for air valves and fume hood monitoring is unclear",
+   "detail": "Air valves and their controllers must be Phoenix Controls, while Section 25 30 02 requires Aircuity for facility monitoring and Delta Controls for all other materials. Section 12 35 60 also puts an alarm assembly on the hood.",
+   "question": "Please list, for the fume hood, canopy and room airflow controls, who supplies, installs, wires and programs the air valves, controllers, sash sensor, monitor and alarm, and which manufacturer applies to each.",
+   "kind": "conflict",
+   "trade": "controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 176,
+     "quote": "The only acceptable materials are Phoenix Controls.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 205,
+     "quote": "All other materials to be Delta Controls.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 122,
+     "quote": "Fume hoods shall be equipped with a low flow alarm",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Fume hood field testing is assigned to two different parties",
+   "detail": "Section 12 35 60 has the fume hood supplier test each hood on site. Section 23 05 93.13 requires a qualified independent testing agency.",
+   "question": "Must the contractor carry both the supplier's test and an independent agency test? If only one is required, which, and who pays for it?",
+   "kind": "conflict",
+   "trade": "fume hood and testing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 119,
+     "quote": "Fume hood supplier to do test on each hood on site",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 154,
+     "quote": "fume hood tests to be performed by qualified independent testing agency",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Specified 850 mm deep fume hood may not fit drawn layout",
+   "detail": "The specification requires an 850 mm deep hood. The A2 plan appears to dimension the hood space at 800 mm, beside 750 mm deep counters that A4 says to align with the hood.",
+   "question": "What overall width and depth is required for fume hood FH-109, and should its front align with the 750 mm counter?",
+   "kind": "conflict",
+   "trade": "fume hood",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 118,
+     "quote": "850mm deep x 1525mm wide",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "800",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "ALIGN WITH THE COUNTER OF THE FUME HOOD.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Door frame specification calls for lead lining not shown elsewhere",
+   "detail": "Section 08 11 00 requires lead attached inside the frame. The door schedule and details for D1 show an ordinary hollow metal door and frame with no lead.",
+   "question": "Is lead lining required for door D1 or its frame? If so, give the lead weight and extent, including door, vision glass and partition; if not, delete the requirement.",
+   "kind": "conflict",
+   "trade": "doors and frames",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 86,
+     "quote": "Securely attach lead to inside of frame profile",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "HOLLOW METAL FRAME, PAINT FINISH.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Firestopping is required but has no specification or rated systems",
+   "detail": "Sections call for firestopping at penetrations of rated construction, but the index has no firestopping section and the drawings do not identify existing rated walls, floors or ceilings.",
+   "question": "Which existing and new assemblies are fire rated, what ratings apply, and what firestopping products and listed systems are required?",
+   "kind": "missing",
+   "trade": "firestopping",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 38,
+     "quote": "At penetration of fire rated wall, ceiling, or floor construction, completely seal voids with firestopping material",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Fire alarm devices: mini-horns or horn/strobes",
+   "detail": "Section 28 31 00.01 specifies only mini-horns. E2 requires new combination horn/strobes with synchronized strobes and new circuits.",
+   "question": "Confirm that combination horn/strobes are required, and provide their specification and any booster, synchronization module or panel programming needed.",
+   "kind": "conflict",
+   "trade": "fire alarm",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 244,
+     "quote": "Mini-horns: 90 db, flush mounting, red colour, 24 V dc.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "PROVIDE NEW FIRE ALARM COMBINATION HORN/STROBE AS SHOWN.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Conduit colour coding differs between E1 and Section 26 05 00",
+   "detail": "E1 assigns blue to systems up to 250 V and yellow to systems up to 600 V. The specification assigns yellow to up to 250 V and yellow/green to up to 600 V.",
+   "question": "Which conduit and box colour code applies?",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "UP TO 250V",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 212,
+     "quote": "up to 250 V yellow",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Commissioning plan author is stated two ways",
+   "detail": "Section 01 91 13 says the contractor is to have the up-to-date Cx Plan from the Departmental Representative. Section 01 91 31 makes the contractor responsible for creating it.",
+   "question": "Will the Departmental Representative issue the commissioning plan, or must the contractor and its commissioning agent write it?",
+   "kind": "conflict",
+   "trade": "commissioning",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 49,
+     "quote": "Have up-to-date Cx Plan from Departmental Representative.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 56,
+     "quote": ".1 Creation of CX plan.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Extent of commissioning verification: 100% or 30%",
+   "detail": "Section 01 91 13 requires support to verify up to 100% of reported results in laboratory areas. Section 01 91 31 refers to verification of up to 30% at random.",
+   "question": "What percentage of reported results must the contractor allow to re-verify in Labs 167 and 167a?",
+   "kind": "conflict",
+   "trade": "commissioning",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 53,
+     "quote": "Provide manpower and instrumentation to verify up to 100 % of reported results.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 59,
+     "quote": "reserves right to will verify up to 30%",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Laminar diffuser filters and pressure gauges are not detailed",
+   "detail": "Type SD1 includes a filter housing, and the specification requires tubing to wall-mounted magnehelic gauges. The drawings show no gauges, their locations or the filter grade.",
+   "question": "Are filtered SD1 diffusers with magnehelic gauges required? If so, give the filter efficiency, number of gauges, their locations and ranges.",
+   "kind": "missing",
+   "trade": "HVAC",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 179,
+     "quote": "Provide copper tubing from filter ports to wall mounted magnehelic pressure gauges.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 178,
+     "quote": "airtight filter housing",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Air valve pressure range is given in kPa",
+   "detail": "Venturi valves are specified for 150 to 750 kPa differential, far above the duct sections' pressure classes of up to 2500 Pa. The valve schedule gives no pressure range.",
+   "question": "Should the differential pressure range be 150 to 750 Pa? Please confirm the valve pressure class and available duct static pressure.",
+   "kind": "unclear",
+   "trade": "HVAC controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 176,
+     "quote": "Pressure independent Venturi air valve over a differential pressure range of 150 to 750 kPa.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 168,
+     "quote": "METAL DUCTS Section 23 31 13.02 - HIGH PRESSURE TO 2500 PA",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Which new ducts must be insulated is not stated",
+   "detail": "Section 23 07 13 gives one 25 mm insulation type without saying which services get it. It also calls for fire-rated wrap on an FRP exhaust duct to the roof, which the mechanical drawings do not show.",
+   "question": "Which new supply, make-up, return and exhaust ducts require insulation? Is there any FRP duct or fire-rated wrap in this contract, and if so where?",
+   "kind": "unclear",
+   "trade": "insulation",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 158,
+     "quote": "On FRP exhaust duct from 3rd floor slab to roof.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 159,
+     "quote": "C-2 yes 25",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Canopy hood depth and mounting height are not dimensioned",
+   "detail": "Detail 5/A4 gives a 1666 mm width but says to match existing for the other dimension, although the existing hood is to be removed. No existing dimension is given.",
+   "question": "Please give the canopy hood's width, depth, height and mounting elevation, and the exhaust collar size and position.",
+   "kind": "missing",
+   "trade": "laboratory casework",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "MATCH EXISTING",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "PROVIDE NEW STAINLESS STEEL EXHAUST CANOPY HOOD AND INSTALL ABOVE DISHWASHERS.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Flammable cabinet through wall and venting are not detailed",
+   "detail": "A2 note 20 has the flammable storage cabinet extending through the wall into the adjacent room. The specification includes threaded vents, but no vent connection or wall opening detail is shown.",
+   "question": "Please detail the wall penetration, including which wall and room and any rating, and state whether the cabinet vents are capped or ducted to exhaust.",
+   "kind": "unclear",
+   "trade": "laboratory casework",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "CABINET TO EXTEND THROUGH WALL INTO ADJACENT ROOM.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 114,
+     "quote": "threaded vents with fire baffle.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Sink countertop edge: marine edge or bevelled edge",
+   "detail": "The specification requires a marine edge on counters with sinks. The A3 details, including the sink section, call for a bevelled edge.",
+   "question": "Should the stainless counters with sinks have a raised marine edge or the bevelled edge shown on A3?",
+   "kind": "conflict",
+   "trade": "laboratory casework",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 111,
+     "quote": "(marine edge if counter has sink)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "BEVELED EDGE.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Drying oven supply and services are not defined",
+   "detail": "A drying oven is shown on the countertop, but the package does not say who supplies it or show its power or exhaust.",
+   "question": "Is the drying oven supplied by the Department or the contractor, and what power, circuit and exhaust connections must be provided?",
+   "kind": "unclear",
+   "trade": "electrical and mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "DRYING OVEN ON COUNTERTOP.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "New speaker has no product, note or connection requirement",
+   "detail": "A2 calls for a new speaker and refers to electrical. E2 shows speaker symbols but has no note or product for supplying or connecting a new one.",
+   "question": "Is the speaker new or existing? If new, give the model, the existing PA system it connects to, any designated vendor and the wiring required.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "PROVIDE NEW SPEAKER. REFER TO ELECTRICAL.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Eyewash mixing valve is MV-1 in English, MV-2 in French",
+   "detail": "M2 note 3 calls for MV-1 with the eyewash in English but MV-2 in French. The two valves differ greatly in size and capacity.",
+   "question": "Which mixing valve serves the eyewash station, and how many mixing valves of each type are required?",
+   "kind": "conflict",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "C/W MIXING VALVE (MV-1)",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "SOUPAPES DE MÉLANGE (MV-2)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Sprinkler heads: recessed or semi-recessed",
+   "detail": "The specification calls for recessed chrome heads. The M1 legend shows semi-recessed heads.",
+   "question": "Which sprinkler head type and finish are required?",
+   "kind": "conflict",
+   "trade": "sprinkler",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 128,
+     "quote": "Type D: recessed chrome finish",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "SEMI-RECESSED SPRINKLER",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "Engineer stamp requirement appears to cover every shop drawing",
+   "detail": "Section 01 33 00 requires submitted drawings to be stamped by an Ontario professional engineer, with a definition of shop drawings that includes brochures and schedules. This would add cost across all trades.",
+   "question": "Which submittals actually require a professional engineer's stamp?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 19,
+     "quote": "Submit drawings stamped and signed by professional engineer registered or licensed in the Province of Ontario.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 2,
+   "title": "Which subcontractors must be listed with the bid",
+   "detail": "SI10 asks for names for parts of the work estimated at 25% or more of project value and disqualifies bids that omit them. Appendix 2 asks for names for every division listed.",
+   "question": "Must all five Appendix 2 divisions be named, or only those worth 25% or more of the bid?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "(estimated at 25% or more of project value)",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 24,
+     "quote": "for any division of the Work as listed in the table below.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 2,
+   "title": "Certificate of Insurance setting out coverage is not included",
+   "detail": "SC02 requires insurance in accordance with the Certificate of Insurance, but that certificate is not attached to the solicitation.",
+   "question": "Please issue the Certificate of Insurance form showing the required coverage types, limits and any special endorsements.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 15,
+     "quote": "in accordance with the requirements of the Certificate of Insurance.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 2,
+   "title": "Language of manuals and identification is inconsistent",
+   "detail": "Section 01 78 00 requires manuals in English and French, while Sections 01 91 31 and 25 05 03 require English. EMCS identification is English only, but mechanical identification is bilingual.",
+   "question": "Which manuals, commissioning documents and controls labels must be in both languages?",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 41,
+     "quote": "operating and maintenance manuals in",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 58,
+     "quote": ".1 Compile English documentation.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 192,
+     "quote": "provide identification for control items in English",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 2,
+   "title": "Acoustical ceiling work is listed but not specified",
+   "detail": "The required cost breakdown lists acoustical ceilings, but there is no specification section and the finish schedule shows painted gypsum ceilings.",
+   "question": "Is any acoustical tile ceiling work included? If so, show where and specify it.",
+   "kind": "unclear",
+   "trade": "ceilings",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 10,
+     "quote": ".8 Acoustical Ceilings",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "Ceiling / Plafond",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 3,
+   "title": "Removed thermostat and humidistat have no shown replacements",
+   "detail": "M3 demolition removes the existing humidistat and thermostat with their wiring. The new-work notes provide only an Aircuity sensor and reinstall the QEL sensor.",
+   "question": "Are a new thermostat and humidity sensor required? If so, give their type, location, controller connection and who supplies them.",
+   "kind": "missing",
+   "trade": "controls",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "REMOVE EXISTING HUMIDISTAT, THERMOSTAT & QEL SENSOR C/W ASSOCIATED CONTROL WIRING.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "RE-INSTALL EXISTING QEL SENSOR.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Power for new air valves and controllers is assigned to nobody",
+   "detail": "Several new air valves with controllers are scheduled. E2 has no note or connection for their power or transformers, and the panel shows only an existing transformer circuit.",
+   "question": "Who supplies the transformers and line and low-voltage power for the new air valves and lab controllers, and from which circuits?",
+   "kind": "unclear",
+   "trade": "electrical and controls",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "AS TRANSFORMER, PHEONIX VALVE",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 203,
+     "quote": "Provide necessary power from local 120V branch circuit panel for equipment.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Canopy hood switch has no supplier or installer",
+   "detail": "The mechanical sequence depends on a hood switch for CACV-1. The electrical notes do not include supplying or wiring it.",
+   "question": "Who supplies, installs and wires the canopy hood switch, where is it mounted, and is a pilot light or label required?",
+   "kind": "unclear",
+   "trade": "electrical and controls",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "CACV-1 TO OPERATE AS GENERAL EXHAUST FOR LAB 167 WHEN THE HOOD SWITCH IS OFF.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Room pressure indicator is specified but not located",
+   "detail": "Section 23 33 00 specifies a through-wall ball-type pressure indicator. No drawing shows one.",
+   "question": "Are visual pressure indicators required? If so, how many and in which walls?",
+   "kind": "missing",
+   "trade": "HVAC",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 172,
+     "quote": "Indicator to consist of inclined tube with dome at each end containing red ball for negative pressure application",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Aircuity sensor suite, router and cable route are not shown",
+   "detail": "The new room sensor connects to an Aircuity sensor suite and data router with structured cable. Neither is located, and the package does not say whether spare capacity exists.",
+   "question": "Show the existing sensor suite and data router, confirm spare capacity, and state who supplies and pulls the structured cable and does the Aircuity programming.",
+   "kind": "missing",
+   "trade": "controls",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "CONNECTED TO AIRCUITY SENSOR SUITE AND AIR DATA ROUTER C/W STRUCTURED CABLE.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Eyewash units are given to both casework and plumbing",
+   "detail": "The casework section specifies deck-mounted eyewashes at sinks, and the plumbing section and M2 also provide them. The two descriptions differ.",
+   "question": "Which trade supplies and installs the eyewash units, and which product description applies?",
+   "kind": "unclear",
+   "trade": "casework and plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 113,
+     "quote": "Eyewash: chrome finish, brass body, deck mounted, pull down activated, beside faucet at sinks.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "PROVIDE NEW EMERGENCY EYE WASH STATION (EWS)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Fume hood internal piping is split between supplier and mechanical",
+   "detail": "Section 12 35 60 says hoods come pre-piped and pre-plumbed, but also says remote control rods and valves are turned over to Mechanical for installation.",
+   "question": "Does the hood arrive with all valves, fittings and internal piping installed, or does the mechanical contractor install them? Where is the handover point for each service?",
+   "kind": "unclear",
+   "trade": "fume hood and plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 124,
+     "quote": "Turn over to Mechanical Trades, service fitting remote control rods and valves for installation",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 117,
+     "quote": "pre-piping and pre-wiring within hood cabinet service",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Fume hood electrical circuits are not defined",
+   "detail": "The hood has receptacles on both sides, a light and an alarm. E2 gives no circuit tags for them on the plan, and the panel lists only one 15 A receptacle circuit for the hood.",
+   "question": "Give the number, rating and circuit numbers of the fume hood connections for receptacles, light, alarm and controls.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "RECEPTACLES ON FUME HOOD",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "ELECTRICAL CONTRACTOR SHALL PROVIDE CONDUIT AND WIRING AS WELL AS FINAL CONNECTION TO EACH DEVICES AS INDICATED.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "Centrifuge and dedicated receptacles are not located on plan",
+   "detail": "The revised panel schedule lists a centrifuge circuit and a new breaker for a dedicated receptacle in Room 167. The new-work plan shows no device tagged for either.",
+   "question": "Show the location, receptacle type, voltage and wiring required for circuits 238-2 and 238-4/6, or confirm they are existing with no work.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "CENTRIFUGE",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "DEDICATED RECEPT. ROOM 167",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Casework raceway is specified with no location or length",
+   "detail": "A two-compartment aluminum raceway is specified under casework, but no drawing shows it.",
+   "question": "Is the raceway required? If so, give its runs and mounting height and say whether casework or electrical supplies and installs it.",
+   "kind": "missing",
+   "trade": "casework and electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 114,
+     "quote": "Raceway: 2 compartment (electrical, data) prefinished aluminum, clear anodized finish.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Mobile cabinets are mentioned but not identified",
+   "detail": "A4 requires fixed back panels on all mobile cabinets. No elevation or plan identifies any cabinet as mobile or specifies casters.",
+   "question": "Which cabinets, if any, are mobile, and what caster and construction requirements apply?",
+   "kind": "unclear",
+   "trade": "laboratory casework",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "ALL MOBILE CABINETS TO HAVE FIXED METAL BACK PANELS.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Peg board has no size or product",
+   "detail": "A2 shows a stainless peg board with drip tray and drain, without width, hook quantity or product.",
+   "question": "Give the peg board dimensions, thickness, peg type and quantity, drip tray and drain details, and which trade connects the drain.",
+   "kind": "missing",
+   "trade": "laboratory casework",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "STAINLESS STEEL WALL MOUNTED PEG BOARD. COMPLETE WITH DRIP TRAY AND DRAIN TO SINK.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "Gap above upper and tall cabinets has no closure detail",
+   "detail": "Elevations and sections show a space between the cabinet tops and the ceiling. No closure panel, sloped top or bulkhead is called for.",
+   "question": "Should the gaps above wall and tall cabinets remain open, or be closed? If closed, specify the material and which trade does it.",
+   "kind": "unclear",
+   "trade": "casework and drywall",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "±265",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "Knee wall steel plate finish has no thickness or grade",
+   "detail": "A4 requires a steel plate finish on the knee wall's exposed faces but gives no material, gauge, finish or fixing.",
+   "question": "Specify the plate material, thickness, finish and attachment, and confirm who supplies it.",
+   "kind": "missing",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "PROVIDE STEEL PLATE FINISH ON EXPOSED FACES.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 3,
+   "title": "Ceiling access panels have no quantity, size or location",
+   "detail": "The drywall section refers to other sections for access doors. The reflected ceiling plan does not locate any for equipment above the gypsum ceiling.",
+   "question": "Are ceiling access panels required? If so, give their quantity, sizes, rating and locations, and which trade supplies them.",
+   "kind": "missing",
+   "trade": "drywall",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "Install access doors to electrical and mechanical fixtures specified in respective sections.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 3,
+   "title": "No glazing specification for door D1 vision panel",
+   "detail": "A5 calls for 6 mm tempered glass, but there is no glazing section, stop detail or safety standard.",
+   "question": "Specify the glazing standard, stops and seals for the D1 vision panel, and confirm which trade supplies the glass.",
+   "kind": "missing",
+   "trade": "glazing and doors",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "6 MM TEMPERED GLASS VISION PANEL.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 3,
+   "title": "Door D1 handing is left as either option",
+   "detail": "The D-A door elevation shows two mirrored handings joined by \"OR\". The schedule does not state which is required.",
+   "question": "Confirm the handing and swing of door D1.",
+   "kind": "unclear",
+   "trade": "doors and hardware",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "OR",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 3,
+   "title": "Data cabling contractor's cost responsibility is unclear",
+   "detail": "E2 provides boxes and conduit for data outlets by a communication contractor. E1 says cables and devices are by others, without saying who engages them or how many outlets there are.",
+   "question": "Is data cabling and termination excluded from this contract? Please confirm the number of outlets for which boxes and conduit are required.",
+   "kind": "unclear",
+   "trade": "communications",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "FOR NEW DATA OUTLETS BY COMMUNICATION CONTRACTOR.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "BY OTHERS.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 3,
+   "title": "Emergency lighting control unit has no product or rating",
+   "detail": "E2 requires a new control unit to bypass the dimmer on power loss, with no model, voltage or load rating.",
+   "question": "Specify the emergency lighting control unit and identify the existing emergency circuit that feeds it.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "PROVIDE NEW EMERGENCY LIGHTING CONTROL UNIT IN CEILING SPACE.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 3,
+   "title": "Sprinkler design criteria are not given",
+   "detail": "New sprinklers and piping are shown without hazard classification, design density or branch sizes, and the package does not say whether calculations or stamped shop drawings are needed.",
+   "question": "Give the hazard classification and design density, existing branch sizes, and whether hydraulic calculations by the contractor's engineer are required.",
+   "kind": "missing",
+   "trade": "sprinkler",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "PROVIDE NEW SPRINKLERS AS INDICATED. EXTEND SPRINKLER PIPING AS REQUIRED.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 3,
+   "title": "Acoustic duct lining is mentioned but not specified",
+   "detail": "The drawings' legend and the duct section allow for acoustically lined duct, but no lining product, thickness or extent is specified.",
+   "question": "Which new ducts are to be acoustically lined, and with what product and thickness?",
+   "kind": "missing",
+   "trade": "sheet metal",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 166,
+     "quote": "accommodate installation of acoustic duct lining.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "ACOUSTICALLY LINED DUCTWORK (RETURN OR SUPPLY)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 3,
+   "title": "DI water flushing and purity testing are not specified",
+   "detail": "New DI branches and a bypass tie into the existing system. No flushing, sanitizing or water-quality acceptance test is given.",
+   "question": "What flushing, sanitization and water-quality testing is required for the new DI piping, what are the acceptance values, and who performs it?",
+   "kind": "missing",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "COORDINATE REFILLING OF SYSTEM WITH DEPARTMENTAL REPRESENTATIVE.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 3,
+   "title": "Limits on shutting down the shared lab exhaust are not given",
+   "detail": "New exhaust connects to existing ductwork that goes to the laboratory exhaust manifold. The package does not say what isolation exists or which other areas are affected.",
+   "question": "Can the branches be isolated for tie-in without shutting down the exhaust manifold? If not, give the permitted shutdown times and duration and any temporary exhaust or rebalancing required.",
+   "kind": "unclear",
+   "trade": "HVAC",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "CONNECT INTO EXISTING EXHAUST DUCTWORK WITHIN MEZZANINE GOING UP TO SECOND FLOOR.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 3,
+   "title": "Removal of chemicals and loose equipment is not assigned",
+   "detail": "Existing photos show bottles, carts and equipment in the work area. Apart from noted dishwashers and tanks, nobody is assigned to clear them.",
+   "question": "Will the Department remove all chemicals, cylinders and loose equipment before the contractor starts? Identify anything the contractor must move, store or protect.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "EXIST. PHOTO RM 167",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "EXISTING TANKS TO REMAIN.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 3,
+   "title": "Tempered water and recirculation pipe insulation is not specified",
+   "detail": "The insulation table lists only domestic hot and cold water. It omits the tempered water from the mixing valves to the shower and eyewash.",
+   "question": "Is insulation required on the new tempered water and any recirculation piping? If so, what type and thickness?",
+   "kind": "missing",
+   "trade": "insulation",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 162,
+     "quote": "Domestic HWS A-1 25 25 38 38 38",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 135,
+     "quote": "shut-off ball valve on tempered water pipe and interconnecting piping.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 4,
+   "title": "Expected award and start date are unclear",
+   "detail": "Annex A requires work to start on or before September 1, 2026, only eleven days after closing. Bids stay open for 120 days, so award could come much later while the completion date stays fixed.",
+   "question": "What is the expected award date and date of site access? If award or security approval is later than planned, will the March 31, 2027 completion date be adjusted?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 27,
+     "quote": "Work shall start on or before September 1st, 2026",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 17,
+     "quote": "The bid must not be withdrawn for a period of 120 days following the date of solicitation closing.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Confirm 2024 drawings and specifications reflect current conditions",
+   "detail": "The drawings and specifications were issued in March 2024 for a 2026 solicitation. Apart from the Annex B changes, nothing confirms that rooms, services, panel circuits and equipment are unchanged.",
+   "question": "Has any work or equipment change occurred in Labs 167/167a or their services since March 2024? If so, please issue updated drawings.",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "March 01 2024—Issued for Tender",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 1,
+     "quote": "2026-07-28",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "QR03 Technical Evaluation is listed but not included",
+   "detail": "The table of contents lists QR03, but the qualification requirements contain only QR01 and QR02. Bids that fail qualification requirements are non-responsive.",
+   "question": "Is there a technical evaluation? If so, issue its criteria and the required submissions; if not, delete QR03.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "QR03 Technical Evaluation",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "Bids submitted must include and comply with the Qualification Requirements (QR) to be declared responsive.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "French specification listed in Annex B is not in the package",
+   "detail": "Annex B lists a French specification as a separate attachment, but only the English one is in the package received.",
+   "question": "Please issue the French specification, or confirm that it is not part of the contract, and state which language governs if they differ.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 28,
+     "quote": "2024-03-01 EC Lab 167-167a IFT SPEC_F_Compiled.pdf",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Different building code editions are cited",
+   "detail": "Regulatory Requirements cites NBC 2020, while the electrical seismic section cites NBC 2015. Other sections refer to the edition in force at permit application.",
+   "question": "Which editions of the National Building Code, National Fire Code and Ontario codes govern design and construction, including seismic restraint?",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 26,
+     "quote": "National Building Code of Canada (NBC) 2020,",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 215,
+     "quote": "NRCC NBCC-2015, National Building Code of Canada 2015.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "Required permits and inspections are not identified",
+   "detail": "The contractor must pay all fees and obtain all permits on a federal site, but the package does not say which apply or whether any have been applied for.",
+   "question": "Which permits and authority inspections must the contractor obtain and pay for, including building permit and ESA, and has any application or design review already been made?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "Pay all fees and obtain all permits.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Temporary water: supplied by owner or arranged and paid by contractor",
+   "detail": "Section 01 51 00 says the Departmental Representative provides water, then tells the contractor to arrange a utility connection and pay its costs.",
+   "question": "Can the contractor use an existing building water outlet at no cost, with no utility company connection?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 30,
+     "quote": "Departmental Representative will provide continuous supply of potable water for",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 30,
+     "quote": "Arrange for connection with appropriate utility company and pay costs for installation,",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 4,
+   "title": "Use of building ventilation during painting and odorous work",
+   "detail": "The cleaning section prohibits using building ventilation for volatile substances. The painting section expects the existing system to run during and after painting.",
+   "question": "May the building or laboratory exhaust be used during painting, adhesive and flooring work, or must the contractor provide temporary exhaust, and where can it discharge?",
+   "kind": "conflict",
+   "trade": "painting and flooring",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 39,
+     "quote": "Use of building ventilation systems is not permitted for this purpose.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 102,
+     "quote": "Coordinate use of existing ventilation system with Departmental Representative",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 4,
+   "title": "Cost of fire protection isolation and watch service is unclear",
+   "detail": "The contractor must retain the fire protection manufacturer daily for isolations and provide watchman service. No vendor for sprinkler isolation, monitoring arrangement or number of shutdowns is given.",
+   "question": "Does the contractor pay for all fire alarm and sprinkler isolations, restorations and fire watch, or will building staff perform any of them at no cost?",
+   "kind": "unclear",
+   "trade": "fire alarm and sprinkler",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "Retain services of manufacturer for fire protection systems on daily basis",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "Provide “Watchman Service” as described in NFC",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 4,
+   "title": "Parking, laydown, delivery route and bin locations are not identified",
+   "detail": "The contractor must pay for additional storage or work areas and may not use elevators, but no site area, loading door or route is identified.",
+   "question": "Identify the available laydown area, delivery entrance and route, waste bin location and parking, with any charges and time restrictions.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "Obtain and pay for use of additional storage or work areas needed for",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "Existing elevators: not to be used by construction personnel.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 4,
+   "title": "Subcontract security approval timing may affect the schedule",
+   "detail": "SC01 bars subcontract awards without written permission and a new SRCL. No processing time is given, although completion is fixed.",
+   "question": "Does every subcontractor and supplier working on site need a new SRCL and written approval? If so, what is the processing time, and can approval be given at contract award for those listed in the bid?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 15,
+     "quote": "Subcontracts or arrangements with a third party are not to be awarded without the prior written permission of the Contracting Authority",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 4,
+   "title": "Unclear whether an environmental policy must accompany the bid",
+   "detail": "Bidders are expected to have a Corporate Environmental Policy, but the package does not say whether it must be submitted or affects responsiveness.",
+   "question": "Is a Corporate Environmental Policy mandatory, and must it be submitted with the bid?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 9,
+     "quote": "expected to have a Corporate Environmental Policy",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 4,
+   "title": "Ownership of removed equipment and materials conflicts",
+   "detail": "E1 makes removed materials the contractor's property unless noted. Section 25 30 02 requires removed materials not identified for re-use to be turned over to the Departmental Representative.",
+   "question": "Which removed items, including controls, air valves, casework, sinks and fixtures, must be salvaged and handed over, and where?",
+   "kind": "conflict",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "MATERIALS FOR REMOVAL BECOME THE CONTRACTOR'S PROPERTY",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 204,
+     "quote": "Turn over to Departmental Representative existing materials removed from Work not identified for",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 4,
+   "title": "EMCS warranty maintenance period is not stated",
+   "detail": "Controls maintenance, including two-hour emergency response and several inspections a year, is required for a specified warranty period that the EMCS section does not give.",
+   "question": "How long is the EMCS warranty maintenance period, and does the two-hour on-site response apply around the clock?",
+   "kind": "missing",
+   "trade": "controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 197,
+     "quote": "maintain EMCS for specified warranty period.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 197,
+     "quote": "Service personnel to be on site ready to service EMCS within 2 hours after receiving",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 4,
+   "title": "Unclear whether 30-day EMCS test precedes substantial performance",
+   "detail": "A final operational test of at least 30 consecutive days is required. The schedule puts testing and commissioning and substantial completion both at 20 weeks.",
+   "question": "Must the 30-day EMCS test be completed before interim completion and before March 31, 2027, or may it follow?",
+   "kind": "unclear",
+   "trade": "controls and commissioning",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 183,
+     "quote": "Test to last at least 30 consecutive 24 hour days.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 18,
+     "quote": "Testing and Commissioning; 20 weeks after award.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 4,
+   "title": "Amount of operator training is not given",
+   "detail": "Training is required in three-hour sessions with video recording, but the number of sessions, systems and trainees is not stated.",
+   "question": "How many training sessions and hours per system should be priced, for how many trainees, and is professional video production required?",
+   "kind": "missing",
+   "trade": "commissioning",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 70,
+     "quote": "training sessions to be 3 hours in length.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 70,
+     "quote": "Production methods to be professional quality.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 4,
+   "title": "Need for coring and concrete scanning is not shown",
+   "detail": "The demolition section requires testing-company scanning or X-ray before cutting slabs or walls, but no drawing shows cores or slab openings.",
+   "question": "Are any slab or concrete wall cores or cuts required? If so, give number, size and location, and say whether X-ray is permitted in the occupied building.",
+   "kind": "unclear",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 76,
+     "quote": "X-ray concrete unless other methods can be shown by Contractor to",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 4,
+   "title": "Existing control devices to be reused are not listed",
+   "detail": "The contractor must test devices intended for re-use, and failing to report is treated as accepting them. No list of those devices or their condition is provided.",
+   "question": "List the existing control devices and wiring to be reused, and confirm the Department pays to replace any found defective.",
+   "kind": "missing",
+   "trade": "controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 186,
+     "quote": "Failure to produce test report will constitute acceptance of existing devices by contractor.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 4,
+   "title": "Operation of DI Room 168 during construction is not addressed",
+   "detail": "Room 168 houses the DI system beside the work, and new connections are made to its piping. The package does not say how long DI service may be interrupted or whether occupants need access.",
+   "question": "Must the DI system and Room 168 remain in service and accessible? Give the maximum DI shutdown duration and any temporary supply or protection required.",
+   "kind": "unclear",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "D.I. ROOM",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "CONNECTION TO BE MADE AFTER HOURS.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 4,
+   "title": "Deadline for commissioning procedures differs",
+   "detail": "Section 01 91 31 requires Cx procedures three weeks after award. Section 01 91 13 requires them at least eight weeks before commissioning starts.",
+   "question": "When are the commissioning procedures due?",
+   "kind": "conflict",
+   "trade": "commissioning",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 60,
+     "quote": "Cx procedures: 3 weeks after award of contract.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 50,
+     "quote": "approval at least 8 weeks prior to start of Cx.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 4,
+   "title": "Referenced waste management section is not included",
+   "detail": "Several sections require waste handling under Section 01 74 21, which is neither in the index nor in the package.",
+   "question": "Please issue Section 01 74 21, or confirm that only the waste requirements in Section 01 00 10 apply, with no diversion target.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 167,
+     "quote": "01 74 21 - Construction/Demolition Waste Management and Disposal.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 4,
+   "title": "Work is required in areas marked not in contract",
+   "detail": "The corridor is marked N.I.C. on the architectural plans, yet A2 note 4 requires paint and wall base on the corridor side of the wall.",
+   "question": "Confirm that corridor-side paint and base are included, and give their extent and any corridor floor or ceiling making good.",
+   "kind": "conflict",
+   "trade": "painting and flooring",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "N.I.C.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "ON CORRIDOR SIDE OF WALL, PROVIDE NEW PAINT FINISH",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 5,
+   "title": "Scope split with designated fire alarm contractor Chubb Edwards",
+   "detail": "Section 28 31 00.01 has Chubb Edwards do the work of the section. It does not say whether the electrical contractor's conduit, wiring and device installation are included in that.",
+   "question": "What must Chubb Edwards perform (devices, wiring, programming, verification, isolations) and what may the electrical contractor do? Please give a contact for pricing.",
+   "kind": "unclear",
+   "trade": "fire alarm",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 244,
+     "quote": "Retain the services of Chubb Edwards to do the work of this section.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 5,
+   "title": "Scope split with designated controls contractor Regulvar",
+   "detail": "Regulvar is required for all building automation sections, while lab air valves, fume hood monitoring and Aircuity items are specified separately.",
+   "question": "Please confirm whether Regulvar's scope includes supply and wiring of Phoenix valves, Aircuity integration, fan coil points and graphics, and give a contact for pricing.",
+   "kind": "unclear",
+   "trade": "controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 184,
+     "quote": "Retain the services of Regulvar or its authorized representative to complete the work of all",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 5,
+   "title": "Sprinkler shutdown zone and permitted duration are not stated",
+   "detail": "Existing sprinklers and piping are removed and replaced. The package does not identify the isolation valve, the area affected or how long it may be out of service.",
+   "question": "Identify the zone valve and drain point, the other areas affected, the maximum outage and whether the system must be restored at the end of each shift.",
+   "kind": "unclear",
+   "trade": "sprinkler",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "REMOVE EXISTING SPRINKLERS C/W ASSOCIATED SPRINKLER PIPING.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "turn": 5,
+   "title": "Water and drain shutdown limits and isolation valves are unknown",
+   "detail": "Piping is removed back to mains in the service corridor and new branches are connected. Existing isolation valves and the areas served are not shown.",
+   "question": "Do working isolation valves exist for the domestic hot, cold and recirculation connections? State which areas lose service and the maximum duration and number of shutdowns.",
+   "kind": "unclear",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "BACK TO MAINS IN SERVICE CORRIDOR.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "turn": 5,
+   "title": "Whether panel 238 may be de-energized is not stated",
+   "detail": "Panel 238 also feeds loads outside the work, including Room 169 receptacles and an exhaust fan. Breaker changes and new circuits may require a shutdown.",
+   "question": "May panel 238 be shut down, when and for how long? Which loads need temporary power during the shutdown?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "RECEPT. WEST WALL ROOM 169",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "EXHAUST FAN EF-3",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "turn": 5,
+   "title": "Supply and general exhaust shutdowns for duct tie-ins",
+   "detail": "New make-up and general exhaust branches connect to existing mains that serve other spaces. No shutdown limits are given for those mains.",
+   "question": "May the existing make-up air and general exhaust mains be shut down for tie-ins? Give the areas served, permitted hours and maximum duration.",
+   "kind": "unclear",
+   "trade": "HVAC",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "PROVIDE NEW GENERAL EXHAUST AIR CONTROL VALVE (GECV)",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 11,
+     "quote": "600x600",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "turn": 5,
+   "title": "Condition of retained exhaust ductwork is unknown",
+   "detail": "The exhaust duct in the mezzanine stays and receives the new hoods. Its material, condition, contamination and leakage are not reported.",
+   "question": "Give the material and condition of the retained exhaust duct. Is cleaning, decontamination or leak testing of it included, and who pays for repairs?",
+   "kind": "unclear",
+   "trade": "sheet metal",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "EXHAUST DUCTWORK WITHIN MEZZANINE UP TO SECOND FLOOR IS TO REMAIN.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "turn": 5,
+   "title": "No baseline airflow data for existing systems",
+   "detail": "New equipment must be balanced on existing supply and exhaust systems, but no current airflow or capacity readings are provided.",
+   "question": "Please provide the latest air balance report. Is a pre-demolition survey required, and is balancing outside Labs 167/167a or correction of existing deficiencies excluded?",
+   "kind": "unclear",
+   "trade": "testing and balancing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 153,
+     "quote": "Do TAB of systems, equipment, components, controls specified Division 23.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "turn": 5,
+   "title": "Condition of dishwashers being moved is not recorded",
+   "detail": "Existing dishwashers are disconnected and relocated. No pre-move test, manufacturer service requirement or responsibility for later failures is stated.",
+   "question": "Must the manufacturer's technician disconnect, move and recommission the dishwashers? Will the Department confirm their working condition first, and who pays if one fails to restart?",
+   "kind": "unclear",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "DISHWASHER TO BE RELOCATED BY MECHANICAL TRADES.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "turn": 5,
+   "title": "Contents and protection of tanks to remain are not described",
+   "detail": "Existing tanks stay inside the work area while flooring, ceiling and service work proceed around them.",
+   "question": "What do the tanks contain, are they pressurized or connected to live services, what protection is required, and must flooring be installed under or around them?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "EXISTING TANKS TO REMAIN.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "turn": 5,
+   "title": "Responsibility for poor slab condition is open",
+   "detail": "Existing coatings and tile are removed to bare concrete, but slab moisture and condition are unknown. Starting work is treated as accepting existing conditions.",
+   "question": "Are moisture test results available? Confirm that moisture mitigation and repairs beyond normal preparation will be paid as a change.",
+   "kind": "unclear",
+   "trade": "flooring",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "Beginning of cutting or patching means acceptance of existing conditions.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 78,
+     "quote": "Verify that substrate and site condition surfaces are ready to receive work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "turn": 5,
+   "title": "Record drawings of existing services are not provided",
+   "detail": "The drawings show known conditions only and may not show all demolition. No record drawings of the building services are offered.",
+   "question": "Can bidders see record drawings of the existing mechanical, electrical and structural systems above and around Labs 167/167a?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "MAY NOT INDICATE ALL DEMOLITION REQUIREMENTS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "turn": 5,
+   "title": "Access and working conditions in the interstitial space",
+   "detail": "Ductwork and services above the ceiling must be reached through the interstitial space. Its access point, headroom, walking surface and restrictions are not described.",
+   "question": "How is the interstitial space accessed, is it a confined or restricted space, what loads can its floor or ceiling carry, and may bidders inspect it?",
+   "kind": "unclear",
+   "trade": "mechanical and electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "INTERSTITIAL SPACE ABOVE EXISTING DROPPED CEILING.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "turn": 5,
+   "title": "Sensitivity of adjacent laboratories is not identified",
+   "detail": "Work must cause the least possible disturbance, but no vibration, noise, dust or odour limits for neighbouring laboratories are given.",
+   "question": "Are there sensitive instruments or operations nearby? State any limits or blackout periods that restrict demolition, coring, adhesives or painting.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "Execute work with least possible interference or disturbance to building operations, occupants, and normal use of premises.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "turn": 5,
+   "title": "Continuous possession of the rooms and phasing are not confirmed",
+   "detail": "The package does not say whether Labs 167 and 167a are vacated and handed over together for the whole contract.",
+   "question": "Will both rooms be vacated and available continuously from the start? Identify any phasing, interim occupancy or user access to be allowed for.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "Make arrangements with Departmental Representative to facilitate work as stated.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "turn": 5,
+   "title": "Corridor use and hoarding limits are not shown",
+   "detail": "Work reaches into the service corridor and corridors beside the rooms. No hoarding plan says which corridors must stay open.",
+   "question": "Show the limits of work and required barriers, and state which corridors and exits must remain open and whether service corridor C may be occupied or closed.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "Keep within limits of work and avenues of ingress and egress.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 32,
+     "quote": "Erect barricades, guardrails and hoarding to delineate the construction site",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "turn": 5,
+   "title": "Temporary ventilation and pressurization during construction",
+   "detail": "Existing lab air terminals and hoods are removed while the building stays in use. The package does not say how airflow and pressure relative to adjacent rooms are to be kept.",
+   "question": "Must negative pressure be maintained during construction? If so, may existing exhaust be used, or must temporary filtered exhaust units be provided?",
+   "kind": "unclear",
+   "trade": "HVAC",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 30,
+     "quote": "Prevent accumulations of dust, fumes, mists, vapours or gases in areas occupied",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "turn": 5,
+   "title": "Condition and touch-up of retained casework",
+   "detail": "Some counters, lower cabinets and shelving remain. No refinishing or repair is described, and their condition is not recorded.",
+   "question": "Is any refinishing, repair or hardware replacement required on the retained casework, or only protection?",
+   "kind": "unclear",
+   "trade": "laboratory casework",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "EXISTING COUNTER, LOWER METAL CABINETS, AND SHELVING TO REMAIN.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "turn": 5,
+   "title": "Keying supplier for the existing key system is not named",
+   "detail": "New locks must be keyed to the existing system, but the keyway details and any required locksmith or supplier are not given.",
+   "question": "Who controls the existing Medeco key system, must a particular supplier cut cylinders and keys, and what keyway applies?",
+   "kind": "unclear",
+   "trade": "door hardware",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 90,
+     "quote": "master keyed, grand master keyed to existing system as directed.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "turn": 5,
+   "title": "Other contractors on site and Constructor role",
+   "detail": "The specifications refer to other contractors and to the Constructor, without saying whether other projects will share the area or the schedule.",
+   "question": "Will other contractors work in or near these rooms or the interstitial space during this contract, and will this contractor be the Constructor for its area only?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 24,
+     "quote": "The Constructor shall ensure that when construction work is ongoing",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "Move stored products or equipment that interfere with operations of",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "turn": 5,
+   "title": "No list of Department-supplied products",
+   "detail": "The specifications refer to products provided by the Department, including their handling and storage, but no list is given.",
+   "question": "List every item the Department will supply, with delivery timing and whether the contractor receives, stores, installs, connects and warrants it.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 34,
+     "quote": "Transportation cost of products supplied by Departmental Representative.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "Departmental Representative provided products.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "turn": 5,
+   "title": "Care of retained fan coils during construction",
+   "detail": "The existing fan coils remain in the work area. The package does not say whether they may run during dusty work or who services them afterwards.",
+   "question": "Must the existing fan coils be shut off and sealed during construction, and are cleaning, filter replacement or repairs included?",
+   "kind": "unclear",
+   "trade": "HVAC",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 11,
+     "quote": "FC-169(E)",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 75,
+     "quote": "Protect building systems, services and equipment.",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

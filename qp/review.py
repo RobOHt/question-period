@@ -103,8 +103,8 @@ def check(package: Package, evidence: list[dict]) -> list[dict]:
             state = "found"
         elif words(cite["quote"]) <= words(page.text):
             state = "in pieces"  # the file holds the lines of the page in another order
-        elif page.printed < 1000:
-            state = "picture only"
+        elif page.is_sheet or page.printed < 1000:
+            state = "picture only"  # many drawing programs draw the letters as lines
         elif any(quote in squash(p.text) for p in package.pages if p.file == cite["file"]):
             state = "other page"
         else:

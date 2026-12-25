@@ -71,9 +71,10 @@ HOLD = {
                 "properties": {
                     "id": {"type": "integer"},
                     "why": {"type": "string"},
-                    "holds": {"type": "boolean"},
+                    "asks": {"type": "boolean"},
+                    "names": {"type": "boolean"},
                 },
-                "required": ["id", "why", "holds"],
+                "required": ["id", "why", "asks", "names"],
                 "additionalProperties": False,
             },
         }
@@ -109,5 +110,6 @@ def hold(pairs: list[tuple[dict, dict]], *, model: str, seed: int = 3) -> tuple[
         raise ValueError(f"no word on {len(missing)} pairs")
     verdicts: list[dict] = [{}] * len(pairs)
     for n, i in enumerate(order, 1):
-        verdicts[i] = {"holds": said[n]["holds"], "why": said[n]["why"]}
+        row = said[n]
+        verdicts[i] = {"asks": row["asks"], "names": row["asks"] and row["names"], "why": row["why"]}
     return verdicts, turn.cost_usd

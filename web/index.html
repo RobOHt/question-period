@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Question Period</title>
+<meta name="description" content="A test for AI that reviews construction drawings and specifications. The answer key is what bidders really asked on 28 closed Canadian tenders.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="band top">
+  <div class="wide">
+    <nav aria-label="Sections">
+      <b>Question Period</b>
+      <a href="#findings">Findings</a>
+      <a href="#orders">Sorting the list</a>
+      <a href="#tender">All tenders</a>
+      <a href="#method">Method</a>
+      <a href="https://github.com/RobOHt/question-period">Code and data</a>
+    </nav>
+    <h1>Every closed tender comes with an answer key</h1>
+    <p class="lede">Before a public tender closes, bidders send in questions and the owner publishes the answers. So I gave a model the drawings and specifications of 28 closed Canadian tenders as they were first issued, had it list what a bidder would need to ask, and checked the list against what bidders went on to ask.</p>
+  </div>
+</header>
+
+<main>
+<section class="band pairs" aria-label="Points the model raised before a bidder did">
+  <div class="wide"><article class="pair" id="pair"></article></div>
+</section>
+
+<section class="band" id="findings">
+  <div class="wide">
+    <h2 data-n="headline"></h2>
+    <p id="problem" class="note" role="alert" hidden></p>
+    <div class="figures" id="figures"></div>
+  </div>
+</section>
+
+<section class="band orders" id="orders">
+  <div class="wide">
+    <h2 data-n="orders-headline"></h2>
+    <p class="lede" id="orders-lede"></p>
+    <div class="choice" id="choice" role="group" aria-label="Sort the lists by"></div>
+    <p id="reading" aria-live="polite"></p>
+    <div class="board">
+      <div>
+        <div id="strips"></div>
+        <p class="note">Each row is the model's list for one tender, first item on the left. Yellow items raise something a bidder asked. The white line stands after the 20th item, and the count on the right says how many yellow ones come before it.</p>
+      </div>
+      <div class="curve">
+        <h3>Share of the questions reached, by items read</h3>
+        <div id="curve"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="tender">
+  <div class="wide">
+    <h2>Look through any of the 28</h2>
+    <div class="pick">
+      <label for="which">Tender, with the questions about gaps that the list raised<select id="which"></select></label>
+      <label for="sort">Sort the list by<select id="sort"></select></label>
+    </div>
+    <p class="note" id="facts"></p>
+    <div class="sheet">
+      <div><h3 id="list-title"></h3><ol class="rows" id="list"></ol></div>
+      <div><h3 id="asked-title"></h3><ol class="rows" id="asked"></ol></div>
+    </div>
+  </div>
+</section>
+
+<section class="band washed" id="method">
+  <div class="wide">
+    <h2>How it was done, and what it cannot tell you</h2>
+    <div class="columns" id="method-text"></div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wide">
+    <p>Made by <a href="https://github.com/RobOHt">Robin Zhong</a> in Waterloo, Ontario. The questions, the answers and the pieces of drawings are copies of material published on <a href="https://canadabuys.canada.ca/">CanadaBuys</a> by the owners named beside them, and every one links to its original. None of the owners, designers or bidders has anything to do with this page.</p>
+  </div>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

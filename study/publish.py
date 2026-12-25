@@ -3,23 +3,31 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 from qp.order import ORDERS
 
-from .analyse import DATA, LISTS, final_labels, load, raised, scores
+from .analyse import DATA, LISTS, by_chance, final_labels, load, raised, scores, share, tender
 
 WEB = DATA.parent / "web" / "data"
 
 
 def address(tender: dict, name: str) -> str | None:
-    """The original file on CanadaBuys, by the name it is kept under."""
-    from qp.tenders import File, safe_name
+    """The original file on CanadaBuys. The copy on disk can differ in spaces and signs."""
 
-    for f in tender["package"]:
-        if safe_name(File(f["url"], f["name"], "", f["added"])) == Path(name).name:
-            return f["url"]
-    return None
+    def plain(value: str) -> str:
+        return re.sub(r"[^a-z0-9]", "", value.lower())
+
+    wanted = plain(Path(name).name)
+    return next(
+        (
+            f["url"]
+            for f in tender["package"]
+            if plain(f["name"])[:80] == wanted[: len(plain(f["name"])[:80])]
+        ),
+        None,
+    )
 
 
 def tender_file(row: dict) -> dict:
@@ -106,9 +114,17 @@ def main() -> None:
                 },
             }
         )
+    each = [tender(row) for row in load(DATA / "tenders.json") if row["ref"] in done]
+    curves = {name: [round(share(each, name, k), 4) for k in range(61)] for name in ORDERS}
+    curves["random"] = [round(by_chance(each, k), 4) for k in range(61)]
     (WEB / "front.json").write_text(
         json.dumps(
-            {"tenders": front, **{k: results[k] for k in ("coverage", "orders")}, "lists": LISTS},
+            {
+                "tenders": front,
+                "curves": curves,
+                **{k: results[k] for k in ("coverage", "orders")},
+                "lists": LISTS,
+            },
             ensure_ascii=False,
             separators=(",", ":"),
         )

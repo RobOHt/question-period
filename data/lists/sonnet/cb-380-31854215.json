@@ -1,0 +1,2351 @@
+{
+ "model": "claude-sonnet-5-6",
+ "files": [
+  "26-58140_AnnexA_Plans_AnnexeA.pdf",
+  "26-58140_ITT_RoofReplacementatBuildingM20.pdf",
+  "26-58140_NPP.NoticeofProposedProcurement-AvisdeProjetdeMarché.APM.pdf"
+ ],
+ "cost_usd": 2.3983,
+ "seconds": 424,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Designated substances survey covers only ladder work, not roofing materials",
+   "detail": "The only survey is for a roof ladder installation and samples penthouse wall stucco and drywall. No existing membrane, felts, mastics, flashings, drain or pipe insulation, or interior ceiling finishes were sampled, yet all are to be removed or disturbed.",
+   "question": "Please provide a designated substances survey for the roof replacement, covering the existing roof assemblies E1 to E4 and area 01b, flashings and mastics, drain and pipe insulation, and the interior ceilings to be opened. If any contain asbestos, state the quantities and the abatement level to be priced.",
+   "kind": "missing",
+   "trade": "hazardous materials abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 250,
+     "quote": "Roof Ladder Installation Project, located at Building M20",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 253,
+     "quote": "Friable (when disturbed) white stucco (concealed behind top layer - inner layer/original layer)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Wind uplift loads referred to on the drawings are not there",
+   "detail": "The roofing specification sizes the tested assembly and the adhesive pattern from wind uplift data on the drawings. No drawing gives any wind load or uplift pressure.",
+   "question": "Please provide the design wind uplift pressures for the field, perimeter and corner zones of each roof area, with the zone widths.",
+   "kind": "missing",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 196,
+     "quote": "loading noted on drawings.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 204,
+     "quote": "uplift data provided on the drawings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Extent of overhead protection: entrances only, or all OH lines on plan",
+   "detail": "The specification requires overhead protection above entrances below the contract areas. Sheet 1A marks long continuous runs of building perimeter as locations for overhead protection, which is a much larger scaffold quantity.",
+   "question": "Is overhead protection to be priced for the full length of every line marked OH on Sheet 1A, or only above entrances? If only entrances, please identify them.",
+   "kind": "conflict",
+   "trade": "scaffolding",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "LOCATION FOR OVERHEAD PROTECTION",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 188,
+     "quote": "Temporary overhead protection will be required above all entrances directly",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "No mechanical or electrical drawings or equipment schedule",
+   "detail": "The Contractor must disconnect, extend, modify and reconnect HVAC equipment in accordance with drawings provided, but only architectural drawings are issued. Plan notes say 'as required' and give no capacities, pipe or duct sizes, or extension lengths for the RTU, condenser, exhausts, intake, gas line and conduits.",
+   "question": "Please provide mechanical and electrical drawings or a schedule of each affected item, stating its size and service, whether it is disconnected, raised or extended, and by how much.",
+   "kind": "missing",
+   "trade": "mechanical and electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 203,
+     "quote": "equipment in accordance with drawings provided.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 79,
+     "quote": "List of Architectural Drawings",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "(MODIFY AS REQUIRED)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Roof drains: replace or reuse, what size, and with flow control weirs?",
+   "detail": "The plan says drain with sump to be installed at existing locations, and Section 22 05 11 has new copper drains and weirs at all drains. Details 15 and 16 on Sheet 5A show no weir, and no drain sizes or schedule are given.",
+   "question": "Are all existing drain bodies to be replaced with new copper drains? Please give the number and size of each, and confirm whether control flow weirs are required, with the flow rate for each.",
+   "kind": "unclear",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "ROOF DRAIN WITH SUMP TO BE INSTALLED",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 234,
+     "quote": "Provide control flow weir at all drains unless otherwise indicated.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 236,
+     "quote": "Remove and discard all existing drains and plumbing not designated for re-use.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Interior ceiling removal and restoration for drain work is not shown",
+   "detail": "Plumbing work includes removing ceilings and plaster, restoring and repainting, insulating leaders and adding access doors. No interior plan shows the rooms, ceiling types, areas or leader lengths below the drains.",
+   "question": "Please provide interior plans or a room list below each drain showing ceiling type, access restrictions such as laboratories, extent of removal and repainting, length of leader to be insulated, and where access doors are required.",
+   "kind": "missing",
+   "trade": "plumbing and interior finishes",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 236,
+     "quote": "Remove all ceiling panels and plaster finish to provide access to the work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Existing air/vapour layers differ from what new systems show as retained",
+   "detail": "R1 shows a new air/vapour membrane over an existing 2-ply BUR. Existing system E1 (area 1a) has a 1-ply air/vapour barrier and no 2-ply BUR, and E3 (4a, 4c) has a 1-ply membrane above the BUR.",
+   "question": "For areas 1a, 4a and 4c, state which existing layers are removed and which remain. In particular, is the existing 1-ply air/vapour membrane to be stripped to bare concrete or kept as the substrate?",
+   "kind": "conflict",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "1-PLY AIR/VAPOUR BARRIER MEMBRANE/MEMBRANE PARE-AIR ET",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXISTING 2-PLY BUR MEMBRANE/PARE-VAPEUR D'ASPHALTE 2-PLIES EXISTANT",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 202,
+     "quote": "built-up air/vapour barrier in place",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "No existing roof build-up given for area 01b",
+   "detail": "Area 1b receives new system R1, but none of existing systems E1 to E4 lists it. Removal and disposal cannot be priced.",
+   "question": "What is the existing roof assembly and deck type on area 01b?",
+   "kind": "missing",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "ROOF AREA/BASSINS: 1a,1b,4a,4b,4c,7a & 10",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "ROOF AREA/BASSINS: 1a",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Seven-week completion conflicts with PMMA minimum temperature in late fall",
+   "detail": "Bids close October 20, 2026 and the work must be finished within 7 weeks of acceptance, which puts it in late fall or winter. PMMA on area 7b cannot be installed below 10°C.",
+   "question": "If temperatures fall below 10°C, is the Contractor to price heated enclosures for the PMMA work on area 7b, or may that work be completed in spring outside the 7 weeks?",
+   "kind": "conflict",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 70,
+     "quote": "within 7 weeks from the date of notification of acceptance of the",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 216,
+     "quote": "substrate temperature is less than 10°C.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Callout 14/5 at sleepers on grid J points to a wrong or missing detail",
+   "detail": "Sheet 1A has a TYP callout reading detail 14, sheet 5, at the sleeper supports near grid J. There is no sheet 5, and detail 14/5A is a deck enclosure plate, not a sleeper.",
+   "question": "Which detail applies to the built-in and suspended sleepers near grid J on area 01a? Please also give their quantity and what they support.",
+   "kind": "conflict",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "",
+     "state": "seen"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "DECK ENCLOSURE/ENCLOS DE PONT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Deck closure plate: 3 mm on detail, 6.4 mm in specification",
+   "detail": "Detail 14/5A shows a 3 mm plate over openings up to 800 mm. Section 07 52 00 requires 6.4 mm steel for openings up to 800 mm.",
+   "question": "Which plate thickness applies to openings up to 800 mm, and how many openings of each size are to be closed?",
+   "kind": "conflict",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "3 mm (11 Ga.) GALVANIZED STEEL PLATE",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "800 MAX.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 201,
+     "quote": "Deck closure, for openings up to 800 mm maximum: 6.4 mm steel.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Ladder anchor size on detail 7/3B is not a usable specification",
+   "detail": "Detail 7/3B calls for '270 x 200 mm' Hilti HIT-HY with HIT-SC, which gives no adhesive type, rod diameter, embedment or number of anchors per bracket.",
+   "question": "Please specify the ladder bracket anchor: HIT-HY product, rod diameter and grade, HIT-SC sleeve size, embedment and number per bracket.",
+   "kind": "unclear",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "270 x 200 mm HILTI HIT-HY",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "WITH HIT-SC ADHESIVE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Ladder anchoring through EIFS walls with presumed asbestos stucco",
+   "detail": "The survey assumes a concealed asbestos stucco layer under the EIFS on the roof exterior walls. The ladder details do not say which walls have it or how brackets pass through the cladding and are sealed and supported.",
+   "question": "Which ladders (L1 to L4) anchor through EIFS or the presumed asbestos stucco? Please give the wall build-up at each, the bracket penetration detail, and confirm the abatement procedure and quantity to price.",
+   "kind": "unclear",
+   "trade": "miscellaneous metals and abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 253,
+     "quote": "associated with exterior walls of Building M20 (under the EIFS stucco layers) is assumed to contain",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "BRACKET PENETRATIONS (TYP.)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Crossover stairs have no heights, widths or spans",
+   "detail": "Detail 11/4B is not to scale and has no dimensions, and Sheet 1B gives only distances to edges. Each stair and platform cannot be sized from the package.",
+   "question": "Please give, for each crossover stair and platform on Sheet 1B, the height to be cleared each side, the clear width, the span and the guard requirements, and confirm the number of units.",
+   "kind": "missing",
+   "trade": "fibreglass access systems",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "CROSSOVER STAIR/ESCALIER DE CROISEMENT",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "N.T.S.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PREFABRICATED STAIR AND PLATFORM",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Crossover stairs shown on roofs marked not in contract",
+   "detail": "Sheet 1A excludes areas 02, 05, 06, 08 and 09, but Sheet 1B places new crossover stairs on these roofs. Their pads need sacrificial membrane bonded to existing roofing that is otherwise not in the contract.",
+   "question": "Confirm the stairs on the N.I.C. roofs are in this contract. If so, what is the existing roofing there, and is there a warranty holder who must install or approve the sacrificial membrane?",
+   "kind": "unclear",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "AREA NOT IN CONTRACT",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PREFABRICATED STAIR AND PLATFORM",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "1-PLY SACRIFICIAL MEMBRANE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Gas line support height is both minimum and maximum 300 mm; table missing",
+   "detail": "Section 07 52 00 says to raise the pipe a minimum of 300 mm, then to a maximum of 300 mm. It refers to a support spacing table 'see below' that is not printed.",
+   "question": "What height is required for the gas line above the finished roof, what support spacing applies, and what length and diameter of pipe are to be raised or altered?",
+   "kind": "conflict",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 212,
+     "quote": "raise existing pipe minimum 300 mm above finished",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 212,
+     "quote": "Elevate pipe on supports to maximum 300 mm above finished roof surface",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 212,
+     "quote": "B149.1 Table 6.2 (see below).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "PMMA parapet detail 2/3A appears to be cut on area 07a",
+   "detail": "On Sheet 1A the 2/3A TYP callout sits within area 07a, which is scheduled for modified bitumen system R1. Detail 2/3A shows PMMA system R2, which is scheduled only for 7b.",
+   "question": "Where does parapet detail 2/3A apply? Confirm whether any part of area 07a receives PMMA flashing.",
+   "kind": "conflict",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "",
+     "state": "seen"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "ROOF AREA/BASSINS: 7b",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "PMMA LIQUID-APPLIED WATERPROOFING",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Detail 1/3A existing flashing note differs between English and French",
+   "detail": "The English says existing metal flashing is to remain, while the French under it says existing lightweight concrete deck. The detail also adds new plywood, membrane and drip edge flashing over the parapet.",
+   "question": "On detail 1/3A, is any existing metal flashing to remain, or is all parapet metal to be removed and replaced?",
+   "kind": "conflict",
+   "trade": "sheet metal",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "EXISTING METAL FLASHING TO REMAIN",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "PONTAGE EN BÉTON LÉGER EXISTANT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Spec items 'as shown on drawings' that no drawing shows",
+   "detail": "Section 07 52 00 includes duct waterproofing with spray foam, modular curbs and walkway materials. The drawings show no location or quantity for duct foam, modular curbs or walkways.",
+   "question": "Are duct waterproofing and spray foam, modular curbs, and walkway ply or pads part of this contract? If so, show locations and quantities.",
+   "kind": "unclear",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 209,
+     "quote": "Remove sections of existing spray foam insulation to metal duct surface, as",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 210,
+     "quote": "3.19 MODULAR CURBS",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 199,
+     "quote": "2.14 WALKWAY MATERIALS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Unit rates for sheathing replacement are cited but not provided",
+   "detail": "Section 07 52 16 pays sheathing replacement by unit rates and quantities in the Bid Documents. The Bid and Acceptance Form asks only for a total bid amount and lists no rates or quantities.",
+   "question": "Should the bid include an allowance for sheathing or deck repair? If so, state the quantity to carry, or add unit price items to the bid form.",
+   "kind": "missing",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 219,
+     "quote": "quantities quoted in Bid Documents",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 70,
+     "quote": "for the Total Bid Amount of",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "No details for several items to be modified or reinstated",
+   "detail": "The legend lists air intake, suspended condenser, guy wire, curbed duct penetration and crickets, but no detail is given for flashing or supporting them. Minimum curb heights and cricket slopes are also not stated.",
+   "question": "Please provide details for the air intake, suspended condenser, guy wire anchor, curbed duct penetration and crickets, including minimum curb flashing height and cricket slope.",
+   "kind": "missing",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "EXISTING AIR INTAKE",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "EXISTING GUY WIRE",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "CRICKET TO BE INSTALLED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Ladder finish: integral yellow or grey epoxy paint",
+   "detail": "Article 2.2.12 requires ladders and cages integrally pigmented yellow. Article 2.4 requires a shop-applied grey epoxy paint.",
+   "question": "Are the ladders and cages to be left integrally yellow, or shop painted grey?",
+   "kind": "conflict",
+   "trade": "fibreglass ladders",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 169,
+     "quote": "All ladder and cage components are to be integrally pigmented yellow.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 170,
+     "quote": "Shop Painted: to MPI-EXT 5.1F – Epoxy Finish, colour grey",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Protection pad size does not suit pavers shown with projecting pad",
+   "detail": "Detail 19/6A shows the rubber pad extending 50 mm beyond the paver. The specification gives 600 x 600 mm pavers and a 550 x 550 mm pad.",
+   "question": "What pad size is required under the 600 x 600 pavers, and are the reinstated existing pavers the same size?",
+   "kind": "conflict",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "RUBBER PROTECTION PAD",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 199,
+     "quote": "Rubber protection pad: Heavy duty grade, 550 mm x 550 mm",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 211,
+     "quote": "Concrete pavers: To CSA A231.1, 600 x 600 x 50 mm thick",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Wrap-up liability requirement and limits left as TBD",
+   "detail": "The certificate of insurance describes Wrap-Up General Liability but shows its limits as TBD, so the premium cannot be priced.",
+   "question": "Is Wrap-Up General Liability required for this contract? If so, state the occurrence and completed operations limits; if not, please delete it.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 275,
+     "quote": "(a) $ (TBD) Each Occurrence Limit; and",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 1,
+   "title": "Guardrail kick plate specified but not shown",
+   "detail": "Section 05 51 13 describes a kick plate as part of the guardrail. Detail 10/4B shows only a top rail and an intermediate rail.",
+   "question": "Is a kick plate required on the ballasted guardrail on area 07a?",
+   "kind": "conflict",
+   "trade": "fibreglass guardrails",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 173,
+     "quote": "kick plate is to be ½\" deep x 4\" wide with",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "INTERMEDIATE RAIL",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Unscreened workers: barred from site, or allowed with escort?",
+   "detail": "The bid instructions bar anyone without the required clearance from the site. The security checklist says unscreened personnel may be used for portions of the work, escorted.",
+   "question": "May unscreened workers be used under escort? If so, for which portions, who provides and pays for the escorts, and how many workers may one escort cover?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "Individuals who do not have the required level of",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 272,
+     "quote": "May unscreened personnel be used for portions of the work?",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Torched cap flashings at walls conflict with fire restriction",
+   "detail": "The fire safety section prohibits torches next to walls. Section 07 52 00 specifies torch-applied cap sheet flashings, and the details run them up walls and curbs over plywood.",
+   "question": "May cap sheet flashings be torched at walls, curbs and parapets? If not, specify the self-adhered or cold-applied flashing system to price.",
+   "kind": "conflict",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 89,
+     "quote": "Do not use torches next to walls.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 208,
+     "quote": "3.15 CAP SHEET FLASHINGS (TORCH APPLICATION)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Air/vapour barrier: torch-applied or self-adhering?",
+   "detail": "The product and the article heading call for a torch-grade air/vapour barrier. The first installation paragraph refers to self-adhering membrane.",
+   "question": "Is the new air/vapour barrier on the concrete decks to be torch-applied or self-adhered?",
+   "kind": "conflict",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 197,
+     "quote": "Torch grade modified bituminous air/vapour barrier",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 204,
+     "quote": "Ensure all surfaces to be covered with self-adhering membrane are complete",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Tested roof assembly standard: A123.23 or A123.21?",
+   "detail": "Section 07 52 00 requires a tested assembly per CSA A123.23, which its references list as a membrane sheet product standard. Elsewhere it requires wind performance to CSA A123.21.",
+   "question": "Confirm that the roof assembly must be tested to CSA A123.21 for wind uplift, and that the A123.23 references for the assembly and insulation attachment are to be read that way.",
+   "kind": "conflict",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 188,
+     "quote": "single manufacturer tested assembly per CSA",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 196,
+     "quote": "assembly to meet CSA 123.21 for wind",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Overlay roof section mentioned but none is shown",
+   "detail": "Section 07 52 00 requires power washing and vacuuming of an overlay roof section. All roof areas on the drawings receive a full replacement system.",
+   "question": "Is any roof area to be overlaid rather than stripped? If so, identify it and give the overlay assembly; if not, please delete the clause.",
+   "kind": "conflict",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 193,
+     "quote": "On the overlay roof section, the existing surfaces shall be power washed to clean",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Overflow scuppers for single-drain areas are not shown",
+   "detail": "The specification requires overflow scuppers or drains, where specified or shown, for areas with only one drain. Several small areas appear to have a single drain, such as 03b and 07b, and no overflow is shown.",
+   "question": "Are overflow scuppers or drains required on any single-drain area? If so, give the areas, sizes, elevations and detail.",
+   "kind": "unclear",
+   "trade": "roofing and plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 194,
+     "quote": "Where specified or shown for areas with only one drain, provide overflow",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "07b",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Metal flashing sealant: details show Type A, specification says Type B",
+   "detail": "Section 07 92 00 puts Type B urethane at sheet metal terminations. Details on Sheet 3A show Type A modified bitumen sealant at the metal flashing and wall terminations.",
+   "question": "Which sealant applies at the metal flashing terminations on details 1, 3, 4 and 5 on Sheet 3A?",
+   "kind": "conflict",
+   "trade": "sheet metal",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 232,
+     "quote": "at sheet metal terminations.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "SEALANT TYPE 'A'",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Caged ladder clear width differs between Sheets 2B and 3B",
+   "detail": "Sheet 2B dimensions the caged ladder at 534 mm and 610 mm wide. Detail 6/3B, also titled ladder with cage, shows 400 mm and 420 mm.",
+   "question": "What clear width and overall rail width apply to the caged ladders L1 to L3?",
+   "kind": "conflict",
+   "trade": "fibreglass ladders",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "534",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "420",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Ladder bracket spacing: 2000 mm or 1800 mm maximum",
+   "detail": "Detail 1/2B allows 2000 mm between wall brackets and detail 9/3B allows 1800 mm.",
+   "question": "What maximum bracket spacing applies to the new ladders?",
+   "kind": "conflict",
+   "trade": "fibreglass ladders",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "2000 MAX.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "1800 MAX.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Duct supports: reuse existing bases or provide new ones?",
+   "detail": "Detail 18/6A reuses the existing suspended sleeper base and cuts the existing support to fit a telescopic frame. Section 07 52 00 specifies a new polyethylene base with adjustable galvanized struts.",
+   "question": "Are new duct and A/C supports to be supplied, or only the existing ones modified? Give the quantity of each.",
+   "kind": "conflict",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "EXISTING SUSPENDED",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 200,
+     "quote": "Base made of high-density polyethylene, UV-resistant",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Rooftop unit on 4b: suspended or built-in support?",
+   "detail": "The plan legend calls the unit an existing suspended rooftop unit to be removed and reinstated. Detail 12/5A, referenced beside it, shows a built-in support anchored to the deck and flashed through the roof.",
+   "question": "How is the rooftop unit on area 04b supported? Give the number of penetrating supports and state whether the unit must be lifted off and crane-reset.",
+   "kind": "conflict",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "EXISTING SUSPENDED ROOFTOP UNIT",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "BUILT-IN RTU SUPPORT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Fastener material: galvanized or stainless steel for exterior work",
+   "detail": "Sections 01 61 00 and 06 10 53 call for galvanized fasteners for exterior and wood work. Section 01 73 00 requires stainless steel anchors and fasteners for exterior work.",
+   "question": "Are exterior anchors and fasteners, including those for wood blocking and plywood, to be stainless steel or hot-dip galvanized?",
+   "kind": "conflict",
+   "trade": "carpentry and sheet metal",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 127,
+     "quote": "Use non-corrosive hot dip galvanized steel fasteners and anchors for securing exterior",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 133,
+     "quote": "Provide stainless steel anchors and fasteners for securing exterior work;",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Concrete screw size and embedment do not agree",
+   "detail": "Section 06 10 53 requires 6 mm screws with 32 to 40 mm embedment for plywood to concrete. Section 07 52 00 allows 4.78 mm with 25 mm penetration.",
+   "question": "Which screw diameter and embedment apply to plywood and sheet metal fastened to concrete?",
+   "kind": "conflict",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 184,
+     "quote": "Plywood to concrete, brick or hollow masonry fasteners: 6 mm diameter screws.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 200,
+     "quote": "diameter, minimum 25 mm penetration into concrete.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "New drain piping: cast iron only, or PVC and ABS allowed?",
+   "detail": "Section 22 05 11 lists PVC and ABS drain pipe among its materials, but its installation article requires cast iron for new plumbing.",
+   "question": "Is PVC or ABS acceptable for new drain piping and connections, or must all new pipe be cast iron?",
+   "kind": "conflict",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 234,
+     "quote": "PVC drain waste and vent pipe and pipe fittings",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 236,
+     "quote": "install cast iron pipe of 75 mm minimum",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "PMMA manufacturer list differs from the membrane manufacturer rule",
+   "detail": "Section 07 52 00 requires all membranes and accessories from one manufacturer, chosen from Soprema, IKO, Henry or Johns Manville. The PMMA section for area 7b lists Siplast and Kemper, which are not on that list.",
+   "question": "May the PMMA on area 7b come from a different manufacturer than the modified bitumen system?",
+   "kind": "conflict",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 197,
+     "quote": "Once membrane selected all membranes and accessories to be from same",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 219,
+     "quote": "Siplast Inc.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "PMMA topcoat and traffic surface on 7b not defined",
+   "detail": "Section 07 52 16 describes a coloured PMMA topcoat and a pedestrian traffic system. System R2 on Sheet 2A shows only the waterproofing membrane, and no colour or slip-resistant finish is given.",
+   "question": "Is area 7b to receive a topcoat or traffic surfacing over the PMMA? If so, give the colour and any aggregate or slip resistance required.",
+   "kind": "unclear",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 218,
+     "quote": "colourless liquid resin to which a coloured additive is added.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "PMMA LIQUID-APPLIED WATERPROOFING MEMBRANE/",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Existing roof anchors: inspection and recertification not addressed",
+   "detail": "The drawings require new flashing at existing roof anchors. Neither drawings nor specifications say whether anchors must be inspected, load tested or recertified after the work.",
+   "question": "Must the existing roof anchors be inspected, tested or recertified by an engineer after reflashing? If so, who pays, and how many anchors are there?",
+   "kind": "unclear",
+   "trade": "roofing and fall protection",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "EXISTING ROOF ANCHOR",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "ROOF ANCHOR/ANCRAGE DE TOIT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Door thresholds: number, widths and scope of replacement not given",
+   "detail": "Detail 6/4A shows an aluminum threshold and Section 07 52 00 specifies a new sill and weatherstripping sized to suit each opening. No door widths or schedule are given.",
+   "question": "How many doors receive new thresholds, sills and weatherstripping, what is each width, and is any door or frame to be modified?",
+   "kind": "missing",
+   "trade": "roofing and doors",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "ALUMINUM DOOR THRESHOLD",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 201,
+     "quote": "Door sill: Extruded aluminum, width to suit opening.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Extent of temporary site fencing is unclear",
+   "detail": "Section 01 57 00 requires lockable site enclosure fencing around the whole site or a sufficient portion. The roofing section describes only a hoarded scaffold tower, and no staging or fence plan is issued.",
+   "question": "Is perimeter site fencing required? If so, show the fenced area, laydown, bin, crane and kettle locations.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 123,
+     "quote": "provide temporary site enclosure fencing with lockable gates",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 188,
+     "quote": "The access to the tower shall be hoarded with plywood",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "Project sign required with no size or design",
+   "detail": "Section 01 52 00 requires a project sign but gives no size, content, material or detail.",
+   "question": "Please provide the project sign size, material and artwork requirements, or delete the requirement.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 116,
+     "quote": "Provide and erect project sign, within three weeks of signing Contract",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 2,
+   "title": "Hazardous materials survey floor plan (Appendix D) not included",
+   "detail": "The survey lists Appendix D, Floor Plan, which shows the areas assessed. It does not appear in the package.",
+   "question": "Please issue Appendix D of the Englobe survey.",
+   "kind": "missing",
+   "trade": "hazardous materials abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 257,
+     "quote": "Appendix D Floor Plan",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 2,
+   "title": "Fire protection refers to Section 00 10 00, which is not included",
+   "detail": "Section 07 52 00 refers all fire protection requirements to Section 00 10 00. The table of contents has no such section.",
+   "question": "Please issue Section 00 10 00, or confirm that Section 01 15 00 governs fire protection for the roofing work.",
+   "kind": "missing",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 191,
+     "quote": "Per Section 00 10 00.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 3,
+   "title": "Cutting and reinstating wall cladding at new base flashings is unassigned",
+   "detail": "Details 4/3A and 5/3A run new flashing up existing walls to an overhang or termination, without showing the existing cladding. No trade is told to remove, cut or reinstate EIFS or other finishes, and the survey presumes asbestos stucco in roof exterior walls.",
+   "question": "At each wall flashing, what is the existing wall finish, how high is it to be removed, who reinstates it, and does the work disturb the presumed asbestos stucco?",
+   "kind": "unclear",
+   "trade": "cladding, roofing and abatement",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "WALL FLASHING/SOLIN AU MUR",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 253,
+     "quote": "associated with exterior walls of Building M20",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 3,
+   "title": "Raised roof levels: clearances at sills, louvres and parapets not checked",
+   "detail": "On areas 3a and 3b, 100 mm of new base insulation replaces 50 mm, and sloped insulation is added. The drawings give no existing heights or minimum modified bitumen flashing height, so work to low sills, louvres or penetrations cannot be identified.",
+   "question": "What minimum flashing height applies above the finished roof, and are any sills, louvres, doors or wall openings to be raised? If so, identify them.",
+   "kind": "missing",
+   "trade": "roofing and carpentry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "50 mm SEMI-RIGID INSULATION/ISOLATION SEMI-RIGIDE DE 50 mm",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "100 mm POLYISO INSULATION/ISOLANT POLYISO DE 100 mm",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 3,
+   "title": "Exhaust curbs: which detail applies where, and who alters ductwork",
+   "detail": "Details 9/4A and 10/4A differ by a new stud wall and insulation to reach 200 mm height, and are called up at several vents. The number of each, duct sizes and the trade altering the ductwork are not given.",
+   "question": "Please give the number of exhausts and curbed vents receiving detail 9/4A and 10/4A, their curb and duct sizes, and which trade extends the ductwork.",
+   "kind": "unclear",
+   "trade": "carpentry and mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "ADJUST DUCTWORK TO SUIT",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "200 MIN.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Refrigerant recovery and recharge for condenser and rooftop unit",
+   "detail": "The condenser and rooftop unit are to be removed and reinstated, but no refrigerant type or charge is given. The survey reports halocarbons as neither observed nor suspected.",
+   "question": "Do the condenser and rooftop unit contain refrigerant that must be recovered and recharged? Give the type and quantity, or confirm the units can be moved without opening the refrigerant circuit.",
+   "kind": "missing",
+   "trade": "mechanical refrigeration",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "EXISTING SUSPENDED CONDENSER",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 255,
+     "quote": "Halocarbons.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Electrical scope: conduits and equipment wiring not identified",
+   "detail": "Detail 4/3A requires conduit removal and reinstatement, and affected fans and equipment need ESA inspection. No conduit routes or lengths, circuits or equipment list are shown.",
+   "question": "Please identify the conduits and circuits to be moved or extended, with lengths and equipment served, and state whether repair of existing non-compliant wiring found at ESA inspection is extra.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "REMOVE & REINSTATE CONDUIT TO",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 196,
+     "quote": "must be inspected by an ESA representative",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Camera removal and reinstatement: who does it",
+   "detail": "The legend requires existing cameras to be removed and reinstated. No trade, cabling detail, number check or recommissioning requirement is given.",
+   "question": "Are cameras disconnected and reinstated by the Contractor or by NRC security? If by the Contractor, is a specific security vendor required, and how many cameras and what cabling are involved?",
+   "kind": "unclear",
+   "trade": "electrical and security",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "EXISTING CAMERA / CONCRETE PAVER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Lightning protection mentioned but not shown",
+   "detail": "Section 07 52 00 refers to lightning protection services among equipment to be inspected. The drawings show no air terminals or conductors, and no trade is assigned to remove, reinstate or certify them.",
+   "question": "Is there a lightning protection system on the contract roof areas? If so, show it and state who removes, reinstates and recertifies it.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 195,
+     "quote": "lightning protection services",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "B-vents and hot penetrations specified but none identified",
+   "detail": "The specifications include B-vent base flashings, storm collars and high-temperature sealant. The plan legend identifies no B-vent or hot stack.",
+   "question": "Are there any B-vents, hot stacks or sleeves needing storm collars and Type C sealant? If so, give location, number and diameter.",
+   "kind": "unclear",
+   "trade": "roofing and mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 201,
+     "quote": "B-VENT BASE FLASHING AND STORM COLLAR",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 232,
+     "quote": "all B-vent collars",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Vent pipe extensions given to both roofer and plumber",
+   "detail": "Both the roofing and plumbing sections require existing vent stacks to be cut down or extended. Pipe diameters and materials are not scheduled.",
+   "question": "Which trade extends or cuts down the plumbing vents, and what are their diameters and materials?",
+   "kind": "unclear",
+   "trade": "plumbing and roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 210,
+     "quote": "Adjust existing pipes to new flashing heights",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 238,
+     "quote": "Cut down or extend existing soil stacks to a minimum height of 300 mm above",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Which equipment must stay running, and what temporary services are needed",
+   "detail": "The building stays occupied and temporary services are to be provided when directed. No list says which rooftop systems may be shut down, for how long, or need temporary connections.",
+   "question": "Which rooftop units, exhausts, condensers, intakes and gas services must stay in operation, what are the maximum shutdown times, and what temporary ducting, piping or power is to be carried?",
+   "kind": "missing",
+   "trade": "mechanical and electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 83,
+     "quote": "Provide temporary services when directed by Departmental Representative to maintain",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "Protection of air intakes from fumes and dust not defined",
+   "detail": "Intakes on the roof remain in an occupied building while adhesives, torching and PMMA are used. The package does not say whether NRC shuts them down or the Contractor supplies filters, extensions or off-hours work.",
+   "question": "How are operating air intakes, including any on adjacent roofs, to be protected from fumes and dust, and is any roofing work restricted to off hours?",
+   "kind": "unclear",
+   "trade": "mechanical and roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "EXISTING AIR INTAKE",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 113,
+     "quote": "Prevent accumulations of dust, fumes, mists, vapours, or gases in occupied",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Modifying the existing caged ladder is not described",
+   "detail": "Sheet 1A requires the existing caged ladder to be modified as required to facilitate construction. It does not say what changes, who does them or whether the ladder is restored.",
+   "question": "What modification to the existing caged ladder is required, must it be restored or upgraded afterwards, and is engineering sign-off required?",
+   "kind": "unclear",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "MODIFY EXISTING ROOF LADDER WITH CAGE AS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Removal of existing ladders at new ladder locations not covered",
+   "detail": "Four new ladders are shown, and the survey refers to an existing access ladder on a penthouse wall. No drawing says which existing ladders are removed or who patches their anchor holes.",
+   "question": "Which existing ladders are replaced by L1 to L4, who removes and disposes of them, and what repair is required to the wall?",
+   "kind": "unclear",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 253,
+     "quote": "adjacent to Access",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "ROOF LADDER WITH CAGE TO BE INSTALLED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Ladder top platforms have no specified material or design",
+   "detail": "Sheets 2B and 3B show step-over platforms with grating, guards and legs bearing on the roof at the ladder heads. The ladder section does not specify these, and the access system section describes crossover stairs.",
+   "question": "Are the ladder-head platforms part of the ladder supply, and to which specification, grating type, leg arrangement and design load?",
+   "kind": "unclear",
+   "trade": "fibreglass ladders",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "GRATING SECURED TO",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "T/O CROSSOVER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "Unidentified dashed outline beside ladder L3",
+   "detail": "Sheet 1B shows a long dashed outline running from ladder L3 onto area 01a with a 3000 mm minimum dimension. It matches neither the guardrail nor the stair symbol in the legend clearly.",
+   "question": "What is the dashed outline beside L3, and is a guardrail, walkway or platform to be supplied there or at any other ladder head? Give its length.",
+   "kind": "unclear",
+   "trade": "fibreglass guardrails and access",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "3000 MIN.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "Scaffold tower location and served roof not shown",
+   "detail": "An engineered scaffold tower is required on the west side, but no drawing locates it or says which roof level it reaches.",
+   "question": "Please mark the scaffold tower location on a plan and state the roof area and height it must serve.",
+   "kind": "missing",
+   "trade": "scaffolding",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 188,
+     "quote": "Construct a scaffold tower access west side of the building.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 3,
+   "title": "Permit requirements article is blank",
+   "detail": "Article 2.1 of Section 01 41 00 is headed Permit Requirements but has no text, so it is unclear which permits and fees are to be carried.",
+   "question": "Is a building permit or other municipal permit required for this work, and what fee, if any, is to be included?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 107,
+     "quote": "PERMIT REQUIREMENTS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 3,
+   "title": "Use of existing washrooms not stated",
+   "detail": "The Contractor provides sanitary facilities only where existing washrooms cannot be used, but the package does not say whether they can.",
+   "question": "May the Contractor's workers use washrooms in Building M-20, or must portable facilities be priced?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 116,
+     "quote": "Where existing washroom facilities cannot be used",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 3,
+   "title": "Wood blocking: sizes and preservative treatment not given",
+   "detail": "Details call for wood blocking to suit without sizes or number of courses, and Section 06 10 53 does not say whether roof lumber and plywood are preservative treated.",
+   "question": "Are roof blocking and plywood to be preservative treated, and what blocking sizes and courses should be carried at roof edges, transitions and curbs?",
+   "kind": "missing",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "WOOD BLOCKING TO SUIT",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 184,
+     "quote": "Lumber: Unless specified otherwise, softwood, S4S, moisture content 19% or",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 3,
+   "title": "Detail 2/3A: existing metal flashing over new gypsum and membrane",
+   "detail": "The detail keeps the existing metal flashing while new gypsum board and PMMA run up and over the parapet beneath it. This needs removal and refixing that no trade is told to do, with no allowance for damaged pieces.",
+   "question": "Is the existing metal flashing to be removed and reinstalled on detail 2/3A? If so, who does it, and is replacement of damaged flashing extra?",
+   "kind": "unclear",
+   "trade": "sheet metal",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "EXISTING METAL FLASHING TO REMAIN",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "13 mm GYPSUM BOARD",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 3,
+   "title": "Coverage of the 10-year manufacturer warranty not stated",
+   "detail": "Both roofing sections ask only for a 10-year membrane warranty. It is not stated whether labour, flashings, insulation and leak repair are covered, which changes the manufacturer's fee and inspection requirements.",
+   "question": "Is the 10-year manufacturer warranty for membrane material only, or a system warranty including labour, flashings and insulation?",
+   "kind": "unclear",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 196,
+     "quote": "Provide a 10-year membrane warranty.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 218,
+     "quote": "Provide a 10-year membrane warranty.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 4,
+   "title": "Seven weeks: to Substantial Performance or to full Completion?",
+   "detail": "The bid form requires the Work to be completed within 7 weeks. General Conditions define Completion as including everything required by the Contract, which would take in manuals, warranties and closeout, and late completion is chargeable.",
+   "question": "Is the 7-week period measured to Substantial Performance or to Completion, and which closeout submittals and long-lead installations must fall within it?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 70,
+     "quote": "must perform and complete the Work within 7 weeks",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 21,
+     "quote": "The Work shall be deemed to have reached Completion when all labour, Plant and Material required have been",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 4,
+   "title": "Security clearance processing is not addressed in the 7-week period",
+   "detail": "Workers need Reliability Status, and the time for the Contract starts at notification of acceptance. The package does not say whether time spent waiting for clearances counts.",
+   "question": "Does the 7-week period start only once personnel clearances are granted? If not, how long does NRC expect clearance processing to take?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "must meet the mandatory security",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 70,
+     "quote": "from the date of notification of acceptance of the",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 4,
+   "title": "Firm security clearance at bid closing is not stated",
+   "detail": "The bid form asks for a Contract Security Program organisation number 'when required', and nothing says whether the bidder or subcontractors need one, or by when.",
+   "question": "Must the bidder and its subcontractors hold a designated organisation screening at bid closing, at award or before site access?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 70,
+     "quote": "Contract Security Program Organisation Number",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 4,
+   "title": "Security checklist is incomplete and related clauses are missing",
+   "detail": "The supplementary conditions apply the checklist and related clauses. Annex B reproduces only two pages, starting at question 8, and no security clauses are included.",
+   "question": "Please issue the complete Security Requirement Check List and the related security clauses referred to in SC01.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 65,
+     "quote": "The following security requirement (SRCL and related clauses) applies and form part of the Contract.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 271,
+     "quote": "ANNEX B - SECURITY REQUIREMENT CHECK LIST (SRCL)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 4,
+   "title": "Workmanship warranty: 12 months in General Conditions, 24 in specifications",
+   "detail": "General Conditions give a 12-month warranty and take precedence over specifications. The roofing and PMMA sections extend it to 24 months.",
+   "question": "Is the Contractor's warranty on the roofing work 12 or 24 months? If 24, please confirm by amendment that it overrides GC3.13.",
+   "kind": "conflict",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 34,
+     "quote": "within 12 months from the date of Substantial Performance",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 196,
+     "quote": "12 months warranty period is extended to 24",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 4,
+   "title": "Testing costs when tests pass: owner or Contractor?",
+   "detail": "Section 01 61 00 has the owner pay for testing where the work conforms. The roofing sections say the Contractor assumes all costs of adhesion and water testing.",
+   "question": "Who pays for adhesion and water tests that show conforming work, and how many tests should be allowed for?",
+   "kind": "conflict",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 125,
+     "quote": "Cost for such testing will be born by Departmental Representative in event of",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 191,
+     "quote": "Contractor is to assume all costs of testing and correction.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 4,
+   "title": "Fastener pull tests: number and responsibility not stated",
+   "detail": "Plywood fasteners into concrete or masonry are approved subject to pull tests, with no number, load or party responsible.",
+   "question": "Who performs and pays for the fastener pull tests, how many are required and what load must they reach?",
+   "kind": "unclear",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 184,
+     "quote": "be approved subject to results of pull tests.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Canadian steel rule for fasteners conflicts with named anchor products",
+   "detail": "The Canadian Materials annex lists steel screws, bolts, nuts and washers, requiring steel melted and poured in Canada. The specifications and drawings name Hilti and Tapcon fasteners, whose origin may not meet this.",
+   "question": "Are roofing fasteners, concrete screws and ladder anchors subject to the Canadian steel requirement? If so, are the named products exempt?",
+   "kind": "conflict",
+   "trade": "carpentry and roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 280,
+     "quote": "(screws/bolts/nuts/washers)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 185,
+     "quote": "Hilti Kwik Bolt TZ.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Lead precautions required by survey but no specification section",
+   "detail": "The survey says untested paints and coatings are to be assumed to contain lead. The package has asbestos and silica sections but no lead procedures or testing responsibility.",
+   "question": "Which coated surfaces will be cut, drilled or torched, and what lead precaution level and sampling are to be priced?",
+   "kind": "missing",
+   "trade": "hazardous materials abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 254,
+     "quote": "shall be assumed to contain detectable concentrations of",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Hours for asbestos work are not given",
+   "detail": "Asbestos work must be done during hours the Departmental Representative specifies, at no additional cost. Those hours are not stated.",
+   "question": "Must asbestos abatement be done outside normal working hours or on weekends? Please state the hours to price.",
+   "kind": "unclear",
+   "trade": "hazardous materials abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 158,
+     "quote": "during hours specified by Departmental Representative",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Asbestos liability insurance is not in the insurance requirements",
+   "detail": "The asbestos section requires proof of asbestos liability insurance. The certificate of insurance annex lists no such policy or limit.",
+   "question": "Is asbestos liability insurance required, with what limit, and may it be carried by the abatement subcontractor alone?",
+   "kind": "unclear",
+   "trade": "hazardous materials abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 155,
+     "quote": "Submit proof of Contractor's Asbestos Liability Insurance.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 274,
+     "quote": "ANNEX C - CERTIFICATE OF INSURANCE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "Torch-applied roofing insurance has no stated limit or holder",
+   "detail": "Section 07 52 00 requires a policy showing specific torch coverage, which the insurance annex does not mention. No limit is given.",
+   "question": "What limit applies to torch coverage, and is it met by the roofing subcontractor's liability policy?",
+   "kind": "unclear",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 188,
+     "quote": "Contractor to provide an original, complete insurance policy identifying specific",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Delay costs for unsound deck: owner pays, or no delay payment?",
+   "detail": "Section 07 52 00 puts the cost of delays from investigating unsound deck on the owner. General Conditions, which take precedence, bar payment for delay unless expressly stipulated.",
+   "question": "Will standby and remobilization costs for unsound deck be paid, and how will deck repairs and time extensions be handled?",
+   "kind": "conflict",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 193,
+     "quote": "problem or obtaining a ruling will be at the NRC Departmental Representative",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 47,
+     "quote": "no payment, other than a payment that is expressly stipulated",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 4,
+   "title": "Elevator and interior access for roofing crews is unclear",
+   "detail": "Section 01 52 00 refers to designated existing elevators for personnel and materials. The roofing section provides access by scaffold tower and ladders, and no elevator or route is designated.",
+   "question": "Is any elevator or interior stair available to workers or materials? If so, identify it, its capacity and permitted hours.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 115,
+     "quote": "Designated existing elevators to be used by construction personnel and transporting of",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 188,
+     "quote": "Supplemental access to other roofs shall be by ladder.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 4,
+   "title": "Other contractors on site and the Constructor role",
+   "detail": "Work by other contractors is to be allowed for and the Contractor is to act as Constructor, but the other work is not identified.",
+   "question": "What other contracts will run on or around Building M-20 during the 7 weeks, and will this Contractor be Constructor for them or only for its own work area?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 82,
+     "quote": "Work by other contractors.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 103,
+     "quote": "Contractor will be responsible and assume the role Constructor",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 4,
+   "title": "Notice for service interruptions: 72 hours or 48 hours",
+   "detail": "The general sections require 72 hours' notice for interruptions, while the roofing section allows 48 hours.",
+   "question": "Which notice period applies to service interruptions?",
+   "kind": "conflict",
+   "trade": "mechanical and electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 83,
+     "quote": "72 hours notice for necessary interruption",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 195,
+     "quote": "48 hours notification if services are to be",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 4,
+   "title": "Extent of snow removal duty not defined",
+   "detail": "The Contractor is to provide snow removal during the Work, which may run into winter. It is not limited to work areas, roofs, access routes or roads.",
+   "question": "Which areas must the Contractor keep clear of snow and ice, including roofs not in contract, building entrances and roads?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 117,
+     "quote": "Provide snow removal during period of Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 4,
+   "title": "Erosion, stormwater and pest controls appear irrelevant to roofing",
+   "detail": "Section 01 57 00 calls for pest extermination, soil erosion control and fencing before excavation, although no ground work is shown.",
+   "question": "Are the pest control, erosion, sedimentation and stormwater requirements to be priced? If so, where do they apply?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 122,
+     "quote": "temporary pest control,",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 123,
+     "quote": "Before beginning excavation",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 4,
+   "title": "Manuals: English only or bilingual",
+   "detail": "Article 1.2 of Section 01 78 00 asks for operating and maintenance manuals in English. Article 1.5 asks for bilingual maintenance manuals.",
+   "question": "Are the maintenance manuals to be in English only or in both official languages?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 146,
+     "quote": "operating and maintenance manuals in English.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 148,
+     "quote": "Provide electronic, bilingual maintenance manuals",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 4,
+   "title": "Spare parts and maintenance materials have no quantities",
+   "detail": "Spare parts, maintenance materials and special tools are required, but no section lists items or quantities.",
+   "question": "List the spare parts, maintenance materials and tools to be supplied and their quantities, or delete the requirement.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 146,
+     "quote": "Provide spare parts, maintenance materials and special tools",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 4,
+   "title": "Existing items NRC will keep are not listed",
+   "detail": "Section 02 42 00 refers to items salvaged and retained by the owner, but its list names only recycling of metal and packaging.",
+   "question": "Which removed items does NRC keep, where are they delivered, and does scrap metal belong to the Contractor?",
+   "kind": "unclear",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 142,
+     "quote": "Items salvaged by Contractor and retained by Owner include, but are not limited to:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 4,
+   "title": "Dedicated safety coordinator or combined with superintendent?",
+   "detail": "A Health and Safety Co-ordinator must be on site during the Work and report to the site supervisor. It is not stated whether the superintendent or Roofing Marshall may hold the role.",
+   "question": "May the superintendent or Designated Roofing Marshall also act as Health and Safety Co-ordinator?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 104,
+     "quote": "HEALTH AND SAFETY CO-ORDINATOR",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 4,
+   "title": "Mock-ups required but none identified",
+   "detail": "Section 01 33 00 requires field samples and mock-ups without saying of what, and they would take time within the 7 weeks.",
+   "question": "Which mock-ups are required, how large are they, and may accepted mock-ups stay in the finished work?",
+   "kind": "unclear",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 101,
+     "quote": "Construct field samples and mock-ups at locations acceptable",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 5,
+   "title": "Condition of existing roofs: leaks, wet insulation and past reports",
+   "detail": "No roof condition report, moisture scan or cut test results are issued, and starting work implies acceptance of existing conditions. Wet materials affect removal weight, disposal, recycling and schedule.",
+   "question": "Please provide any roof condition reports, moisture scans, cut tests and leak history, and state how saturated insulation or damaged substrate found during removal will be paid.",
+   "kind": "missing",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 108,
+     "quote": "Commencement of work will imply acceptance of existing conditions.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 5,
+   "title": "Existing BUR membrane found inadequate: who pays to remove it",
+   "detail": "The new systems are built over the existing 2-ply BUR, but it may stay only if the Departmental Representative finds it adequate.",
+   "question": "Should the bid assume the existing BUR stays on all areas? If it is rejected, will removal and any substrate repair be paid as a change?",
+   "kind": "unclear",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 204,
+     "quote": "Existing 2-ply BUR membrane may remain in place if deemed adequate by NRC",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 5,
+   "title": "Original building drawings for hidden services are not provided",
+   "detail": "The Contractor must locate hidden services, including any within the roof assembly, using the original and alteration drawings. None are issued.",
+   "question": "Please provide the original and alteration drawings and any known services in or under the roof assembly, and state who pays if an unrecorded service is damaged or must be moved.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 194,
+     "quote": "drawings for the original building",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 5,
+   "title": "Test cuts and interior access during the site visit",
+   "detail": "Existing assemblies and drain conditions can only be confirmed by opening the roof and seeing below it. The site visit instructions do not say whether either is allowed.",
+   "question": "May bidders make or observe test cuts and see the rooms below the drains at a site visit, and who patches the cuts?",
+   "kind": "unclear",
+   "trade": "roofing and plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "There will be site visits on October 6 and October 7",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 5,
+   "title": "Mandatory or NRC-designated contractors for building systems",
+   "detail": "The Contractor must disconnect and reconnect services and use licensed trades, but the package does not say whether NRC requires its own vendors for controls, fire alarm, security, gas or other systems.",
+   "question": "Must any specific contractor be used for building controls, fire alarm, security, cameras, gas or electrical work? If so, give the company, contact and scope.",
+   "kind": "unclear",
+   "trade": "mechanical and electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 195,
+     "quote": "relocation, re-installation and extending all services",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 203,
+     "quote": "licensed trade sub-contractor",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 5,
+   "title": "Fire alarm and detector isolation for hot work",
+   "detail": "Fire protection systems may not be shut off without authorization, and alternative measures are set by the Departmental Representative. Who isolates zones and pays for extra fire watch is not stated.",
+   "question": "Will detectors need isolating for torching or dust, who isolates and restores them, and is any fire watch beyond the specified hour to be priced?",
+   "kind": "unclear",
+   "trade": "roofing and electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 88,
+     "quote": "When any fire protection equipment is temporarily shut down, alternative measures as",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 5,
+   "title": "Who moves computers and research equipment below drain work",
+   "detail": "The plumbing trade moves furniture and interior equipment but not computers, monitors, copiers and the like. No one is named to move those or any laboratory equipment.",
+   "question": "Will NRC move computers, laboratory equipment and other sensitive items before interior work, and how much notice does it need?",
+   "kind": "unclear",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 236,
+     "quote": "computers, monitors, copiers and the like.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 5,
+   "title": "Sensitive occupancies: noise, vibration and dust limits below the roof",
+   "detail": "The building stays in use and includes possible laboratory entry. No sensitive rooms, noise or vibration limits, or interior protection needs below the roof removal areas are identified.",
+   "question": "Are there laboratories or equipment below the contract roofs that limit noise, vibration or dust, or need interior protection during roof removal? Identify the rooms, limits and restricted times.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 85,
+     "quote": "Execute work with least possible interference or disturbance to building operations",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 103,
+     "quote": "If entry to a laboratory is required",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "turn": 5,
+   "title": "Allowable roof loads for stockpiling and equipment are not given",
+   "detail": "The Contractor must not overload the decks, but no capacity is given, including for the lightweight concrete deck on areas 3a and 3b.",
+   "question": "What is the allowable construction load on each roof deck, including areas 3a and 3b and any roof used as a material route?",
+   "kind": "missing",
+   "trade": "roofing and structural",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 192,
+     "quote": "Avoid stockpiling of materials or use of equipment on decks in a way which could",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "LIGHTWEIGHT CONCRETE DECK/PONTAGE EN BÉTON LÉGER EXISTANT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "turn": 5,
+   "title": "Parking: number of spaces, location and cost",
+   "detail": "Parking is allowed where directed, with no indication of how many vehicles or whether fees apply.",
+   "question": "How many parking spaces are available to the Contractor and subcontractors, where, and at what cost?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 115,
+     "quote": "Parking will be permitted on site where directed by Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "turn": 5,
+   "title": "Location of the temporary power and water connections",
+   "detail": "NRC supplies power and water, but their connection points are not shown, so distribution to the roof areas cannot be priced.",
+   "question": "Where are the temporary power and water connections, and is the 230 V, 30 A supply a single point serving all roof areas?",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 112,
+     "quote": "A source of temporary power will be made available in the Contract area.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "turn": 5,
+   "title": "Existing blocked or defective drain lines: who repairs",
+   "detail": "The Contractor must check that drains are open and working, but the condition of existing leaders is unknown and no responsibility for repairs beyond the roof drain is stated.",
+   "question": "Are any drains or leaders known to be blocked, leaking or corroded, and will clearing or replacing pipe beyond the drain connection be paid as extra?",
+   "kind": "unclear",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 194,
+     "quote": "Inspect roof drains to ensure they are open and working properly.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "turn": 5,
+   "title": "Recommissioning of reinstated mechanical equipment",
+   "detail": "Equipment is to be reconnected, but no start-up testing, balancing, controls verification or pre-removal test is specified.",
+   "question": "What testing, balancing, controls verification and reporting are required for reinstated equipment, and is a documented operating test required before disconnection?",
+   "kind": "missing",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 203,
+     "quote": "reconnection of all operating HVAC equipment in work area.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "turn": 5,
+   "title": "Required phasing or order of roof areas",
+   "detail": "Work must be scheduled around continuing operations, but no sequence, priority areas or limit on the number of areas open at once is given.",
+   "question": "Does NRC require a particular order of roof areas, limit how many may be open at once, or have blackout dates?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 83,
+     "quote": "Co-operate with Owner in scheduling operations to minimize conflict",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "turn": 5,
+   "title": "Unlisted tenant or research equipment on the roofs",
+   "detail": "The legend shows mechanical items and cameras only. It does not say whether antennas, research instruments or cables are on the roofs, or who moves and stores them.",
+   "question": "Is there any antenna, research instrument, cable or other user equipment on the contract roofs not shown? If so, who removes, stores and reinstates it?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 195,
+     "quote": "Remove any equipment and flashing intended for re-use and save from harm.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "turn": 5,
+   "title": "NRC staff access across the work areas during construction",
+   "detail": "The owner occupies the building throughout, and staff may need to reach equipment on contract and non-contract roofs.",
+   "question": "Will NRC staff or other contractors need access to or across the roof work areas, how often, and must temporary walkways, guards or ladders be provided for them?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 83,
+     "quote": "Owner will occupy premises during entire construction period",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "turn": 5,
+   "title": "Weather delays: will the completion date be extended",
+   "detail": "The schedule section says weather delays will be discussed and negotiated, with no allowance stated, on a 7-week job that runs into late fall or winter.",
+   "question": "How many weather days should be included in the 7 weeks, and will further days extend the completion date without late-completion charges?",
+   "kind": "unclear",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 96,
+     "quote": "Weather related delays with their remedial measures will be discussed and negotiated.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "turn": 5,
+   "title": "Unfit items found on removal: repair or replace at whose cost",
+   "detail": "Many items are to be removed and reinstated, including pavers, supports, gas line and exhausts. Their present condition is not recorded and replacement of unfit items is not addressed.",
+   "question": "If an item to be reinstated is found corroded, broken or non-compliant, will replacement be paid as a change?",
+   "kind": "unclear",
+   "trade": "roofing and mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "(REMOVE AND REINSTATE AS REQUIRED)",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

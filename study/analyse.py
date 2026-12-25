@@ -44,11 +44,15 @@ def final_labels(ref: str) -> dict[int, dict]:
     return out
 
 
-def raised(ref: str) -> dict[str, dict[int, list[int]]]:
-    """For each list and question the items that raise it, after the second look."""
+def raised(ref: str, how: str = "asks") -> dict[str, dict[int, list[int]]]:
+    """For each list and question the items that raise it, after the second look.
+
+    An item `asks` when it would have drawn out the same answer, and `names` the gap when it also says what is
+    wrong with the documents.
+    """
     out = {kind: {} for kind in LISTS}
     for pair in load(DATA / "matches" / f"{ref}.json"):
-        if pair["holds"]:
+        if pair[how]:
             out[pair["list"]].setdefault(pair["question"], []).append(pair["item"])
     return out
 
@@ -130,15 +134,31 @@ def coverage(tenders: list[dict]) -> dict:
     both = sum(has(t, q, "sonnet") and has(t, q, "blind") for t, q in pairs)
     read = sum(has(t, q, "sonnet") for t, q in pairs)
     blind = sum(has(t, q, "blind") for t, q in pairs)
+    # The read list is longer. This is what 60 items drawn from it at random would still hold.
+    cut = sum(
+        expected_at_random(t["items"]["sonnet"], len(t["hits"]["sonnet"][q]), t["items"]["blind"])
+        for t, q in pairs
+    )
     kinds = {}
     for kind in KINDS:
         some = [(t, q) for t, q in pairs if t["gaps"][q] == kind]
-        kinds[kind] = {"questions": len(some), **{k: sum(has(t, q, k) for t, q in some) for k in LISTS}}
+        kinds[kind] = {
+            "questions": len(some),
+            **{k: sum(has(t, q, k) for t, q in some) for k in LISTS},
+            "read_cut": round(
+                sum(
+                    expected_at_random(t["items"]["sonnet"], len(t["hits"]["sonnet"][q]), t["items"]["blind"])
+                    for t, q in some
+                ),
+                1,
+            ),
+        }
     return {
         "questions": sum(sum(t["labels"].values()) for t in tenders),
         "labels": dict(sum((t["labels"] for t in tenders), Counter())),
         "gaps": len(pairs),
         "raised": {k: sum(has(t, q, k) for t, q in pairs) for k in LISTS},
+        "read_cut_to_length_of_blind": round(cut, 1),
         "both": both,
         "only_read": read - both,
         "only_blind": blind - both,
@@ -183,8 +203,12 @@ def orders(tenders: list[dict]) -> dict:
     return out
 
 
+def tenders_done() -> list[dict]:
+    return [r for r in load(DATA / "tenders.json") if (DATA / "matches" / f"{r['ref']}.json").exists()]
+
+
 def main() -> None:
-    rows = [r for r in load(DATA / "tenders.json") if (DATA / "matches" / f"{r['ref']}.json").exists()]
+    rows = tenders_done()
     done = [tender(r) for r in rows]
     groups = {
         "building": [t for t in done if t["round"] == "building"],

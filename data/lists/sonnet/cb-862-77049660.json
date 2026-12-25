@@ -1,0 +1,1443 @@
+{
+ "model": "claude-sonnet-5-6",
+ "files": [
+  "Appendix 2 - Integrity Provisions.pdf",
+  "ITT - 2 Envelope 26-0157.pdf",
+  "Jasper National Park - Indigenous Business Directory 2025.pdf",
+  "SOW Annex A - Drawing.pdf",
+  "Scope of Work 26-0157.pdf"
+ ],
+ "cost_usd": 1.7799,
+ "seconds": 262,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Shower wall shared with mechanical room is a 1-hour fire separation",
+   "detail": "The plan shows wall type P1 between accessible shower 104.1 and Mechanical/Electrical 103. P1 is a 1-hour assembly with 16 Type X gypsum each side. The SOW has the gypsum removed and replaced with a tile backer board and does not mention the fire rating.",
+   "question": "At the P1 wall between shower 104.1 and Mechanical/Electrical 103, what assembly must be installed to keep the 1-hour rating? Is a new layer of 16 Type X gypsum required behind the tile backer board, and are any penetrations to be re-firestopped?",
+   "kind": "conflict",
+   "trade": "drywall and firestopping",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "P1",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 12,
+     "quote": "1H FRR: ULC W301 or UL U305",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 12,
+     "quote": "MECHANICAL/ ELECTRICAL ROOMS = 1 HR",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 2,
+     "quote": "6.1.5. Existing waterproof gypsum board.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Which shower walls get tile: Corian walls only, or FRP walls too?",
+   "detail": "The room finish schedule and plan show one wall in each shower as FRP (104.1 west, 105.1 south, 106.1 north). The eave detail says Corian covers the full height of walls in showers, and the SOW refers only to removing Corian.",
+   "question": "For showers 104.1, 105.1 and 106.1, list the walls to be stripped and tiled. If any wall is FRP, is it to be removed and tiled or left in place, and how is the tile to terminate against it?",
+   "kind": "conflict",
+   "trade": "tile",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 17,
+     "quote": "(CORIAN) FULL HEIGHT OF WALLS",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 12,
+     "quote": "FRP ON GB",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "FIBERGLASS REINFORCED PANELS (FRP)",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 2,
+     "quote": "6.1.4. Existing Corian panels on floor and wall",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Height of new wall tile under the sloped ceiling is not stated",
+   "detail": "The shower walls rise under a 6:12 sloped ceiling, well above normal tile height at the high side. The SOW gives no tile height, termination trim or treatment of the existing FRP ceiling.",
+   "question": "Is the new backer board and tile to run full height to the sloped FRP ceiling on every shower wall, or stop at a set height? If it stops, state the height and the finish above. Is any ceiling FRP or trim to be replaced?",
+   "kind": "unclear",
+   "trade": "tile",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "11.1.3. Wall-to-ceiling transitions where applicable.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 17,
+     "quote": "(CORIAN) FULL HEIGHT OF WALLS",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 15,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Shower floor slope: 1:50 in SOW, minimum 3% on drawings",
+   "detail": "The SOW sets the shower floor slope at 1:50 (2%). Note 3 on the washroom floor plan requires at least 3% to shower drains. The accessible stall must also meet CSA B651.",
+   "question": "What floor slope is required in showers 105.1 and 106.1, and in accessible shower 104.1?",
+   "kind": "conflict",
+   "trade": "tile",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 4,
+     "quote": "Slope floor at 1:50.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "DRAINS AT MINIMUM 3%.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "No shower floor build-up, slope-forming method or edge transition detail",
+   "detail": "The drawings show only a Corian base on the concrete slab. The SOW names KERDI-BOARD for floors and requires flush transitions, but does not say what lies under the Corian, how slope is formed, or how tile meets the polished concrete floor, the curb and the drain.",
+   "question": "Provide a shower floor detail showing the existing slab condition under the Corian, the required build-up (mortar bed, sloped board or slab grinding), the membrane, and the transitions at the change room floor, the 104/104.1 boundary and the wall curb. Is any concrete removal or topping to be carried?",
+   "kind": "missing",
+   "trade": "tile and concrete",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "3.1. Wall & Floor backing system: Schluter KERDI-BOARD or approved equivalent equal",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 4,
+     "quote": "9.7. Construct finished tile surfaces to be flush and smooth at transitions",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 17,
+     "quote": "SURFACE (CORIAN)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Existing floor drain: retain and reinstall, or replace with new?",
+   "detail": "SOW 12.1 lists the floor drain among fixtures to be removed, retained and reinstalled. SOW 12.3 requires a new shower drain assembly. No drain product or size is given.",
+   "question": "Confirm that a new drain is to be supplied for each of the 54 showers. State the type, size and outlet connection required, and whether the existing drain body in the slab is to be cored out or cut.",
+   "kind": "conflict",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "including but not limited to the shower head and hose assembly, floor drain, grab bars,",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "12.3. Provide and install a new shower drain assembly fully compatible with the new",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Plumbing, structural and electrical drawings are not in the package",
+   "detail": "The architectural sheets refer to mechanical and structural drawings, but only architectural sheets are issued. Drain piping, valves, supply lines in walls and framing or slab details cannot be checked.",
+   "question": "Please issue the mechanical/plumbing, structural and electrical drawings, or as-built records, for the shower and washroom building, including under-slab drainage and supply piping in the shower walls.",
+   "kind": "missing",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "MECHANICAL.  SLOPE CONCRETE FLOOR TO DRAINS AT MINIMUM 1% TO",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 17,
+     "quote": "SEE STRUCTURAL",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "15.1.3. Provide available historical information regarding existing building construction",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "SOW describes 2x4 walls; drawings show 2x6 walls with plywood",
+   "detail": "The SOW says the shower walls are 2x4 framing with waterproof gypsum. The drawings show the exterior walls and P3 as 38x140 studs with 12.5 plywood under the gypsum, and a poly vapour barrier on exterior walls.",
+   "question": "Confirm the existing build-up of each shower wall. Where there is plywood behind the gypsum and poly behind the plywood, are these to stay, and how is the new waterproof board to be treated on exterior walls to avoid a double vapour barrier?",
+   "kind": "conflict",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "2.2.1. 2x4 framed walls.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 12,
+     "quote": "38 x 140 WOOD STUDS @ 406 O.C.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 12,
+     "quote": "POLY VAPOUR BARRIER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Unclear what goes in the unit price and the lump sum",
+   "detail": "The only unit item is 'completed tilework' per bathroom. The SOW says the building unit includes all associated work, while the price form puts everything not in the unit table, including mobilization, in the lump sum.",
+   "question": "Does the per-building unit price include demolition, disposal, framing and blocking, drain replacement and fixture reinstallation, with only mobilization and general costs in the lump sum? If not, list what belongs in each.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 24,
+     "quote": "Cost of completed tilework per",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 24,
+     "quote": "Work included in the Lump Sum Amount represents all work not included in the unit price table.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 10,
+     "quote": "20.1.2. Measurement: Includes all associated work for all three (3) stalls in the building,",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "How are framing repairs and hidden deficiencies to be paid?",
+   "detail": "SOW 7 requires the contractor to repair or replace rotten, split or out-of-plane studs and add missing blocking, with no quantity or unit rate. SOW 15.2.7 says hidden deficiencies are quoted separately.",
+   "question": "Are stud repair or replacement, added blocking and substrate repairs found after demolition included in the bid price or paid as extras? If included, give a quantity allowance per building.",
+   "kind": "unclear",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "7.3. Studs shall be straightened, shimmed, planed, sistered, or replaced as required to provide",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 7,
+     "quote": "15.2.7. Additional hidden deficiencies uncovered during demolition that were not visible",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Building-by-building release conflicts with March 26, 2027 completion",
+   "detail": "All work must be complete by March 26, 2027, but buildings 2 to 18 may only start after PCA reviews the first and gives written authorization at its sole discretion. No review duration or number of buildings released at once is given.",
+   "question": "How long will PCA take to review the first building, how many buildings may then be worked concurrently, and is the completion date adjusted and standby paid if authorization is delayed or withheld?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "The Contractor must perform and complete the Work by March 26, 2027",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 10,
+     "quote": "Authorization to proceed with subsequent building renovations will be provided at",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Winter status of water, power and heat in the buildings",
+   "detail": "The buildings are unheated and shut down in winter, when the work must be done. The SOW offers site water and electricity and leaves temporary heat to the contractor, but does not say whether building water is drained or what power capacity exists. Backer board must be water tested.",
+   "question": "During the contract, will each building have live water and drains for water testing, and what electrical capacity is available for temporary heat? Who drains and restores the plumbing, and is there a charge for power or propane restrictions?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "15.1.4. Provide access to available site utilities including water and electrical power.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 7,
+     "quote": "15.2.2. Temporary heating, hoarding, or environmental controls required by product",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "water tested",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "No list or site plan of the 18 buildings, or as-built confirmation",
+   "detail": "The package does not identify or locate the 18 buildings. The elevations refer to civil drawing PRO-727-AS-4001, which is not issued. The drawings are 2018 tender drawings, and the SOW notes later repairs.",
+   "question": "Please provide a site plan identifying the 18 buildings, and confirm whether all match sheets A12 to A20 as built (including any mirrored or modified layouts and which floors were repaired with PL adhesive).",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 14,
+     "quote": "SEE CIVIL DRAWING PRO-727-AS-4001 FOR WORKING",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 2,
+     "quote": "approximately 50% of the bathrooms during previous repairs.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "No elevations or full dimensions for showers 105.1 and 106.1",
+   "detail": "Interior elevations are given for 104.1 only. The other two stalls have no wall elevations, heights or fixture locations, and the SOW refers to the drawing for areas that are not stated.",
+   "question": "Please provide dimensioned plans and wall elevations for showers 105.1 and 106.1, including fixtures and accessories, or state the wall and floor tile areas per building to be priced.",
+   "kind": "missing",
+   "trade": "tile",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 10,
+     "quote": "refer to attached drawing for areas",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 20,
+     "quote": "ELEVATION - 104.1",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Tile size is only 'recommended' and may differ between walls and floor",
+   "detail": "Tile size is given as a recommendation of 1 in. x 1 in. or a similar format, which changes material, epoxy grout quantity and labour considerably. No slip-resistance value is given for floor tile.",
+   "question": "Is 1 in. x 1 in. mosaic mandatory for both walls and floors? If not, give the acceptable size range for each, and the required slip-resistance rating for floor tile.",
+   "kind": "unclear",
+   "trade": "tile",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 2,
+     "quote": "4.3.10. Size: recommended 1 in. x 1 in or similar manageable commercial format.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 2,
+     "quote": "4.3.6. Matte or textured finish.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Replacement for Corian corner shower shelves not specified",
+   "detail": "The drawings show Corian quarter-round corner shelves in the showers. The SOW lists fixtures to save but does not mention these shelves.",
+   "question": "Are the Corian corner shower shelves to be saved and reinstalled over the tile, or replaced? If replaced, specify the product and the number per shower.",
+   "kind": "unclear",
+   "trade": "tile",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "SOLID POLYMER SURFACE (CORIAN) CORNER SHOWER",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "Shower head, grab bars, and related wall-mounted accessories to be save and re-used.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Contractor campsite period and costs after 60 days",
+   "detail": "Free campsites are limited to 60 days from award or completion, whichever is first, with electricity not guaranteed. The completion date of March 26, 2027 can extend well beyond that, and winter availability affects lodging cost.",
+   "question": "Are the eight campsites available, serviced and open in winter for the whole construction period, or should bidders carry their own lodging after 60 days from award?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 10,
+     "quote": "duration of sixty (60) days from the contract award date or until contract completion,",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "The Contractor must perform and complete the Work by March 26, 2027",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Experience minimum: 3,000 ft2 area entered as a dollar cost",
+   "detail": "M1 requires at least 3,000 ft2 of commercial tile installation per project. The project forms ask for a cost in dollars and annotate it with the area minimum. This is a pass/fail requirement.",
+   "question": "On Form No. 1, should bidders state tile area in ft2, cost, or both, and does the 3,000 ft2 minimum count wall and floor tile area combined?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 28,
+     "quote": "Installation must have been at least minimum 3,000ft2.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 29,
+     "quote": "$ ___________________ (must be at least minimum 3,000ft2)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 2,
+   "title": "No earliest site start or building availability dates",
+   "detail": "The package gives a completion date but no expected award date, first day of site access or date the buildings close for the season. Site work also waits for a shop drawing review of up to 14 days.",
+   "question": "What are the expected award date, the earliest date site work may start and the dates each building is available? Is any building open to the public during the contract?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "The Contractor must perform and complete the Work by March 26, 2027",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "Parks Canada will review construction package within 14-days of submission, providing",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "15.1.5. Identify any known operational restrictions, campground schedules, or seasonal",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 2,
+   "title": "Spandrel panel wall inside showers is not addressed in the SOW",
+   "detail": "The drawings show a spandrel panel F at the east wall of the showers, with Corian on framing behind it. The SOW does not mention this infill, its framing depth, insulation or the returns around the adjacent window frames.",
+   "question": "Where the shower wall crosses the spandrel panel or a window frame, what is to be removed and rebuilt behind the tile (framing, plywood, insulation, vapour barrier), and how are frame returns and edges to be finished?",
+   "kind": "missing",
+   "trade": "tile",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "SPANDREL",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 17,
+     "quote": "WOOD FRAMING AND INSULATION",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "8.2.3. Board thickness shall be suitable for stud spacing and wall application.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 2,
+   "title": "Backer board thickness and fit with shower valves and FRP",
+   "detail": "No board thickness is given. The drawings show 16 gypsum board under the wall finish, and a different board and tile build-up changes the valve trim depth, fixture projections and the joint with the remaining FRP.",
+   "question": "What backer board thickness is required? May the finished face move from its present position, and if valve extensions or new trims are needed, are they to be included in the bid?",
+   "kind": "unclear",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "8.2.3. Board thickness shall be suitable for stud spacing and wall application.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 12,
+     "quote": "16 GYPSUM BOARD",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "12.1. Remove and retain existing plumbing fixtures and accessories within the shower stalls,",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 2,
+   "title": "Who pays for replacing fixtures found worn or corroded?",
+   "detail": "The bid is based on reusing the existing valves, heads, grab bars and seats. The SOW requires notice before replacing unsuitable items but does not say whether supply of replacements is extra.",
+   "question": "Confirm that replacements for existing fixtures found damaged, corroded or unsuitable (not caused by the contractor) are paid as a change to the contract and are not to be carried in the bid.",
+   "kind": "unclear",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "6.4. Where existing fixtures are damaged, corroded, unsafe, or unsuitable for reinstallation, the",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 7,
+     "quote": "15.1.10. Provide direction regarding reuse or replacement of existing accessories",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 2,
+   "title": "Is cement board with a waterproofing membrane acceptable?",
+   "detail": "The SOW title refers to a concrete board system, while the basis of design is KERDI-BOARD. The exclusion list rejects cement board only when it has no waterproofing.",
+   "question": "Is cement backer board with a bonded waterproofing membrane an acceptable system under this SOW, or must it be a waterproof foam-core board of the KERDI-BOARD type?",
+   "kind": "unclear",
+   "trade": "tile",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "Concrete",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "3.3.3. Cement board without waterproofing.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "waterproof tile backer board system. Schluter describes KERDI-BOARD as a",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 2,
+   "title": "Water test method and extent are not defined",
+   "detail": "Backing board and waterproofing must be water tested and accepted before tiling, but no method, duration, water height or acceptance criterion is given.",
+   "question": "State the water test required: flood test of floors only or also wall testing, the duration, the pass criteria, and whether every one of the 54 showers must be tested.",
+   "kind": "missing",
+   "trade": "tile",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "8.4. No tile shall be installed until backing board and waterproofing are complete, water tested",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "13.4.5. Waterproofing testing and details",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 2,
+   "title": "Five example installations required, against two in the bid form",
+   "detail": "The qualification form accepts only two reference projects from the last 5 years. The SOW asks for five locations with near identical control points, which is not explained.",
+   "question": "Are the five example locations in SOW 13.1.7 a condition of award or approval in addition to the two projects in Appendix 3? What does 'near identical control points' mean, and may a subcontractor's installations be used?",
+   "kind": "conflict",
+   "trade": "tile",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "13.1.7. five 5 suitable example locations where the contractor has installed this product",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 28,
+     "quote": "Only the two (2) reference projects, in sequence, will receive consideration and any other provided",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Five-year warranty on the whole system in unheated buildings",
+   "detail": "The SOW requires at least five years of manufacturer warranty on board, waterproofing, tile and grout, yet names board and grout from different manufacturers and exposes the work to freeze/thaw.",
+   "question": "Are separate manufacturer warranties for each product acceptable, or is one system warranty required? Which manufacturer warranty terms must cover freeze/thaw in unheated buildings?",
+   "kind": "unclear",
+   "trade": "tile",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "14.1.2. All installed product shall have a Minimum five (5) year manufacturers warranty on",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 2,
+     "quote": "5.2.1. LATICRETE SPECTRALOCK PRO Premium Grout, or",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Is a pre-bid site visit available?",
+   "detail": "Bidders are to price removal and replacement in existing buildings, including PL-bonded floors, without as-built records. The package announces no site visit.",
+   "question": "Will a site visit be arranged, or can bidders inspect a typical shower building? If neither, please issue photos of the existing showers, including floors, drains, transitions and fixtures.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 7,
+     "quote": "16.1.1. Verify all site dimensions.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 2,
+     "quote": "approximately 50% of the bathrooms during previous repairs.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Which drawing sheets form part of this contract?",
+   "detail": "Sheets A1 to A11 show the Registration Centre, and A12 to A20 are new-construction drawings of the washroom building. The SOW refers only to the attached drawing set for shower details.",
+   "question": "Confirm that sheets A1 to A11 carry no work, and that requirements on A12 to A20 apply only where they concern the shower replacement.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "Refer to attached drawing set for shower details.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "JASPER NATIONAL PARK - REGISTRATION CENTRE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "SOW refers to Task Authorizations in a fixed-price tender",
+   "detail": "The health and safety clause ties appointment of a coordinator to each issuance of a TA. The price form and construction time describe a single lump sum and unit price contract.",
+   "question": "Will the work be released by Task Authorizations? If so, describe how they are issued and priced; if not, please delete the reference.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 8,
+     "quote": "17.13.1. With each issuance of TA, the Contractor is to employ and assign a competent",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 24,
+     "quote": "The Lump Sum Amount designates Work to which a Lump Sum Arrangement applies.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Basis of award: highest points or combined IPP and price",
+   "detail": "SI06 recommends the highest point rated compliant bid. SI13 uses 80% price and 20% IPP, and Appendix 5 also refers to a technical score although qualifications are pass/fail.",
+   "question": "Confirm that award is based only on 80% price and 20% IPP score among bids passing the mandatory requirements, with no technical score.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "5. The highest point rated compliant bid will be recommended for contract award.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "The Contractor selection will be based on the highest responsive combined rating of IPP and price.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 34,
+     "quote": "The Contractor selection will be based on the highest responsive combined rating of technical, IPP and price",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Appendix numbering and which submission holds each form",
+   "detail": "SI03 calls the Indigenous Participation Plan Appendix 4, but Appendix 4 is the Reciprocal Procurement Declaration and the plan criteria are Appendix 5. SI03 does not place the Integrity Provisions or the declaration in either submission.",
+   "question": "Confirm the appendix numbers, and state whether Appendix 2 (Integrity Provisions) and Appendix 4 (Reciprocal Procurement Declaration) go in Submission 1 or Submission 2.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "The Qualifications Form (Appendix 3), Indigenous Participation Plan (Appendix 4), Bid Security (as a separate",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 32,
+     "quote": "APPENDIX 4 - RECIPROCAL PROCUREMENT DECLARATION (Requested for solicitation closing)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 25,
+     "quote": "APPENDIX 2 - INTEGRITY PROVISIONS (Requested for solicitation closing)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 3,
+   "title": "Shower valves: remove and retain, or protect in place?",
+   "detail": "SOW 12.1 lists the shower valve among fixtures to be removed and reinstalled. SOW 6.2 lists shower valves among items to be protected from damage during demolition. Removing a valve adds cutting, capping, reconnection and pressure testing.",
+   "question": "Are the existing shower valves to be disconnected and removed, or left in place with only the trim removed? If removed, is pressure testing or replacement of isolation valves and supply connections required?",
+   "kind": "conflict",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "6.2.3. Shower valves.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "fold-down seat, shower valve, and all other wall-mounted accessories indicated to remain.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 3,
+   "title": "Electrical work in the shower rooms is not defined",
+   "detail": "The SOW says to avoid damaging electrical systems but assigns no disconnection or reinstallation. The architectural sheets do not show what lights, fans, heaters, devices or wiring are on or in the shower walls and ceilings.",
+   "question": "List any electrical devices or wiring on or in the shower walls and ceilings that must be disconnected, extended or reinstalled. If there are none, please confirm that no electrical work is to be carried.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "6.2.4. Electrical systems.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 3,
+   "title": "No shower curtain, door or water containment at stall openings",
+   "detail": "The plans show showers 105.1 and 106.1 open to the change rooms and 104.1 open to the washroom, with no curtain rod, door or curb. The SOW does not say whether any exists or is to be supplied.",
+   "question": "Is there an existing curtain rod, door or curb at each shower to be removed and reinstalled, or is one to be supplied? If supplied, specify it.",
+   "kind": "missing",
+   "trade": "washroom accessories",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "ACCESSIBLE",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "6.1.3. Existing wall-mounted accessories within the work area.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 3,
+   "title": "Finishes at shower entry returns and partition ends not defined",
+   "detail": "The plan shows short partition returns between each change room and shower. No detail shows what covers their ends and change-room faces, or where tile stops.",
+   "question": "At the entry to showers 105.1 and 106.1, are the partition ends and change-room faces to be tiled or left as FRP? Provide the edge and corner detail.",
+   "kind": "missing",
+   "trade": "tile",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "",
+     "state": "seen"
+    },
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "install a new waterproof tile wall assembly",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 3,
+   "title": "No tile edge trim, corner profile or base specified",
+   "detail": "The SOW specifies silicone at changes of plane but no profiles for tile edges, outside corners or the wall base. The room finish schedule shows a Corian base in the showers, with nothing stating what replaces it.",
+   "question": "Are metal edge and outside-corner trims and a coved tile base required? If so, give the profile, material and finish; if not, state how exposed edges and the base are to be finished.",
+   "kind": "missing",
+   "trade": "tile",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 12,
+     "quote": "CORIAN",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "11.1.2. Wall-to-floor transitions.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 3,
+   "title": "Repair of adjoining FRP, mouldings and ceiling after demolition",
+   "detail": "The details show FRP with J-channel and corner mouldings meeting the shower finishes. Removing Corian and gypsum is likely to disturb these, and the SOW only says to avoid unnecessary damage.",
+   "question": "Is replacement of adjoining FRP panels, mouldings and ceiling trim disturbed by necessary demolition included in the bid? If so, specify the FRP and moulding products to match.",
+   "kind": "unclear",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 17,
+     "quote": "J CHANNEL MOULDING",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "6.2.6. Ceiling finishes.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 2,
+     "quote": "6.2. Demolition shall be completed carefully to avoid unnecessary damage to:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 3,
+   "title": "Grab bar and seat blocking is not detailed",
+   "detail": "The SOW requires missing or inadequate backing to be added for grab bars and accessories and to be reviewed before covering. No blocking size, extent or load requirement is given.",
+   "question": "State the blocking or backing required at each grab bar, fold-down seat and accessory, including size, extent and load requirement, and whether reinstalled items must meet current accessibility positions.",
+   "kind": "missing",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "7.2.7. Damaged backing at grab bar locations.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "and at existing mounting locations unless otherwise",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 3,
+   "title": "Mould and wet insulation found in walls are not assigned",
+   "detail": "The SOW covers water-damaged studs but not mould cleaning or wet insulation and vapour barrier in the opened walls. No condition survey is provided.",
+   "question": "If mould, wet insulation or damaged vapour barrier is found, is remediation and replacement by the contractor in the bid price, paid as extra, or done by Parks Canada?",
+   "kind": "unclear",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "7.2.4. Water-damaged framing.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 2,
+     "quote": "6.1.7. Any deteriorated or unsuitable wall substrate.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 3,
+   "title": "Number of tile colours and layout pattern not stated",
+   "detail": "The SOW gives only a preference for light to medium tile colour, with samples approved after award. A single field colour differs in price and lead time from mixed colours, borders or patterns.",
+   "question": "Should bidders price one wall colour, one floor colour and one grout colour in a straight layout? If accents or different colours per building are wanted, describe them.",
+   "kind": "unclear",
+   "trade": "tile",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 2,
+     "quote": "4.3.8. Light to medium colour preferred for visibility and maintenance.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 4,
+     "quote": "9.2.1. Layout review before installation.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 4,
+   "title": "Can a tile subcontractor's projects satisfy mandatory experience M1?",
+   "detail": "M1 is pass/fail and refers to projects and tile work completed by the Bidder. A general contractor that subcontracts tile may not meet it even with a qualified tile subcontractor.",
+   "question": "May the two M1 reference projects be those of the bidder's proposed tile subcontractor, or must the bidder itself have installed at least 3,000 ft2 on each?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 28,
+     "quote": "commercial or institutional setting substantially completed by the Bidder within the last 5 years.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 28,
+     "quote": "For each project, the component of the project completed by the bidder related to Commercial Tile",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 4,
+   "title": "Payment if PCA authorizes fewer than 18 buildings",
+   "detail": "The price form carries 18 units, but later buildings are released only at PCA's discretion. Bidders need to know how mobilization, ordered material and overhead are treated if buildings are withheld.",
+   "question": "Are all 18 buildings guaranteed? If not, how will the contractor be compensated for ordered materials and fixed costs spread over buildings that are not authorized?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 24,
+     "quote": "The prices per unit will govern in establishing the Total Extended Amount.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 10,
+     "quote": "the sole discretion of the PCA Representative. The Contractor shall not commence",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 4,
+   "title": "Inspection turnaround and availability for hold points",
+   "detail": "PCA is to be given 24 hours' notice to inspect seven stages in each building, up to 126 inspections. Work hours are seven days a week, but weekend inspections and whether work stops until inspected are not stated.",
+   "question": "Will PCA inspect within 24 hours of notice, including weekends and holidays, and may work proceed if the inspector does not attend?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "13.4. Contractor to provide a minimum of 24 hours warning to allow Parks Canada to inspect",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "15.1.1. Provide reasonable access to the work areas during agreed working hours-8:00 till",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 4,
+   "title": "Snow clearing and winter vehicle access to buildings",
+   "detail": "Work falls in winter at a seasonally closed campground. The contractor must keep access routes clean, but nothing says who plows the campground roads or the approaches to the 18 buildings.",
+   "question": "Will Parks Canada plow and sand the roads to each building, or is snow and ice clearing to be carried by the contractor? If so, identify the routes and areas.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 9,
+     "quote": "19.1.2. Keep access routes clean.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 4,
+   "title": "Ban on campground facilities conflicts with contractor campsites",
+   "detail": "Clause 19.9.1 prohibits workers from using public campground facilities, while 19.9.3 offers campsites for lodging. Site toilets and wash facilities are not assigned.",
+   "question": "Which facilities may workers use, at the campsites and on site? Must the contractor provide heated portable toilets and wash stations?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 10,
+     "quote": "19.9.1. The National Park Act regulations prohibit anyone working within National Parks",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 10,
+     "quote": "specific campsites within 15 km of the Jasper townsite.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 4,
+   "title": "Who obtains and pays for permits, licences and park passes",
+   "detail": "The SOW only says Parks Canada will coordinate Parks Canada permits. Building or plumbing permits, a national park business licence and vehicle passes are not mentioned.",
+   "question": "List the permits, business licences and passes required for the contractor and subcontractors, and state who obtains and pays for each, including any building and plumbing permits.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 7,
+     "quote": "15.1.11. Coordinate any required Parks Canada permits, internal approvals, or",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 4,
+   "title": "No hazardous materials information for the existing buildings",
+   "detail": "The attestation requires hazards to be identified and assessed, and the SOW covers hazardous waste disposal. No designated substances survey or statement is included.",
+   "question": "Please provide a hazardous or designated substances assessment for the materials to be removed, including existing adhesives, or confirm that none are present.",
+   "kind": "missing",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 51,
+     "quote": "A meeting has been held to discuss hazards and access to the work place and all known and",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 9,
+     "quote": "19.2. The Contractor must dispose of hazardous wastes in conformance with the",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 4,
+   "title": "Environmental protection requirements are not provided",
+   "detail": "An environmental protection plan is required, but no park mitigation measures or assessment conditions are issued, including limits on wash water from tile and epoxy grout work.",
+   "question": "Please issue any environmental assessment or mitigation conditions that apply, including where wash water and grout residue may be disposed of and any noise or wildlife restrictions.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "13.1.11. Environmental protection plan",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 4,
+   "title": "When does the warranty period start for each building?",
+   "detail": "Work is phased building by building, and buildings stay closed until the season opens. The SOW does not say whether warranties run from each building's completion or from completion of the whole contract.",
+   "question": "Do the 2-year workmanship and 5-year manufacturer warranties start at acceptance of each building or at Substantial Performance of the whole contract?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "14.1.1. Minimum 2-year workmanship warranty.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 7,
+     "quote": "15.1.13. Provide final acceptance inspection upon substantial completion of the",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 4,
+   "title": "Leaks behind walls: warranty exclusion for contractor-made connections",
+   "detail": "The warranty excludes plumbing leaks behind the wall, although the contractor removes and reconnects fixtures and installs new drains. Spring start-up after winter shutdown is when leaks would appear.",
+   "question": "Confirm whether leaks at connections made or disturbed by the contractor are covered by the workmanship warranty, and who performs and records the leak check at spring start-up.",
+   "kind": "unclear",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "14.2. Damage caused by vandalism, customer damage, plumbing leaks behind the wall will",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 7,
+     "quote": "15.2.6. Repair of damage caused by contractor operations.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 4,
+   "title": "Which personnel or installer certifications are mandatory?",
+   "detail": "The resume heading asks for certification, but the requirements for the two named people state only years of experience. No tile installer certification is stated either way.",
+   "question": "Is any certification mandatory for the Project Manager, Site Superintendent or tile installers (such as a tile setter trade certificate or manufacturer training)?",
+   "kind": "unclear",
+   "trade": "tile",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 31,
+     "quote": "Part 2: Professional Resumes: Contractor and Personnel’s Experience & Certification",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "3.1. Wall & Floor backing system: Schluter KERDI-BOARD or approved equivalent equal",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 4,
+   "title": "Referenced Indigenous Participation Plan attachments are not identified",
+   "detail": "Appendix 5 says the plan is to be submitted as outlined in additional document attachments. No separate instruction or template attachment is identified beyond the appendix tables and the business directory.",
+   "question": "Are there additional Indigenous Participation Plan attachments or templates beyond Appendix 5 and the directory? If so, please issue them.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "package as outlined in the additional document attachments.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 5,
+   "title": "Storage for materials, removed fixtures and site trailers",
+   "detail": "The contractor must protect retained fixtures and its own materials in winter, but storage space is only offered where available. Thin-set, grout and sealant need protection from freezing.",
+   "question": "What space will be provided for staging, trailers, waste bins and secure storage, can any of it be heated or powered, and may materials and removed fixtures be stored inside the washroom buildings?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 7,
+     "quote": "15.1.12. Identify designated staging, parking, material storage, and waste bin",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 7,
+     "quote": "15.2.3. Protection of contractor-owned materials or equipment.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "Protect retained items from damage during demolition and construction activities.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 5,
+   "title": "Keys, lock-up and access to mechanical and janitor rooms",
+   "detail": "Shower plumbing may need isolation from the service rooms. The package does not say whether the contractor gets keys, or who locks and checks the buildings.",
+   "question": "Will the contractor be issued keys to the buildings, mechanical rooms and janitor rooms for the duration, and is the contractor responsible for locking and securing them daily?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 7,
+     "quote": "16.1.4. Coordinate shutdown and access with Parks Canada.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 8,
+     "quote": "17.8. Contractor is responsible for health and safety of persons on site, safety and security of",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 5,
+   "title": "Who is prime contractor while other contractors are on site?",
+   "detail": "The attestation form has a prime contractor line, and fencing and other work may run in the campground at the same time. The SOW does not say who holds the prime contractor role under occupational health and safety law.",
+   "question": "Will this contractor be designated prime contractor, and for which areas and periods? If another firm holds that role, identify it.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 50,
+     "quote": "Prime Contractor",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 9,
+     "quote": "18.3. The tiling contractor is responsible for coordinating site access and work activities with",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 5,
+   "title": "Dates and areas of other work in the campground",
+   "detail": "Fencing, tree clearing, winterization and a firewood shelter are listed as done or anticipated, with no dates or locations. Fence installation affects entrance use.",
+   "question": "Give the expected dates and work areas of the other contracts and of winterization, and any periods when access to particular buildings will be restricted.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 9,
+     "quote": "The Contractor is advised that the following work has been, or is anticipated to be,",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 9,
+     "quote": "18.1.3. Construction of a new firewood storage shelter.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 5,
+   "title": "Existing warranties and any contractor that must be used",
+   "detail": "No required subcontractor or supplier is named. The package also does not say whether the original builder or suppliers still hold warranties on the roofs, plumbing or finishes that this work opens up.",
+   "question": "Are any existing warranties still in force that require a particular contractor for plumbing, electrical or other work? If so, name the firm and the work reserved to it.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "15.1.3. Provide available historical information regarding existing building construction",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 5,
+   "title": "Is a list of subcontractors required with the bid?",
+   "detail": "The incorporated instructions include a subcontractor and supplier listing clause, but the submission checklist and forms have no list or place for one.",
+   "question": "Must bidders list subcontractors and suppliers at closing under GI07? If so, state the trades, the form and whether it goes in Submission 1 or 2.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "GI07 Listing of Subcontractors and Suppliers",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 27,
+     "quote": "In a separate Submission, bidders must provide:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 5,
+   "title": "Spare tile and grout to be handed over",
+   "detail": "Tile size is chosen partly for easy replacement of individual tiles, but no spare stock is specified.",
+   "question": "Is spare tile, grout or sealant to be supplied at completion? If so, state the quantity and where it is to be delivered.",
+   "kind": "missing",
+   "trade": "tile",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 2,
+     "quote": "minimal breaking due to dropped objects and easy replacement of individual tiles.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 7,
+     "quote": "16.1.9. Provide warranty information and maintenance instructions at completion.",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

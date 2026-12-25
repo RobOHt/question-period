@@ -1,0 +1,2076 @@
+{
+ "model": "claude-haiku-5-5",
+ "files": [
+  "Appendix 2 - Integrity Provisions.pdf",
+  "ITT - 2 Envelope 26-0157.pdf",
+  "Jasper National Park - Indigenous Business Directory 2025.pdf",
+  "SOW Annex A - Drawing.pdf",
+  "Scope of Work 26-0157.pdf"
+ ],
+ "cost_usd": 0.6804,
+ "seconds": 433,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Is the Registration Centre part of this bid, or only the campground washrooms?",
+   "detail": "The bid covers campground washroom showers, but sheets 1-11 are Registration Centre drawings with their own building code analysis and finish schedules. The bidder cannot tell which sheets price this work.",
+   "question": "Are the Registration Centre drawings (sheets PRO-727-A-1000 to A-7001, including A1 to A11) part of this tender? If not, please confirm that the campground washroom sheets (A12 to A20) and the Scope of Work are the only documents to price.",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "demolition, removal, and replacement of existing Corian wall and floor systems in seasonal campground washrooms at Whistlers Campground, Jasper National Park.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "JASPER NATIONAL PARK - REGISTRATION CENTRE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Shower wall and floor finish: Corian in drawings versus porcelain tile in Scope",
+   "detail": "The Scope asks for porcelain tile on a waterproof backer board in every shower. The washroom finish schedule and shower detail show Corian base and wall panels, with FRP on some walls. The bidder cannot tell which finish to price.",
+   "question": "For the shower stalls 104.1, 105.1 and 106.1, should the walls and floors be porcelain tile on Schluter KERDI-BOARD as in the Scope of Work, or Corian and FRP as shown on the finish schedule and detail 6? Please issue corrected drawings or confirm the finish.",
+   "kind": "conflict",
+   "trade": "Tile and waterproofing",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 12,
+     "quote": "CORIAN ON GB",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 17,
+     "quote": "IN SHOWERS; TYPICAL",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "Wall & Floor backing system: Schluter KERDI-BOARD or approved equivalent equal waterproof tile backer board system.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Completion date March 26, 2027 falls in winter, but Scope excludes heat",
+   "detail": "The Work must be complete by March 26, 2027. The Scope says there is no winter heat and that Parks Canada will not pay for temporary heating, yet epoxy grout and thin-set need protection from freezing during cure. Nobody has been assigned the cost of temporary heat.",
+   "question": "Will the buildings be heated during the work, and who supplies and pays for temporary heat or enclosure for winter tiling and grout cure? Does the March 26, 2027 completion date apply to all buildings under the phased approach?",
+   "kind": "conflict",
+   "trade": "General / temporary works",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "The Contractor must perform and complete the Work by March 26, 2027",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "2.1.4. No winter heat.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 7,
+     "quote": "15.2.2. Temporary heating, hoarding, or environmental controls required by product manufacturers.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Unit of measure: Per Bathroom in price form, Per washroom building in Scope",
+   "detail": "The price form has 18 units priced 'Per Bathroom'. The Scope measures 'Per washroom building' and says 18 buildings with three showers each. The bidder cannot tell whether the unit is a building or a bathroom.",
+   "question": "Is the quantity 18 washroom buildings (54 showers) or 18 bathrooms? Please confirm the unit and quantity for the unit price item and state what the lump sum must cover (demolition, framing repair, plumbing reinstallation).",
+   "kind": "conflict",
+   "trade": "General / pricing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 24,
+     "quote": "Cost of completed tilework per SOW",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 10,
+     "quote": "20.1.1. Unit: Per washroom building",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "Eighteen (18) bathroom with three (3)shower rooms per building for a total of 54 showers.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Shower count per building: three per Scope, but four rooms are labelled shower on plans",
+   "detail": "The Scope says three shower rooms per building. The plan labels room 104 as a family/barrier-free shower in one place and a washroom in another, and rooms 104.1, 105.1 and 106.1 are showers, which makes four.",
+   "question": "How many shower stalls are in each building: three or four? Is room 104 (Family/Barrier-Free) a shower stall to be tiled, or a washroom with no shower? Please confirm the total number of showers to price.",
+   "kind": "conflict",
+   "trade": "Tile and waterproofing",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "FAMILY / BARRIER FREE SHOWER",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "FAMILY/BARRIER FREE WASHROOM",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "three (3)shower rooms per building",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Door schedule and finish schedule name rooms 105 and 106 differently",
+   "detail": "The door schedule and the sign detail call doors 105 and 106 'SHOWER', but the finish schedule and plan show 105 and 106 as change rooms, with the showers as 105.1 and 106.1.",
+   "question": "Are rooms 105 and 106 change rooms or showers? Which door signage (sheet A18 'DOOR # 105 & 106 SHOWER') applies, and is the shower sign to go on the change room doors?",
+   "kind": "conflict",
+   "trade": "Architectural / signage",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 12,
+     "quote": "SHOWER",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 12,
+     "quote": "105 CHANGE ROOM",
+     "state": "in pieces"
+    },
+    {
+     "file": 4,
+     "page": 18,
+     "quote": "DOOR # 105 & 106",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Shower floor slope: 1:50 in Scope versus minimum 3% on drawings",
+   "detail": "The Scope asks for a floor slope of 1:50, which is about 2%. Drawing note 3 requires a minimum 3% slope to the shower drains. The two cannot both be met.",
+   "question": "Which slope governs the shower floors: 1:50 as in the Scope, or a minimum of 3% as in the drawing note? Please confirm the required minimum slope.",
+   "kind": "conflict",
+   "trade": "Tile and waterproofing",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 4,
+     "quote": "Slope floor at 1:50.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "SLOPE TO SHOWER DRAINS AT MINIMUM 3%.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Shower drain location and type are not shown on any drawing",
+   "detail": "The Scope requires a new shower drain compatible with the membrane and backer board, and the floor drains are to be located with mechanical. No drain symbol, size or location appears on the washroom plans.",
+   "question": "Please provide the location, type and size of the shower drain in each stall and confirm who supplies it. Is the existing floor drain to be retained or replaced?",
+   "kind": "missing",
+   "trade": "Plumbing",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "Provide and install a new shower drain assembly fully compatible with the new waterproofing membrane and backing board system.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "CONFIRM LOCATION OF ALL FLOOR DRAINS WITH MECHANICAL.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "No existing-condition or demolition drawings for the campground showers",
+   "detail": "The Scope describes the existing 2x4 walls, Corian panels and PL floor adhesive, but the package contains only new-construction design sheets. There is no demolition plan or existing condition survey.",
+   "question": "Will existing-condition or demolition drawings be issued for the shower buildings? If not, what is the basis for the existing wall and floor assembly described in the Scope?",
+   "kind": "missing",
+   "trade": "Demolition",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "The existing wall assembly is understood to be:",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "SHOWER AND WASHROOM",
+     "state": "in pieces"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Structural, mechanical and civil drawings referred to but not in package",
+   "detail": "Many sheets say 'SEE STRUCTURAL', 'SEE MECHANICAL' or 'REFER TO CIVIL', and the note on sheet 14 points to civil drawing PRO-727-AS-4001. None of these drawings are in the package.",
+   "question": "Please issue the structural, mechanical, electrical and civil drawings referenced in the package (including PRO-727-AS-4001), or confirm they are not part of this tender.",
+   "kind": "missing",
+   "trade": "Structural / mechanical / civil",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 7,
+     "quote": "WATER LINES SEE MECHANICAL",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 9,
+     "quote": "REFER TO CIVIL",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 14,
+     "quote": "SEE CIVIL DRAWING PRO-727-AS-4001",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Fire rating of mechanical and janitor room doors is 45 min; code analysis says 1 hour",
+   "detail": "The door schedule gives 45 minutes for the mechanical/electrical room door and the janitor storage door. The building code analysis requires 1 hour for both room types.",
+   "question": "Should doors 109 (mechanical/electrical) and 110 (janitor storage) be rated 1 hour as in the building code analysis, or 45 minutes as in the door schedule?",
+   "kind": "conflict",
+   "trade": "Doors and hardware",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "MECHANICAL/ ELECTRICAL ROOMS = 1 HOUR",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "JANITOR ROOMS = 1 HOUR",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "45 MIN",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Top of wall elevation: 103.450 on elevations, 104.000 on wall sections",
+   "detail": "The exterior elevations and building sections show top of wall at EL 103.450. The wall section sheet shows EL 104.000. The wall height and flashing heights depend on which is correct.",
+   "question": "Which top of wall elevation is correct for the Registration Centre: EL 103.450 or EL 104.000? Please issue a corrected section or confirm the value.",
+   "kind": "conflict",
+   "trade": "Architectural / envelope",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 4,
+     "quote": "T.O. WALL EL 103.450",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 6,
+     "quote": "EL 104.000",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Porcelain tile spec: matte 1 in x 1 in in Scope, high gloss 12 x 24 in on drawings",
+   "detail": "The Scope requires matte or textured 1 in x 1 in porcelain for easy replacement. The drawings show high gloss large-format porcelain tiles, 12 in x 24 in, in the washrooms.",
+   "question": "Which tile governs: matte 1 in x 1 in as in the Scope, or high-gloss large-format porcelain as on the drawings? Please confirm the tile size and finish to price.",
+   "kind": "conflict",
+   "trade": "Tile",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 2,
+     "quote": "4.3.6. Matte or textured finish.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 11,
+     "quote": "HIGH GLOSS PORCELAIN TILES",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Room numbers in the building section do not match the plan",
+   "detail": "The building section labels the vaulted breezeway 102, the mechanical/electrical room 104 and the female washroom 109. The plan labels them 101, 103 and 108, and 102 is the janitor room.",
+   "question": "Please confirm the correct room numbers for the vaulted breezeway, mechanical/electrical room and female washroom, and reissue the section with matching numbers.",
+   "kind": "conflict",
+   "trade": "Architectural",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 15,
+     "quote": "MECHANICAL ELECTRICAL",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 15,
+     "quote": "FEMALE WR",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "VAULTED BREEZEWAY",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Existing versus new accessories not identified on the drawings",
+   "detail": "The Scope says the shower head, grab bars, fold-down seat and valve are to be removed, retained and reinstalled. The interior elevations show grab bars, a folding seat and a shelf without marking which are existing and which are new.",
+   "question": "Which grab bars, shower seats, shelves and accessories are to be reused from the existing installation, and which are new supply? Please mark them on the elevations.",
+   "kind": "unclear",
+   "trade": "Accessories / plumbing",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "grab bars, fold-down seat, shower valve",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "FOLD UP SEAT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Waterproof backer and shower base build-up not detailed",
+   "detail": "The Scope requires a KERDI-BOARD waterproof system with sealed corners, penetrations and a shower base. The only shower base detail shows Corian with a watertight seal, and there is no section through the tile assembly.",
+   "question": "Please provide a detail of the shower wall and floor build-up (backer, membrane, slope, curb or threshold, and drain connection) so the waterproof assembly can be priced.",
+   "kind": "missing",
+   "trade": "Tile and waterproofing",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 17,
+     "quote": "WATERTIGHT SEAL",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "Schluter KERDI-BOARD",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Hardware group column is blank for all doors",
+   "detail": "The door schedule has a hardware group column, but no group is given for any washroom or registration door.",
+   "question": "Please give the hardware group for each door, or issue the hardware schedule with locks, closers and accessibility hardware.",
+   "kind": "missing",
+   "trade": "Doors and hardware",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 12,
+     "quote": "HARDWARE GROUP",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Responsibility for removing PL floor adhesive is unclear",
+   "detail": "The Scope says PL adhesive was used on the floors of about half the bathrooms in earlier repairs, but does not say who tests, handles or disposes of it or whether it is hazardous.",
+   "question": "Has the PL adhesive been tested? Who is responsible for removal, handling and disposal, and is a hazardous materials survey part of the Owner's scope?",
+   "kind": "unclear",
+   "trade": "Demolition / hazardous materials",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 2,
+     "quote": "Note PL was used on the floor in approximately 50% of the bathrooms during previous repairs.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Stone veneer 'to match amphitheatre' has no source, sample or spec section",
+   "detail": "The drawings require stone veneer to match the stone at the Jasper amphitheatre, but no stone product, sample or specification section is provided.",
+   "question": "Who supplies the stone veneer and cap stone, and how is the match to the amphitheatre stone verified? Is a sample to be supplied before ordering?",
+   "kind": "missing",
+   "trade": "Masonry / stone",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 14,
+     "quote": "(PATTERN AND FINISH OF STONE TO MATCH STONE AT THE JASPER AMPHITHEATRE)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Building number: each building needs a unique number that is not yet given",
+   "detail": "The elevations say each building must have a unique number, confirmed with the owner, and show '123'. The numbers for the other buildings are not given.",
+   "question": "Please provide the building number for each of the 18 washroom buildings, and confirm the vinyl graphic size and location.",
+   "kind": "unclear",
+   "trade": "Signage",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 14,
+     "quote": "CONFIRM WITH OWNER THE NUMBER FOR EACH BUILDING",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Mirror size is 460 x 760 on one sheet and 450 x 760 on another",
+   "detail": "The washroom plan legend gives the mirror as 460 x 760, but the interior elevation legends give 450 x 760.",
+   "question": "What is the mirror size: 450 x 760 or 460 x 760? Please confirm before ordering.",
+   "kind": "conflict",
+   "trade": "Millwork / fixtures",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "MIRROR 460 x 760",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 19,
+     "quote": "450 x 760 MIRROR",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Callout 8d used on elevations but missing from the legend",
+   "detail": "The shower elevation calls out 8d (a 1067 mm vertical grab bar), but the legend on the same sheet lists only 8a, 8b and 8c.",
+   "question": "Please confirm the 8d grab bar length and mounting, and add it to the legend.",
+   "kind": "missing",
+   "trade": "Accessories",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 20,
+     "quote": "610 VERTICAL GRAB BAR",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 20,
+     "quote": "8d",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Bench detail reference points to a sheet detail marked NOT USED",
+   "detail": "The plan says the bench is shown at detail 2 on A-4003, but detail 2 on that sheet is marked NOT USED.",
+   "question": "Which detail shows the bench at the Registration Centre room 108B? Please correct the reference or issue the missing detail.",
+   "kind": "conflict",
+   "trade": "Millwork",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 2,
+     "quote": "DETAIL 2/A-4003",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 10,
+     "quote": "NOT USED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Elevation titled female washroom but labelled male washroom mirror image",
+   "detail": "Interior elevations 3, 4 and 5 carry the title 'FEMALE WASHROOM' but a subtitle saying they are the male washroom mirror image, so it is unclear which room each one depicts.",
+   "question": "Do elevations 3, 4 and 5 show the female washroom or the male washroom? Please confirm the room and reissue the title.",
+   "kind": "unclear",
+   "trade": "Architectural",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 19,
+     "quote": "(MALE WASHROOM MIRROR IMAGE)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 1,
+   "title": "TV mounting: two TVs in four possible locations, height not fixed",
+   "detail": "Note 1 says the contractor supplies and installs two message centres, and note 2 gives four possible locations. Height and final location are to be confirmed with the owner.",
+   "question": "Which two of the four TV locations are to be used, and what is the mounting height? Is the owner to confirm before installation?",
+   "kind": "unclear",
+   "trade": "Electrical / AV",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 2,
+     "quote": "THE 2 TV'S ARE TO BE MOUNTED IN ANY OF THE 4 LOCATIONS.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Scope says 2x4 framed walls, but drawings show some walls as 2x6",
+   "detail": "The Scope describes the existing walls as 2x4 framed. The washroom wall legend shows P3 partitions framed with 38 x 140 studs, which is 2x6.",
+   "question": "Are the shower and washroom partitions 2x4 (38 x 89) as the Scope says, or 2x6 (38 x 140) as wall type P3 shows? Please confirm the framing size for each wall type that will be opened.",
+   "kind": "conflict",
+   "trade": "Framing / carpentry",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "2x4 framed walls.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 12,
+     "quote": "38 x 140 WOOD STUDS @ 406 O.C.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Scope says waterproof gypsum board; drawings show plain 16 mm gypsum board",
+   "detail": "The Scope describes the existing substrate as waterproof gypsum board. The interior wall types on the washroom drawings use plain 16 gypsum board with no waterproof board or backer shown.",
+   "question": "Is the substrate behind the shower walls to be waterproof gypsum (as in the existing assembly described in the Scope), Schluter KERDI-BOARD (as in the Scope tile system), or plain 16 gypsum board (as drawn)? Please confirm.",
+   "kind": "conflict",
+   "trade": "Drywall / tile backer",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "Waterproof gypsum board substrate.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 12,
+     "quote": "16 GYPSUM BOARD",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Backer board thickness and product not specified",
+   "detail": "The Scope requires backer board thickness suitable for stud spacing but does not give a thickness or a product for the walls. The drawings show no backer board at all.",
+   "question": "Please specify the backer board product and thickness for walls and floors, and the stud spacing it must suit.",
+   "kind": "missing",
+   "trade": "Tile backer",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "Board thickness shall be suitable for stud spacing and wall application.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Framing repairs are included in the Scope but hidden deficiencies are quoted separately",
+   "detail": "Section 7 requires the contractor to identify and repair rotten, split, water-damaged and out-of-plane studs as part of the work. Section 15.2.7 says hidden deficiencies found in demolition are to be quoted separately. The two clauses overlap.",
+   "question": "Are framing repairs found after opening the walls included in the lump sum or quoted separately? Please state the cutoff between included repair and separately priced work.",
+   "kind": "conflict",
+   "trade": "Framing / demolition",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "Any framing not suitable to support tile backer board.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 7,
+     "quote": "Such work shall be identified and quoted separately for approval before proceeding.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Shower floors in the Scope are Corian, but change room floors are coloured polished concrete",
+   "detail": "The Scope asks to remove the existing Corian shower floor and wall finish. The finish schedule shows change rooms 105 and 106 with coloured polished concrete floors, not Corian, and the Scope does not say whether change rooms are in scope.",
+   "question": "Are the change room floors (105, 106) in this scope, and if so, is the coloured polished concrete to be removed or retained?",
+   "kind": "unclear",
+   "trade": "Flooring",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 12,
+     "quote": "CPC",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "remove the existing Corian shower floor and wall finish",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Scope says grab bars are fixed behind face covers, but no face covers are shown",
+   "detail": "The Scope requires sealant around grab bars behind the face covers. No face cover or escutcheon is shown on the grab bar details or elevations.",
+   "question": "What face covers are used at the grab bars, and are they existing or new? Please provide the detail or product so the sealant and fixing can be priced.",
+   "kind": "missing",
+   "trade": "Accessories",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "Around grab bars(behind the face covers)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Reinstall at existing mounting locations versus new heights on elevations",
+   "detail": "The Scope says retained fixtures are reinstalled at existing mounting locations. The elevations give fixed heights for the new accessories, which may not match the existing locations.",
+   "question": "Where accessories are reinstalled, should they go to the existing mounting heights or to the heights on the elevations? Please state which governs.",
+   "kind": "conflict",
+   "trade": "Accessories / plumbing",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "at existing mounting locations unless otherwise directed by the Departmental Representative.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 19,
+     "quote": "SHELF",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Measurement refers to drawing areas, but no areas are given",
+   "detail": "The measurement clause says to refer to the attached drawing for areas. The drawings give dimensions but no shower areas, so quantities cannot be taken from the drawings as stated.",
+   "question": "Please provide the shower and washroom areas (m² or ft²) for each building that the measurement clause refers to.",
+   "kind": "missing",
+   "trade": "Pricing",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 10,
+     "quote": "refer to attached drawing for areas",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Charging station, benches, partitions and urinals are drawn but not in the Scope",
+   "detail": "The washroom plan shows a charging station, benches, toilet partitions and a urinal screen, and the sheet 13 note refers to electrical feeds for the charging station. The Scope covers shower demolition and tile only.",
+   "question": "Are the charging station, benches, toilet partitions, urinal screens and urinals in this contract? If so, which contract item do they fall under?",
+   "kind": "unclear",
+   "trade": "General / millwork / electrical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "CHARGING STATION - GLOBAL TABLET",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "Refer to attached drawing set for shower details.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Waterproofing markers WP1 and WP2 on the plan have no legend entry",
+   "detail": "The washroom main plan shows WP1 and WP2 markers, but the legend and notes do not define them.",
+   "question": "What do the WP1 and WP2 markers mean (water points, wall penetrations or something else), and what work do they require?",
+   "kind": "unclear",
+   "trade": "Plumbing",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "WP1",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Coat hook heights: 1500 mm on the plan, 1200 mm on the elevation legend",
+   "detail": "The washroom plan legend lists a coat hook at 1500 mm and one at 1200 mm. The elevation legend lists only a 1200 mm hook.",
+   "question": "Which coat hooks are at 1500 mm, and where? Please confirm the hook heights and locations.",
+   "kind": "conflict",
+   "trade": "Accessories",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "COAT HOOK (1500 A.F.F.)",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 20,
+     "quote": "COAT HOOK (1200mm A.F.F.)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Scope tile size given in imperial units; drawings are metric",
+   "detail": "The Scope gives tile size as 1 in x 1 in and the ITT uses square feet, while the drawings are in millimetres.",
+   "question": "Please confirm the tile size in metric (about 25 mm) and the units the qualification area is measured in.",
+   "kind": "unclear",
+   "trade": "Tile",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 2,
+     "quote": "Size: recommended 1 in. x 1 in or similar manageable commercial format.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 12,
+     "quote": "ALL DIMENSIONS IN MILLIMETRES (mm) UNLESS NOTED OTHERWISE.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Grout substitution route is open-ended",
+   "detail": "The Scope names LATICRETE SpectraLock PRO as the basis of design and then says MAPEI Kerapoxy or other approved options will be considered. The approval route is not defined.",
+   "question": "Which grout products are acceptable, and what submittal is needed for an alternate to be approved before bidding?",
+   "kind": "unclear",
+   "trade": "Tile / grout",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 2,
+     "quote": "MAPEI Kerapoxy / Kerapoxy CQ, or other approved options will be considered.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Thin-set mortar, fasteners and membrane are not named products",
+   "detail": "The Scope requires a premium polymer-modified thin-set and manufacturer-approved screws and washers, but names no products. The bidder cannot price the mortar or fasteners.",
+   "question": "Please name the thin-set mortar, backer board fasteners and waterproofing membrane, or confirm that alternates are allowed and how they are approved.",
+   "kind": "missing",
+   "trade": "Tile / waterproofing",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "Fasten using manufacturer-approved screws and washers.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 4,
+     "quote": "Tile shall be installed using a premium polymer-modified thin-set mortar",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Five example locations versus two reference projects",
+   "detail": "The Scope asks for five example installations with contacts in the shop drawing package. The ITT qualifications form asks for two reference projects at bid closing. It is not clear which applies at bid closing.",
+   "question": "Are the five example locations required with the bid, or only with the shop drawing package after award? Are the two ITT reference projects also to be submitted as the five examples?",
+   "kind": "unclear",
+   "trade": "General / qualifications",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "five 5 suitable example locations where the contractor has installed this product",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 28,
+     "quote": "Select two (2) projects that demonstrate experience installing Schluter KERDI-BOARD",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Review and approval timing conflicts with the completion date",
+   "detail": "The Scope gives Parks Canada 14 days to review the construction package, and no on-site work may start until it is approved. Work is due by March 26, 2027 and the Scope allows for phased approval of each building.",
+   "question": "Given the 14-day review, the approval gate before site work and the phased building approvals, is the March 26, 2027 date achievable for all buildings, or is it the date for the first building only?",
+   "kind": "unclear",
+   "trade": "General / schedule",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "Parks Canada will review construction package within 14-days of submission",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 10,
+     "quote": "beginning with the renovation of one washroom building",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 3,
+   "title": "Electrical work for emergency lighting and exit signs is required but not in any drawing",
+   "detail": "The building code analysis requires emergency lighting and exit signage in the washroom building, and the plans show no electrical layout, circuits or fixtures. The electrician cannot price this work.",
+   "question": "Please issue the electrical drawings and specification, or confirm who supplies and installs the emergency lighting, exit signs, switches, receptacles and the hand dryers, and whether electrical is in this contract.",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 12,
+     "quote": "EMERGENCY LIGHTING REQUIRED: YES",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 3,
+   "title": "Washroom accessories have no product, model or supplier",
+   "detail": "The legends list soap dispensers, hand dryers, toilet paper dispensers, waste receptacles, sanitary napkin disposal, change tables and coat hooks, but give no make, model, mounting or supplier. It is not stated whether the owner or the contractor supplies them.",
+   "question": "For each washroom accessory on the legends, please give the product (or approved equal), and state whether the owner supplies it or the contractor installs it.",
+   "kind": "missing",
+   "trade": "Accessories / general",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "HAND DRYER",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "CHANGE TABLE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 3,
+   "title": "Plumbing fixtures have no schedule, product or rough-in",
+   "detail": "The elevations show water closets, lavatories, urinals and shower valves, but no fixture schedule, model, flush type, rough-in height or supply size is given. The plumber cannot price the fixtures.",
+   "question": "Please issue a plumbing fixture schedule with make, model, flush type and rough-in for every water closet, lavatory, urinal and shower valve, or confirm the owner supplies them.",
+   "kind": "missing",
+   "trade": "Plumbing",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 20,
+     "quote": "WATER CLOSET",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 3,
+   "title": "Outdoor, dishwashing and fountain sinks have no size, product or service",
+   "detail": "The site plan shows dishwashing sinks, the elevations show outdoor sinks, and the registration plan shows a fountain. None has a size, product, drain or water service, and it is not stated who supplies them.",
+   "question": "Please give the size, product, drain and water supply for the outdoor sinks, dishwashing sinks and fountain, and confirm who supplies and connects each.",
+   "kind": "missing",
+   "trade": "Plumbing",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 14,
+     "quote": "OUTDOOR SINKS",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "DISHWASHING SINKS",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 2,
+     "quote": "FOUNTAIN",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 3,
+   "title": "No washroom ventilation or exhaust is shown",
+   "detail": "The washroom drawings show no exhaust fans, ducts or vents, although the building is fully enclosed and the Scope refers to the shower buildings being shut down in winter. No mechanical trade has any work shown.",
+   "question": "Is a ventilation or exhaust system to be provided in each washroom building, and if so, which trade provides it and where is it shown?",
+   "kind": "missing",
+   "trade": "Mechanical / HVAC",
+   "evidence": []
+  },
+  {
+   "id": 47,
+   "turn": 3,
+   "title": "Concrete pads and exterior slab have no thickness or reinforcing",
+   "detail": "The site plan shows 1500 x 1500 concrete pads and the threshold detail shows an exterior concrete slab, but no thickness, reinforcing, joints or finish are given. The notes say 'see structural', which is not in the package.",
+   "question": "Please give the thickness, reinforcing, joints and finish for the concrete pads and exterior slab, or identify the structural sheet that shows them.",
+   "kind": "missing",
+   "trade": "Concrete",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 17,
+     "quote": "EXTERIOR CONCRETE SLAB",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "1500 x 1500",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 3,
+   "title": "Bench fastening is shown for stud walls only, the walls are not identified",
+   "detail": "The bench detail fastens into studs 'AT STUD WALLS' but does not say which walls are not stud walls or how the bench is fixed there. The other bench detail uses three lags with no such note.",
+   "question": "Which bench locations are on stud walls and which are not? For the non-stud walls, please give the fixing and backing detail.",
+   "kind": "unclear",
+   "trade": "Carpentry / millwork",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 18,
+     "quote": "(AT STUD WALLS)",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 10,
+     "quote": "3 - Ø 12 LAG x 100 LONG LAGS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 3,
+   "title": "Blocking for grab bars and accessories is 'as required', not shown",
+   "detail": "The general notes say to provide blocking 'as indicated on drawings or as required', but no blocking is shown at grab bars, shelves or accessories. The Scope also says damaged backing at grab bar locations is to be repaired.",
+   "question": "Please show the blocking and backing locations and sizes for every grab bar, shelf, folding seat and accessory, so the carpenter knows what to supply.",
+   "kind": "missing",
+   "trade": "Carpentry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 12,
+     "quote": "PROVIDE BLOCKING, STRAPPING, NAILING STRIPS, WOOD FRAMING, ETC. AS INDICATED ON DRAWINGS OR AS REQUIRED.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 3,
+   "title": "Solid-surface (Corian) items have no quantities or fabrication detail",
+   "detail": "The drawings call for Corian shower bases, corner shelves, interior wall panels and a 200 x 900 shelf, with no sizes, thickness, joint layout or quantities. The fabricator cannot take off the work.",
+   "question": "Please provide the quantities, sizes, thickness and joint layout for each Corian shower base, shelf and wall panel, and confirm whether the solid-surface fabricator is a separate contract.",
+   "kind": "missing",
+   "trade": "Solid surface",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "SOLID POLYMER SURFACE (CORIAN) SHOWER BASE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Washroom window and glazing products, film and frosting are not specified",
+   "detail": "The window schedule calls for sliding aluminium windows 'with frosted film', and the note calls for frosted vinyl film on the interior. No window manufacturer, glazing, film product or installer is named, and it is unclear whether the painter, glazier or window supplier applies the film.",
+   "question": "Please give the window product (or approved equal), glazing, frosted film product, and state who applies the film and who installs the windows.",
+   "kind": "missing",
+   "trade": "Glazing",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 12,
+     "quote": "SLIDING WINDOW WITH FROSTED FILM",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "FROSTED VINYL FILM ON INTERIOR, WASHROOMS AND SECURE ROOM ONLY",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Metal roofing profile, gauge and underlayment not specified",
+   "detail": "The roof details call for standing seam metal roofing over underlayment and plywood, but the profile, gauge, colour, clip and fastener details are not given.",
+   "question": "Please give the metal roofing profile, gauge, colour, clip system and underlayment product for the washroom roof.",
+   "kind": "missing",
+   "trade": "Roofing",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 17,
+     "quote": "STANDING SEAM METAL ROOFING",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 14,
+     "quote": "METAL ROOFING",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Fibre cement siding and trim have no product, colour or exposure",
+   "detail": "The elevations call for fibre cement vertical siding, shingle siding and trim boards, but none has a product, texture, colour, exposure or fastener spec. The cladding trade cannot price it.",
+   "question": "Please give the product, colour, texture, exposure and fastening for the fibre cement vertical siding, shingle siding and trim boards.",
+   "kind": "missing",
+   "trade": "Cladding",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 14,
+     "quote": "FIBER CEMENT VERTICAL SIDING",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Paint codes and rubber base have no product schedule",
+   "detail": "The finish schedule uses paint codes P-1 to P-7, rubber base RB and stain, but no paint product, sheen, colour or base product is listed anywhere in the package.",
+   "question": "Please issue the paint and finish product schedule for codes P-1 to P-7, the rubber base (RB) and the stained ceilings, including product, sheen and colour.",
+   "kind": "missing",
+   "trade": "Painting / finishes",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "PAINT P-5",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "RB",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Firestopping is required but no product or detail is given",
+   "detail": "A general note requires a firestop assembly at every fire-rated wall to roof or ceiling intersection, and the walls are 1 hour rated, but no firestop product, system or detail is provided.",
+   "question": "Please give the firestop products and the firestop detail for the 1 hour rated walls at the roof and ceiling, or confirm the approved systems.",
+   "kind": "missing",
+   "trade": "Firestopping",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "PROVIDE FIRESTOP ASSEMBLY AT FIRE RATED WALL INTERSECTION OF WALL AND ROOF/CEILING ASSEMBLY TO MATCH FIRE RATING OF WALL.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Suspended gypsum ceiling has no grid, hanger or support detail",
+   "detail": "The sections and finish schedule call for a suspended gypsum board ceiling at 3250 mm, but no grid, hanger spacing, bracing or access detail is given.",
+   "question": "Please give the suspended ceiling detail (grid, hangers, spacing, bracing, access panels) for the 3250 mm ceilings, or confirm the drywall contractor's standard.",
+   "kind": "missing",
+   "trade": "Drywall / ceilings",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 5,
+     "quote": "SUSPENDED GYPSUM BOARD CEILING @ 3250",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Lockers are shown but no supplier, product or anchorage",
+   "detail": "The registration centre plan shows 27 lockers with overall sizes, but the make, model, anchorage and who supplies them is not stated.",
+   "question": "Are the 27 lockers owner-supplied or contractor-supplied? If contractor-supplied, please give the make, model and anchorage detail.",
+   "kind": "missing",
+   "trade": "Millwork / lockers",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 2,
+     "quote": "27 LOCKERS - 9 x 3 HIGH",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "Kitchen backsplash tile has no size, product or grout",
+   "detail": "The kitchen interior elevation shows a tile backsplash, but no tile size, product, grout or height is given. The tile is not identified in the finish schedule.",
+   "question": "Please give the tile size, product, grout and the height of the kitchen backsplash, and confirm the finish schedule lists it.",
+   "kind": "missing",
+   "trade": "Tile",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 10,
+     "quote": "TILE BACKSPLASH",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Stained timber beams, columns, trusses and hardwood trim have no species or grade",
+   "detail": "The elevations and sections call for stained wood beams, columns, trusses and hardwood trim, all of which refer to structural, but none has a species, grade, finish or fixing.",
+   "question": "Please give the species, grade, stain, and fixing for the stained wood beams, columns, trusses and the hardwood trim, and confirm who supplies the timber.",
+   "kind": "missing",
+   "trade": "Timber / carpentry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 7,
+     "quote": "STAINED WOOD BEAM",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 7,
+     "quote": "HARDWOOD TRIM",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Furring for water lines: nobody is named to build it",
+   "detail": "The wall sections show furring for water lines, with framing and gypsum, but refer the water lines to mechanical. It is not clear whether carpentry, drywall or plumbing builds the furring.",
+   "question": "Who builds the furring for the water lines (carpentry, drywall or plumbing), and what size and material is it?",
+   "kind": "unclear",
+   "trade": "Carpentry / plumbing",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 7,
+     "quote": "WATER LINES SEE MECHANICAL",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Cap stone size and material not given",
+   "detail": "The wall sections show cap stone above the stone veneer with a dimension, but the cap stone size, material, sealing and joint are not given.",
+   "question": "Please give the size, material, finish and fixing of the cap stone on the stone veneer walls.",
+   "kind": "missing",
+   "trade": "Masonry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 17,
+     "quote": "CAP STONE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "Cabinet hardware and finish for the millwork is not specified",
+   "detail": "The millwork details call for laminate-faced MEDEX panel doors and gables, but give no hinges, pulls, catches, shelf supports or edge banding.",
+   "question": "Please specify the cabinet hardware (hinges, pulls, catches, shelf supports) and edge banding for the laminate millwork.",
+   "kind": "missing",
+   "trade": "Millwork",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 10,
+     "quote": "P.LAM. ON 19 MEDEX PANELS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 4,
+   "title": "Bid security amount is not stated anywhere in the package",
+   "detail": "The bid must be backed by a bid bond, but the BA form only refers to GI08 and no amount or percentage is given. The bidder cannot know what bond to post.",
+   "question": "What is the bid security amount (or percentage of the bid), and is the bid bond on form PWGSC-TPSGC 504 required with the bid?",
+   "kind": "missing",
+   "trade": "General / bonding",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "The Bidder must enclose bid security with its bid in accordance with GI08 - Bid Security Requirements of R2710T",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 4,
+   "title": "Performance and labour and material bond amounts are not stated",
+   "detail": "The contract security clause names the performance bond and the labour and material payment bond, but gives no amount or percentage for either.",
+   "question": "What are the amounts (or percentages of the contract value) for the performance bond and the labour and material payment bond?",
+   "kind": "missing",
+   "trade": "General / bonding",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 20,
+     "quote": "A performance bond (form PWGSC-TPSGC 505) and a labour and material payment bond (form PWGSC-TPSGC 506)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 4,
+   "title": "Integrity provisions appendix did not render; only a loading message",
+   "detail": "Appendix 2 is supposed to be the integrity provisions document, but the file contains only a 'Please wait' message and no text. The bidder cannot read or sign against it.",
+   "question": "Please reissue Appendix 2 - Integrity Provisions in a readable format, before the closing date.",
+   "kind": "missing",
+   "trade": "General / forms",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "Please wait...",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 4,
+   "title": "No start date or mobilisation window; only a completion date",
+   "detail": "The bid form gives only a completion date of March 26, 2027. There is no award-to-start period, earliest start date or mobilisation window, so the bidder cannot test whether the schedule is achievable.",
+   "question": "What is the earliest start date and the required mobilisation period after award? Are there any interim milestones or building completion dates?",
+   "kind": "missing",
+   "trade": "General / schedule",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "The Contractor must perform and complete the Work by March 26, 2027",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 4,
+   "title": "Working hours are described as 'agreed' and not set",
+   "detail": "The Scope says access is during agreed working hours, given as 8:00 to 4:30, seven days a week. It does not say whether work outside those hours is allowed or whether noise restrictions apply in the campground.",
+   "question": "Are the 8:00 to 4:30, seven-day hours fixed, and is evening or early work allowed? Are there noise or quiet-hour limits near occupied campsites?",
+   "kind": "unclear",
+   "trade": "General / site access",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "agreed working hours-8:00 till 4:30-7 days a week",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 4,
+   "title": "Bathroom closure and public access plan not given",
+   "detail": "The Scope says Parks Canada will coordinate bathroom closures and public access restrictions, but gives no schedule or number of washrooms that may be closed at one time. The contractor cannot plan the phasing or the temporary facilities.",
+   "question": "How many washroom buildings may be closed at one time, and for how long? Please give the required closure windows and any restrictions on public use during the work.",
+   "kind": "missing",
+   "trade": "General / site access",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "Coordinate bathroom closures and public access restrictions as required.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 4,
+   "title": "Where contractor staff may use washrooms during the work is not stated",
+   "detail": "The Scope says workers may not use public campground facilities under the National Parks regulations. It does not say whether the contractor must supply its own toilets or how that is handled.",
+   "question": "Will the contractor be required to supply its own portable toilets and wash facilities on site, and where may they be placed?",
+   "kind": "unclear",
+   "trade": "General / temporary facilities",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 10,
+     "quote": "The National Park Act regulations prohibit anyone working within National Parks from using public campground and day use area facilities.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 4,
+   "title": "Parks Canada winterization work overlaps the shower work, timing not given",
+   "detail": "The Scope says Parks Canada winterization activities are underway or planned near the work, and that buildings are shut down and unheated in winter. It does not say when winterization drains or closes water to the buildings, or how that affects tie-ins.",
+   "question": "When will Parks Canada winterize and drain each washroom building, and when is water supply to the buildings turned off or restored? Who controls water shutoff during the contractor's work?",
+   "kind": "unclear",
+   "trade": "Plumbing / site coordination",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 9,
+     "quote": "Parks Canada Agency (PCA) winterization activities.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 4,
+   "title": "Permits: who applies for and pays for the building permit is not stated",
+   "detail": "The Scope says Parks Canada will coordinate any required Parks Canada permits and internal approvals. It does not say who applies for an Alberta building or development permit, or who pays for it.",
+   "question": "Who obtains and pays for any municipal, provincial or Parks Canada work permits, and is a building permit required for the washroom work?",
+   "kind": "unclear",
+   "trade": "General / permits",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 7,
+     "quote": "Coordinate any required Parks Canada permits, internal approvals, or operational notifications.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 4,
+   "title": "Water and power access points, metering and wash water discharge not defined",
+   "detail": "The Scope says Parks Canada will provide access to available water and electrical power, but gives no connection points, metering, cost responsibility or permitted discharge point for wash water and demolition water.",
+   "question": "Where are the water and power connection points for each building, who pays for consumption, and where may wash-down and cleaning water be discharged?",
+   "kind": "missing",
+   "trade": "Plumbing / electrical / site services",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "Provide access to available site utilities including water and electrical power.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 4,
+   "title": "Water test: who tests, method, duration and witness are not stated",
+   "detail": "The backer and waterproofing must be water tested and accepted before tile is installed. The test method, duration, who conducts it, and who witnesses it are not given, and the test cost is not assigned.",
+   "question": "Please define the water test for the shower backer and waterproofing: method, duration, pass criteria, who performs it, who witnesses it, and who pays.",
+   "kind": "missing",
+   "trade": "Tile and waterproofing",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "No tile shall be installed until backing board and waterproofing are complete, water tested and accepted.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 4,
+   "title": "No hazardous materials survey for the existing buildings",
+   "detail": "The Scope requires removal of Corian, adhesive and gypsum board, and says hazardous waste must be disposed of under federal rules, but no asbestos, lead or hazardous materials survey is in the package. The building age is not stated.",
+   "question": "Has a hazardous materials survey (asbestos, lead, adhesive, joint compound) been done for these buildings? If so, please provide it; if not, who arranges the survey and who pays for any abatement?",
+   "kind": "missing",
+   "trade": "Hazardous materials",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 9,
+     "quote": "The Contractor must dispose of hazardous wastes in conformance with the Environmental Contaminants Act",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 4,
+   "title": "Laydown, staging and waste bin locations are 'where available' only",
+   "detail": "The Scope asks the contractor to propose a laydown and staging area, but also says Parks Canada will identify staging and material storage locations where available. There is no guaranteed storage area for materials or waste bins.",
+   "question": "Will Parks Canada identify and guarantee a secure material storage area and waste bin location at each campground, or must the contractor find its own?",
+   "kind": "unclear",
+   "trade": "General / site logistics",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 7,
+     "quote": "Identify designated staging, parking, material storage, and waste bin locations where available.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Traffic control and entrance closures: which contractor controls the lanes",
+   "detail": "The Scope says the wildlife fencing contractor provides all traffic control, but the tiling contractor must coordinate site access with it. It is not clear whether tiling trucks and deliveries need a traffic plan or who pays for flaggers.",
+   "question": "Does the wildlife fencing contractor's traffic management plan cover tile deliveries and daily site access for the tile crew, and who pays for any flagging the tile crew needs?",
+   "kind": "unclear",
+   "trade": "General / traffic control",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 9,
+     "quote": "During wildlife fence installation, all three campground entrances will not be closed simultaneously.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Site standing orders and security measures are referred to but not provided",
+   "detail": "The contract requires compliance with all site security measures, standing orders, policies and rules in force at the site, but none is included in the package.",
+   "question": "Please provide the site standing orders, security measures and Parks Canada policies the contractor must comply with, before pricing.",
+   "kind": "missing",
+   "trade": "General / site security",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "The Contractor must comply and ensure that its employees and subcontractors comply with all security measures, standing orders, policies or other rules in force at the site where the Work is performed.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Warranty: who covers leaks behind the wall and retained accessories is unclear",
+   "detail": "The Scope requires a 2-year workmanship warranty and a 5-year manufacturer warranty, but excludes plumbing leaks behind the wall. It does not say who repairs leaks or warrants the reused shower head and grab bars.",
+   "question": "Who is responsible for leaks from the existing plumbing behind the new walls, and does the warranty cover the reused accessories that the contractor reinstalls?",
+   "kind": "unclear",
+   "trade": "General / warranty",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "Damage caused by vandalism, customer damage, plumbing leaks behind the wall will be excluded.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Indigenous Participation Plan: 'should' or mandatory is unclear",
+   "detail": "Some clauses say the contractor 'should' submit and ensure the Indigenous Participation Plan, while the IPP guarantees are said to be covenants under the contract. Whether the IPP is mandatory or scored is not clear.",
+   "question": "Is the Indigenous Participation Plan mandatory for responsiveness, or only scored? Are the IPP commitments enforceable as contract conditions, and what minimum level must be guaranteed?",
+   "kind": "unclear",
+   "trade": "General / IPP",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "The Contractor should submit the Indigenous Participation Plan (IPP) for Canada’s approval with their bid package",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "As a requirement of this contract, the Contractor should ensure provision of specific and agreed upon benefits",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "IPP evaluation cross-reference points to the wrong appendix",
+   "detail": "The IPP clause points to 'Appendix 4 - Indigenous Participation Plan Evaluation', but Appendix 4 is the Reciprocal Procurement Declaration and the IPP criteria are Appendix 5.",
+   "question": "Which appendix contains the Indigenous Participation Plan evaluation criteria: Appendix 4 or Appendix 5? Please confirm the correct reference.",
+   "kind": "conflict",
+   "trade": "General / forms",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 11,
+     "quote": "See “Appendix 4 - Indigenous Participation Plan Evaluation” for Instructions to Bidders and the Evaluation Criteria.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 32,
+     "quote": "APPENDIX 4 - RECIPROCAL PROCUREMENT DECLARATION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Named project manager and site superintendent: are they binding?",
+   "detail": "The qualifications form requires a project manager and site superintendent with five years' experience, and the replacement clause applies only if specific individuals are identified in the Contract. It is not clear whether these two people will be named in the contract.",
+   "question": "Will the project manager and site superintendent named in the bid be written into the contract as specific individuals, so that replacement is controlled by the replacement clause?",
+   "kind": "unclear",
+   "trade": "General / personnel",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 31,
+     "quote": "Project Manager or Construction Manager: this person must have at least 5 years’ experience",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "If specific individuals are identified in the Contract to perform the Work",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 4,
+   "title": "Project lead and responsible authority for the safety attestation are blank",
+   "detail": "Annex C requires the Parks Canada responsible authority and project lead to be named, but the fields are blank, and it must be completed before work starts.",
+   "question": "Who is the Parks Canada responsible authority and project lead for this work, and what are their contact details for the safety attestation?",
+   "kind": "missing",
+   "trade": "General / safety",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 50,
+     "quote": "Parks Canada Responsible Authority/Project Lead Address Contact Information",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 4,
+   "title": "Sealed drawings only after award; bidders need prints to price now",
+   "detail": "The bid documents say the successful contractor will receive one electronic copy of the sealed drawings after acceptance, and that physical copies are at the contractor's cost. Bidders pricing now have no sealed set.",
+   "question": "Will bidders receive the sealed drawings and specifications before closing, and if not, is the electronic set in this package the issued-for-tender version to price from?",
+   "kind": "unclear",
+   "trade": "General / documents",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "The successful Contractor will be provided with one electronic copy of the sealed and signed drawings, the specifications and the amendments upon acceptance of the offer.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 4,
+   "title": "General Conditions and SACC clauses are by web link only and not in the package",
+   "detail": "The General Conditions (GC1 to GC10), the changes and payment clauses, and the allowable cost rules are incorporated by reference to a website, and are not in the package. Holdback, change and payment terms cannot be read.",
+   "question": "Please issue the full text of the General Conditions and the clauses incorporated by reference, including holdback, changes and allowable costs, as part of the bid documents.",
+   "kind": "missing",
+   "trade": "General / contract",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "The following GI’s are included by reference and are available at the following Web Site",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 4,
+   "title": "Builder's risk declared value and any Canada-supplied material are not stated",
+   "detail": "The builder's risk requirement sets the limit using the contract value plus the declared value of any material supplied by Canada, but the package does not say whether Canada supplies any material, such as the safe.",
+   "question": "Does Canada supply any material or equipment for this work (for example the safe or the message centre)? If so, please give its declared value for the builder's risk limit.",
+   "kind": "unclear",
+   "trade": "General / insurance",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 49,
+     "quote": "material and equipment supplied by Canada at the site of the project",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 4,
+   "title": "Campsite accommodation time limit may end before the completion date",
+   "detail": "Parks Canada provides contractor campsites for at most sixty days from award or until completion, whichever is first. If award is late in 2026, the sixty days would end before the March 26, 2027 completion date.",
+   "question": "Will contractor campsites be provided for the full construction period through March 26, 2027, or only for 60 days from award? If the 60 days runs out first, what is the arrangement?",
+   "kind": "conflict",
+   "trade": "General / site logistics",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 10,
+     "quote": "for a maximum duration of sixty (60) days from the contract award date or until contract completion, whichever occurs first.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "The Contractor must perform and complete the Work by March 26, 2027",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 5,
+   "title": "Exterior envelope is drawn in full but the Scope covers only interior tile",
+   "detail": "The Scope is for bathroom wall and floor replacement. The exterior elevations show new metal roofing, fibre cement siding, stone veneer and windows, and the window schedule lists sliding windows. It is not stated whether any of the exterior work is in this contract.",
+   "question": "Is the exterior work shown on the washroom elevations (metal roofing, siding, stone, windows and doors) in this contract, or is it a separate contract? If it is in scope, which items are included?",
+   "kind": "conflict",
+   "trade": "General / envelope",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "Project: Whistlers Campground Bathroom Wall and Floor Replacement",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 14,
+     "quote": "METAL ROOFING",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 12,
+     "quote": "SLIDING WINDOW WITH FROSTED FILM",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 5,
+   "title": "Shower valve trim extension for the new wall build-up is not detailed",
+   "detail": "Adding backer board and tile will move the finished wall face out from the existing shower valve. The package does not give a valve trim extension, escutcheon or depth requirement.",
+   "question": "Will the existing shower valves be reused at their current position with trim extensions, or are new valves to be supplied? Please give the finished wall depth and the trim extension or escutcheon required.",
+   "kind": "missing",
+   "trade": "Plumbing",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "shower valve",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 5,
+   "title": "Existing electrical devices in shower walls and ceilings are not located or addressed",
+   "detail": "The Scope says to protect electrical systems during demolition, but no electrical device, GFCI, light, fan or switch is shown in the shower walls, and no electrical drawing is in the package.",
+   "question": "Are there electrical devices, lights, fans or receptacles inside the shower walls or ceilings that must be relocated, reinstalled or replaced? If so, who does that work?",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "Electrical systems.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 5,
+   "title": "Owner-supplied safe: size, anchorage and delivery not given",
+   "detail": "The registration centre note says the owner supplies two safes and the contractor installs them, but no safe size, weight, anchorage or delivery date is given.",
+   "question": "Please give the safe model, size, weight and anchorage requirement, and the delivery date and location for the owner-supplied safes.",
+   "kind": "missing",
+   "trade": "Millwork / security",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 2,
+     "quote": "OWNER TO SUPPLY, CONTRACTOR TO INSTALL",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 5,
+   "title": "Storage of retained fixtures during demolition is not defined",
+   "detail": "The Scope requires retained fixtures (shower head, grab bars, fold-down seat, shower valve) to be protected and reinstalled, but does not say where they are stored, who is responsible for them while off site, or whether they go to Parks Canada storage.",
+   "question": "Where are removed retained fixtures to be stored between removal and reinstallation, and who is responsible for them while stored?",
+   "kind": "missing",
+   "trade": "Demolition / storage",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "Protect retained items from damage during demolition and construction activities.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 5,
+   "title": "Salvage: whether Parks Canada wants any removed material back",
+   "detail": "The Scope makes all removed materials the contractor's responsibility to haul away and dispose of, but does not say whether Parks Canada wants any Corian, fixtures, bars or hardware kept.",
+   "question": "Does Parks Canada want any removed items retained (Corian panels, fixtures, bars, hardware, signage), and if so, where should they be delivered?",
+   "kind": "unclear",
+   "trade": "Demolition",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "All removed materials shall become the contractor’s responsibility and shall be hauled away and disposed of legally.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 5,
+   "title": "Parks Canada's own equipment, furniture and supplies in the washrooms are not addressed",
+   "detail": "The Scope lists what Parks Canada will provide, but does not say whether campground equipment, cleaning supplies, signage or janitor stock in the washroom buildings will be moved, stored or cleared by Parks Canada before work starts.",
+   "question": "Will Parks Canada clear and remove its own equipment, cleaning supplies and stock from each washroom building before the work starts, or must the contractor move and store them?",
+   "kind": "missing",
+   "trade": "General / site preparation",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "15.1. Parks Canada will:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 5,
+   "title": "Temporary shower facilities for campers while buildings are closed are not addressed",
+   "detail": "The Scope asks Parks Canada to coordinate bathroom closures and public access restrictions, but does not say whether temporary shower or washroom facilities must be provided for campers when a building is closed.",
+   "question": "When a washroom building is closed, is the contractor required to provide temporary shower and toilet facilities for campers, or will Parks Canada arrange them?",
+   "kind": "unclear",
+   "trade": "General / site access",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "Coordinate bathroom closures and public access restrictions as required.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 5,
+   "title": "Work next to toilets in use: separation, dust and access are not defined",
+   "detail": "The shower stalls share walls and access with the toilet and change room areas. The Scope requires protection of adjacent partitions, but does not say whether toilets remain open while shower demolition is under way.",
+   "question": "Can the toilet side of each building stay open while the shower stalls are demolished? If so, what separation, dust control and access routes are required?",
+   "kind": "unclear",
+   "trade": "General / site access",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "Adjacent partitions.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 5,
+   "title": "Use of the janitor and mechanical rooms as storage or work space is not stated",
+   "detail": "The washroom plan shows a janitor room and a mechanical/electrical room in each building. The package does not say whether the contractor may use either for storing materials, mixing, or staging tools.",
+   "question": "May the contractor use the janitor room or the mechanical/electrical room for material storage, mixing or tool staging, and what access or key arrangements apply?",
+   "kind": "unclear",
+   "trade": "General / site logistics",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 13,
+     "quote": "JANITOR",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 5,
+   "title": "Installer qualifications for the waterproof tile system are not required",
+   "detail": "The Scope requires a premium thin-set, waterproofing board and epoxy grout to be installed to manufacturer instructions, but does not require the installer to be trained or certified by the manufacturer.",
+   "question": "Must the tile installer hold manufacturer certification for the backer board, waterproofing and epoxy grout system, and must that certification be shown with the bid?",
+   "kind": "unclear",
+   "trade": "Tile",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 4,
+     "quote": "Tile shall not be installed when substrate or air temperatures are outside the mortar manufacturer’s requirements.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 5,
+   "title": "Who designs and signs off the waterproof shower assembly is not stated",
+   "detail": "The Scope requires a continuous waterproof tile-ready surface and water testing, but no designer or engineer is named to design the assembly or to stamp the shop drawings for it.",
+   "question": "Who is the designer of record for the shower waterproofing and tile assembly, and who signs and seals the shop drawings for it?",
+   "kind": "missing",
+   "trade": "General / design responsibility",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 3,
+     "quote": "The completed backing system shall form a continuous waterproof tile-ready surface before tile is installed.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 5,
+   "title": "Access control, keys and after-hours security for the buildings are not stated",
+   "detail": "The Scope requires reasonable access during agreed hours, but does not say who holds keys to the washroom buildings, how keys are issued to the contractor, or who locks up after hours.",
+   "question": "Who holds the keys to each washroom building, how are keys issued to the contractor, and who secures the buildings and materials overnight?",
+   "kind": "missing",
+   "trade": "General / site security",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "Provide reasonable access to the work areas during agreed working hours",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "turn": 5,
+   "title": "Existing construction history and as-built drawings are offered but not included",
+   "detail": "The Scope says Parks Canada will provide available historical information about existing construction. No historical records, as-builts or previous repair records are in the package.",
+   "question": "Please provide the available historical information on the existing buildings, including as-built drawings, previous repair records and any earlier shower renovation records.",
+   "kind": "missing",
+   "trade": "General / existing conditions",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "Provide available historical information regarding existing building construction",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "turn": 5,
+   "title": "Replacement of damaged retained fixtures: matching product not given",
+   "detail": "The Scope requires the contractor to replace any retained component damaged by its operations at no cost, but does not say what the replacement must match, or who approves the replacement product.",
+   "question": "If a retained fixture (shower head, hose, grab bar, folding seat, shower valve) is damaged during the work, what must the replacement match, and who approves it?",
+   "kind": "unclear",
+   "trade": "Accessories / plumbing",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "Replace any components damaged due to the Contractor’s operations at no additional cost to the Owner.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "turn": 5,
+   "title": "Grab bar and accessory load rating and anchorage are not specified",
+   "detail": "The Scope requires anchors and fastening hardware for reinstalled grab bars and accessories, but gives no load rating or anchor spec. The accessible design code also requires specific loads.",
+   "question": "What load rating must the grab bars and folding seats meet, and what anchor or blocking system is required to achieve it?",
+   "kind": "missing",
+   "trade": "Accessories",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "Provide all required blocking, anchors, fastening hardware, trims, and connection materials",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "turn": 5,
+   "title": "Wildfire and hot work restrictions for cutting and grinding are not stated",
+   "detail": "Tile cutting, grinding and any hot work in a national park during fire season may be restricted. The Scope requires a site safety plan but does not mention fire bans or hot work permits.",
+   "question": "Are fire-ban or hot-work restrictions in force for this site, and who obtains any hot-work or fire-watch permits?",
+   "kind": "unclear",
+   "trade": "Health and safety",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 8,
+     "quote": "17.2.1. Results of site-specific safety hazard assessment,",
+     "state": "other page"
+    }
+   ]
+  }
+ ]
+}

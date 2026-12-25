@@ -50,4 +50,5 @@ For each order the share of the found gap questions that come up within the firs
 
 ## Changes
 
-None so far.
+- **Second look at the matches.** When the first lists had been judged, and before the second look had run on any of them, I saw that the judge accepts general questions. "Which countertops are required?" matched a bidder who had found epoxy on one sheet and stainless steel on another. Such an item would have drawn out the answer and says nothing about the documents. So the second look now answers two things, whether the item asks for what the bidder asked for, and whether it also names what is wrong. Both are reported.
+- **Length.** The list from reading turned out longer than 60 items. The share that 60 items drawn from it at random would hold is reported next to it.

@@ -1,0 +1,2120 @@
+{
+ "model": "claude-haiku-5-5",
+ "files": [
+  "26-58140_AnnexA_Plans_AnnexeA.pdf",
+  "26-58140_ITT_RoofReplacementatBuildingM20.pdf",
+  "26-58140_NPP.NoticeofProposedProcurement-AvisdeProjetdeMarché.APM.pdf"
+ ],
+ "cost_usd": 0.7998,
+ "seconds": 469,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Wind uplift design data referenced but not on the drawings",
+   "detail": "The roofing spec requires insulation, overlay board and membrane attachment to meet wind uplift data 'provided on the drawings', but no sheet gives uplift pressures or zone layout. Bidders cannot price fastening density or adhesive pattern without them.",
+   "question": "Please issue the design wind uplift pressures (and zone layout, if zoned) that the roof assemblies must resist, as the roofing specification says they are shown on the drawings.",
+   "kind": "missing",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 204,
+     "quote": "Attach insulation as per the CSA A123.23 test report meeting or exceeding wind uplift data provided on the drawings.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Roof 1a: existing build-up differs between E1 and R1 details",
+   "detail": "Detail E1 shows roof 1a over a 25 mm fibreboard and 1-ply vapour barrier on concrete with no BUR. Detail R1 also assigns roof 1a and shows an existing 2-ply BUR under the new system. Removal and replacement quantities depend on which is correct.",
+   "question": "For roof 1a, which existing build-up is correct: E1 (fibreboard, 100 mm semi-rigid, 1-ply vapour barrier, no BUR) or R1 (existing 2-ply BUR under new 1-ply air/vapour barrier)? Please confirm and state whether the existing BUR stays.",
+   "kind": "conflict",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "ROOF AREA/BASSINS: 1a",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "ROOF AREA/BASSINS: 1a,1b,4a,4b,4c,7a & 10",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Roofs 4a, 4b, 4c, 7a, 10 each listed under two existing systems",
+   "detail": "Sheet 2 assigns roofs 4a and 4c to existing system E3 and to typical R1, and roofs 4b, 7a and 10 to E2 and to R1. Each existing build-up is different (E2 has 13 mm fibreboard and 100 mm semi-rigid; E3 has dual-density and polyiso; R1 has 2-ply BUR over polyiso on concrete). The package does not say which applies to which bay.",
+   "question": "Please confirm, bay by bay (4a, 4b, 4c, 7a, 10), which existing system (E2, E3 or none) applies, and which new system (R1) applies, so that tear-off quantities can be priced.",
+   "kind": "conflict",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "ROOF AREA/BASSINS: 4b,7a,7b & 10",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "ROOF AREA/BASSINS: 4a, 4c",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "ROOF AREA/BASSINS: 1a,1b,4a,4b,4c,7a & 10",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Roof 7b assigned to both E2 existing system and R2 new system",
+   "detail": "Roof 7b is listed under existing system E2 (13 mm fibreboard, semi-rigid insulation, concrete deck) and also under typical R2 (PMMA over gypsum on polyiso, existing BUR and concrete deck). The R2 build-up is the only one that matches the PMMA specification for area 7b.",
+   "question": "Please confirm the existing build-up on roof 7b (E2 or the R2 layers) so tear-off scope and the PMMA substrate can be priced.",
+   "kind": "conflict",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "ROOF AREA/BASSINS: 4b,7a,7b & 10",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "ROOF AREA/BASSINS: 7b",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 214,
+     "quote": "for Roof Area 7b",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Roof 7b cover board: gypsum-fibre 12.7 mm vs gypsum board 13 mm",
+   "detail": "Detail R2 calls for 13 mm gypsum board under the PMMA membrane. The fluid-applied roofing spec calls for a 12.7 mm gypsum-fibre roof board. Product type and thickness are both different.",
+   "question": "Which cover board is required under the PMMA system on roof 7b: 13 mm gypsum board (R2 detail) or 12.7 mm gypsum-fibre roof board (Section 07 52 16)?",
+   "kind": "conflict",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "13 mm GYPSUM BOARD/PANNEAU DE GYPSE APPRÉTÉ DE 13 mm",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 218,
+     "quote": "gypsum-fibre roof board 12.7-mm-thick].",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Unscreened personnel: ITT says not allowed on site, SRCL allows escorted",
+   "detail": "The ITT says individuals without the required clearance will not be allowed on site. The SRCL answers 'Yes' to whether unscreened personnel may be used for portions of the work, and to whether they will be escorted. The two readings differ on who can work on the roof.",
+   "question": "Can unscreened workers be used on this roof project under escort, as the SRCL indicates, or must every worker on site hold Reliability Status as stated in the ITT? Please state the escort ratio if escorting is allowed.",
+   "kind": "conflict",
+   "trade": "general / security",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "Individuals who do not have the required level of security will not be allowed on site.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 272,
+     "quote": "May unscreened personnel be used for portions of the work?",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Ladder anchor wall: 'concrete block' note vs EIFS/drywall survey",
+   "detail": "Sheet 3B says to scan the 'concrete block wall' for rebar before drilling. The hazmat survey describes the penthouse wall beside the access ladder as EIFS stucco over drywall, with friable stucco assumed to contain asbestos. The wall type changes the anchor method and the abatement needed before drilling.",
+   "question": "What is the actual wall construction where the access ladders are fixed (concrete block, or EIFS over drywall over stucco)? Please confirm how the existing asbestos-assumed stucco is to be treated before anchors are drilled.",
+   "kind": "conflict",
+   "trade": "hazmat / ladders",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "CONTRACTOR TO SCAN CONCRETE BLOCK WALL TO LOCATE EXISTING STEEL REINFORCEMENT PRIOR TO DRILLING.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 253,
+     "quote": "Building M20 Roof, Penthouse Exterior Wall, East Elevation, adjacent to Access Ladder (Under Blue Foam Layer)",
+     "state": "no such page"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Friable asbestos-assumed stucco: quantity and abatement scope unknown",
+   "detail": "The survey assumes friable asbestos-containing stucco in the wall where ladders are fixed, but says its condition and quantity are unknown. Section 02 82 00.02 is included but there is no quantity or statement of whether abatement is part of this contract.",
+   "question": "Please state the expected area of asbestos-assumed stucco to be disturbed by ladder anchors and brackets, and confirm whether abatement is in this contract (and who pays for it) or whether NRC will remove it before the work.",
+   "kind": "missing",
+   "trade": "hazmat abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 253,
+     "quote": "The condition and quantity of the material is unknown, though shall be assumed present.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 153,
+     "quote": "Removal or disturbance of one square metre or less of friable asbestos-containing material, if required.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Crossover stair and platform: no dimensions, count or locations",
+   "detail": "The plan legend shows prefabricated stair and platform symbols, but the only crossover detail is marked N.T.S. with no dimensions, heights, quantities or locations. Spec 05 51 17 defers all dimensions to drawings and shop drawings.",
+   "question": "Please provide the crossover stair/platform count, locations, overall dimensions, rise and tread, and the platform height relative to the adjacent roof, as the detail is marked N.T.S.",
+   "kind": "missing",
+   "trade": "fibreglass access",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "CROSSOVER STAIR/ESCALIER DE CROISEMENT",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PREFABRICATED STAIR AND PLATFORM TO BE INSTALLED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Ladder heights and locations 'site confirm' only",
+   "detail": "The ladder elevations show the top and bottom lengths as 'VARIES (SITE CONFIRM)'. The fibreglass ladder spec requires NRC to confirm each ladder location in writing before installation. No ladder schedule gives heights or locations.",
+   "question": "Please confirm the location and overall height of each access ladder (L1 to L4 and the numbered ladders) and confirm in writing the locations required by the ladder spec, so the ladders can be fabricated to length.",
+   "kind": "missing",
+   "trade": "fibreglass access",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "VARIES (SITE CONFIRM)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 170,
+     "quote": "Ladder location to be confirmed by NRC Departmental Representative in writing prior to installation.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Ladder and cage finish: yellow pigment vs grey paint",
+   "detail": "Section 05 51 00.23 says all ladder and cage components are integrally pigmented yellow. The same section also says the shop finish is epoxy in grey. The colour and finish cannot both be met.",
+   "question": "Which colour and finish applies to the FRP ladders and cages: integral yellow pigment or shop-painted grey epoxy?",
+   "kind": "conflict",
+   "trade": "fibreglass access",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 168,
+     "quote": "All ladder and cage components are to be integrally pigmented yellow.",
+     "state": "other page"
+    },
+    {
+     "file": 2,
+     "page": 170,
+     "quote": "Shop Painted: to MPI-EXT 5.1F – Epoxy Finish, colour grey",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Rubber protection pad: spec 550x550x18 mm vs detail 700x700x19 mm",
+   "detail": "Section 07 52 00 gives the protection pad as 550 x 550 x 18 mm. Detail 10 on 4B gives the ballasted guardrail mat as 700 x 700 x 19 mm. The package does not say which applies to the guardrail bases.",
+   "question": "Please confirm the rubber protection pad size and thickness for the ballasted guardrail bases (700 x 700 x 19 mm as detailed, or 550 x 550 x 18 mm as specified), and the size for the other protection pads.",
+   "kind": "conflict",
+   "trade": "roofing / guardrail",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 199,
+     "quote": "Rubber protection pad: Heavy duty grade, 550 mm x 550 mm or for size as indicated, 18 mm thick",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "700 mm x 700 mm x 19 mm THICK RUBBER MAT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Deck closure plate: 3 mm on detail vs 6.4 mm for 800 mm openings in spec",
+   "detail": "Detail 14 on 5A shows an 800 mm maximum deck enclosure in 3 mm galvanized plate. Section 07 52 00 requires 6.4 mm steel for openings up to 800 mm. Plate thickness determines material cost and weight.",
+   "question": "Please confirm the deck enclosure plate thickness for openings up to 800 mm: 3 mm galvanized (detail 14) or 6.4 mm steel (Section 07 52 00).",
+   "kind": "conflict",
+   "trade": "sheet metal / roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "3 mm (11 Ga.) GALVANIZED STEEL PLATE",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 201,
+     "quote": "Deck closure, for openings up to 800 mm maximum: 6.4 mm steel.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Curb sheathing: gypsum in spec, plywood on drawings",
+   "detail": "Section 06 10 53 calls for gypsum board sheathing on curbs. Detail 8 on 4A (capped curb) shows 13 mm plywood. Detail 6, 9 and 10 also show plywood. The sheathing material affects the carpentry scope and the air-barrier connection.",
+   "question": "Should curb sheathing be 13 mm plywood as shown on the curb details, or gypsum board as stated in Section 06 10 53?",
+   "kind": "conflict",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 186,
+     "quote": "Gypsum board:",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "13 mm PLYWOOD",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Roof drains: 'existing location' on plan vs relocation in plumbing spec",
+   "detail": "The roof plan labels the new sump drains 'EXISTING LOCATION'. Section 22 05 11 says to relocate drains at locations shown on drawings and to remove and roof over the existing drain. The plumbing work is different in each case.",
+   "question": "Are any roof drains to be relocated? If so, please mark them on the plan with new locations and sizes. If not, confirm that all new drains stay at existing locations.",
+   "kind": "conflict",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "ROOF DRAIN WITH SUMP TO BE INSTALLED (EXISTING LOCATION)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 236,
+     "quote": "Relocate drains at locations shown on drawings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Drain access door location and drain protection pan not shown",
+   "detail": "Section 22 05 11 says the ceiling access hatch goes 'as indicated on drawings', and the metal protection pan over the deck is 'as detailed'. Neither location nor detail is on the drawings, so the interior ceiling work cannot be priced.",
+   "question": "Please show the drain access door location(s) in the ceiling below each drain and provide the metal protection pan detail for the deck under the drain hubs.",
+   "kind": "missing",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 238,
+     "quote": "Cut access opening in existing finished ceiling in most optimum location to access new drain/piping or as indicated on drawings.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 237,
+     "quote": "Provide metal protection pan over deck as detailed.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Guardrail ballast weights and roof load limits not given",
+   "detail": "The guardrail spec requires counterweights sufficient for the requirements, but no ballast mass per post, no ballast layout, and no roof load limit are given on the drawings. Ballast weight is needed to price the guardrail and to check the roof structure.",
+   "question": "Please provide the allowable roof live load and dead load at the guardrail, crossover and ladder locations, and state the ballast weight or counterweight required per post and per platform, so the ballast can be sized and priced.",
+   "kind": "missing",
+   "trade": "guardrail / structural",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 173,
+     "quote": "The completed system should include posts, rails, fittings, and counterweights sufficient to fulfill the requirements of this specification.",
+     "state": "other page"
+    },
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "BALLASTED GUARDRAIL/GARDE-CORPS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Insurance limits for wrap-up general liability left as TBD",
+   "detail": "Annex C leaves the wrap-up general liability occurrence and completed-operations limits as TBD. A bidder cannot price the required insurance without them.",
+   "question": "Please confirm the Wrap-Up General Liability per-occurrence limit and completed-operations aggregate limit that must be carried for this project.",
+   "kind": "missing",
+   "trade": "insurance",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 275,
+     "quote": "(a) $ (TBD) Each Occurrence Limit; and",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Torch application on existing BUR: prohibited and permitted at once",
+   "detail": "Section 07 52 00 says torching cannot be used on combustible substrates. It also says the existing 2-ply BUR may remain in place if the Representative deems it adequate. The drawings show new torch-applied air/vapour barrier over that existing BUR.",
+   "question": "Is the existing 2-ply BUR to be removed on each roof, or left in place as shown under the new torch-applied air/vapour barrier? If it is left, who decides adequacy and is torch application over it allowed?",
+   "kind": "unclear",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 188,
+     "quote": "Torching cannot be used on combustible substrates.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 204,
+     "quote": "Existing 2-ply BUR membrane may remain in place if deemed adequate by NRC Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Cricket and built-in sleeper shown in legend but no detail",
+   "detail": "The roof plan legend shows crickets and built-in or suspended sleepers to be installed, but no cricket detail or built-in sleeper detail is on any sheet. Detail 18 covers only a suspended duct support.",
+   "question": "Please provide the cricket detail (size, slope and layers) and the built-in sleeper detail, and confirm which roof areas they apply to.",
+   "kind": "missing",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "CRICKET TO BE INSTALLED",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "BUILT-IN SLEEPER / SUSPENDED SLEEPER TO BE INSTALLED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Existing items marked modify or remove with no detail",
+   "detail": "The plan legend marks an air intake, a curbed exhaust vent, a curbed duct penetration, a guy wire, a suspended condenser and a camera for removal, reinstatement or modification. No detail shows how each is to be modified, supported, flashed or reinstated.",
+   "question": "Please provide details or instructions for modifying and reinstating the air intake, curbed exhaust vent, curbed duct penetration, guy wire, suspended condenser and camera, including the flashing or anchorage required.",
+   "kind": "missing",
+   "trade": "roofing / mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "EXISTING AIR INTAKE",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "EXISTING CURBED EXHAUST VENT (MODIFY AS REQUIRED)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "EXISTING GUY WIRE (REMOVE AND REINSTATE AS REQUIRED)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Duct waterproofing 'as shown on drawing' not on any drawing",
+   "detail": "Section 07 52 00 requires removal of spray foam from the metal duct, a foil-faced membrane tied into the duct, and a liquid membrane seal, all 'as shown on drawing'. No sheet shows the duct waterproofing.",
+   "question": "Please show the ductwork waterproofing extent and detail (spray foam removal limits, foil membrane tie-in and liquid seal) on the drawings.",
+   "kind": "missing",
+   "trade": "roofing / mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 209,
+     "quote": "Remove sections of existing spray foam insulation to metal duct surface, as shown on drawing and dispose.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Gas line disconnection and reinstatement: responsible party unclear",
+   "detail": "The plan marks the existing gas line for remove and reinstate. The roofing spec makes the contractor responsible for disconnecting and reconnecting operating HVAC equipment, but says nothing about gas service. Gas work must be done by a licensed gas fitter and may need the utility or NRC to shut it off.",
+   "question": "Who shuts off, disconnects, reinstates and re-tests the gas line on the roof: the contractor (by a licensed gas fitter), the NRC, or the gas utility? Please confirm the shut-off and re-testing responsibility.",
+   "kind": "unclear",
+   "trade": "mechanical / gas",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "EXISTING GAS LINE (REMOVE AND REINSTATE AS REQUIRED)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 203,
+     "quote": "Contractor is responsible for disconnection extension, modification, and reconnection of all operating HVAC equipment in work area.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Reuse or new supply: existing pavers and sleeper bases",
+   "detail": "The plan and detail 19 say to remove and reinstate existing concrete pavers, and detail 18 says to modify the existing suspended sleeper base. The roofing spec, however, calls for new pavers and a new HDPE-based suspended support. Reuse and new supply change the scope and price.",
+   "question": "Are the existing concrete pavers and the existing suspended sleeper bases to be reused (removed, cleaned and reinstalled), or replaced with new products as in Section 07 52 00?",
+   "kind": "unclear",
+   "trade": "roofing / mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "REMOVE AND REINSTATE EXISTING CONCRETE PAVER",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "EXISTING SUSPENDED SLEEPER BASE",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 200,
+     "quote": "Base made of high-density polyethylene, UV-resistant, frame of 2.58 mm (12 ga.) galvanized steel struts",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 1,
+   "title": "Roof elevations shown with no datum",
+   "detail": "Roof area elevations are given as metres (for example 10.0 m and 14.0 m) with no reference datum. Slope, ladder heights and crossover heights all depend on the datum.",
+   "question": "What is the datum for the roof elevations shown on the plans (site benchmark, geodetic, or top of roof)? Please give the benchmark elevation so the datum can be checked on site.",
+   "kind": "unclear",
+   "trade": "roofing / survey",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "14.0 m (N.I.C.)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Drain pipe material: spec allows PVC/ABS but also requires cast iron",
+   "detail": "Section 22 05 11 lists cast iron, PVC and ABS as acceptable drain pipe materials, and gives 76 mm for cast iron water pipe. Section 3.2 then requires new plumbing to be cast iron of 75 mm minimum. The pipe material and size for new drain lines are therefore not settled.",
+   "question": "Should new drain and vent lines be cast iron at 75 mm (as in 3.2) or may PVC or ABS be used, and what pipe size is required for the new lines?",
+   "kind": "conflict",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 234,
+     "quote": "Pipe: 76 mm cast iron water pipe shall conform to CAN/CSA-B70 cast iron pipe, fittings and methods of joining.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 236,
+     "quote": "install cast iron pipe of 75 mm minimum diameter",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Section 00 10 00 cited for fire protection but not in the package",
+   "detail": "Section 07 52 00 refers to Section 00 10 00 for fire protection, but that section is not in the table of contents or the package. Fire protection requirements for hot work and torching cannot be fully priced without it.",
+   "question": "Please issue Section 00 10 00 or confirm the fire protection requirements that apply to this roofing work.",
+   "kind": "missing",
+   "trade": "general / fire protection",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 191,
+     "quote": "Per Section 00 10 00.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Scaffold tower on west side required but not shown on drawings",
+   "detail": "Section 07 52 00 requires a scaffold tower access on the west side of the building, designed by an Ontario engineer and hoarded with plywood and a lockable gate. The roof plans do not show the scaffold location, footprint or the hoarding.",
+   "question": "Please show the scaffold tower location and footprint on the roof or site plan, and confirm whether the access hoarding and gate are part of this contract.",
+   "kind": "missing",
+   "trade": "temporary works",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 188,
+     "quote": "Construct a scaffold tower access west side of the building.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Overhead protection: spec says entrances, drawings show building edges",
+   "detail": "Section 07 52 00 requires overhead protection above all entrances directly below the work areas. The roof plan marks overhead protection as lines along building edges, with no entrance locations or door numbers. The number and location of covers cannot be confirmed.",
+   "question": "Please confirm which entrances need overhead protection and mark them on the plan, since the drawings show OH lines along the building edges rather than at entrances.",
+   "kind": "unclear",
+   "trade": "temporary works",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 188,
+     "quote": "Temporary overhead protection will be required above all entrances directly below the contract areas.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "LOCATION FOR OVERHEAD PROTECTION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Subcontractor listing covers only Division 07",
+   "detail": "Appendix 2 asks for subcontractors and suppliers for each division, but lists only Division 07 roofing contractor and roofing materials. The spec requires licensed plumbing subtrades for drain work and other trades, and the bid is disqualified if the listing is missing.",
+   "question": "Must the listing in Appendix 2 also name the plumbing subtrade, ladder and guardrail fabricator, sheet metal and carpentry subtrades, and abatement contractor, or only the Division 07 parties shown?",
+   "kind": "unclear",
+   "trade": "general / bid",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 73,
+     "quote": "Division 07 - Roofing Contractor",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 233,
+     "quote": "All drain installations, including insert type drains, shall be completed by plumbing subtrades licensed to undertake plumbing work in Ontario.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Canadian Materials scope: which products are caught is not stated",
+   "detail": "The contract requires Canadian steel, wood and aluminum wherever a product is listed in Annex D, and Annex D covers steel roofing, siding and flashing. The spec uses 24 ga steel flashing and spun aluminum flashing, and lumber and plywood, without saying whether these are caught.",
+   "question": "Please list which flashings, plates, fasteners, lumber, plywood and aluminum items on this project must be Canadian Materials, so origin can be priced and certified.",
+   "kind": "unclear",
+   "trade": "general / materials",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 66,
+     "quote": "To the extent that a material or product used in the performance of the Work is listed in Annex D – Canadian Materials Definition, the material or product must meet the definition of Canadian Materials.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 225,
+     "quote": "fabricate from 0.65 mm (24 ga.) steel to ASTM A653 Grade 230 with G90 zinc coating.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "SRCL contract number does not match the solicitation number",
+   "detail": "The Security Requirement Check List is headed with contract number PR 979643, while the solicitation and ITT are numbered 26-58140. The security requirement applies to this tender, so the reference must be confirmed.",
+   "question": "Please confirm that the SRCL headed PR 979643 applies to solicitation 26-58140, or issue a corrected SRCL.",
+   "kind": "conflict",
+   "trade": "general / security",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 272,
+     "quote": "Contract Number / Numéro du contrat PR 979643",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "26-58140",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Ladder anchor size and schedule unclear",
+   "detail": "Detail 7 gives the bracket anchor as '270 x 200 mm HILTI HIT-HY' with HIT-SC adhesive. A 270 x 200 mm dimension is not a standard anchor size, so the diameter and embedment are unknown. The spec also requires a proof load test on one anchor per ladder, which needs a stated anchor size.",
+   "question": "Please state the anchor diameter, embedment depth and spacing for the ladder brackets, and confirm the anchor type for the wall shown on the detail.",
+   "kind": "unclear",
+   "trade": "fibreglass access / anchors",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "270 x 200 mm HILTI HIT-HY",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 167,
+     "quote": "Contractor to include cost of proof load testing for one adhesive anchor on each ladder to ASTM E3121.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Ladder security device: spec says illustration only, detail shows plate and lock",
+   "detail": "Section 05 51 00.23 says the contractor must provide a valid method of preventing unauthorized access, and that the drawing details are shown for illustration only. Detail 3 shows a security cover, plate and lock, so it is unclear whether that device is required.",
+   "question": "Is the security cover with plate and lock on detail 3 the required anti-access device, or may the contractor propose an alternative?",
+   "kind": "unclear",
+   "trade": "fibreglass access",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 168,
+     "quote": "The drawing details are shown for illustration purposes.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "PLATE AND LOCK",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Rubber protection pad at ladder base: location conflicts with note",
+   "detail": "The note on the 1B plan says the pad goes at the base (lower level) of all new ladders. Detail 1 places the rubber protection pad at the roof level near the crossover, not at the grade end. The position of the pad is therefore not settled.",
+   "question": "Where exactly is the rubber protection pad to go on each ladder: at the grade (lower) end, at the roof end, or both?",
+   "kind": "conflict",
+   "trade": "fibreglass access / roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "RUBBER PROTECTION PAD TO BE INSTALLED AT THE BASE",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "RUBBER PROTECTION PAD",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Structural engineer for cutting existing support: who designs it",
+   "detail": "Section 01 73 00 requires a licensed structural engineer when altering existing structural elements. Detail 18 says to cut the existing support and connect it to a telescopic frame, but no engineer's design or load check is shown or assigned.",
+   "question": "Please confirm who engages and pays the structural engineer for the cut and telescopic connection of the existing duct support, and whether the engineer's design is to be provided before the work.",
+   "kind": "missing",
+   "trade": "structural",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 131,
+     "quote": "Engage a structural engineer licensed at the Place of the Work, to submit details and calculations when altering existing structural elements.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "CUT EXISTING SUPPORT TO CONNECT TO TELESCOPIC FRAME",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Modular curb specified but not shown on any drawing",
+   "detail": "Section 07 52 00 defines a modular curb with a polyester form, structural adhesive and pourable sealer, and gives installation steps. No drawing shows a modular curb, and detail 8 shows a capped curb built with membrane.",
+   "question": "Are modular curbs used anywhere on this project? If so, please show their location and the curb detail, or confirm that they are not required.",
+   "kind": "missing",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 201,
+     "quote": "Modular curb consisting of polyester forms bonded to the roof surface around the penetration",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "CAPPED CURB/ENCLOS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Gas line support spacing refers to a CSA table not included",
+   "detail": "Section 07 52 00 gives gas line support spacing 'as per CSA B149.1 Table 6.2 (see below)', but no table follows in the specification. The spacing needed to price the gas line supports is missing.",
+   "question": "Please provide the gas line support spacing to be used, or the CSA B149.1 Table 6.2 values, since the table referenced as 'see below' is not in the package.",
+   "kind": "missing",
+   "trade": "mechanical / gas",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 212,
+     "quote": "as per CSA B149.1 Table 6.2 (see below)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Guardrail post bases: spec says attach to drawings, detail shows free-standing",
+   "detail": "Section 05 51 13 says post bases are to be attached according to the contract drawings. Detail 10 shows the post sitting on a rubber mat and a 1-ply membrane with no fastening, and the guardrail is ballasted. The attachment method is therefore unclear.",
+   "question": "Are the ballasted guardrail posts to be fastened to anything, or are they free-standing on the rubber mat as detail 10 shows?",
+   "kind": "conflict",
+   "trade": "guardrail",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 174,
+     "quote": "The bases of the posts are to be attached according to the contract drawings.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "BALLASTED GUARDRAIL/GARDE-CORPS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Ballasted guardrail: no lengths or locations shown",
+   "detail": "The plan legend shows a ballasted guardrail symbol, but no guardrail runs are dimensioned, no lengths are given, and no post spacing or number of ballast blocks is shown on the plan.",
+   "question": "Please mark the run lengths and locations of the ballasted guardrail on the roof plan, with post spacing, so the quantity can be priced.",
+   "kind": "missing",
+   "trade": "guardrail",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "BALLASTED GUARDRAIL TO BE INSTALLED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Work duration cross-reference points to a Summary that gives none",
+   "detail": "Section 00 21 13 says to perform the work in 7 weeks within the time stated in Section 01 11 00. Section 01 11 00 does not state a duration; it only describes the roof area replacement. The bidder must rely on the Bid Acceptance Form for the time.",
+   "question": "Please confirm that the 7-week period in the Bid and Acceptance Form is the only completion time, and whether any phasing or interim dates apply under Section 01 11 00.",
+   "kind": "conflict",
+   "trade": "general / schedule",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 80,
+     "quote": "Perform Work in 7 weeks within time stated in Section 01 11 00 Summary of Work.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 82,
+     "quote": "Work of this Contract comprises various roof area replacement of building M-20",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Hazardous materials survey addressed to Building M-19",
+   "detail": "The Englobe survey letter is addressed to 'Building M-19, 1200 Montreal Road', while the project is Building M20. The survey's building reference should be checked, since it is the basis for asbestos and lead work on this building.",
+   "question": "Please confirm that the designated substances survey applies to Building M20 and issue a corrected letter addressed to the right building.",
+   "kind": "conflict",
+   "trade": "hazmat",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 250,
+     "quote": "Building M-19, 1200 Montreal Road",
+     "state": "no such page"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Hazardous materials survey covered only specific roof areas",
+   "detail": "The survey says it was non-destructive and limited to the specific roofing areas of Building M20 as instructed on site. It does not state which roof areas or walls were covered, yet the roof replacement covers many areas, including the existing built-up and gypsum layers.",
+   "question": "Please state which roof areas and wall sections were covered by the designated substances survey, and confirm whether the survey covers all roof areas in this tender (for example 1a, 3a, 4a and 7b).",
+   "kind": "unclear",
+   "trade": "hazmat",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 251,
+     "quote": "The survey was non-destructive in nature and was limited to the specific roofing areas of Building M20, as instructed by the client on-site.",
+     "state": "no such page"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Wood blocking fastening depends on deck type; deck type not shown",
+   "detail": "Section 06 10 53 gives separate fastening for wood blocking on concrete and on metal deck. The roof sections are shown on concrete or lightweight concrete decks, and no sheet states whether any metal deck exists under the work.",
+   "question": "Please confirm the deck type under each roof area (concrete, lightweight concrete or metal deck), so the correct wood blocking fastening pattern can be applied.",
+   "kind": "unclear",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 186,
+     "quote": "Secure wood to metal deck in a staggered pattern with each row spaced at 450 mm c/c with specified fasteners at minimum 450 mm c/c.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 186,
+     "quote": "Secure wood to concrete in a staggered pattern with each row spaced at minimum 600 mm c/c with specified fasteners.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 3,
+   "title": "Sloped insulation shown only as 2% arrows, no layout or taper detail",
+   "detail": "The roof plan marks the extent and direction of 2% sloped insulation with arrows, but gives no taper layout, board count, or nosing detail. Section 07 52 00 requires a shop drawing of the sloped insulation layout, which the bidder must price before fabrication.",
+   "question": "Please confirm whether the sloped insulation layout is to be produced by the roofing subcontractor as a shop drawing, or whether NRC will issue a taper layout before tender close.",
+   "kind": "missing",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "EXTENT AND DIRECTION OF SLOPED INSULATION (2%) TO BE INSTALLED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 3,
+   "title": "Roof drain sumps shown on plan, no sump size or detail",
+   "detail": "The plan marks each new drain as 'ROOF DRAIN WITH SUMP TO BE INSTALLED', and the roofing spec calls for a prefabricated polyisocyanurate sump 1200 mm each side of the drain. No sump detail or size is given, and the drain details 15 and 16 show no sump.",
+   "question": "Please provide the sump size and detail for each roof drain (or confirm the 1200 mm each side in the spec governs), including the minimum insulation thickness at the drain.",
+   "kind": "missing",
+   "trade": "roofing / plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 209,
+     "quote": "provide prefabricated sump of sloped polyisocyanurate insulation 1200 mm each side of the centre of the drain.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "ROOF DRAIN WITH SUMP TO BE INSTALLED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 3,
+   "title": "New drain sizes and count not shown; drains not located for coring",
+   "detail": "The plumbing spec says new drains are 75 mm or match existing, and that new drain holes are to be core-drilled after scanning for rebar. The drawings give no drain sizes and do not mark the new drain positions for coring, so drain count and cutting cannot be priced.",
+   "question": "Please mark every new roof drain on the plan with its size (existing size or 75 mm) and state whether the drains are new openings or replacements at existing openings.",
+   "kind": "missing",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 234,
+     "quote": "Size to match existing or 75 mm where new.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 235,
+     "quote": "In poured concrete decks, scan roof deck for presence of reinforcing steel or cast-in conduits, prior to coring.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 3,
+   "title": "Overflow scuppers required where one drain serves an area; none shown",
+   "detail": "Section 07 52 00 requires overflow scuppers or drains wherever only one drain serves an area, to detail. The roof plan shows no overflow scuppers and no detail for them, although some roof areas are drained by a single drain.",
+   "question": "Which roof areas are served by only one drain, and do they need overflow scuppers? If yes, please mark them on the plan and provide the scupper detail.",
+   "kind": "missing",
+   "trade": "roofing / sheet metal",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 194,
+     "quote": "Where specified or shown for areas with only one drain, provide overflow scuppers or drains to detail and specified requirements.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 3,
+   "title": "Wood blocking shown without size or species",
+   "detail": "Details 3 and 4 show 'WOOD BLOCKING TO SUIT' at the roof edges and curbs, with no size, grade or species. The carpentry spec gives only general lumber grades, so the blocking section and fastening cannot be priced.",
+   "question": "Please give the size, species and grade of the wood blocking at parapets, curbs and roof edges, or confirm that it is 'to suit' as drawn with the carpentry spec governing.",
+   "kind": "missing",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "WOOD BLOCKING TO SUIT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 3,
+   "title": "Prefinished flashing colour is 'to match existing' with no existing colour recorded",
+   "detail": "Section 07 62 00 requires prefinished flashing in a colour 'to match existing' from the manufacturer's range, but the drawings and spec record no existing colour. The sheet metal subcontractor cannot order without a colour.",
+   "question": "Please identify the existing flashing colour (or provide a colour sample or reference) so that the prefinished metal can be ordered from the manufacturer's range.",
+   "kind": "missing",
+   "trade": "sheet metal",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 225,
+     "quote": "Colour to match existing from manufacturer’s standard colour range.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Gas line paint colour 'to match existing' with no colour recorded",
+   "detail": "The roofing spec requires gas line paint in a colour to match existing, and the gas line is marked for remove and reinstate. No colour, product or existing coating is recorded.",
+   "question": "Please state the existing gas line colour and coating, or confirm the paint colour to be used on the reinstated gas line.",
+   "kind": "missing",
+   "trade": "mechanical / gas / painting",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 200,
+     "quote": "Suitable for pipe material, for exposed exterior use, corrosion-resistant, colour to match existing.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Ladder numbers on plan L1 to L4 not tied to any ladder detail",
+   "detail": "The 1B plan labels four ladder positions L1 to L4, which together match the legend quantities of three caged ladders and one plain ladder. The details are numbered by detail callouts, not by ladder number, and no schedule links L1 to L4 to a cage, length or detail.",
+   "question": "Please issue a ladder schedule that matches L1 to L4 to whether each ladder is caged or plain, its length, and its detail reference.",
+   "kind": "missing",
+   "trade": "fibreglass access",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "LADDER NUMBER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Ballasted guardrail covered by two specification sections",
+   "detail": "Section 05 51 13 covers a ballasted guardrail system, and Section 05 51 17 also includes guardrails, posts, rails and offset handrail in its fabrication text. The same guardrail could be priced under either section, and the two may use different FRP requirements.",
+   "question": "Please confirm which section governs the ballasted guardrail (05 51 13 or 05 51 17) and whether 05 51 17 guardrail requirements apply only to the crossover stair.",
+   "kind": "conflict",
+   "trade": "fibreglass access / guardrail",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 171,
+     "quote": "This specification is for a ballasted guardrail system",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 176,
+     "quote": "This specification is for a ballasted fiberglass crossover stair system",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Existing roof ladder modification scope not defined",
+   "detail": "The plan note says to modify the existing roof ladder with cage 'as required to facilitate construction', with no description of what the modification is, who does it, or whether it returns to service afterwards.",
+   "question": "Please describe the required modification to the existing caged roof ladder, who carries it out, and whether it must be restored to its original condition at completion.",
+   "kind": "unclear",
+   "trade": "fibreglass access / metals",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "MODIFY EXISTING ROOF LADDER WITH CAGE AS REQUIRED TO FACILITATE CONSTRUCTION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Hoisting and material landing location not shown",
+   "detail": "The spec makes the contractor provide hoists and cranes for materials and equipment, and the roof has no marked hoist or lay-down location on any plan. Crane or hoist cost depends on where material is lifted.",
+   "question": "Please mark the material hoisting location and any lay-down area on the roof or site plan, and state whether an NRC hoist or elevator may be used.",
+   "kind": "missing",
+   "trade": "general / hoisting",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 115,
+     "quote": "Provide, operate and maintain hoists cranes required for moving of workers, materials and equipment.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Permit requirements section blank",
+   "detail": "Section 01 41 00 says Permit Requirements under Part 2 but the section has no content, while the contract makes the contractor obtain all permits and pay the fees. The permit scope and municipal fee basis are not stated.",
+   "question": "Please list the permits and inspections NRC expects the contractor to obtain for this roof work, since Section 01 41 00 Part 2 is blank.",
+   "kind": "missing",
+   "trade": "general / permits",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 107,
+     "quote": "2.1 PERMIT REQUIREMENTS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Electrical disconnection and ESA inspection without electrical scope",
+   "detail": "Section 07 52 00 requires ESA inspection of fans, air handlers and electrical equipment affected by the roof work, and requires disconnection and reconnection of mechanical equipment. No electrical drawing, disconnect location or electrical scope is included, and it is unclear whether the roofing contractor or an electrical trade does the work.",
+   "question": "Please identify which electrical disconnections and reconnections are in this contract, who carries them out, and where the affected fans and equipment are located.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 196,
+     "quote": "All fans, air handling units, and any electrical equipment affected by the replacement of the roof sections under this Section, whether disconnected or extended must be inspected by an ESA representative to verify the integrity of the existing wiring and/or the new installation.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "Lead paint assumed on all other coatings with no handling scope",
+   "detail": "The survey assumes that all paints and coatings other than the tested EIFS paint contain lead, and asks that they be treated as lead-containing unless tested. The roof work removes or disturbs metal flashings, gas line and duct coatings, but no quantity or handling method is given for lead-painted items.",
+   "question": "Please confirm whether lead-painted items are to be removed, handled and disposed of by the roofing contractor, and whether NRC will test the metal and coated items before work starts.",
+   "kind": "missing",
+   "trade": "hazmat",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 254,
+     "quote": "All other paints and surface coatings encountered during the renovation work shall be assumed to contain detectable concentrations of lead, unless specific bulk sampling and laboratory analysis confirms otherwise.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Walkway cap sheet colour left for NRC to select",
+   "detail": "The walkway membrane is specified as an extra cap sheet ply in a colour different from the field membrane, 'as selected by NRC'. No colour is chosen, and the walkway areas are not marked on the roof plan.",
+   "question": "Please select the walkway cap sheet colour and mark the walkway areas on the roof plan so the membrane can be ordered.",
+   "kind": "missing",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 199,
+     "quote": "Colour to be different from field membrane as selected by NRC Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Asbestos work area enclosure and equipment room location not given",
+   "detail": "Section 02 82 00.02 requires a one-chamber equipment and access room with two curtained doorways, a waste container area and decontamination, but no drawing shows where these would be built on the roof or inside the building.",
+   "question": "Please indicate where the asbestos equipment room and work enclosure may be located, and whether NRC will provide space inside the building or on the roof.",
+   "kind": "missing",
+   "trade": "hazmat abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 159,
+     "quote": "Build a one (1) chambered Equipment/Access Room between entrance and work area(s), with two curtained doorways.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Interior ceiling removal and restoration scope not located",
+   "detail": "Section 22 05 11 requires removal of ceiling panels and plaster to reach the drain work, and reinstatement and repainting of the affected ceilings and walls. No drawing shows which rooms or ceilings are affected, so the interior scope is not known.",
+   "question": "Please identify the rooms and ceiling areas below each new drain that will have ceiling panels removed and restored, and confirm the paint extent for repainting.",
+   "kind": "missing",
+   "trade": "plumbing / finishes",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 235,
+     "quote": "Remove all ceiling panels and plaster finish to provide access to the work.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "B-vent collars and rain collars required with no B-vent or collar detail",
+   "detail": "Section 07 92 00 requires Sealant Type C at all B-vent collars, and Section 07 52 00 requires B-vent base flashings, storm collars and rain collars over sleeves and stacks. None of the details shows a B-vent or rain collar, so their number and location are unknown.",
+   "question": "Please mark any B-vents, sleeves or stacks that need base flashings and rain collars on the plan, and provide the B-vent detail.",
+   "kind": "missing",
+   "trade": "sheet metal / roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 232,
+     "quote": "Install sealant Type 'C' at all B-vent collars and at all high temperature locations.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "Roof access ladder for other roofs: supply and removal not assigned",
+   "detail": "Section 07 52 00 says supplemental access to other roofs is by ladder, removed and locked at the end of each work period. It does not say who supplies the ladder, and no ladder location is marked on the roof plan.",
+   "question": "Please confirm who supplies the supplemental roof access ladder for the other roofs, and whether NRC will provide an existing roof ladder for this purpose.",
+   "kind": "unclear",
+   "trade": "roofing / access",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 188,
+     "quote": "Supplemental access to other roofs shall be by ladder. The ladder shall be removed and locked at the end of each work period.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 3,
+   "title": "Pipe hanger layout and anchors for new drain lines not shown",
+   "detail": "Section 22 05 11 requires new drain pipe supported at set intervals with rods and anchors to the underside of the deck, and existing hangers to be checked before disconnection. No hanger layout, rod size or anchor type is shown on any drawing.",
+   "question": "Please provide the hanger layout and anchor requirement for the new drain piping under the roof decks, or confirm the spacing in Section 22 05 11 governs.",
+   "kind": "missing",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 236,
+     "quote": "Secure to underside of concrete decks or steel decks with approved anchors.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 3,
+   "title": "Temporary roof drains: supply and connection not assigned",
+   "detail": "Section 07 52 00 requires temporary drains to be connected with a mechanical (MJ) coupling or U-flow connection until new drains are installed, and temporary plumbers plugs during work. No temporary drain layout or supply is shown, and it is not stated whether the plumbing subtrade or roofing subcontractor provides them.",
+   "question": "Please confirm who supplies and installs the temporary roof drain connections and plugs during roofing, and whether the plumbing subtrade is responsible for them.",
+   "kind": "unclear",
+   "trade": "plumbing / roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 191,
+     "quote": "All temporary drains shall be connected with a mechanical connection (MJ coupling) or a U-flow connection, until new drains are installed.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 4,
+   "title": "Service shutdown notice: 48 hours in roofing spec, 72 hours in summary",
+   "detail": "Section 07 52 00 asks for 48 hours notice before services are interrupted, while Section 01 11 00 requires a minimum 72 hour notice for shutdowns and Section 01 14 00 asks for 72 hours for mechanical or electrical interruptions. The notice period sets the outage planning and the standby cost.",
+   "question": "Which notice period applies to roof-related service interruptions: 48 hours (Section 07 52 00) or 72 hours (Sections 01 11 00 and 01 14 00)?",
+   "kind": "conflict",
+   "trade": "general / mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 195,
+     "quote": "provide minimum of 48 hours notification if services are to be interrupted.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 83,
+     "quote": "Allow a minimum 72 hour notice.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 4,
+   "title": "Project title: roof replacement in ITT, roof ladder installation in survey",
+   "detail": "The ITT and bid form call the work 'Roof Replacement at Building M-20'. The hazardous materials survey, and the Sections 02 82 00.02 and 02 89 00 that cite it, refer to a 'Roof Ladder Installation Project'. The scope may be read as ladders only, or as the full roof replacement.",
+   "question": "Please confirm that the scope is the full roof replacement in all roof areas shown, and that the survey and related asbestos and silica sections apply to that full scope.",
+   "kind": "conflict",
+   "trade": "general / scope",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 250,
+     "quote": "Roof Ladder Installation Project",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "Roof Replacement at Building M-20",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 4,
+   "title": "Warranty period: 24 months in roofing spec, 12 months in closeout and general conditions",
+   "detail": "Section 07 52 00 extends the contractor's labour and material warranty to 24 months. Section 01 78 00 calls for a one-year overall construction warranty, and the general conditions use 12 months. The warranty period determines the bond and the callback cost.",
+   "question": "Is the contractor's labour and material warranty 12 months (general conditions and Section 01 78 00) or 24 months (Section 07 52 00) for the roofing work?",
+   "kind": "conflict",
+   "trade": "roofing / general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 196,
+     "quote": "For Work of this Section, 12 months warranty period is extended to 24 months.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 149,
+     "quote": "include one-year overall warranty of construction.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 4,
+   "title": "Maintenance manuals: English drafts in one place, bilingual in another",
+   "detail": "Section 01 78 00 asks for draft operating and maintenance manuals in English, but later requires bilingual electronic maintenance manuals before holdback release. The language of the final manuals is unclear.",
+   "question": "Must the final operating and maintenance manuals be bilingual (English and French), or English only, and are the drafts English only?",
+   "kind": "conflict",
+   "trade": "general / closeout",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 146,
+     "quote": "electronic draft copies of operating and maintenance manuals in English",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 148,
+     "quote": "Provide electronic, bilingual maintenance manuals upon completion of the work",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 4,
+   "title": "Asbestos liability insurance required but not in the insurance certificate",
+   "detail": "Section 02 82 00.02 asks for proof of the contractor's asbestos liability insurance, and the Certificate of Insurance in Annex C lists only general liability, wrap-up and builder's risk. A bidder cannot tell whether this insurance must be bought or whether the existing cover is enough.",
+   "question": "Is asbestos liability insurance required for this contract in addition to the Annex C policies, and if so, what limit is required?",
+   "kind": "missing",
+   "trade": "insurance / hazmat",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 155,
+     "quote": "Submit proof of Contractor's Asbestos Liability Insurance.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 4,
+   "title": "Testing costs: contractor or NRC depends on which clause",
+   "detail": "Section 01 61 00 says testing is paid by NRC if the work conforms and by the contractor if it does not. Section 07 52 00 says the contractor pays all costs of water testing and adhesion testing, and of correction, without the conformance condition. The cost allocation for water and adhesion tests is unclear.",
+   "question": "For water and adhesion testing of the roof, does the contractor pay for every test, or only for tests that fail (as Section 01 61 00 states)?",
+   "kind": "conflict",
+   "trade": "roofing / testing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 125,
+     "quote": "Cost for such testing will be born by Departmental Representative in event of conformance with Contract Documents or by Contractor in event of non-conformance.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 190,
+     "quote": "Contractor is to assume all costs of testing and correction.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 4,
+   "title": "Thermal scanning interval left to be agreed on site",
+   "detail": "Section 01 15 00 requires the designated roofing marshal to thermally scan behind torch work, with the interval 'to be approved on site'. The scanning frequency and staffing cannot be priced until it is set.",
+   "question": "Please state the thermal scanning frequency or interval you expect for torch work, so the marshal and scanner can be priced.",
+   "kind": "unclear",
+   "trade": "roofing / fire safety",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 89,
+     "quote": "Interval for periodic thermal scanning to be approved on site with Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 4,
+   "title": "Kettle and material storage location not identified",
+   "detail": "Section 01 15 00 requires asphalt kettles at least 10 m from any building, and material storage 6 m from the kettle, with locations arranged with NRC before mobilization. No site plan shows a kettle or storage area, so haul distance and set-up cannot be priced.",
+   "question": "Please identify an acceptable kettle and material storage area on the site, or confirm that the contractor may propose it for approval, with the access route to the roof.",
+   "kind": "missing",
+   "trade": "roofing / site logistics",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 89,
+     "quote": "Arrange for the location of asphalt kettles and material storage with the Departmental Representative before moving on site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 4,
+   "title": "Work hours: normal hours only, with after-hours approval and passes",
+   "detail": "Section 01 14 00 limits normal work to 8:00 to 16:30 Monday to Friday. Work outside those hours needs prior NRC permission, and other times need special passes. Torch, kettle and hot work may need after-hours time. The bid cannot plan the roof schedule without knowing which tasks must be after hours.",
+   "question": "Which roofing tasks (torch application, tear-off, shutdowns, hot work) are expected to need after-hours or weekend work, and how far in advance must the passes and permissions be requested?",
+   "kind": "unclear",
+   "trade": "general / schedule",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 85,
+     "quote": "Normal working hours on the NRC property are from 8:00 to 16:30 hours, Monday to Friday inclusive, except statutory holidays.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 86,
+     "quote": "Before scheduling any work outside normal working hours, obtain permission from the Departmental Representative to perform the specific tasks.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 4,
+   "title": "Temporary power source location not stated",
+   "detail": "Section 01 51 00 says a source of temporary power will be made available in the contract area, and the contractor bears the cost of connections and distribution. No power point or panel location is shown on any plan.",
+   "question": "Please identify the temporary power source location and the amperage available for the roof work, and the point of connection for the contractor's distribution.",
+   "kind": "missing",
+   "trade": "general / temporary services",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 112,
+     "quote": "A source of temporary power will be made available in the Contract area.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Existing washroom facilities: which ones may be used",
+   "detail": "Section 01 52 00 requires temporary sanitary facilities where existing washrooms cannot be used, at the contractor's cost. The building washrooms that are available to the trades are not identified.",
+   "question": "Which existing washrooms may the roofing and plumbing trades use, and are any temporary facilities required on site?",
+   "kind": "unclear",
+   "trade": "general / temporary facilities",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 116,
+     "quote": "Where existing washroom facilities cannot be used, provide sanitary facilities, and bear all associated costs.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Designated elevator for material transport not named",
+   "detail": "Section 01 52 00 says designated existing elevators are to be used by construction personnel and for transporting materials, with protective coverings for car and entrances. No elevator is named, and the building floors served are not stated.",
+   "question": "Which elevator is designated for construction use, which floors does it serve, and who supplies and removes the protective coverings for the car and entrances?",
+   "kind": "missing",
+   "trade": "general / access",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 115,
+     "quote": "Designated existing elevators to be used by construction personnel and transporting of materials.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Owner-supplied products and builder's risk declared value unclear",
+   "detail": "Section 01 61 00 says the transport cost of any products supplied by the owner is paid by NRC, and Annex C's builder's risk limit includes the declared value of any materials supplied by Canada. No owner-supplied materials are identified, so it is unknown whether any are included.",
+   "question": "Does NRC supply any materials or products for this roof work (for example drains, pavers, ladders or membrane), and if so, which items and what declared value?",
+   "kind": "unclear",
+   "trade": "general / materials",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 126,
+     "quote": "Transportation cost of products supplied by Owner will be paid for by Departmental Representative.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 275,
+     "quote": "the declared value (if any) set forth in the contract documents of all material and equipment supplied by Canada at the site of the project",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Building permit fees: contractor tender to municipality vs NRC fee rule",
+   "detail": "The general conditions require the contractor to tender building permit fees to the municipal authority before work starts, and to notify NRC within 10 days. Section 01 41 00 makes the contractor pay permit fees, but it is unclear whether NRC, as a federal department, pays the municipal fee or the contractor does.",
+   "question": "Who pays the municipal building permit fees for this roof work: the contractor (tender under GC1.8) or NRC? Please confirm the fee amount basis.",
+   "kind": "unclear",
+   "trade": "general / permits",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 23,
+     "quote": "Prior to the commencement of the Work at the site, the Contractor shall tender to a municipal authority an amount equal to all fees and charges that would be lawfully payable to that municipal authority in respect of building permits",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 106,
+     "quote": "Contractor shall apply for, obtain, and pay fees associated with permits, licenses, certificates, and approvals",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "Laboratory entry: whether any lab work is included is not stated",
+   "detail": "Section 01 35 29.06 requires a lab safety orientation for all staff if the contractor must enter a laboratory. The roof work is outside the labs, but the package does not say whether any lab entry, exhaust or service connection is needed.",
+   "question": "Does any part of the roof work require entry to a laboratory or work in a lab-serving exhaust or service area? If so, please identify the rooms.",
+   "kind": "unclear",
+   "trade": "general / safety",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 103,
+     "quote": "If entry to a laboratory is required as part of the work of the Contractor, a safety orientation shall be provided to all his employees",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Erosion and sediment control drawings referenced but not included",
+   "detail": "Section 01 52 00 requires temporary erosion and sediment control measures 'according to ... sediment and erosion control drawings'. No such drawings are in the package, so the scope and extent of the erosion control cannot be priced.",
+   "question": "Please issue the sediment and erosion control drawings referenced in Section 01 52 00, or confirm that no erosion control drawing exists and that the contractor must propose measures.",
+   "kind": "missing",
+   "trade": "general / site works",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 117,
+     "quote": "sediment and erosion control drawings",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 4,
+   "title": "Membrane manufacturer's representative: who pays for site visits",
+   "detail": "Section 07 52 00 requires the membrane manufacturer to send a representative at the start of roofing, and requires the contractor to engage the manufacturer's technical representative as required. The cost and number of visits are not stated.",
+   "question": "Please confirm whether the membrane manufacturer's representative visits and inspections are paid by the roofing contractor, and how many site visits are expected.",
+   "kind": "unclear",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 190,
+     "quote": "Contractor shall engage membrane manufacturer’s technical representative as required to provide technical guidance for and inspection of membrane application.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 5,
+   "title": "Which roof services must stay live during work is not identified",
+   "detail": "Section 07 52 00 says services are to stay operational unless NRC authorizes otherwise, and makes the contractor responsible for temporary disconnection and extension. No drawing or schedule shows which drains, vents, power, gas or controls serve the roof and must stay live.",
+   "question": "Please list the services that must stay operational during each roof area's work (drains, vents, power, gas, controls, communications) and mark them on the plan.",
+   "kind": "missing",
+   "trade": "general / mechanical / electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 195,
+     "quote": "Services are to be left operational unless otherwise authorized by the NRC Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 5,
+   "title": "Shutdown durations and maximum outage not stated",
+   "detail": "Section 01 11 00 requires NRC approval of a schedule for any shutdown or closure of active service, with a 72 hour notice. No maximum outage duration, number of permitted shutdowns, or time-of-day limits are stated for any service.",
+   "question": "For each service that may be shut down, what is the maximum outage duration and how many shutdowns are allowed, and what times of day are permitted?",
+   "kind": "missing",
+   "trade": "general / mechanical / plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 83,
+     "quote": "Submit schedule for approval by Departmental Representative for any shut-down or closure of active service or facility including power and communications services.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 5,
+   "title": "Condition of existing rooftop equipment and drains: no record before work",
+   "detail": "Section 07 52 00 requires the contractor to inspect affected rooftop equipment, curbs, drains and services, and record damage before work. The package contains no condition survey, so the contractor cannot tell which existing faults are pre-existing.",
+   "question": "Will NRC provide a condition record (photos or survey) for the existing rooftop equipment, curbs, drains and services before roofing begins, or will the contractor's own pre-work record be accepted?",
+   "kind": "missing",
+   "trade": "general / roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 195,
+     "quote": "Inspect equipment affected by the work, including but not limited to rooftop equipment, curbs, existing drains and plumbing, mechanical, electrical and lightning protection services, to ensure they are in good repair and working order. Record any damage and advise the NRC Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 5,
+   "title": "Deck repair cost: NRC pays for delays but contractor pays for repairs",
+   "detail": "Section 07 52 00 says that if the deck is found unsound, NRC pays the delay cost of investigation. The same section says the contractor pays all repairs and costs to rectify defective work, and does not say who pays for deck repair itself.",
+   "question": "If an unsound deck is found after tear-off, who pays for the structural or deck repair itself, and is that repair in this contract or handled by NRC?",
+   "kind": "conflict",
+   "trade": "roofing / structural",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 192,
+     "quote": "The cost of any delays due to postponement of work that results from investigating the site problem or obtaining a ruling will be at the NRC Departmental Representative’s expense.",
+     "state": "other page"
+    },
+    {
+     "file": 2,
+     "page": 192,
+     "quote": "The Contractor will be responsible for all repairs, costs and pay all cost and fees required to rectify damage or defective work.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 5,
+   "title": "Sheathing replacement priced by unit rates that are not in the bid form",
+   "detail": "Section 07 52 16 says sheathing replacement is paid at unit rates and quantities quoted in the bid documents. The bid form is a single lump sum and no unit price table is included, so the unit rate and the estimated quantity are missing.",
+   "question": "Please provide the unit rate table and estimated quantity for sheathing and substrate replacement, or confirm that such work is paid as a change at cost.",
+   "kind": "missing",
+   "trade": "roofing / carpentry",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 219,
+     "quote": "Payment for sheathing replacement per unit rates and quantities quoted in Bid Documents",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 5,
+   "title": "Which removed or existing items NRC keeps is not listed",
+   "detail": "Section 02 42 00 lists salvaged items retained by the owner only as metal, packaging and cardboard, and asks the contractor to confirm other salvageable items before disposal. No existing equipment, ladders, drains or flashing is identified as retained.",
+   "question": "Please list every existing item that NRC wants retained or returned (equipment, flashing, drains, ladders, pavers, sleepers), so the contractor does not dispose of them.",
+   "kind": "missing",
+   "trade": "general / salvage",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 142,
+     "quote": "Items salvaged by Contractor and retained by Owner include, but are not limited to:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 5,
+   "title": "Landfill for roofing tear-off waste not named",
+   "detail": "Section 01 74 19 requires the contractor to name the landfill for trash in the waste plan, and also to report 90% diversion. No landfill is named, and the tear-off roofing (BUR, fibreboard, insulation) must be sorted and hauled.",
+   "question": "Which landfill and recycling facilities does NRC require or accept for the tear-off roofing, insulation and metal, and are any materials to be sent to a specific facility?",
+   "kind": "missing",
+   "trade": "general / waste",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 138,
+     "quote": "Landfill Options: The name of the landfill where trash will be disposed of;",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 5,
+   "title": "Storage location for reusable rooftop equipment not given",
+   "detail": "Section 07 52 00 says to remove equipment and flashing intended for reuse, store it in an approved location and reset it at project conclusion. No storage location is named and no reset list is given.",
+   "question": "Where should removed equipment and flashings for reuse be stored on site, and which items must be reset at the end of the project?",
+   "kind": "missing",
+   "trade": "general / roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 195,
+     "quote": "Store in approved location and reset at project conclusion unless specified or shown to be removed.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 5,
+   "title": "Rooftop unit and condenser lifting: rigging and crane not shown",
+   "detail": "Section 07 52 00 requires disconnection, extension, modification and reconnection of mechanical equipment, and the plans mark an RTU, a suspended condenser and bell exhausts for remove and reinstate. No rigging, crane or lift method is shown or assigned.",
+   "question": "Who lifts and rigs the rooftop unit, suspended condenser and bell exhausts for removal and reinstatement, and is a crane or lift allowed on site?",
+   "kind": "missing",
+   "trade": "mechanical / rigging",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 203,
+     "quote": "Perform disconnection, extension, modification, and reconnection of mechanical equipment in accordance with drawings provided.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 5,
+   "title": "Roofing contractor membership in OIRCA or CRCA: required or not",
+   "detail": "Section 07 52 00 requires the installer to be a member of OIRCA and/or CRCA in good standing. The bid does not say whether proof of membership must be submitted with the bid or after award.",
+   "question": "Must proof of OIRCA or CRCA membership be submitted with the bid, or only after award?",
+   "kind": "unclear",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 190,
+     "quote": "Installer to be members of Ontario Industrial Roofing Contractors Association (OIRCA) and/or Canadian Roofing Contractors' Association (CRCA) in good standing.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 5,
+   "title": "Ladder manufacturer experience and warranty requirements not stated as to proof",
+   "detail": "Section 05 51 00.23 limits ladder supply to manufacturers with ten years experience and asks for five similar installations in the last five years if requested. The bid does not say whether these references must be submitted with the bid.",
+   "question": "Must the ladder manufacturer's ten-year experience and five-installation references be submitted with the bid, or only if requested?",
+   "kind": "unclear",
+   "trade": "fibreglass access",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 167,
+     "quote": "All items to be provided under this Section shall be furnished only by manufacturers having a minimum of ten (10) years’ experience",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 5,
+   "title": "Membrane manufacturer choice: contractor selects, or NRC?",
+   "detail": "Section 07 52 00 lists four acceptable membrane manufacturers and requires one manufacturer for all components. It does not say whether the bidder may choose or whether NRC approves the choice before bid.",
+   "question": "May the bidder select the membrane manufacturer from the listed four, or must the manufacturer be approved by NRC before bid closing?",
+   "kind": "unclear",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 197,
+     "quote": "Acceptable membrane manufacturers:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 5,
+   "title": "Penthouse walls: in or out of roof scope",
+   "detail": "The hazardous materials survey covers a penthouse exterior wall on the building M20 roof, with EIFS stucco over drywall next to the access ladder. The roof plans do not show the penthouse walls or say whether they are in scope.",
+   "question": "Are the penthouse exterior walls (and the EIFS and drywall layers beside the access ladder) in this contract, or are they excluded from the roof work?",
+   "kind": "unclear",
+   "trade": "general / envelope",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 253,
+     "quote": "Building M20 Roof, Penthouse Exterior Wall, East Elevation, adjacent to Access Ladder (Under Blue Foam Layer)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 5,
+   "title": "Interior furniture and equipment moving: who moves it",
+   "detail": "Section 22 05 11 makes the plumbing subtrade responsible for removing and reinstating furniture, plants and interior equipment, excluding computers, monitors and copiers. No room list shows which furniture or equipment is affected.",
+   "question": "Please identify the rooms below the drain work where furniture or equipment must be moved, and confirm whether NRC or the plumbing subtrade moves computers and monitors.",
+   "kind": "missing",
+   "trade": "plumbing / general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 234,
+     "quote": "Unless indicated otherwise, the plumbing sub-trade shall be responsible for the removal and reinstatement of furniture, plants and interior equipment, excluding computers, monitors, copiers and the like.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 5,
+   "title": "Interior equipment NRC will disconnect is not listed",
+   "detail": "Section 07 52 00 says NRC disconnects at the interior the mechanical items marked for removal by the contractor. No list of those items is provided, so the timing and extent of NRC's disconnection cannot be planned.",
+   "question": "Please list the mechanical items NRC will disconnect at the interior before the contractor removes them, and the date each disconnection will be made.",
+   "kind": "missing",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 203,
+     "quote": "NRC Departmental Representative is responsible for disconnection (at interior) of those mechanical items indicated for removal by Contractor.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 5,
+   "title": "Dumpster and bin locations: to be agreed with NRC, none shown",
+   "detail": "Section 01 15 00 requires the contractor to consult NRC on a safe location for any waste container and for chute arrangements before containers are brought on site. No container location is shown on any plan.",
+   "question": "Please identify the acceptable dumpster and waste bin locations, and whether a chute or hoist from the roof to the containers may be used.",
+   "kind": "missing",
+   "trade": "general / waste",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 90,
+     "quote": "Consult with the Departmental Representative to determine an acceptable safe location for any containers",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 5,
+   "title": "Approved operating areas on site not shown",
+   "detail": "Section 01 52 00 restricts site operations to areas approved by NRC, and requires access and haul roads to be approved. No plan shows the approved areas for staging, parking, storage or routes to the roof.",
+   "question": "Please mark the approved operating, staging and parking areas on the site plan, and the routes to the building roof.",
+   "kind": "missing",
+   "trade": "general / site logistics",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 115,
+     "quote": "Restrict operations on the site to the areas approved by the Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "turn": 5,
+   "title": "Torch application: certified applicators, but no list or certificate requirement",
+   "detail": "Section 07 52 00 says only certified applicators may use torch equipment. The package does not say how certification is shown, whether a list of applicators is needed, or whether a certified applicator must be on each roof.",
+   "question": "What proof of torch applicator certification is required, and must a certified applicator be on the roof at all times when torches are in use?",
+   "kind": "unclear",
+   "trade": "roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 190,
+     "quote": "Only certified applicators are permitted to use torch welding equipment.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "turn": 5,
+   "title": "Owner occupancy during roofing: noise, odour and access limits",
+   "detail": "Section 01 11 00 says the owner occupies the premises for the whole construction period. Torch work, kettles and tear-off will create noise, odour and dust, and the package gives no limits on noisy or odorous work near occupied areas.",
+   "question": "Are there limits on noisy, odorous or dusty roof operations (for example torch work, kettle operation or tear-off) near occupied areas, and which areas must be kept clear?",
+   "kind": "unclear",
+   "trade": "general / roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 83,
+     "quote": "Owner will occupy premises during entire construction period for execution of normal operations.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "turn": 5,
+   "title": "Existing drains and plumbing to keep or discard not identified",
+   "detail": "Section 22 05 11 says to remove and discard all existing drains and plumbing not designated for reuse, and to notify NRC of any hazardous material found. No drawing or schedule shows which existing drains or piping are designated for reuse.",
+   "question": "Please identify which existing drains and plumbing are designated for reuse, and which are to be discarded, so that the disposal and any reuse can be planned.",
+   "kind": "missing",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 234,
+     "quote": "Remove and discard all existing drains and plumbing not designated for re-use.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "turn": 5,
+   "title": "Traffic over non-contract roofs and areas not stated",
+   "detail": "Section 07 52 00 requires plywood runways over completed work and over areas not in contract to move material and traffic. The grey non-contract roof areas are shown, but it is not stated whether crossing them is allowed or what route to use.",
+   "question": "Are the areas marked as not in contract open for crossing to reach the work, and if so, which routes and protection are required?",
+   "kind": "unclear",
+   "trade": "roofing / access",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 191,
+     "quote": "Place plywood runways over completed work and over areas not in contract, as required, to enable movement of material and other traffic.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "turn": 5,
+   "title": "Asbestos waste disposal arrangements: who submits and who pays",
+   "detail": "Section 02 82 00.02 requires proof of suitable disposal arrangements for asbestos-containing waste, transport permits and proof of disposal. It does not say whether the contractor or NRC arranges the licensed disposal site and pays the disposal fees.",
+   "question": "Who arranges and pays for the disposal of asbestos-containing waste, including transport permits and the licensed disposal site?",
+   "kind": "unclear",
+   "trade": "hazmat abatement",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 155,
+     "quote": "Submit proof satisfactory to the Departmental Representative that suitable arrangements have been made to dispose of asbestos-containing waste in accordance with requirements of authority having jurisdiction.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "turn": 5,
+   "title": "Temporary weathertightness and interior rain protection responsibility",
+   "detail": "Section 07 52 00 says to stop work and make the roof watertight before inclement weather, and the carpentry section requires temporary protection of wood blocking. It does not say who pays for and installs temporary weather protection of openings, or who is responsible for interior damage from rain.",
+   "question": "Who provides and pays for temporary weather protection of openings and curbs overnight, and who is responsible for interior water damage if a roof leaks during the work?",
+   "kind": "unclear",
+   "trade": "roofing / general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 192,
+     "quote": "Stop work and make watertight before the onset of inclement weather or when such weather appears imminent.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "turn": 5,
+   "title": "Extent of site fencing and lockable enclosure not defined",
+   "detail": "Section 01 57 00 requires temporary site enclosure fencing with lockable gates, enclosing either the entire project site or 'a portion sufficient to accommodate construction activities'. The extent is not defined on any plan.",
+   "question": "Please define the extent of the site fencing and lockable enclosure, or mark the fenced area on the site plan.",
+   "kind": "missing",
+   "trade": "general / temporary works",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 123,
+     "quote": "Extent of Fencing: To enclose entire Project site or a portion sufficient to accommodate construction activities.",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}
