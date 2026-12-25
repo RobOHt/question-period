@@ -1,0 +1,170 @@
+"""The command line.
+
+qp review package/ -o list.json          read a tender package and list what to ask
+qp key addenda/ --title "..." -o key.json    copy the bidders' questions out of the addenda and label them
+qp grade key.json findings.csv           see how many of them a list raised, and how far down
+"""
+
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import sys
+from pathlib import Path
+
+from .key import extract, label, sources
+from .match import match
+from .order import expected_at_random, reached, share_within
+from .package import read
+from .review import review
+
+MODEL = "claude-sonnet-5-6"
+TITLES = ("title", "name", "issue", "finding", "summary", "subject")
+DETAILS = ("detail", "details", "description", "body", "text")
+ASKS = ("question", "rfi", "suggested question")
+
+
+def read_list(path: Path) -> list[dict]:
+    """A list from this tool, or a CSV from any other, best item first."""
+    if path.suffix.lower() == ".json":
+        data = json.loads(path.read_text())
+        rows = data["items"] if isinstance(data, dict) else data
+        return [{**row, "id": n} for n, row in enumerate(rows, 1)]
+    with path.open(newline="", encoding="utf-8-sig") as file:
+        rows = [
+            {(k or "").strip().lower(): (v or "").strip() for k, v in row.items()}
+            for row in csv.DictReader(file)
+        ]
+
+    def pick(row: dict, names: tuple[str, ...]) -> str:
+        return next((row[n] for n in names if row.get(n)), "")
+
+    items = [
+        {"id": n, "title": pick(r, TITLES), "detail": pick(r, DETAILS), "question": pick(r, ASKS)}
+        for n, r in enumerate(rows, 1)
+    ]
+    if not items or not any(i["title"] or i["detail"] or i["question"] for i in items):
+        raise SystemExit(f"{path} needs a column called title, detail or question")
+    return items
+
+
+def read_key(path: Path) -> list[dict]:
+    """A key from this tool, or a CSV with the columns question and answer, such as the RFI log of a closed job."""
+    if path.suffix.lower() == ".json":
+        rows = json.loads(path.read_text())
+        return [q for q in rows if q.get("about", "gap") == "gap"]
+    with path.open(newline="", encoding="utf-8-sig") as file:
+        rows = [
+            {(k or "").strip().lower(): (v or "").strip() for k, v in row.items()}
+            for row in csv.DictReader(file)
+        ]
+    asked = [
+        {"id": n, "question": r["question"], "answer": r.get("answer", "")}
+        for n, r in enumerate(rows, 1)
+        if r.get("question")
+    ]
+    if not asked:
+        raise SystemExit(f"{path} needs a column called question")
+    return asked
+
+
+def grade(questions: list[dict], items: list[dict], *, model: str) -> dict:
+    found, cost = match(questions, items, model=model)
+    matching = [found[q["id"]]["items"] for q in questions]
+    places = reached([i["id"] for i in items], matching)
+    return {
+        "questions": len(questions),
+        "items": len(items),
+        "raised": sum(bool(m) for m in matching),
+        "within": {
+            k: {
+                "list": share_within(places, k),
+                "random": sum(expected_at_random(len(items), len(m), k) for m in matching) / len(matching),
+            }
+            for k in (10, 20, 40)
+            if k < len(items)
+        },
+        "rows": [{**q, "place": p, "items": m} for q, p, m in zip(questions, places, matching, strict=True)],
+        "cost_usd": cost,
+    }
+
+
+def show(result: dict, items: list[dict]) -> str:
+    title = {i["id"]: i["title"] or i["question"] or i["detail"] for i in items}
+    lines = [
+        f"{result['raised']} of {result['questions']} questions are on the list of {result['items']} items.",
+        *(
+            f"  first {k:>2} items  {v['list']:4.0%}   in random order {v['random']:4.0%}"
+            for k, v in result["within"].items()
+        ),
+        "",
+    ]
+    for row in result["rows"]:
+        asked = " ".join(row["question"].split())
+        lines.append(f"{'#' + str(row['place']) if row['place'] else 'missed':>6}  {asked[:100]}")
+        if row["items"]:
+            lines.append(f"        {title[min(row['items'], key=lambda i: i)][:100]}")
+    return "\n".join(lines)
+
+
+def save(path: Path | None, value) -> None:
+    words = json.dumps(value, indent=1, ensure_ascii=False) + "\n"
+    if path:
+        path.write_text(words)
+        print(f"wrote {path}", file=sys.stderr)
+    else:
+        print(words)
+
+
+def main(argv: list[str] | None = None) -> None:
+    parser = argparse.ArgumentParser(
+        prog="qp", description=__doc__, formatter_class=argparse.RawTextHelpFormatter
+    )
+    parser.add_argument("--model", default=MODEL)
+    todo = parser.add_subparsers(dest="todo", required=True)
+    one = todo.add_parser("review", help="read a tender package and list what to ask")
+    one.add_argument("folder", type=Path)
+    one.add_argument("-o", "--out", type=Path)
+    one = todo.add_parser("key", help="copy the bidders' questions out of the addenda and label them")
+    one.add_argument("folder", type=Path)
+    one.add_argument("--title", default="")
+    one.add_argument("-o", "--out", type=Path)
+    one = todo.add_parser("grade", help="see how many questions a list raised, and how far down")
+    one.add_argument("key", type=Path)
+    one.add_argument("list", type=Path)
+    one.add_argument("-o", "--out", type=Path)
+    args = parser.parse_args(argv)
+
+    if args.todo == "review":
+        package = read(args.folder)
+        if not package.pages:
+            raise SystemExit(f"no readable PDF below {args.folder}")
+        print(
+            f"{len(package.files)} files, {len(package.sheets)} sheets, {len(package.text_pages)} pages",
+            file=sys.stderr,
+        )
+        items, turns = review(package, model=args.model, pictures=args.folder / ".pictures", effort="medium")
+        print(f"{len(items)} points, ${sum(t.cost_usd for t in turns):.2f} at list price", file=sys.stderr)
+        save(args.out, {"model": args.model, "files": package.files, "items": items})
+    elif args.todo == "key":
+        later = sources(args.folder)
+        if not later:
+            raise SystemExit(f"no questions found below {args.folder}")
+        questions, _ = extract(later, model=args.model)
+        labels, _ = label(args.title or args.folder.name, questions, model=args.model)
+        for q, mark in zip(questions, labels, strict=True):
+            q.update(about=mark["about"], kind=mark["kind"], gap=mark["gap"])
+        gaps = sum(q["about"] == "gap" for q in questions)
+        print(f"{len(questions)} questions, {gaps} about gaps in the documents", file=sys.stderr)
+        save(args.out, questions)
+    else:
+        questions, items = read_key(args.key), read_list(args.list)
+        result = grade(questions, items, model=args.model)
+        print(show(result, items))
+        if args.out:
+            save(args.out, result)
+
+
+if __name__ == "__main__":
+    main()

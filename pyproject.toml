@@ -1,0 +1,27 @@
+[project]
+name = "question-period"
+version = "0.1.0"
+description = "Grades an AI drawing and spec review against the questions bidders really asked"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = [
+  "pypdfium2>=5",
+  "pillow>=11",
+]
+
+[project.scripts]
+qp = "qp.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["qp"]
+
+[tool.ruff]
+line-length = 110

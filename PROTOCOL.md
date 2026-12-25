@@ -1,0 +1,53 @@
+# Protocol
+
+Written on December 25, 2026, before any model had seen the 28 tenders. Changes after that date are listed at the end.
+
+## Questions
+
+1. Of the questions that bidders asked about gaps in the documents, how many does a model raise when it reads the package as it was first issued?
+2. How many of them does a list raise that was written from the notice alone, without opening a document?
+3. When the list is sorted by severity, by who pays, by dollars, or by the chance that a bidder asks, how soon does each order reach what bidders asked?
+
+## Sample
+
+Construction notices on CanadaBuys that were published and closed in 2026 and not cancelled, without defence, police, border and prison work. From these, every tender with
+
+- eight or more questions from bidders that the owner answered in public
+- 3 to 50 drawing sheets, counting pages with a long side of 16.5 inches or more
+- 60 to 450 other pages
+
+in the English files of the first day. That gives 16 building tenders with 337 questions and 12 civil tenders with 414. The building tenders are the first round and the civil tenders the second. The questions were counted before this rule was set, and nothing else about the answers was looked at. Three other tenders were used to write the prompts.
+
+## Answer key
+
+A model copies the questions and answers out of the addenda, and code checks that the wording stands in the files. Two models label each question on their own as a gap in the documents, as settled by the documents, as something that a later addendum brought in, or as something else. Where they differ, a third pass by Claude Opus 5.6 with the documents open decides. Only gaps count.
+
+## Lists
+
+- **Read.** Claude Sonnet 5.6 gets the whole package, pages as text and drawing sheets as pictures, and lists points in five turns. Medium effort, one run.
+- **Read, small model.** The same with Claude Haiku 5.5.
+- **Not read.** Claude Sonnet 5.6 gets the title and the text of the notice and writes 60 points from experience.
+
+## Matching
+
+A judge (Claude Sonnet 5.6) gets the questions and one list in shuffled order and says which items raise the same point as each question. It does this twice with different orders. A further pass by Claude Opus 5.6 reads every match and strikes out those that do not hold.
+
+All labels and matches are made by models. No estimator has checked them.
+
+## Orders
+
+Each item is scored in separate calls that see only the text of the items, in shuffled order, three times each. The mean counts.
+
+- **Severity**, how bad the defect is as a defect in the documents
+- **Who pays**, the four buckets of Provision's post of October 13, 2026, and dollars within a bucket
+- **Dollars** alone
+- **Chance** that a bidder asks
+- **As written**, the order in which the model listed them
+
+## What will be reported
+
+For each order the share of the found gap questions that come up within the first 10, 20 and 40 items, against the exact value for a random order. An interval for each difference comes from resampling tenders. I will call one order better than another only if that interval leaves out zero in the first round and the difference has the same sign in the second.
+
+## Changes
+
+None so far.
