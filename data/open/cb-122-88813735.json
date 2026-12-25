@@ -1,0 +1,404 @@
+[
+ {
+  "list": "blind",
+  "item": 2,
+  "question": "Exactly which high voltage items are to be replaced (main switchgear, unit substations, transformers, load break switches, breakers, HV cables, terminations), with tag numbers for each?",
+  "state": "open",
+  "why": "Scope says only \"high voltage electrical upgrades\". Table 1 lists existing 600 V breakers, but nothing states which tagged items are replaced or retained.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 29,
+    "quote": "Work under this contract covers the high voltage electrical upgrades in the Council's Building",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 62,
+    "quote": "Table 1 Breaker Datasheet",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 14,
+  "question": "Do all breakers, including mains and the tie, require these accessories? Please give the control voltage and source, what initiates the shunt trips, the undervoltage delay, and where the switches and lights mount.",
+  "state": "open",
+  "why": "Accessories are listed, but control voltage, source, shunt trip initiation, undervoltage delay and mounting locations are not given anywhere.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 60,
+    "quote": "Undervoltage tripping device with time delay.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 16,
+  "question": "Who determines, programs and tests the protective relay settings, and who is responsible for their engineering sign-off?",
+  "state": "answered",
+  "why": "Contractor submits engineer-stamped coordination curves; the manufacturer's factory-trained technician does setting adjustments, functional testing and commissioning.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 61,
+    "quote": "Functional testing, commissioning and setting adjustments shall be carried out by a factory-trained",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 58,
+    "quote": "Submit drawings stamped and signed by professional engineer registered or licensed in",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 58,
+    "quote": "Time-current phase protection co-ordination characteristic curves for breakers.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 9,
+  "question": "What are the contract start date, substantial completion date and any interim milestones or blackout periods, and are liquidated damages applied?",
+  "state": "answered",
+  "why": "Completion is 16 weeks from notice of acceptance. GC37 charges actual delay costs, not a fixed liquidated sum. No milestones are stated.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 29,
+    "quote": "Complete all work within 16 week(s) after receipt of notification of acceptance of tender.",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 85,
+    "quote": "If the Contractor does not complete the work by the day fixed for its completion by the Articles of Agreement but completes it thereafter, the Contractor shall pay Her Majesty an amount equal to the aggregate of",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 24,
+  "question": "Which breakers need a neutral current sensor, is one existing at each location, and is ground fault protection to be enabled and coordinated on all breakers?",
+  "state": "open",
+  "why": "Spec requires at least three sensors and adjustable ground fault elements, but never addresses neutral sensors, existing ones, or where ground fault is enabled.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 59,
+    "quote": "consisting of at least three current sensors and a microprocessor-based trip device.",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 59,
+    "quote": "Programmable ground fault current pick-up setting",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 49,
+  "question": "What are the normal working hours, and what restrictions apply on noise, dust, vibration and access while the building remains occupied?",
+  "state": "answered",
+  "why": "Section 01 10 00 gives the hours, off-hours permission, dust barriers, closed doors for noise, percussion tool permission and access approval.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 32,
+    "quote": "Normal working hours on the NRC property are from 8:00 a.m. until 4:30 p.m., Monday to",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 35,
+    "quote": "Erect dust barriers to prevent dust and debris from spreading through the building.",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 36,
+    "quote": "Ensure that all doors, windows, etc., that could allow transfer of dust, noise, fumes, etc., to",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 38,
+    "quote": "Do not use any kind of impact or percussion tool without first obtaining permission from the",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 19,
+  "question": "How will repairs to defects found in retained equipment or cables during testing be paid for, by change order or from a stated allowance?",
+  "state": "open",
+  "why": "No allowance is stated, and nothing says who pays for pre-existing defects. The conductor replacement clause does not separate existing from new.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 56,
+    "quote": "Replace conductors if the reading does not meet the Minimum Insulation Ratings required by",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 33,
+  "question": "Is testing limited to equipment and circuits disturbed by this contract? What insulation test voltage applies to the 600 V equipment?",
+  "state": "open",
+  "why": "Test limits for existing circuits are not defined, and the megger voltage is given only for equipment up to 350 V, not 600 V.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 56,
+    "quote": "Megger circuits, feeders and equipment up to 350 V with a 500 V instrument.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 33,
+  "question": "What amount and form of bid security is required, and is an electronic verifiable bond accepted with the emailed tender?",
+  "state": "answered",
+  "why": "Article 5 sets 10% of the first $250,000 plus 5% of the excess, maximum $250,000, and accepts an e-bond.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 14,
+    "quote": "Regardless of the Bid Security submitted, it should never be more than $250,000 maximum,",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 14,
+    "quote": "calculated at 10% of the first $250,000 of the tendered price, plus 5% of any amount in excess of",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 14,
+    "quote": "Bid Security in the form of a bid bond or e-bond shall accompany each tender.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 11,
+  "question": "Will NRC or the designer provide the trip settings and study data? If not, confirm whether the contractor must carry a full short-circuit, coordination and arc flash study with new labels, and provide the existing model and device data.",
+  "state": "open",
+  "why": "Only coordination curves are requested. No settings, study data, arc flash study or label requirement is stated, nor who supplies them.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 58,
+    "quote": "Time-current phase protection co-ordination characteristic curves for breakers.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 29,
+  "question": "Where are the ARMS switches and pilot lights to be mounted, and are door modifications or new doors, with any recertification of the switchgear, part of the work?",
+  "state": "open",
+  "why": "Switches must be local and usable without opening the door, but mounting location, door modifications and switchgear recertification are not addressed.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 60,
+    "quote": "Breakers shall include a separate, local, lockable ARMS activation selector switch and pilot light",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 45,
+  "question": "Is the existing metering to remain untouched, be disconnected and reconnected, or be replaced? Do the new trip units need to provide metering or communicate readings?",
+  "state": "open",
+  "why": "Drawings show metering and the shop drawing list names meter bases, but no document says whether metering is retained, reconnected or replaced.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 53,
+    "quote": "Meter Bases",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 1,
+    "quote": "METERING CUBICLE C/W P.T.'S, C.T.'S AND METER",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 6,
+  "question": "Which laboratory, research tank, refrigeration, IT, life safety and security loads must remain energized throughout, and for how long can each tolerate interruption?",
+  "state": "open",
+  "why": "Documents ask only for minimal disruption and notice. No critical loads or tolerable interruption times are listed.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 35,
+    "quote": "Co-operate with NRC staff in order to keep disruption of normal research work to an absolute",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 7,
+  "question": "Please confirm the sensor and trip setting required for CB16.",
+  "state": "open",
+  "why": "Drawing shows CB16 at 150A while Table 1 lists a 400 A sensor. Table 1 omits the trip rating the spec refers to.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 1,
+    "quote": "CB16 150A",
+    "state": "picture only"
+   },
+   {
+    "file": 2,
+    "page": 62,
+    "quote": "CB 16 US1B Westinghouse DS 206 30 Drawout 800 400 27.6",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 59,
+    "quote": "Existing trip rating: Ref. Table 1.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 40,
+  "question": "Are protective enclosures over entrances required? If so, at which entrances and of what size?",
+  "state": "answered",
+  "why": "Yes, they are required over building entrances and exits. Sizes are not given, only that they be structurally sound against weather and debris.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 36,
+    "quote": "Provide temporary protective enclosures over building entrances and exits to protect",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 9,
+  "question": "When may each unit substation be de-energized, for how long, and must outages be on evenings or weekends? Is temporary or standby power for any loads part of this contract, and if so for which loads and ratings?",
+  "state": "open",
+  "why": "Only notice and schedule approval are specified. Outage windows, durations and temporary supply for building loads are not stated; notice periods also differ.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 38,
+    "quote": "Submit a schedule to and obtain approval from the Departmental Representative for any shut-down or closure of active service or facility; allow minimum 72 hours notice.",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 57,
+    "quote": "Provide 48-hour notice in writing to Departmental Representative prior to any power disruptions for",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 15,
+  "question": "Are the short circuit, protective device coordination and arc flash studies part of this contract, and will NRC provide existing studies, utility fault data and downstream device settings?",
+  "state": "open",
+  "why": "Table 1 gives fault levels and curves are required, but study scope, arc flash, utility data and downstream settings are not addressed.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 58,
+    "quote": "Time-current phase protection co-ordination characteristic curves for breakers.",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 59,
+    "quote": "Available short-circuit amps: Ref. Table 1 : kA, RMS symmetrical",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 46,
+  "question": "Please confirm CB1, CB50 and CB75 operate at 277-480 V, and give the required undervoltage sensing and accessory voltages for them.",
+  "state": "answered",
+  "why": "E01 shows all three breakers downstream of 277-480V secondaries: CB1 from T18, CB50 and CB75 from T19. Accessory voltages are not given.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 1,
+    "quote": "T18 1500 KVA 600V 277-480V",
+    "state": "picture only"
+   },
+   {
+    "file": 1,
+    "page": 1,
+    "quote": "T19 1500 KVA 347-600V 277-480V",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 13,
+  "question": "Are Newfoundland Power charges for disconnect, reconnect, metering or service changes paid by NRC, or is a cash allowance to be carried?",
+  "state": "idle",
+  "why": "The building is fed from Memorial University's switchgear, not directly by Newfoundland Power, and no utility service change is in the documents.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 1,
+    "quote": "MUN SERVICE TO NRC BUILDING",
+    "state": "picture only"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 47,
+  "question": "Are changes to electrical room ventilation, cooling, heating or drainage required for the new equipment?",
+  "state": "idle",
+  "why": "The technical specification covers only common electrical work and air circuit breakers. No mechanical, ventilation or drainage work is in this job.",
+  "evidence": [
+   {
+    "file": 2,
+    "page": 27,
+    "quote": "26 28 16.01 Air Circuit Breakers",
+    "state": "found"
+   },
+   {
+    "file": 2,
+    "page": 52,
+    "quote": "This Section covers items common to Sections 26 28 16.01 Air Circuit Breakers.",
+    "state": "found"
+   }
+  ]
+ }
+]

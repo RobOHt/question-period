@@ -1,0 +1,2194 @@
+{
+ "model": "claude-sonnet-5-6",
+ "files": [
+  "ITT-CSC-2627-0505.pdf"
+ ],
+ "cost_usd": 1.9972,
+ "seconds": 326,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Argus cash allowance has no amount or defined coverage",
+   "detail": "Section 25 00 00 says Argus services are paid through a cash allowance, but no amount appears in the package or on the bid form. E100 assigns the new Argus system to the mechanical trade and has Argus remove the existing GrowWise system, without saying what the allowance covers.",
+   "question": "What is the Argus cash allowance amount, and is it to be included in the Total Bid Amount? State whether it covers Argus hardware, cabinet, sensors, wiring, installation, programming and removal of the existing GrowWise system, or only Argus services.",
+   "kind": "missing",
+   "trade": "controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 274,
+     "quote": "The Argus control system is to have their services paid for through a cash allowance,",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "NEW DIGITAL ARGUS SYSTEM CONTROL SYSTEM FOR CHAMBER 20 TO BE PROVIDED BY THE MECHANICAL TRADE.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "ARGUS REPRESENTATIVES TO DISCONNECT AND REMOVE THE EXISTING GROWWISE SYSTEM.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Evaporator and condensing unit scheduled at different suction temperatures",
+   "detail": "M300 schedules ECU-1 at -29°C (-20°F) SST and WCC-1, which serves it, at -3.9°C (25°F). Both are shown at about 6.1 kW, so the equipment cannot be selected as scheduled.",
+   "question": "What are the design room temperature, saturated suction temperature and capacity for ECU-1 and WCC-1? Confirm or revise both model selections.",
+   "kind": "conflict",
+   "trade": "refrigeration",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 187,
+     "quote": "-29 (-20)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 187,
+     "quote": "-3.9 (25)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Evaporator specification describes fan coil units, not a refrigeration evaporator",
+   "detail": "Section 23 82 20 specifies hydronic-style fan coil units with centrifugal 3-speed fans, piping coil valves and fan coil manufacturers. M300 schedules a Heatcraft-Bohn SME174 R404A evaporator with EC fans, and that manufacturer is not listed.",
+   "question": "Please reissue Section 23 82 20 for the DX refrigeration evaporator, or confirm that the M300 schedule governs and the fan coil requirements do not apply.",
+   "kind": "conflict",
+   "trade": "refrigeration",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 270,
+     "quote": "SPECNOTE: THIS SECTION SPECIFIES JOHNSON CONTROLS \"ENVIRO-TECH\" HORIZONTAL",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 187,
+     "quote": "HEATCRAFT - BOHN",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "ECU-1 electric defrost and full electrical load not shown",
+   "detail": "WCC-1 is noted as serving an electric defrost evaporator, but neither schedule gives a defrost heater load. M300 lists four EC fan motors at 2.0 A each, while E100 carries only 2 A on a 15 A, #12 circuit for ECU-1.",
+   "question": "Does ECU-1 have electric defrost? Give its heater load, total MCA and breaker and feeder size, and state who supplies and wires the defrost controls.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 187,
+     "quote": "TO BE SERVE LOW PROFILE ELECTRIC DEFROST EVAPORATOR",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 187,
+     "quote": "FANS EC MOTORS (EA)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "EVAPORATOR COOLING UNIT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Is a full building lighting control system required?",
+   "detail": "Section 26 09 24 requires a complete centralized addressable system with relay panels, system controller and cellular remote access, in addition to GrowWise. E100 shows only two room controllers and a multizone switch in the Argus cabinet.",
+   "question": "Is the centralized low-voltage lighting control system of Section 26 09 24 (relay panels, system controller, sensors, remote access) required for this project? Or is the scope only GrowWise plus the two room controllers and switch on E100?",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 140,
+     "quote": "Provide a complete centralized and addressable low-voltage control system Designed",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "PROVIDE 2 LIGHTING ROOM CONTROLLERS (POWERPACKS) AND A MULTIZONE SWITCH IN THE NEW ARGUS CONTROLLER CABINET",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Two 20 A room controllers appear too small for the lighting load",
+   "detail": "The fixture schedule totals about 7,500 W (40 at 87 W and 76 at 53 W), or about 36 A at 208 V single phase. The control detail shows only two 20 A controllers, and no lighting circuit quantity is given.",
+   "question": "Confirm the number and rating of lighting circuits and room controllers, and which fixtures are on the shelf zone and which on the wall zone.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "20A, 208V",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "87 WATT",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "53 WATT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Panel 809A schedule conflicts with ECU-1 and omits lighting changes",
+   "detail": "The panel schedule shows the evaporator on single-pole circuit 5, but the equipment schedule makes ECU-1 208 V with a 2-pole breaker. No loads or modifications are marked, although note 2 says changes are shown there, and the panel is listed in the Electrical Room while the note calls it the Room 20 panel.",
+   "question": "Please issue a revised panel schedule showing removed, reused and new breakers with poles and loads for ECU-1 and the lighting, and confirm where panel 809A is located.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "MODIFY EXISTING ROOM 20 DISTRIBUTION PANEL AS SHOWN ON THE PANEL SCHEDULE.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "EVAPORATOR COOLING UNIT",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "EX. PANEL 809A",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Existing pigtail receptacles shown as both 6-15R and 6-20R",
+   "detail": "Demolition note 4 keeps existing 6-15R pigtail receptacles for reuse. New note 6 says the existing ones are 20 A 6-20R and 6-20P, and note 8 adds a matching 6-20R.",
+   "question": "Are the existing pigtail receptacles 6-15R or 6-20R? If 6-15R, are they to be replaced, and how many receptacles and plugs are required?",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "EXISTING '6-15R' PIGTAIL RECEPTACLES",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "REUSE THE EXISTING 208V, 20A RATED 6-20R AND 6-20P PIG-TAIL RECEPTACLES",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Roll-in shelving supply, mounting and power not defined",
+   "detail": "E100 shows six roll-in shelving units carrying Type B fixtures, but nothing says who supplies the units. The fixture schedule calls all fixtures wall mounted, and only one new pigtail receptacle is noted.",
+   "question": "Who supplies the six roll-in shelving units, are they existing or new, and how are their fixtures to be mounted, powered and connected to GrowWise?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "ROLL-IN SHELVES",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "PROVIDE A NEW ADDITIONAL 6-20R PIGTAIL OUTLET MATCHING THE EXISTING",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Compressed air and vacuum turrets: new or reused existing?",
+   "detail": "M100 notes 2 and 4 say the existing turrets are disconnected, reused and wall mounted. The new domestic plan calls for new wall mounted turrets.",
+   "question": "Are the existing compressed air and vacuum turrets to be relocated, or are new turrets required? If new, give the product, quantity and location.",
+   "kind": "conflict",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 185,
+     "quote": "MOUNT EXISTING GAS TURRETS ON THE WALL IN THIS LOCATION.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 185,
+     "quote": "PROVIDE NEW WALL MOUNTED TURRETS FOR COMPRESSED AIR AND VACUUM AT 1200 AFF",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Is the sink in Insectory 021 also being removed?",
+   "detail": "On the sanitary demolition plan, Note 3 points to sinks in both 021 and 020. The new sanitary plan still draws the 021 sink, and the M300 demolition schematic covers only room 020.",
+   "question": "Confirm whether the bench sink in Insectory 021 is to be removed or to remain. If removed, define the capping, counter and making-good work in that room.",
+   "kind": "unclear",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 185,
+     "quote": "DISCONNECT AND REMOVE BENCH STYLE SINK. REMOVE SOLIDS INTERCEPTOR BELOW COUNTER",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 185,
+     "quote": "NOTE:3",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Process cooling water connection to new condensing unit not detailed",
+   "detail": "The M300 schematic shows process water supply and return with valves, but M200 shows no water piping or tie-in points. No pipe size, material, valve schedule or process water piping specification is given.",
+   "question": "Show the process cooling water tie-in points and pipe routing, and specify pipe size, material, insulation, valves (including any water regulating valve), and any shutdown, flushing or water treatment requirements.",
+   "kind": "missing",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 187,
+     "quote": "PROCESS COOLING WATER",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 186,
+     "quote": "DISCONNECT AND ISOLATE CONDENSING UNIT FROM PROCESS WATER COOLING SYSTEM.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "No architectural information for chamber ceiling, walls and making good",
+   "detail": "The work includes an evaporator in the chamber ceiling space, a sprinkler head extended to a dropped ceiling, removal of a counter and wall penetrations. No architectural drawing or finishes specification shows the ceiling or chamber panel construction or who restores it.",
+   "question": "Provide the chamber ceiling and wall construction, and state whether a ceiling is new, removed and reinstated, or existing. Who carries cutting, patching, sealing and finishes after demolition?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 187,
+     "quote": "INDOOR EVAPORATOR IN CEILING SPACE OF",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 185,
+     "quote": "EXTEND EXISTING SPRINKLER HEAD DOWN TO U/S OF DROPPED CEILING",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "New air grilles have no sizes, quantities or product",
+   "detail": "M200 calls for new supply/transfer air grilles at each end of the chamber and keeps an existing supply grille. No grille schedule or air distribution specification is included, and the demolition note is worded ambiguously about removal versus remaining.",
+   "question": "Give the size, quantity, type, material and airflow of the new grilles, confirm which existing grilles are removed, and state whether air balancing is required.",
+   "kind": "missing",
+   "trade": "HVAC",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 186,
+     "quote": "PROVIDE NEW SUPPLY/TRANSFER AIR GRILLES AT EACH END OF CHAMBER",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 186,
+     "quote": "REMOVE EXISTING SUPPLY",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Subcontractor listing shows \"Division 21 – Plumbing\"",
+   "detail": "Appendix 2 lists plumbing as Division 21, but the specifications put plumbing in Division 22 and include no Division 21 section. A wrong or incomplete listing disqualifies the bid.",
+   "question": "Should the Appendix 2 entry read Division 22 – Plumbing? Is a sprinkler (Division 21) subcontractor also to be listed for the sprinkler head work?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 53,
+     "quote": "Division 21 – Plumbing",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 188,
+     "quote": "DIVISION 22 PLUMBING",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "Failure to do so will result in the disqualification of its bid.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Electrical specifications refer to a cooling tower project",
+   "detail": "The summary of work describes a cooling tower upgrade, and many Division 26 sections are headed Cooling Tower Replacement. They also include items such as motor control centres and VFDs that the drawings do not show.",
+   "question": "Please reissue the electrical summary of work for the insectary retrofit and confirm which Division 26 sections apply, including whether 26 24 19 and 26 29 10 are deleted.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 63,
+     "quote": "for the upgrade of a cooling tower system",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 152,
+     "quote": "AAFC – LRDC COOLING TOWER REPLACEMENT – LONDON, ON",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Mechanical specifications impose Quebec licensing and codes on an Ontario site",
+   "detail": "Division 20 to 22 sections require a Quebec contractor licence, Quebec labour law and the Quebec Construction Code for work in London, Ontario.",
+   "question": "Confirm that the Quebec licensing, labour, safety and code requirements are deleted and replaced by the Ontario equivalents (OBC, TSSA, Ontario labour and safety rules).",
+   "kind": "conflict",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 192,
+     "quote": "Comply with the Act respecting labour relations, vocational training and workforce management in",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 200,
+     "quote": "latest edition of the Quebec Construction Code",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "1391 SANDFORD STREET",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Compressed air piping material conflicts and drawing M433 is missing",
+   "detail": "Section 22 15 00 requires aluminum or stainless compressed air piping and refers to drawing M433, which is not issued. The accessories section instead calls for galvanized steel or copper.",
+   "question": "Which material applies to compressed air piping? Issue drawing M433 or delete the reference and the regulator-filters that depend on it.",
+   "kind": "conflict",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 257,
+     "quote": "Compressed-air piping shall be aluminum.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 260,
+     "quote": "Copper: Type \"L\" hard drawn seamless copper to ASTM B88",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 256,
+     "quote": "drawing M433 – COMPRESSED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "No designated substances or hazardous materials report",
+   "detail": "The work demolishes existing fixtures, piping, a sink and interceptor and refrigeration equipment, but no designated substances survey is in the package. The specifications leave unknown hazardous waste to be reported when found.",
+   "question": "Please issue the designated substances survey for rooms 020 and 011 and the pipe routes, and state who carries abatement and disposal, including fluorescent lamps, ballasts and interceptor contents.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 233,
+     "quote": "may contain unidentified hazardous waste",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "DISCONNECT AND REMOVE EXISTING FLUORESCENT LIGHTING FIXTURES.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Argus communication run starts in Room 014, which is not shown",
+   "detail": "E100 requires a connection from the existing Argus controller in adjacent lab Room 014. No plan shows Room 014, and no cable type or route is given.",
+   "question": "Show the location of Room 014 and the existing Argus controller, and specify the cable type, route and which trade supplies, installs and terminates it.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "FROM THE EXISTING LOCAL ARGUS SYSTEM CONTROLLER IN THE ADJACENT LAB ROOM 014",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 281,
+     "quote": "All required communication wiring shall be provided by this Section.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Site visit optional in instructions but mandatory in mechanical specification",
+   "detail": "SI03 says attendance is not mandatory and leaves the meeting location as a blank placeholder. Section 20 00 00 says the contractor must visit the site before bidding.",
+   "question": "Is a site visit required to bid? State the meeting location, and whether another visit will be arranged for trades to see existing conditions.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "Attendance to this visit is NOT MANDATORY",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "Interested bidders are to meet at [location of",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 197,
+     "quote": "Before submitting their bid, the Contractor must visit the site",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 2,
+   "title": "No Argus sequence of operations or points list to price from",
+   "detail": "Section 25 00 00 requires all field devices, valves and actuators needed to meet the sequence of operations, but withholds the sequence as confidential. The condensing unit section refers to a drawing points list that is not on any drawing.",
+   "question": "Provide the points list and the list of sensors, valves, actuators and controlled equipment for Chamber 20 (including humidifier and defrost), or confirm that all of these are carried in the Argus allowance.",
+   "kind": "missing",
+   "trade": "controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 276,
+     "quote": "The sequence of operations is specific to the chamber and is considered",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 268,
+     "quote": "as per the drawing points list.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 2,
+   "title": "Modbus link to GrowWise is absent from the controls section",
+   "detail": "Section 26 09 24 requires GrowWise to integrate with Argus by Modbus TCP/IP and assigns coordination to the mechanical division. Section 25 00 00 does not mention Modbus or GrowWise.",
+   "question": "Who supplies, programs and commissions the Argus side of the Modbus TCP/IP interface, including any gateway or licence, and is it in the Argus allowance?",
+   "kind": "unclear",
+   "trade": "controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 144,
+     "quote": "The GrowWise system shall integrate with the Argus environmental control system",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 274,
+     "quote": "This section defines the controls requirements",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 2,
+   "title": "Fixture colour channels differ between schedule and control specification",
+   "detail": "E100 specifies Philips DRBWFR models, while the GrowWise recipe requirement lists deep red, blue, green and far red mixing. The W and green channels do not match.",
+   "question": "Confirm the required spectrum and colour channels for Types A and B, and the exact Philips ordering codes.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "PHILIPS GPL PM 300 DRBWFR SERIES OR APPROVED EQUAL",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 143,
+     "quote": "(deep red, blue, green and far red)",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 2,
+   "title": "Expansion valve, solenoid and refrigerant accessories not selected or shown",
+   "detail": "Section 23 23 00 describes both thermostatic and electronic expansion valves to be provided where shown or required. The M300 refrigeration schematic shows neither an expansion valve nor a liquid line solenoid, although the unit section ships a solenoid loose.",
+   "question": "State the expansion valve type and model for ECU-1, who supplies it and the solenoid, and whether Argus or the unit controls operate them.",
+   "kind": "missing",
+   "trade": "refrigeration",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 267,
+     "quote": "Provide expansion valves where shown and/or required",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 268,
+     "quote": "line solenoid valve w 115 volt coils (shipped loose)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Condensing unit specification contains air-cooled and outdoor requirements",
+   "detail": "WCC-1 is a water-cooled unit in a mechanical room, but the section asks for air cooled condenser submittals, low ambient control to -28°C and a weatherproof cabinet. It also requires low GWP compatibility while specifying R404A.",
+   "question": "Confirm which of these features apply to the indoor water-cooled unit, and confirm that R404A is the refrigerant to be priced.",
+   "kind": "conflict",
+   "trade": "refrigeration",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 268,
+     "quote": "cooled condensers, including control and accessories.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 268,
+     "quote": "control to maintain proper head pressure at ambient temperatures to -28°C (-20°F)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 268,
+     "quote": "Compatible with low GWP refrigerants",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Condensing unit disconnect assigned to both factory and Division 26",
+   "detail": "Section 23 62 15 requires a factory door interlock disconnect switch in the unit panel. E100 schedules a 30 A, 3-pole disconnect supplied, installed and wired by Division 26.",
+   "question": "Is the WCC-1 disconnect factory-mounted, supplied by Division 26, or both?",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 268,
+     "quote": "door interlock disconnect switch",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "SUPPLIED, INSTALLED AND WIRED",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Control power and low-voltage wiring: responsibility and method conflict",
+   "detail": "Section 25 00 00 provides all 120 V control power from Division 25, using dedicated circuits shown on drawings, and allows concealed low-voltage cable without conduit. Section 26 09 24 requires all wiring in conduit.",
+   "question": "Identify the dedicated circuits for Argus and GrowWise and who wires them, and state whether concealed low-voltage and communication cable may be run without conduit.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 281,
+     "quote": "All required 120VAC power will be provided by this Section.",
+     "state": "other page"
+    },
+    {
+     "file": 1,
+     "page": 281,
+     "quote": "shall be installed less conduit using",
+     "state": "other page"
+    },
+    {
+     "file": 1,
+     "page": 146,
+     "quote": "All wiring must be installed in conduit.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Medical gas standard imposed on laboratory compressed air and vacuum",
+   "detail": "The accessories section requires compliance with CAN/CSA-Z7396.1, brazed medical gas tube for vacuum and nitrogen purging. This is a different regime from the general compressed air section and affects installer certification and cost.",
+   "question": "Does CAN/CSA-Z7396.1, including certified installers, brazing procedures and testing, apply to the insectary air and vacuum turrets? If not, specify the vacuum pipe material and testing.",
+   "kind": "unclear",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 259,
+     "quote": "All products and work must comply in all respects with requirements of CAN/CSA-",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 256,
+     "quote": "GENERAL SERVICE COMPRESSED-AIR SYSTEMS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Required electrical studies and tests go far beyond the drawn work",
+   "detail": "Section 26 05 00 requires a protection coordination, short-circuit and arc flash study from the utility down, plus tests on heliport, intrusion, video and gas detection systems. The drawings show only one chamber's lighting and equipment power.",
+   "question": "Which tests and studies in Article 3.10 are required? In particular, is a coordination, short-circuit and arc flash study to be priced?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 107,
+     "quote": "Study of protection coordination, short-circuit and arc flash.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 107,
+     "quote": "Tests of the complete heliport lighting system.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Working hours and shutdown restrictions are not defined",
+   "detail": "The electrical summary allows unrestricted use of the site, while the demolition section calls it a 24/7 operating facility requiring approved shutdowns. No working hours, permissible shutdown durations or protection of adjacent insect colonies are stated.",
+   "question": "State the permitted working hours, any off-hours shutdown requirements, and restrictions on noise, dust, chemicals or interruption affecting adjacent rooms.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 64,
+     "quote": "The site may be used without restriction until substantial completion of the work.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 233,
+     "quote": "This is a 24/7 operating facility",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Seismic restraint applicability and design data not stated",
+   "detail": "Section 20 00 15 requires each contractor to retain a seismic engineer and covers mechanical equipment and lighting, but it appears only in the electrical contents. No building importance category or site class is given.",
+   "question": "Is seismic restraint design and certification required for this retrofit, for which mechanical and electrical items, and what importance category and site class apply?",
+   "kind": "unclear",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 77,
+     "quote": "The Contractor must assume responsibility for the seismic protection of its installation.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 62,
+     "quote": "20 00 15 Seismic restraint systems",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Referenced specification sections are not in the package",
+   "detail": "The mechanical sections rely on 20 00 03, 23 30 00, 25 30 00 and general mechanical instruction sections that are not issued. These cover electrical responsibilities, air distribution, instrumentation and equipment start-up.",
+   "question": "Issue Sections 20 00 03, 23 30 00, 25 30 00 and the general instructions cited for start-up and training, or delete the references and state where those duties fall.",
+   "kind": "missing",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 215,
+     "quote": "Section 20 00 03 Electrical",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 195,
+     "quote": "23 30 00 - HVAC Air Distribution",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 269,
+     "quote": "Mechanical Work General Instructions.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Appendix A and the mechanical appendices are missing",
+   "detail": "The electrical contents list Appendix A, low voltage infrastructure standards at UTC, which is not included. The shop drawing list and Appendix 2 closeout document list cited in Section 20 00 00 are also absent.",
+   "question": "Issue these appendices, or confirm they do not apply, including the UTC standards cited for control wiring.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 62,
+     "quote": "Appendix A Low voltage infrastructure standards at UTC",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 193,
+     "quote": "See the list of shop drawings for equipment to verify in the appendix.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 205,
+     "quote": "Appendix 2 – List of End-of-Work Documents.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Controls supplier qualifications and season-long support unclear",
+   "detail": "Section 25 00 00 requires a supplier support facility within 100 miles and support over at least one production season, but names a Winnipeg contact for Argus. It does not say whether that support is within the allowance or contract price.",
+   "question": "Do the 100 mile support and installer qualifications apply to Argus or to the installing contractor, and who pays for support after Substantial Performance?",
+   "kind": "unclear",
+   "trade": "controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 274,
+     "quote": "within 100 miles of the site",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 274,
+     "quote": "590 Berry St | Winnipeg, MB",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 275,
+     "quote": "at least one production season.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Extended warranty \"up to 18 months\" is undefined",
+   "detail": "The General Conditions and mechanical general section give a one-year correction period, but the mechanical section also requires a manufacturer's warranty of up to 18 months from startup to acceptance.",
+   "question": "State the required manufacturer warranty duration, its start date and which equipment it applies to.",
+   "kind": "unclear",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 206,
+     "quote": "extended Manufacturer’s warranty of up to 18 months",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 29,
+     "quote": "months from the date of Substantial Performance",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "As-built timing and Revit model deliverables conflict",
+   "detail": "Electrical requires as-builts before provisional acceptance, while the mechanical general section allows one month after and also requires Revit models. The BIM Management Plan it relies on is not included.",
+   "question": "Are Revit as-built models required? If so, issue the BIM Management Plan and source models, and confirm the as-built due date for all trades.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 73,
+     "quote": "drawings must be delivered to the General Contractor before provisional",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 205,
+     "quote": "Revit models representing the work as-built",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 206,
+     "quote": "BIM Management Plan (BMP)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Device mounting heights differ between legend and specification",
+   "detail": "The E000 legend mounts switches at 900 to 1100 mm and thermostats at 1200 mm. Section 26 05 00 gives 1,400 mm for switches and 1,650 mm for thermostats.",
+   "question": "Which mounting heights apply to switches, receptacles and thermostats or sensors?",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 60,
+     "quote": "900mm TO 1100mm",
+     "state": "not found"
+    },
+    {
+     "file": 1,
+     "page": 103,
+     "quote": "Light switches: 1,400 mm",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 104,
+     "quote": "Thermostat: 1,650 mm.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Lighting section voltage does not match 208 V fixtures",
+   "detail": "Section 26 50 00 specifies 120 or 347 V fixtures with 0-10 V drivers, while E100 specifies 208 V dynamically controlled horticulture fixtures.",
+   "question": "Confirm that 208 V governs, and state whether the general LED requirements (0-10 V dimming, colour rendering, lifespan) apply to the grow lights.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 176,
+     "quote": "Power supply: 120 or 347 volts, as indicated.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "208V",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Reclaimed refrigerant: hand to Owner or dispose?",
+   "detail": "Article 3.4 says to hand the refrigerant containers to the Owner, then says to dispose of reclaimed refrigerant through a licensed recycler. The existing charge and refrigerant type are not stated.",
+   "question": "Is the reclaimed refrigerant kept by the Owner or disposed of by the contractor, and what are the existing refrigerant type and approximate charge?",
+   "kind": "conflict",
+   "trade": "refrigeration",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 233,
+     "quote": "Hand the containers of refrigerant to the Owner at the site.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 233,
+     "quote": "Dispose of reclaimed refrigerant by engaging the services of a licensed firm",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "List of items to be salvaged for the Owner is blank",
+   "detail": "The demolition section excepts certain materials from disposal to be handed to the Owner, but the list is empty.",
+   "question": "List any items to be salvaged, such as fixtures, GrowWise components, turrets, control panel or refrigeration equipment, and where they are to be delivered.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 232,
+     "quote": "except for the following which are to be handed over to the Owner at the",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Condensate drain material and insulation class not specified",
+   "detail": "M200 shows a new 19 mm condensate drain, but no section clearly assigns its pipe material. The insulation table calls for class \"E\", which Part 2 does not define.",
+   "question": "Specify the condensate pipe material and insulation product and extent, and state whether heat tracing is needed inside the chamber.",
+   "kind": "missing",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 186,
+     "quote": "CONDENSATE TO DROP IN CORNER",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 244,
+     "quote": "E- Flexible fibreglass with",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "PVC conduit scheduled where specification calls for EMT",
+   "detail": "The E100 equipment schedule shows PVC raceway for ECU-1 from panel 809A, while Section 26 05 34 requires EMT in finished areas and PVC in damp or corrosive locations. The boundary between these along the route is not stated.",
+   "question": "Which raceway material applies to the ECU-1 and lighting circuits inside and outside the chamber?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "3/4\" PVC",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 133,
+     "quote": "Use EMT in finished areas except where embedded in concrete.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Identification language differs between mechanical and electrical",
+   "detail": "The mechanical section requires system sign plates in French, while electrical requires French and English nameplates.",
+   "question": "Confirm the language required for mechanical labels, pipe identification and manuals at this Ontario site.",
+   "kind": "conflict",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 224,
+     "quote": "Indicate (in French) the type and number of the system",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 114,
+     "quote": "All inscriptions must be in French and English. One plate for each language.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 3,
+   "title": "Equipment schedule gives evaporator and condensing unit to Division 25",
+   "detail": "ECU-1 and WCC-1 carry supplier code 2, which means supplied and installed by Division 25 and wired by Division 26. Both are refrigeration equipment specified in Division 23.",
+   "question": "Which division supplies and installs ECU-1 and WCC-1? Correct the E100 supplier codes.",
+   "kind": "conflict",
+   "trade": "refrigeration",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "SUPPLIED AND INSTALLED BY",
+     "state": "other page"
+    },
+    {
+     "file": 1,
+     "page": 188,
+     "quote": "23 62 15 Water Cooled Condensing Unit",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 3,
+   "title": "How are 116 grow lights connected to so few outlets?",
+   "detail": "The fixture schedule totals 116 fixtures, but the plan shows only a handful of existing pigtail outlets and one new one. No fixture cords, daisy-chain connectors, splitters or number of fixtures per outlet are given.",
+   "question": "Show the power connection from each outlet to each fixture, including cords, connectors, maximum fixtures per run, outlet quantity and who supplies these accessories.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "REUSE THE EXISTING PIGTAIL OUTLET CONNECTIONS FOR THE SHELF MOUNTED LIGHTING FIXTURES.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "TYPICAL OF 20",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 3,
+   "title": "No elevations for shelf and wall fixture arrangement",
+   "detail": "The plans give no tier count, mounting heights or brackets. Demolition shows rows marked typical of 16 and new work rows typical of 20, with no statement whether shelving is altered.",
+   "question": "Provide elevations showing tiers, fixtures per tier, heights and mounting hardware, and state who supplies or modifies the wall shelving and brackets.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "TYPICAL OF 16",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "(MATCH EXISTING)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 3,
+   "title": "GrowWise control boxes and fixture network not quantified",
+   "detail": "No plan or detail gives the number of GrowWise control boxes, light zones, or the data cabling to the fixtures. The specification leaves wired or wireless open.",
+   "question": "State whether GrowWise is wired or wireless, the number of control boxes, gateways and zones, and show the fixture network cabling.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 145,
+     "quote": "Available in wired or wireless configuration, as required",
+     "state": "other page"
+    },
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "PROVIDE NEW GROWWISE LIGHTING CONTROL SYSTEM",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 3,
+   "title": "Argus cabinet is shared by trades but its supplier is unstated",
+   "detail": "Electrical must install GrowWise devices and 208 V room controllers inside the new Argus cabinet, while the mechanical plan shows an Argus panel replacing the existing one. No cabinet size, rating or internal responsibility is given.",
+   "question": "Who supplies and mounts the Argus cabinet, is it sized and approved to house the GrowWise devices and line-voltage power packs, and who wires inside it?",
+   "kind": "unclear",
+   "trade": "controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "DEVICES  IN THE NEW ARGUS SYSTEM CABINET.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 186,
+     "quote": "NEW ARGUS CONTROL PANEL TO REPLACE EXISTING CONTROL PANEL",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 3,
+   "title": "Removal of existing controls is split between trades",
+   "detail": "M200 requires removal of the existing control panel, its components and remote devices. E100 has Argus representatives remove the existing GrowWise system, with the electrician disconnecting 120 V and higher circuits.",
+   "question": "Define who removes each existing controller, sensor and associated wiring: mechanical, controls, Argus or electrical.",
+   "kind": "unclear",
+   "trade": "controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 186,
+     "quote": "REMOVE EXISTING CONTROL PANEL, ALL INTERNAL",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "ARGUS REPRESENTATIVES TO DISCONNECT AND REMOVE THE EXISTING GROWWISE SYSTEM.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Evaporator to condensing unit control wiring given to two trades",
+   "detail": "Section 23 62 15 has the condensing unit installer do the control wiring to the evaporator. Section 25 00 00 says all control wiring is by Division 25 unless the plans say otherwise, and the plans do not.",
+   "question": "Who supplies and installs the control and interlock wiring between WCC-1 and ECU-1, including solenoid, fan relay and defrost?",
+   "kind": "conflict",
+   "trade": "refrigeration",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 269,
+     "quote": "Do all required control wiring (except the building automation system connection)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 281,
+     "quote": "All required control wiring shall be provided by this Section unless indicated as otherwise on the",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Upper condensing unit affected by bypass removal is not identified",
+   "detail": "M200 requires removing bypass piping to a condensing unit directly above and capping it there. The unit, what it serves, its refrigerant and whether it must stay running are not given.",
+   "question": "Identify the upper condensing unit, the system it serves and its refrigerant and charge, and state whether it needs pump-down, recharge or a timed shutdown.",
+   "kind": "missing",
+   "trade": "refrigeration",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 186,
+     "quote": "REFRIGERATION CONTRACTOR TO REMOVE THE EXISTING BYPASS REFRIGERATION PIPING",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Refrigerant run sizes are left to the contractor",
+   "detail": "M300 leaves line length and size to the contractor and manufacturer. It shows a 32 suction size at the evaporator against 30 in the schedule and 22 at the condensing unit, with no elevations or traps.",
+   "question": "Give liquid and suction line sizes, vertical rises and trap locations to be priced, or confirm that refrigerant piping design is the contractor's responsibility.",
+   "kind": "unclear",
+   "trade": "refrigeration",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 187,
+     "quote": "REQUIRED LENGTH OF REFRIGERATION PIPING REQUIRED BETWEEN",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 187,
+     "quote": "30 (1 1/8)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "No support detail for the new ceiling evaporator",
+   "detail": "ECU-1 is scheduled at 99 kg operating weight in the chamber ceiling space. No hanger, framing or load path is shown, and the existing structure is not described.",
+   "question": "Show how ECU-1 is supported, whether existing supports are reused, and who supplies any new structural steel.",
+   "kind": "missing",
+   "trade": "HVAC",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 187,
+     "quote": "99 (218)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 186,
+     "quote": "NEW BOHN INDOOR COOLING EVAPORATOR",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Source of the existing condensing unit circuit not identified",
+   "detail": "WCC-1 reuses a circuit, feeder and raceway marked only \"EXISTING\", with a 15 A, 3-pole breaker. The source panel and feeder size are not given.",
+   "question": "Identify the panel, circuit, feeder size and breaker serving the existing condensing unit and confirm they suit WCC-1.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "DISCONNECT AND MAINTAIN THE EXISTING CIRCUIT AND FEEDER FOR THE REMOVED CONDENSING UNIT.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "EXISTING",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Sprinkler head extension has no specification or system data",
+   "detail": "M100 asks for one existing head to be extended below a dropped ceiling. No head type, pipe material, sprinkler section, drain-down procedure or testing is given.",
+   "question": "Specify the head type and temperature rating, number of heads, and who performs drain-down, testing and any fire watch.",
+   "kind": "missing",
+   "trade": "sprinkler",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 185,
+     "quote": "EXTEND EXISTING SPRINKLER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Fire ratings at pipe and conduit penetrations not shown",
+   "detail": "Firestopping is required by rating and partition type from architectural plans, which are not issued. The refrigerant route crosses several walls.",
+   "question": "Identify the fire-rated walls and floors along the refrigerant, piping and conduit routes and their required ratings.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 101,
+     "quote": "Required fire-resistance level (reference: architectural plan);",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 186,
+     "quote": "NEW REFRIGERATION LINES TO RUN AT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "New turret piping sizes and valves not shown",
+   "detail": "M100 calls for compressed air and vacuum piping to be reworked to the wall turrets, without sizes, routing inside the room or isolation valves.",
+   "question": "Give the sizes, routing and isolation valves for the compressed air and vacuum extensions to the wall turrets.",
+   "kind": "missing",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 185,
+     "quote": "REWORK COMPRESSED AIR AND VACUUM",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Where are the hot and cold water lines capped?",
+   "detail": "M100 note 1 says to cap the 15 mm lines in the ceiling space. M300 says to remove them back to the corridor and cap in the corridor ceiling.",
+   "question": "Confirm the capping location, and whether the lines must be removed back to the main to avoid dead legs.",
+   "kind": "conflict",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 185,
+     "quote": "CUT BACK AND CAP EXISTING 15mm HW AND 15mm",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 187,
+     "quote": "PIPING ABOVE CHAMBER BACK TO CORRIDOR",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Sanitary capping below the floor has no floor repair detail",
+   "detail": "M300 requires the sanitary pipe removed to below the finished floor and capped, while M100 says cap at the floor. No slab cutting, patching or floor finish is described.",
+   "question": "Is the drain to be capped flush or below the slab, and what floor repair and finish are required and by whom?",
+   "kind": "conflict",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 187,
+     "quote": "REMOVE EXISTING SANITARY TO BEYOND",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 185,
+     "quote": "SANITARY PIPING AT FLOOR.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Are Growth Room G-1 and Cold Room CR-1 in scope?",
+   "detail": "Both HVAC plans label a \"New Growth Room G-1\" and \"New Cold Room CR-1\". No work, equipment or specification for them appears elsewhere.",
+   "question": "Confirm that G-1 and CR-1 are outside this contract, or issue their drawings and requirements.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 186,
+     "quote": "GROWTH",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 186,
+     "quote": "NEW COLD ROOM",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "Who empties the chamber before work starts?",
+   "detail": "Work covers shelving, lighting, piping and ceiling equipment in Chamber 20, but nothing says who removes and returns insects, shelves and lab contents or protects items that remain.",
+   "question": "Will the Owner empty Chamber 20 before mobilization? State what stays in place and what protection or biosecurity cleaning the contractor must provide.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "ROLL-IN SHELVES",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 185,
+     "quote": "EXISTING MIST HUMIDIFICATION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "No chamber performance tests or acceptance criteria",
+   "detail": "The title calls for commissioning, and each section asks for its own start-up, but no temperature, humidity or light performance target or integrated test is defined, and no trade is assigned to lead it.",
+   "question": "What chamber temperature, humidity, light level and test duration must be demonstrated for acceptance, and is a commissioning agent by the Owner or the contractor?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "Supply, install , commission HVAC, lights and controls",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 203,
+     "quote": "Commissioning Agent or Owner",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 4,
+   "title": "Is GST/HST included in the bid price or excluded?",
+   "detail": "The cover page says quoted prices must include GST/HST, with the tax shown separately. The Bid and Acceptance Form asks for a total excluding Applicable Taxes.",
+   "question": "Confirm that the Total Bid Amount in BA03 excludes GST/HST, and state where, if anywhere, the tax is to be shown.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "all prices quoted must include all applicable Canadian customs duties,",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 51,
+     "quote": "excluding Applicable Taxe(s).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 4,
+   "title": "Two different places to send the bid",
+   "detail": "The cover page says to return bids to [name] in Québec and gives her email. GI08 requires email submission to the AAFC bid receiving address.",
+   "question": "Confirm the single address to which bids must be emailed, and whether delivery to the Contracting Authority is acceptable.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "RETURN BIDS TO:",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "Bids must be submitted electronically via email to aafc.procbidreceiving-receptiondesoumissionaprov.aac@agr.gc.ca",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 4,
+   "title": "Specifications send bidder questions to the Engineer",
+   "detail": "SI02 allows enquiries only to the Contracting Authority, at risk of a non-responsive bid. The mechanical and electrical sections tell bidders to notify the Engineer of errors and omissions.",
+   "question": "Confirm that all bid-period questions, including those on the specifications, go only to the Contracting Authority.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "must be directed only to the Contracting Authority",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 197,
+     "quote": "they must immediately notify the Engineer",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 4,
+   "title": "Is March 31, 2027 firm, and for which completion milestone?",
+   "detail": "BA06 requires the Work to be performed and completed by that date, without saying whether it means Substantial Performance or Completion. No award date is given, although clearance, shop drawings and equipment delivery must fit before it.",
+   "question": "State the expected award date, whether March 31, 2027 means Substantial Performance or Completion, and how late delivery of long-lead equipment will be treated.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 51,
+     "quote": "must perform and complete the Work by March 31st 2027.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 18,
+     "quote": "The Work shall be deemed to have reached Completion",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 4,
+   "title": "What security clearance must the firm itself hold at award?",
+   "detail": "SI08 requires the Bidder to hold a clearance before award. SC01 describes only individual Reliability status for those entering sensitive sites, and does not say whether an organization screening is needed.",
+   "question": "Must the bidding firm and subcontractors hold an organization clearance, which forms must be filed and when, and will AAFC sponsor applications?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "Before award of a contract, the Bidder must hold a valid Security Clearance",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 49,
+     "quote": "must EACH hold a valid",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 4,
+   "title": "May uncleared specialists work under escort?",
+   "detail": "Manufacturer representatives for Argus, Signify and others must attend the site, but uncleared individuals are not allowed on it. It is not said which areas are sensitive or whether escorting is available.",
+   "question": "Are the rooms in this work sensitive sites, and may delivery drivers, manufacturer representatives and short-duration trades attend under escort without Reliability status?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "not have the required level of security will not be allowed on site.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 49,
+     "quote": "requiring access to sensitive work site(s)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 4,
+   "title": "Which suppliers must be named in the bid listing?",
+   "detail": "Failure to list disqualifies the bid, but the table has divisions only and does not say which suppliers or sub-tier specialists must be named. Argus is carried by allowance and GrowWise is sole-sourced.",
+   "question": "For each division, must equipment suppliers and sub-subcontractors such as refrigeration, Argus, Signify and insulation be listed, or only first-tier subcontractors?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 53,
+     "quote": "The Bidder must submit the list of Subcontractors and Suppliers for any division",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 4,
+   "title": "Is bid security or contract security required?",
+   "detail": "The Contract Documents list GC1 to GC8 and GC10, with no GC9, and nothing states whether bonds or deposits are required.",
+   "question": "Confirm that no bid bond, performance bond or labour and material payment bond is required, or state the amounts and forms.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 14,
+     "quote": "GC8 Dispute Resolution;",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 14,
+     "quote": "GC10 Insurance;",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 4,
+   "title": "Owner-supplied equipment is referred to but not identified",
+   "detail": "The mechanical general note makes the contractor install and warrant owner supplied equipment, and builder's risk must include the value of Canada-supplied material. No such equipment or value is listed.",
+   "question": "Is any equipment supplied by Canada? If so, list it with values, delivery dates and who receives, installs and warrants it.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 184,
+     "quote": "SUPPLIED",
+     "state": "other page"
+    },
+    {
+     "file": 1,
+     "page": 59,
+     "quote": "material and equipment supplied by Canada at the site",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 4,
+   "title": "Site standing orders and security rules are not provided",
+   "detail": "SC03 binds the contractor and subcontractors to site measures, standing orders and policies that are not included. These could affect hot work, access, escorting and biosecurity costs.",
+   "question": "Please issue the site standing orders, security, hot work, sign-in and biosecurity rules that apply to the Work.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 50,
+     "quote": "standing orders, policies or other rules in force at the site",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 4,
+   "title": "Site access, storage and facilities are not defined",
+   "detail": "The work is in a basement with plant to be removed and delivered, but no delivery route, laydown area, parking, elevator use or washroom use is described.",
+   "question": "Identify the delivery route, elevator and stair use, laydown and bin locations, parking and washrooms available to the contractor, and any charges.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 29,
+     "quote": "confine Plant, storage of Material, and operations of employees to limits",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 4,
+   "title": "Who pays ongoing cellular and remote access charges?",
+   "detail": "The lighting control section requires manufacturer remote access by cellular or Ethernet, with hardware remaining regardless of any cellular contract. No subscription term or payer is given.",
+   "question": "If remote access is required, will the Owner provide the network connection, or must the price include a cellular plan and licences, and for how long?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 147,
+     "quote": "Functional via commercial cellular connection or Ethernet network",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 147,
+     "quote": "All remote access hardware (cellular modem/antenna) remains on site",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Number of included consultant inspections is not stated",
+   "detail": "Extra consultant inspection fees can be withheld if more visits are needed than the number specified in the contract, but no number is given.",
+   "question": "State the number of inspections included and the fee rate for extra visits, or delete the clause.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 97,
+     "quote": "inspections than the number specified in the contract",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Spare parts and replacement materials have no quantities",
+   "detail": "Both mechanical and electrical sections require replacement materials, and controls requires a spare parts kit of all major components, without a list or quantities.",
+   "question": "List the spare parts and replacement materials with quantities for lighting, refrigeration and controls, and state whether the controls kit is within the Argus allowance.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 96,
+     "quote": "Provide replacement materials as follows:",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 276,
+     "quote": "system components to support immediate board level replacement",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Waste management plan and client requirements are not included",
+   "detail": "The electrical section requires recycling to a waste management plan and the client's specific requirements, neither of which is issued. It also lists sustainability inspection items with no targets.",
+   "question": "Issue the waste management plan and client requirements, or confirm there are no diversion targets, recycled content requirements or sustainability reporting to price.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 113,
+     "quote": "waste management plan.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 113,
+     "quote": "Refer to the client’s specific requirements.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Do the general requirement sections apply to all trades?",
+   "detail": "Submittal, quality control and closeout sections are issued only within the electrical specification and addressed to electrical work. The mechanical sections set different rules for the same matters.",
+   "question": "Confirm whether Sections 01 11 26 to 01 78 26 apply to the whole contract, and which submittal and closeout rules govern mechanical and general work.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 63,
+     "quote": "These general electrical specifications form an integral part",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 189,
+     "quote": "addressed to all mechanical and electrical Specialized Contractors.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 5,
+   "title": "Which services to other rooms must stay live, and can they be isolated?",
+   "detail": "Demolition requires services to remaining items to stay in operation, but the package does not say which rooms share the water, air, vacuum and RO mains or whether the existing valves hold.",
+   "question": "Identify the services that must remain live, the isolation valves to be used and their condition, and the maximum outage for each. Who pays if a valve does not hold?",
+   "kind": "unclear",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 232,
+     "quote": "are to remain, maintain the services in operation.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 185,
+     "quote": "EX.RO",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 5,
+   "title": "Is temporary cooling, lighting or humidification required during outages?",
+   "detail": "The existing evaporator, condensing unit, lights and controls are removed and replaced, with nothing said about temporary conditions for insect material or adjacent systems.",
+   "question": "Must the contractor provide any temporary cooling, lighting, humidification or power during the Work? If so, give rooms, conditions and duration.",
+   "kind": "unclear",
+   "trade": "HVAC",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 186,
+     "quote": "EXISTING INSECTERY WATER COOLED CONDENSING",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 233,
+     "quote": "This is a 24/7 operating facility",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 5,
+   "title": "Existing chamber heating on the \"SCR\" circuit is not addressed",
+   "detail": "Panel 809A has a 3-pole 60 A circuit labelled SCR, but no heater, SCR controller or heating work appears on the mechanical drawings.",
+   "question": "What does the SCR circuit serve? State whether it stays, is replaced or is removed, and whether the new Argus system must control it.",
+   "kind": "unclear",
+   "trade": "controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "SCR",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 5,
+   "title": "Condition of chamber door, panels and seals is not stated",
+   "detail": "The chamber is retrofitted, but nothing says whether its envelope, door and door heater are in good order or are to be repaired.",
+   "question": "Is any repair or replacement of chamber panels, door, seals, door heater or floor drain included? If not, confirm they remain as they are.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "DOOR HEATER",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 5,
+   "title": "Condition of electrical items to be reused is unknown",
+   "detail": "Wiring, conduits, boxes, wiring channels and receptacles are to be reused, with no survey of their condition or the panel make.",
+   "question": "If reused wiring or devices fail testing, is replacement an extra? Give the make and model of panel 809A for new breakers.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 61,
+     "quote": "MAINTAIN EXISTING LIGHTING WIRING, CONDUITS, AND SPLITTER/JUNCTION BOXES IN PLACE FOR REUSE.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 5,
+   "title": "Condition of reused supports and condensing unit stand is unknown",
+   "detail": "New refrigerant lines reuse the existing trapezes and the new condensing unit sits on the existing stand. Their condition and capacity are not given.",
+   "question": "Confirm the existing supports and stand are suitable, and whether repair or replacement would be an extra.",
+   "kind": "unclear",
+   "trade": "refrigeration",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 186,
+     "quote": "REUSE EXISTING TRAPEZES",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 186,
+     "quote": "EXISTING LOWER STAND",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 5,
+   "title": "Responsibility for the existing humidifier that remains",
+   "detail": "The mist humidifier stays in a chamber whose controls and ceiling equipment are replaced. Its condition, protection, servicing and reconnection are not defined.",
+   "question": "Is any disconnection, relocation, servicing or new control of the humidifier required, and is its current working condition to be recorded before work starts?",
+   "kind": "unclear",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 185,
+     "quote": "EXISTING MIST HUMIDIFICATION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 5,
+   "title": "Compatibility of the existing Argus server and software is unknown",
+   "detail": "The new controls run on the facility's existing PC server, but its software version, spare capacity and licences are not stated.",
+   "question": "Are upgrades to the existing Argus server, software, licences or network needed, and are they within the allowance or by the Owner?",
+   "kind": "unclear",
+   "trade": "controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 275,
+     "quote": "The control system shall be accessed and managed through the facilities existing",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 5,
+   "title": "Are record drawings of existing conditions available?",
+   "detail": "The contractor carries demolition work that is visible or ascertainable and must verify existing conditions, but no existing drawings, photographs or reports are issued.",
+   "question": "Please issue existing mechanical, electrical, controls and architectural record drawings and equipment data for the work areas.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 232,
+     "quote": "The scope and extent of the demolition or revision work is only generally indicated on",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 5,
+   "title": "Ceilings and access along the refrigerant route are not described",
+   "detail": "New lines follow the old route from the chamber to Mechanical Room 011 past occupied rooms. Ceiling types, heights and access restrictions along it are not given.",
+   "question": "Describe the ceilings along the route and any rooms with restricted access, and state who removes and reinstates ceiling finishes.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 186,
+     "quote": "SAME LOCATION AS EXISTING REMOVED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 5,
+   "title": "Is scanning required before drilling or coring?",
+   "detail": "Core drilling and structural approval are mentioned, but not concealed service scanning or who provides the structural engineer's review.",
+   "question": "Is any new coring expected, is scanning required beforehand, and who retains and pays the structural engineer?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 213,
+     "quote": "Holes must be drilled using a water-cooled rotary",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 213,
+     "quote": "The Contractor must obtain written approval from the Structural Engineer",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 5,
+   "title": "Fire alarm isolation and hot work arrangements are not given",
+   "detail": "Brazing is required in an operating building, but nothing says who isolates detectors, provides fire watch or pays for the fire alarm monitoring and service company.",
+   "question": "State the hot work permit procedure, who bypasses and restores fire alarm devices, and who provides and pays for fire watch.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 201,
+     "quote": "Provide appropriate fire extinguishers near any work involving open flames.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 5,
+   "title": "Must the contractor use the Owner's service contractors?",
+   "detail": "Only Argus and Signify are named. The package does not say whether sprinkler, fire alarm, security, controls or process water work must go to incumbent firms.",
+   "question": "List any mandatory or incumbent contractors to be used, with contacts, and state whether their costs are in the bid price or an allowance.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 27,
+     "quote": "the Contractor may subcontract any part of the Work",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 185,
+     "quote": "EXTEND EXISTING SPRINKLER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 5,
+   "title": "No Signify representative is identified for GrowWise pricing",
+   "detail": "GrowWise is sole-sourced and must be supplied, configured and commissioned by Signify's representative or partner, but no contact is given. A contact is given only for Argus.",
+   "question": "Identify the Signify representative or certified partners who will quote GrowWise to all bidders, and any existing design or quotation reference.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 142,
+     "quote": "authorized representative or certified partner.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 5,
+   "title": "Are insect containment requirements imposed on the finished chamber?",
+   "detail": "The work opens and re-seals an insectary, but no containment level, insect-tight sealing, screening or certification requirement is stated.",
+   "question": "Is the chamber subject to containment or quarantine rules? If so, state the sealing, screening, decontamination and re-certification the contractor must provide.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "equipment to retrofit the insectary.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 5,
+   "title": "Is refrigerant detection or ventilation in Mechanical Room 011 included?",
+   "detail": "Work must comply with CSA B52, but the existing refrigerant detection and ventilation in the room are not described and no new work is shown.",
+   "question": "Confirm the existing Mechanical Room 011 detection and ventilation comply with CSA B52 for the new system, or define the added work.",
+   "kind": "unclear",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 263,
+     "quote": "Refrigerant piping systems are to be in accordance with CSA",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 5,
+   "title": "Will other contracts run in the same area?",
+   "detail": "Canada reserves the right to bring in other contractors, and no concurrent work is identified, although the plans label other rooms as new.",
+   "question": "Identify any concurrent projects near the work areas, their timing, and who holds constructor responsibility for safety.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 28,
+     "quote": "Canada reserves the right to send other contractors or workers",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 186,
+     "quote": "NEW COLD ROOM",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

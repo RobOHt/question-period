@@ -1,0 +1,2670 @@
+{
+ "model": "claude-haiku-5-5",
+ "files": [
+  "2026.09.08 - AAFC Cooling Tower Replacement - EXP Electrical Drawings - IFT.pdf",
+  "2026.09.08 - AAFC Cooling Tower Replacement - EXP Electrical Specs - IFT.pdf",
+  "2026.09.08 - AAFC Cooling Tower Replacement - EXP Mechanical Drawings - IFT.pdf",
+  "2026.09.08 - AAFC Cooling Tower Replacement - EXP Mechanical Specs - IFT.pdf",
+  "ITT CSC-2627-506 (E).pdf"
+ ],
+ "cost_usd": 0.9605,
+ "seconds": 654,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Tower fan and pan heater voltage: 600 V on electrical, 575 V on mechanical",
+   "detail": "The electrical equipment schedule shows 600 V for the fans and pan heaters, while the mechanical cooling tower schedule shows 575/3/60. The electrical schedule also leaves fan kW and amps blank, although the mechanical schedule gives 14.92 kW per cell.",
+   "question": "What is the supply voltage for the two fan motors and the two pan heaters on each tower, 600 V or 575 V? If it is 575 V, confirm the VFDs, starters and disconnects are rated for 575 V, and state the fan kW and FLA for the electrical schedule.",
+   "kind": "conflict",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "FANS IN COOLING TOWER",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "575/3/60",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Who supplies, installs and wires the fan VFDs is stated three different ways",
+   "detail": "The electrical drawing says the mechanical trade provides the VFDs and the electrical trade installs them. The electrical spec says electrical supplies and installs VFDs unless mechanical provides them. The mechanical spec says the tower manufacturer supplies the VFD. The schedule codes the fans as supplied by Division 25, which is Integrated Automation.",
+   "question": "Confirm in writing who supplies, installs, mounts and wires each tower VFD, and whether the VFD is in the tower manufacturer's package, the mechanical package or the electrical package. Also confirm what the 'DIV. 25' supply code on the fan and pan heater rows refers to.",
+   "kind": "conflict",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "VFDs ARE TO BE PROVIDED BY THE MECHANICAL TRADE AND INSTALLED BY THE ELECTRICAL TRADE.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 91,
+     "quote": "Except for those provided by the Mechanical Contractor, all variable frequency drives (VFDs) will be supplied and installed by the Electrical Contractor.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 102,
+     "quote": "supplied with the tower by the tower manufacturer/supplier",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "SUPPLIED AND INSTALLED BY DIV. 25 AND WIRED BY DIV. 26",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Number of towers replaced: spec says plural, drawings replace only the south tower",
+   "detail": "Section 25 says the existing cooling towers shall be removed and replaced. The mechanical drawings say only the south tower is removed and the north tower and small tower remain.",
+   "question": "Is only the south cooling tower being replaced, as shown on M100, M102 and M103, or are the north tower and the small tower also being replaced as Section 25 states? Confirm the sequence and the number of new towers, VFDs and fan circuits.",
+   "kind": "conflict",
+   "trade": "Mechanical / Controls",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 105,
+     "quote": "The existing cooling towers shall be removed and replaced with new cooling towers located in the same location.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "EXISTING NORTH COOLING TOWER AND SMALL TOWER TO REMAIN",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Make-up line heat tracing: removed by Division 26 or reused for block heater",
+   "detail": "The mechanical demolition drawing says the electric heat tracing on the make-up water line is removed. The electrical drawing reuses that same heat tracing circuit to power the new block heater for the control cabinet.",
+   "question": "Is the existing heat tracing on the make-up water line removed (M102) or kept and reused to feed the new 1000 W block heater (E100 note 8)? If it is reused, confirm the heat tracing circuit is kept on the new work and state its voltage, length and control.",
+   "kind": "conflict",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "ELECTRIC HEAT TRACING ON MAKE-UP WATER LINE TO BE REMOVED BY DIVISION 26",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "REUSE THE EXISTING HEAT TRACING CIRCUIT TO PROVIDE POWER TO THE NEW BLOCK HEATER.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "No 208 V source shown for heat tracing circuit or new block heater",
+   "detail": "Electrical notes call for a 208 V heat tracing circuit and a new 208 V block heater. The only source shown is the 600 V, 3-phase existing south MCC. No transformer or 208 V panel appears on any drawing.",
+   "question": "Where does the 208 V supply for the existing heat tracing and the new block heater come from? Confirm whether a 600/208 V transformer, panel or circuit is required, who supplies it, and where it is located.",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "AND 208V HEAT TRACING CIRCUIT",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "PROVIDE A NEW 208V, 1000W RATED BLOCK HEATER",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "600V, 3-PH, 42kAIC KLOCKNER-MOELLER SOUTH MCC",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Buried condenser piping shown as both 200 mm and 250 mm",
+   "detail": "The schematic calls the buried condenser supply and return piping 200 mm. The mechanical plan notes call the condenser supply and return to basement 250 mm (10 in). The new tower inlets are 200 mm and the outlet is 250 mm, so a transition is needed at one or both ends.",
+   "question": "What is the actual diameter of the buried condenser supply and return piping, 200 mm or 250 mm? Confirm the size of the transitions at the new tower inlet and outlet and who supplies them.",
+   "kind": "conflict",
+   "trade": "Mechanical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "EXISTING 200mm CONDENSER WATER SUPPLY AND RETURN PIPING BURIED BELOW GRADE BETWEEN BASEMENT MECHANICAL ROOM AND COOLING TOWER",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "EXISTING 250 (10\") CONDENSER SUPPLY WATER DROPPING",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Sump pump: reinstall per drawings but hand to Owner per demolition spec",
+   "detail": "The demolition spec lists the tower basin sump pump as handed over to the Owner. The drawings remove the sump pump and reinstall it in the new basin. No electrical circuit or power for the sump pump appears on the electrical drawings.",
+   "question": "Is the existing sump pump salvaged and given to the Owner, or removed and reinstalled in the new tower? If reinstalled, confirm its power source and circuit, and whether it is supplied with a new or existing disconnect.",
+   "kind": "conflict",
+   "trade": "Mechanical / Electrical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 69,
+     "quote": "Tower Basin Sump Pump.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "REINSTALL SUMP PUMP IN EXISTING COOLING TOWER BASIN.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "REMOVE EXISTING SUMP PUMP INSIDE COOLING TOWER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Feeder routed along catwalk that mechanical removes",
+   "detail": "The electrical note routes the new feeder and receptacle along the catwalk between the towers. The mechanical demolition drawing removes the catwalk and pipe supports, and the spec leaves catwalk reinstatement to after the tower work.",
+   "question": "Where should the new feeder and receptacle run while the catwalk is removed, and what is the final route after the catwalk is reinstated? Who provides supports for the conduit once the catwalk is gone?",
+   "kind": "conflict",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "ROUTE NEW FEEDERS AND RECEPTACLE ALONG THE EXISTING UNIT ENCLOSURE AND CATWALK IN BETWEEN THE COOLING TOWERS.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "REMOVE CATWALK AND PIPE SUPPORTS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Condenser pump CW-301 assigned to both CH-501 and CH-502",
+   "detail": "The controls section gives the same pump, CW-301, as the designated pump for both the lead chiller CH-501 and the back-up chiller CH-502. The schematic shows CW-301 and CW-302 and does not show a pump for CH-502.",
+   "question": "Which condenser pump serves CH-502: CW-301, CW-302 or a different pump? Confirm the pump-to-chiller pairings and the pump control interlocks the BAS must use.",
+   "kind": "conflict",
+   "trade": "Controls / Mechanical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 106,
+     "quote": "designated condenser water pump CW-301",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 106,
+     "quote": "its designated condenser water pump CW-301",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "EX. C.W. 301 EX. C.W. 302",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Tower fan staging: both fans on with chiller, or lead fan only",
+   "detail": "The electrical note says the controls must ensure both fans are on whenever the chiller runs. The controls section says fan 1 starts as lead and the fans stage and modulate in sequence.",
+   "question": "Should both tower fans run whenever a chiller runs, or should fan 1 run alone and fan 2 stage on? Provide the fan enable, staging and speed points so the controls and VFD scope can be priced.",
+   "kind": "conflict",
+   "trade": "Controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "PROVIDE THE CONTROLS TO ALSO ENSURE BOTH FANS ARE ON WHEN WITH THE CHILLER.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 106,
+     "quote": "Cooling Tower Fan No. 1 shall start as the lead fan.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Existing control valves: removed by mechanical or kept and verified by controls",
+   "detail": "The mechanical demolition note removes the upper condenser return piping with its control valve body and butterfly valves. The controls section says existing bypass valves stay operational and must be verified, and that existing tower inlet control valves were already removed from service.",
+   "question": "Which existing control valves and butterfly valves are removed, and which are retained, reconnected or replaced? Confirm whether the bypass/mixing valves in the basement are part of this scope and who supplies any new valve actuators.",
+   "kind": "conflict",
+   "trade": "Mechanical / Controls",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "REMOVE EXISTING UPPER CONDENSER RETURN WATER PIPING C/W EXISTING CONTROL VALVE BODY AND BUTTERFLY VALVES",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 107,
+     "quote": "Existing condenser water bypass valves located in the basement shall remain operational.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 105,
+     "quote": "Existing cooling tower inlet control valves that have been removed from service",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Pan heater count and rating differ between spec, drawing and schedule",
+   "detail": "The spec and tower note call for two immersion heaters, one at each end of the tower. The mechanical schedule lists 8 kW per cell with two cells. The electrical schedule shows quantity 2 with 8 kW, which does not say whether that is per cell or per tower.",
+   "question": "How many pan heaters are there per tower, and what is the rating of each? Confirm whether the 8 kW is per heater, per cell or per tower, so the heater circuit, disconnect and control panel can be sized.",
+   "kind": "conflict",
+   "trade": "Mechanical / Electrical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 103,
+     "quote": "Two stainless steel electric immersion heaters",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "IMMERSION HEATER (ONE EACH END OF TOWER)",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "PAN HEATERS PER CELL",
+     "state": "in pieces"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Level control wiring and the '1\" level control line' are unclear",
+   "detail": "The electrical note modifies and extends an existing low-voltage line described only as the 1 inch level control line. The mechanical spec says the level control wiring is not included and must be field mounted. The mechanical drawing says the level package is installed in the field by mechanical, and the standpipe may need heat tracing by others.",
+   "question": "What is the existing low-voltage line referred to as the 1\" level control line, and what is its size? Who supplies and wires the 3-probe level control, its solenoid valve and its power, and who provides heat tracing for the standpipe?",
+   "kind": "unclear",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXTEND THE EXISTING LOW-VOLTAGE WIRING FOR THE 1\" LEVEL CONTROL LINE",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 101,
+     "quote": "Wiring is not included and components must be field mounted.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "SUPPLY WITH TOWER INSTALLED IN THE FIELD BY MECHANICAL CONTRACTOR",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Dedicated BAS 120 V circuit and tower control wiring not shown",
+   "detail": "The mechanical spec makes electrical provide a dedicated 120 V 15 A circuit to a junction box for the BAS. The electrical notes say mechanical and electrical coordinate the BAS low-voltage wiring, and the tower spec says control wiring in conduit is done under electrical standards. No BAS circuit or control conduit route appears on E100 or E101.",
+   "question": "Confirm the dedicated 120 V 15 A BAS circuit location and who installs it. Confirm who installs the tower control and low-voltage wiring between the tower, the VFDs, the pan heater panel and the BAS.",
+   "kind": "missing",
+   "trade": "Electrical / Controls",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 63,
+     "quote": "provision of dedicated 120 volt, 15A-1P circuits terminated in junction boxes in mechanical equipment rooms",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "COORDINATE WITH THE MECHANICAL TRADE TO PROVIDE BAS CONTROLS AND LOW VOLTAGE WIRING",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 104,
+     "quote": "Do all required control wiring in conduit",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Mechanical equipment wiring schedule referenced but not in package",
+   "detail": "The electrical note for the isolation switches refers to a mechanical equipment wiring schedule. The mechanical drawing list shows only schedules and details on M200, with no wiring schedule.",
+   "question": "Provide the mechanical equipment wiring schedule referenced in electrical note 7, showing the isolation switch and safety switch ratings, the cabinet size needed, and the wiring for each device.",
+   "kind": "missing",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "REFER TO THE MECHANICAL EQUIPMENT WIRING SCHEDULE FOR MORE INFORMATION ON THE ISOLATION SWITCHES.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 1,
+     "quote": "SCHEDULES & DETAILS",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Outdoor cabinet NEMA 4 on mechanical, NEMA 3R on electrical switches",
+   "detail": "The mechanical drawing calls for a NEMA 4 weatherproof cabinet to house the VFDs. The electrical schedule and the electrical spec call for NEMA 3R isolation safety switches for outdoor work.",
+   "question": "Confirm the enclosure rating for the new outdoor cabinet and the isolation safety switches. Is NEMA 4 required for the cabinet and NEMA 3R for the switches, or should one rating apply to both?",
+   "kind": "conflict",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "CONTRACTOR TO PROVIDE NEW NEMA4 WEATHERPROOF CABINET ON UNISTRUT SUPPORTS",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "PROVIDE NEMA 3R ISOLATION SAFETY SWITCHES",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 87,
+     "quote": "All outdoor switches located in wet areas or sprinklered environments must be NEMA 3R type.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Existing MCC rated 42 kAIC but spec asks for 65 kA bracing; no single-line diagram",
+   "detail": "The electrical note reuses the existing Klockner-Moeller south MCC, which is labelled 42 kAIC. The MCC spec requires busbars braced for 65 kA RMS or as shown, and refers to a single-line diagram that is not in the package.",
+   "question": "Is the existing MCC's 42 kAIC rating acceptable for the new work, or is an upgrade or new bus bracing required? Provide the single-line diagram referred to in the MCC spec, or confirm none is needed.",
+   "kind": "conflict",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "600V, 3-PH, 42kAIC KLOCKNER-MOELLER SOUTH MCC",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 81,
+     "quote": "Busbars braced to withstand a short-circuit current of 65 kA RMS symmetrical",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Receptacle for 'existing plug-in circulation pumps' with no pump identified",
+   "detail": "The electrical note says the new receptacle feeds the existing plug-in circulation pumps. The mechanical demolition note removes the existing sump pump, and no circulation pump appears on the mechanical schedules or the electrical equipment schedule.",
+   "question": "Which pump does the new 120 V 20 A GFCI receptacle serve: the plug-in circulation pump, the sump pump, or another pump? Provide the pump's voltage, horsepower and amps so the circuit can be sized.",
+   "kind": "unclear",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "NEW RECEPTACLE IS TO PROVIDE POWER TO THE EXISTING PLUG-IN CIRCULATION PUMPS.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "REMOVE EXISTING SUMP PUMP INSIDE COOLING TOWER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "New tower dimensions, weight and structural support details not provided",
+   "detail": "The tower spec requires the new tower to match the existing tower size and reuse its supports and foundation. No dimensions, weight or anchor details are on the drawings, and the existing supports are shown as welded and needing to be cut and reconnected.",
+   "question": "Provide the new tower's dimensions, operating weight and anchor layout, and confirm the existing foundation and steel can take it. Provide the structural drawings or confirm the reconnection method for the removed supports.",
+   "kind": "missing",
+   "trade": "Mechanical / Structural",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 103,
+     "quote": "new cooling tower to be of equal size and dimensions of existing tower in order to reuse existing tower supports and foundation",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "SUPPORTS TO BE BE RECONNECTED TO STRUCTURAL BASE BY EITHER WELDING OR BOLDED BRACKET SYSTEM",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Architectural drawings missing for openings, heights and cabinet locations",
+   "detail": "The electrical notes say mounting heights and locations must follow the architectural drawings, and the mechanical drawing calls for new openings through the tower wall and a reused wall opening into the loading pit. None of these architectural sheets are in the package.",
+   "question": "Provide the architectural elevations and plans showing the wall openings, the loading pit opening and the mounting heights for the cabinets and devices, or confirm the dimensions to be used.",
+   "kind": "missing",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "COORDINATE WITH THE ARCHITECTURAL DRAWINGS AND MAINTAIN THE SAME HEIGHT THROUGHOUT THE PROJECT",
+     "state": "not found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "CONTRACTOR TO PROVIDE NEW OPENINGS THROUGH WALL OF NEW COOLING TOWER FOR SUMP PUMP DISCHARGE AND RETURN PIPING.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Code basis: Ontario in electrical spec, Quebec in mechanical spec",
+   "detail": "The electrical spec requires work to the Ontario Electrical Safety Code. The mechanical spec refers to the Quebec Construction Code and the Quebec Electrical Code for testing, drainage and general requirements. The project is in London, Ontario.",
+   "question": "Confirm the governing codes for the whole project: the Ontario Electrical Safety Code and Ontario Building Code, or the Quebec codes named in the mechanical specs. Which code applies to mechanical testing and drainage tests?",
+   "kind": "conflict",
+   "trade": "All",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 23,
+     "quote": "Unless otherwise indicated, perform all work in accordance with the latest editions of the Ontario Electrical Safety Code",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 41,
+     "quote": "all work must be executed in compliance with the latest edition of the Quebec Construction Code, Chapter I.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 2,
+     "quote": "Canadian Electrical Code or the Quebec Electrical Code",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Seismic site category and building risk category not stated",
+   "detail": "The seismic spec requires the site category and building risk category to be established for this project and shown in the design and compliance reports. No values appear in the drawings or the spec, so the seismic design cannot start.",
+   "question": "Provide the site category (NBC Table 4.1.8.4.A) and building risk category (NBC Table 4.1.2.1) established for this project, or confirm who will set them before the seismic restraint design starts.",
+   "kind": "missing",
+   "trade": "All",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 17,
+     "quote": "The site category based on seismic response (according to NBC Table 4.1.8.4.A) established and used for this project",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Pressure regulator for new make-up line has no setpoint or model",
+   "detail": "The mechanical plan calls for a new 25 mm PRV and bypass in the make-up line. The plumbing spec says only 'See plans accordingly' for pressure regulators, and no PRV size, model or set pressure is shown.",
+   "question": "Provide the model, set pressure and bypass arrangement for the new 25 mm PRV on the make-up water line, and confirm the test and balancing requirements for it.",
+   "kind": "missing",
+   "trade": "Plumbing / Mechanical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "AND NEW 25mm (1\") PRV AND BY-PASS",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 87,
+     "quote": "See plans accordingly.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Fire alarm shutdown of tower fans has no fire alarm drawings or section",
+   "detail": "The fan row of the electrical schedule calls for fire alarm shutdown of the tower fans. The electrical spec index has no fire alarm section, and no fire alarm drawing or interface detail is in the package.",
+   "question": "Who provides the fire alarm shutdown relay, its wiring and its connection to the fire alarm panel? Provide the fire alarm specification or drawing that defines the interface, or confirm the scope.",
+   "kind": "unclear",
+   "trade": "Electrical / Fire alarm",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "FIRE ALARM SHUTDOWN FANS IN COOLING TOWER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 2,
+   "title": "Receptacle and telephone outlet heights: legend 457 mm, spec 300 mm",
+   "detail": "The electrical legend mounts duplex receptacles and telephone outlets at 457 mm AFF. Section 26 05 00 sets general wall outlets and telephone outlets at 300 mm. Wall outlets above counters and in mechanical rooms have their own heights in the spec.",
+   "question": "Which height applies to the duplex receptacles and telephone outlets in the cooling tower room and the basement mechanical room: 457 mm on the legend or 300 mm in the spec? Confirm whether the spec's mechanical-room height of 1,400 mm applies here.",
+   "kind": "conflict",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "457mm AFF",
+     "state": "not found"
+    },
+    {
+     "file": 2,
+     "page": 42,
+     "quote": "General: 300 mm",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 43,
+     "quote": "Telephone and interphone outlets: 300 mm",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Light switch height: legend 900 to 1100 mm, spec 1400 mm",
+   "detail": "The legend gives light switches a mounting height of 900 mm to 1100 mm AFF per OBC 3.8.1.5. Section 26 05 00 sets light switches at 1,400 mm unless otherwise indicated.",
+   "question": "Confirm the mounting height for the light switches in this work: the legend range of 900 to 1100 mm, or the spec's 1,400 mm. If the legend governs, state which rooms it applies to.",
+   "kind": "conflict",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "900mm TO 1100mm AS PER OBC 3.8.1.5",
+     "state": "not found"
+    },
+    {
+     "file": 2,
+     "page": 42,
+     "quote": "Light switches: 1,400 mm",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Electrical panel top height: legend 1980 mm, spec 1850 mm",
+   "detail": "The legend gives electrical panels a top height of 1980 mm AFF. Section 26 05 00 sets the height of devices above electrical panels at 1,850 mm.",
+   "question": "Which mounting height applies to the new cabinets and panels for the cooling tower: 1980 mm to top from the legend, or 1,850 mm from the spec? Confirm whether the height is to the top or centreline of the panel.",
+   "kind": "conflict",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "1980 mmAFF TO TOP",
+     "state": "not found"
+    },
+    {
+     "file": 2,
+     "page": 42,
+     "quote": "Above electrical panels: 1,850 mm",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Fire alarm signal appliance height: legend 2300 mm, spec 2100 mm for bells",
+   "detail": "The legend mounts the fire alarm signal appliances and horn/speakers at 2300 mm AFF to top. Section 26 05 00 gives fire alarm bells 2,100 mm and wall-mounted speakers 2,100 mm.",
+   "question": "Which mounting height applies to the fire alarm signal appliances, horn/strobes and speakers: 2300 mm to top per the legend, or 2100 mm per the spec? Confirm whether the fire alarm system is supplied by this contract.",
+   "kind": "conflict",
+   "trade": "Electrical / Fire alarm",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "2300mm AFF TO TOP",
+     "state": "not found"
+    },
+    {
+     "file": 2,
+     "page": 43,
+     "quote": "Fire alarm bells: 2,100 mm",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Thermostat height: legend 1200 mm, spec 1650 mm",
+   "detail": "The electrical legend mounts the thermostat at 1200 mm AFF per OBC 3.8.1.5. Section 26 05 00 sets thermostats at 1,650 mm. The mechanical legend also uses 1200 mm for thermostats.",
+   "question": "Confirm the mounting height for the thermostat: 1200 mm per both legends, or 1,650 mm per the electrical spec. State whether the thermostat is part of the electrical or mechanical scope.",
+   "kind": "conflict",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "1200mm AFF AS PER OBC 3.8.1.5",
+     "state": "not found"
+    },
+    {
+     "file": 2,
+     "page": 43,
+     "quote": "Thermostat: 1,650 mm.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Motors needing thermistor protection: 20 HP in electrical spec, 30 HP in mechanical spec",
+   "detail": "Section 26 05 00 requires thermistor thermal protection on motors of 20 HP and above. Section 20 05 10 requires it only for motors of 30 HP and larger. The tower fan motors are 20 HP, so the two specs give different answers for the tower fans.",
+   "question": "Do the 20 HP tower fan motors need thermistor sensors: yes under Section 26 05 00, or no under Section 20 05 10? Confirm which spec governs the fan motors.",
+   "kind": "conflict",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 38,
+     "quote": "Motors of 20 HP and above must be equipped with thermal protection devices using thermistor sensors.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 49,
+     "quote": "motors 30 HP and larger are to be complete with a heat sensing PTC thermistor",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Motor voltage threshold: 1/2 HP in electrical spec, 3/4 HP in mechanical spec",
+   "detail": "Section 26 05 00 runs motors of 1/2 HP and above on 600 V three-phase. Section 20 00 00 runs motors of 3/4 HP and above on 600 V three-phase. Motors between 1/2 HP and 3/4 HP get different voltages depending on the spec.",
+   "question": "Which HP threshold applies for 600 V three-phase motor supply on this project: 1/2 HP per the electrical spec or 3/4 HP per the mechanical spec? Confirm whether any motors on the tower or pump circuits fall in the gap.",
+   "kind": "conflict",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 38,
+     "quote": "½ HP and above = 600 V/three-phase/60 Hz.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 20,
+     "quote": "3/4 HP and above = 600 V / three-phase / 60 Hz.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Who supplies the motors: contractor under mechanical spec, other divisions under electrical spec",
+   "detail": "Section 20 00 00 says the contractor supplies and installs all motors required to operate the equipment it provides. Section 26 05 00 says that, except for motors on equipment supplied by Division 26, motor supply belongs to other divisions. The tower fan motors could fall under either rule.",
+   "question": "Who supplies the tower fan motors and the pan heater elements: the tower manufacturer and mechanical trade, or the electrical trade? Confirm the motor supply responsibility for each piece of tower equipment.",
+   "kind": "unclear",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 20,
+     "quote": "The Contractor must supply and install all motors required to operate the equipment they provide.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 38,
+     "quote": "Except for motors for equipment supplied by Division 26, the supply and installation of motors are the responsibility of other divisions.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Seismic anchors: drilled anchors banned in one spec, drilled inserts required in other",
+   "detail": "Section 20 00 15 says drilled or power-driven anchors are not permitted for seismic anchoring to concrete. Section 20 00 02 says that after concrete is poured, use inserts that combine drilling and anchoring. The two specs give different anchor methods for the same concrete.",
+   "question": "Which anchor method is required for the tower and equipment supports to concrete: expansion anchors only (seismic spec) or drill-and-anchor inserts (mechanical spec)? Confirm the anchor method that the seismic design engineer will approve.",
+   "kind": "conflict",
+   "trade": "Mechanical / Electrical / Seismic",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 18,
+     "quote": "Drilled or power-driven anchors are not permitted.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 30,
+     "quote": "After concrete is poured: use inserts that combine drilling and anchoring (e.g. Hilti or Phillips Red Head).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Fan VFD speed control: VFD PID on tower spec, BAS PID loop on controls spec",
+   "detail": "The mechanical tower spec puts a PID temperature controller in the VFD to set fan speed from cold water temperature. The controls spec says the BAS modulates the lead fan VFD through a PID loop to hold the condenser supply setpoint. Two PID loops would conflict.",
+   "question": "Which controller holds the condenser water temperature setpoint: the VFD's internal PID (tower spec) or the BAS PID loop (controls spec)? Confirm which controller sets the speed reference and which one the BAS writes to.",
+   "kind": "conflict",
+   "trade": "Controls / Mechanical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 102,
+     "quote": "include a solid state, PID temperature controller to adjust frequency output of the drive",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 106,
+     "quote": "through a PID control loop to maintain the condenser water supply temperature setpoint",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Cold water temperature sensor: reuse existing or supply new loose sensor",
+   "detail": "The controls spec assumes the existing condenser water temperature sensors can be reused after field verification. The tower spec requires a pipe-mounting temperature sensor with well supplied loose for field installation.",
+   "question": "Are the existing condenser water temperature sensors reused for the new tower, or does the tower supply its own temperature sensor and well? If the existing sensors are reused, who verifies them and who pays if they fail?",
+   "kind": "conflict",
+   "trade": "Controls / Mechanical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 109,
+     "quote": "Existing condenser water temperature sensors are reusable subject to field verification.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 102,
+     "quote": "be equipped with a pipe mounting temperature sensor with well supplied loose for field installation",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Tower VFD bypass contactor required in mechanical spec, not in electrical VFD spec",
+   "detail": "The tower spec requires the VFD to have a bypass contactor cycled on and off to hold setpoint. The electrical VFD spec lists the drive features, disconnect and operator controls but no bypass contactor.",
+   "question": "Is a bypass contactor required in the tower VFD, as the tower spec states, or is it not required under the electrical VFD spec? If it is required, state who supplies it and where it is mounted in the VFD enclosure.",
+   "kind": "conflict",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 102,
+     "quote": "be equipped with a bypass contactor to be cycled on and off while operating in bypass",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 92,
+     "quote": "Provide a fused isolation switch interlocked with the enclosure door.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Fan motor insulation class: F in tower spec, H for VFD motors in general spec",
+   "detail": "The tower spec calls for premium-efficient fan motors with Class F insulation. The general motor spec requires motors for VFD operation to be inverter duty with Class H insulation.",
+   "question": "Are the tower fan motors Class F or Class H insulation? Confirm the insulation class and inverter-duty rating the motor manufacturer should quote.",
+   "kind": "conflict",
+   "trade": "Mechanical / Electrical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 102,
+     "quote": "Motor(s) are Premium Efficient, Class F insulated, 1.15 service factor design.",
+     "state": "other page"
+    },
+    {
+     "file": 4,
+     "page": 49,
+     "quote": "complete with Class \"H\" insulation.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Submittal review period: 10 working days in electrical spec, 15 in mechanical spec",
+   "detail": "Section 01 33 26 says the consultant allows ten working days to review each batch of submitted documents. Section 20 00 00 says a period of 15 working days is allowed for review of shop drawings.",
+   "question": "Which review period applies to the shop drawings for the tower, VFD and electrical equipment: 10 working days or 15 working days? Confirm the schedule the contractor should plan for submittal reviews.",
+   "kind": "conflict",
+   "trade": "All",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "Allow ten working days for the consultant to review each batch of submitted documents.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 6,
+     "quote": "a period of 15 working days will be allowed for review",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Shutdown notice: 15 days in one section, 72 hours in another",
+   "detail": "Section 20 05 10 requires written notice 15 days before each shutdown or interruption of mechanical services. Section 20 05 35 requires 72 hours written notice for the same work.",
+   "question": "What written notice period applies before the cooling tower and condenser water shutdowns: 15 days (Section 20 05 10) or 72 hours (Section 20 05 35)? Confirm the earliest date the owner needs the shutdown request.",
+   "kind": "conflict",
+   "trade": "Mechanical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 64,
+     "quote": "inform the Owner and Consultant in writing 15 days in advance",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 69,
+     "quote": "inform the Owner in writing seventy-two hours in advance",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "VFD and system training: 8 hours over four visits, 4 hours in one visit, or one 8-hour day",
+   "detail": "Section 26 05 00 requires 8 hours of training over four 2-hour visits. Section 26 29 10 requires four hours of on-site instruction in one visit for the VFD. Section 23 65 13 requires one eight-hour day for the tower.",
+   "question": "How many hours and visits of training are required for the tower VFDs and the tower itself: 8 hours in four visits, four hours in one visit, or one eight-hour day? Confirm the training scope for each item so it can be priced.",
+   "kind": "conflict",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 35,
+     "quote": "Provide these services over a period of 8 hours, divided into four 2-hour visits",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 101,
+     "quote": "The Manufacturer must provide four hours of on-site instruction during one visit.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 104,
+     "quote": "Include for one eight hour day of on-site operation demonstration and training session.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "O&M deliverables: USB drive in electrical closeout, three binders in mechanical spec",
+   "detail": "Section 01 78 26 says the complete maintenance documents will be delivered on a USB drive after acceptance. Section 20 00 00 requires three copies of the maintenance manual in rigid vinyl three-ring binders, in French and English.",
+   "question": "What format is the operation and maintenance manual: USB drive only, three bound binders in both languages, or both? Confirm the number of copies and the language requirements for each.",
+   "kind": "conflict",
+   "trade": "All",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "The complete documents will be delivered to the owner on a USB drive following acceptance.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 18,
+     "quote": "submit to the Engineer three copies of a maintenance manual",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "As-built drawing deadline: before provisional acceptance or one month after",
+   "detail": "Section 01 78 26 says the as-built drawings must be delivered to the General Contractor before provisional acceptance. Section 20 00 00 says they must be delivered no later than one month after provisional acceptance.",
+   "question": "Are the as-built drawings due before provisional acceptance (Section 01 78 26) or one month after (Section 20 00 00)? Confirm the deadline and the format, including whether Revit models are required.",
+   "kind": "conflict",
+   "trade": "All",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "must be delivered to the General Contractor before provisional acceptance",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 18,
+     "quote": "The as-built drawings must be delivered to the General Contractor no later than one month after provisional acceptance",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Pipe joint method: welded for 2 1/2 in and larger, mechanical joints allowed",
+   "detail": "Section 23 21 13 requires welded fittings and flanges for pipes of ND 2-1/2 and larger. Section 20 00 02 allows flanges or mechanical joints for pipe 65 mm (2 1/2 in) and larger. The condenser water piping joints are not settled.",
+   "question": "For condenser water piping 65 mm and larger, are joints to be welded (Section 23 21 13) or may mechanical or grooved joints be used (Section 20 00 02)? Confirm the joint method for the new piping and any reused piping.",
+   "kind": "conflict",
+   "trade": "Mechanical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 94,
+     "quote": "Pipes with nominal diameter equal to or greater than ND 2-½: welded fittings and flanges",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 29,
+     "quote": "For piping 65 mm (2 ½ in) and larger: use flanges or mechanical joints.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Cross-references to wrong or missing sections in hydronic spec",
+   "detail": "Section 23 21 13 refers ball valves to section 21 11 16, which does not exist in this package and is not the domestic water section (22 11 16). It also refers butterfly valve ends to section 20 00 17 Pipe Welding, which is not in the package.",
+   "question": "Confirm the correct section for ball valves (22 11 16 for domestic water, or another section) and provide section 20 00 17 Pipe Welding, or confirm that welding requirements are in another section.",
+   "kind": "missing",
+   "trade": "Mechanical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 96,
+     "quote": "see section 21 11 16 – Domestic Piping System",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 95,
+     "quote": "section 20 00 17",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "Cleaning chemicals: phosphate in one spec, phosphate-free detergent in another",
+   "detail": "Section 23 08 02 lists trisodium phosphate and sodium carbonate as cleaning products. Section 23 21 13 requires a phosphate-free detergent for the system flush. The two specs do not agree on the cleaning chemical.",
+   "question": "Which cleaning chemical is required for the condenser water and hydronic flush: trisodium phosphate and sodium carbonate (Section 23 08 02) or phosphate-free detergent (Section 23 21 13)? Confirm the concentration and disposal requirements.",
+   "kind": "conflict",
+   "trade": "Mechanical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 90,
+     "quote": "Trisodium phosphate: 0.40 kg per 100 litres of water in the system",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 98,
+     "quote": "non-foaming, phosphate-free detergent",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 2,
+   "title": "Valve tags: brass 50 mm discs in one section, plastic tags in another",
+   "detail": "Section 20 00 02 requires brass tags 50 mm (2 in) in diameter stamped on all valves and control equipment. Section 20 05 10 requires coloured 2-ply laminated plastic valve tags 1-1/2 in square with bevelled edges.",
+   "question": "Which valve tag type applies to the tower and make-up water valves: brass 50 mm tags (Section 20 00 02) or laminated plastic 1-1/2 in tags (Section 20 05 10)? Confirm the tag chart format and whether the existing tag numbering continues.",
+   "kind": "conflict",
+   "trade": "Mechanical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 37,
+     "quote": "Provide brass tags, 50 mm (2 in) in diameter",
+     "state": "other page"
+    },
+    {
+     "file": 4,
+     "page": 52,
+     "quote": "2-ply laminated plastic with bevelled edges",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 2,
+   "title": "Site visit: mandatory in mechanical spec, optional in tender",
+   "detail": "Section 20 00 00 says the contractor must visit the site before submitting the bid, and the owner will not consider claims for ignorance of local conditions. The tender says the site visit is optional and not mandatory.",
+   "question": "Is a site visit mandatory before bidding, as the mechanical spec states, or optional, as the tender says? If mandatory, confirm the date and how a bidder who cannot attend can comply.",
+   "kind": "conflict",
+   "trade": "All",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 9,
+     "quote": "Before submitting their bid, the Contractor must visit the site",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "Attendance to this visit is NOT MANDATORY",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 2,
+   "title": "Referenced appendices and lists not in package",
+   "detail": "Section 20 00 00 refers to a list of shop drawings in an appendix and to Appendix 2 listing end-of-work documents. Neither appendix is in the package. Other sections also refer to appendices and tables that are not included.",
+   "question": "Provide the appendix listing equipment shop drawings to verify, and Appendix 2 listing end-of-work documents, or confirm the list is not required for this bid.",
+   "kind": "missing",
+   "trade": "All",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 6,
+     "quote": "See the list of shop drawings for equipment to verify in the appendix.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 18,
+     "quote": "Appendix 2 – List of End-of-Work Documents",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 2,
+   "title": "Reuse of existing protection devices versus required coordination study",
+   "detail": "The electrical note says to reuse the existing protection devices for the existing cooling tower to serve the new tower. Section 26 05 00 requires the contractor to perform a coordination study and provide a table of breaker settings for the protective devices.",
+   "question": "Is the coordination study and breaker settings table required for the reused protection devices in the existing south MCC, and who pays for the study and any upgrades it finds necessary?",
+   "kind": "conflict",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "REUSE THE EXISTING PROTECTION DEVICES FOR THE EXISTING COOLING TOWER TO SERVE THE NEW COOLING TOWER",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 46,
+     "quote": "The Contractor must perform a coordination study",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 3,
+   "title": "New 600 V feeder and branch conductor sizes are not shown on the drawings",
+   "detail": "The electrical note says the sizes shown are minimums to be increased for routing and voltage drop. The equipment schedule shows the feeders only as existing or 'refer to drawings', with no conductor, conduit or length for the new fan and heater circuits. A bidder cannot price the new 600 V conductors or the conduit they run in.",
+   "question": "Provide the conductor and conduit size, insulation type and length for each new or extended fan, pan heater and heat tracing circuit, including the feeder from the existing MCC to the new cabinet. Or confirm the contractor sizes them for routing and voltage drop, and state which voltage drop limit applies.",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "CABLE SIZES INDICATED ON DRAWINGS ARE THE MINIMUM SIZES AND SHALL BE INCREASED BASED ON ACTUAL ROUTING AND VOLTAGE DROP.",
+     "state": "not found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "REFER TO DRAWINGS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Outdoor feeder to the new receptacle: conductor type not stated",
+   "detail": "The electrical note calls for 2-#12 copper plus ground in 3/4 inch PVC conduit for the new receptacle. The electrical spec requires RWU90 wire for conduit in damp locations and RW90 for dry ones, but the note does not say which one applies to this outdoor run.",
+   "question": "Confirm the conductor type for the outdoor receptacle feeder: RWU90 (damp or wet) or RW90. Confirm the conduit is to be PVC for the full outdoor run, including any section that rises above grade.",
+   "kind": "unclear",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "PROVIDE 2-#12 CU. + GND IN 3/4\" PVC CONDUIT",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 57,
+     "quote": "in damp locations",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "GFCI receptacle shown on drawings but not covered in the receptacle spec",
+   "detail": "The electrical note calls for a 120 V 20 A duplex GFCI receptacle in a weatherproof enclosure. The receptacle spec gives only the standard CSA receptacle types and ratings and does not mention GFCI devices, a weatherproof GFCI product or its cover.",
+   "question": "Provide the approved product and ratings for the 120 V 20 A GFCI receptacle and its weatherproof enclosure, or confirm that the standard receptacle spec applies with a GFCI device added. Confirm the make and model that the spec allows.",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "PROVIDE A NEW 120V, 20A DUPLEX GFCI RECEPTACLE WITH A WEATHERPROOF ENCLOSURE",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 84,
+     "quote": "CSA type 5-15R and/or 5-15/20R, 125 V, 15 A and/or 15/20 A",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Contactor coil voltage: 24 VAC on the schedule, 120 VAC in the spec",
+   "detail": "The equipment schedule shows a 120/1/60 15A-1P control supply with a 24VAC coil for the cooling tower equipment. The motor starter spec says contactor coils are 120 VAC unless the plans say otherwise, and the plans do not add a separate 24 VAC coil for these starters.",
+   "question": "Confirm the coil voltage for the fan and pan heater contactors: 24 VAC as shown on the schedule, or 120 VAC as the spec requires. If 24 VAC, state the transformer rating and who supplies it.",
+   "kind": "conflict",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "120/1/60 15A-1P, 24VAC COIL",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 91,
+     "quote": "Contactor coil supply must be 120 VAC unless otherwise specified on the plans.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Fan motor space heaters: power source and circuit not shown",
+   "detail": "The mechanical tower spec says each fan motor includes strip-type space heaters with separate leads brought to the motor conduit box. The electrical schedule and plans show no circuit, breaker or control for these heaters.",
+   "question": "Who supplies and wires the fan motor space heaters, and from which circuit are they fed? Confirm the voltage and wattage of the heaters and whether they are controlled by the VFD or a separate thermostat.",
+   "kind": "missing",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 101,
+     "quote": "Fan motor(s) include strip-type space heaters with separate leads brought to the motor conduit box.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Pan heater disconnect: unfused in tower spec, fused on electrical schedule",
+   "detail": "The tower spec calls for a door-mounted unfused disconnect in the pan heater panel. The electrical schedule shows the pan heater disconnect as fused, with a 30 A disconnect and a 15 A protection rating.",
+   "question": "Is the pan heater disconnect fused or unfused? Confirm which device is supplied with the tower's panel and which one the electrical contractor provides, and avoid duplicate disconnects.",
+   "kind": "conflict",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 103,
+     "quote": "a door mounted unfused disconnect",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "PAN HEATER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "VFD motor shaft grounding ring: product named but no one is assigned to supply it",
+   "detail": "The motor spec requires inverter-duty motors for VFD operation to be fitted with an AEGIS or equal shaft grounding ring to protect the bearings. The electrical spec and drawings do not say who supplies or installs this device.",
+   "question": "Who supplies and installs the shaft grounding ring on the tower fan motors: the tower manufacturer, the mechanical trade or the electrical trade? Confirm the product and the grounding conductor route to the VFD.",
+   "kind": "unclear",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 49,
+     "quote": "Motors are to be equipped with AEGIS, or approved equal, shaft grounding ring system",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Auxiliary contact on disconnect near VFD: required by spec, not on the schedule",
+   "detail": "The disconnect switch spec and the motor starter spec both require a disconnect located near a VFD-controlled motor to have an auxiliary contact connected to the VFD. The fan and pan heater disconnect rows on the schedule do not show this contact or its wiring.",
+   "question": "Confirm that the fan disconnects and any pan heater disconnect near a VFD include the auxiliary contact and its wiring to the VFD. Confirm who wires it and the contact rating.",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 87,
+     "quote": "Any disconnect switch located near a motor controlled by a VFD must be equipped with an auxiliary contact connected to the VFD.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "FANS IN COOLING TOWER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "Outdoor cabinet mounting on Unistrut: no support detail, size or load",
+   "detail": "The mechanical drawing mounts the new NEMA cabinet on Unistrut supports. No support detail, post size, base plate or anchor detail is shown, and the cabinet weight and the anchor type are not given.",
+   "question": "Provide the support detail for the outdoor cabinet, including the Unistrut size, post spacing, anchor type and the load each anchor must carry. Confirm who designs and supplies the supports.",
+   "kind": "missing",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "CONTRACTOR TO PROVIDE NEW NEMA4 WEATHERPROOF CABINET ON UNISTRUT SUPPORTS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Cabinet ventilation fan: size, power and controls not shown",
+   "detail": "The mechanical drawing calls for an internal small ventilation fan in the new cabinet for cooling. The electrical note mentions the associated ventilation fan but gives no size, voltage, thermostat or power circuit for it.",
+   "question": "Provide the cabinet ventilation fan size, CFM, voltage and control (thermostat or run signal). Confirm which trade supplies the fan and which trade supplies its power circuit.",
+   "kind": "missing",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "CABINET TO BE COMPLETE WITH INTERNAL SMALL VENTILATION FAN TO PROVIDE COOLING OF THE CABINET",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Building-wide BAS panels: power and data required but none shown",
+   "detail": "The electrical general note requires power and data connections for all BAS panels on the project, to be coordinated with the mechanical contractor and the BAS supplier. No BAS panel location, quantity or connection is shown on any electrical or mechanical sheet.",
+   "question": "Identify each BAS panel to be served, its location and its power and data connections, and confirm who installs the power, the data cabling and the panel mounting.",
+   "kind": "missing",
+   "trade": "Electrical / Controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "PROVIDE POWER AND DATA CONNECTIONS FOR ALL BAS PANELS REQUIRED ON PROJECT.",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Data outlets shown in legend and communications scope not defined",
+   "detail": "The electrical legend includes data and telephone outlets, but none are drawn on the basement plans. The electrical spec says Division 27 communications work is part of Division 26, and no Division 27 section is in the package.",
+   "question": "Are any data or telephone outlets part of this work? If so, provide the locations and the communications section, or confirm that the data outlets in the legend are not to be priced.",
+   "kind": "unclear",
+   "trade": "Electrical / Communications",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "DATA OUTLET",
+     "state": "not found"
+    },
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "is an integral part of Division 26",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "Watertight link seal for make-up line through basement wall not shown",
+   "detail": "The mechanical drawing says the copper make-up line connects to the pre-insulated PEX before penetration of the basement wall. No sleeve, link seal or wall penetration detail is shown, although the spec requires watertight link seals in exterior wall openings where shown.",
+   "question": "Confirm whether a link seal, sleeve or wall penetration detail is required at the basement exterior wall for the make-up line. Provide the seal size and type and who supplies and installs it.",
+   "kind": "missing",
+   "trade": "Plumbing / Mechanical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "BEFORE PENETRATION OF BASEMENT WALL",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 57,
+     "quote": "Provide watertight link type mechanical seals in exterior wall openings where shown or specified.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "Make-up water isolation valve and reducer: no size or quantity given",
+   "detail": "The mechanical note calls for an isolation valve and a pipe reducer as required to match the new tower inlet size. No valve size, reducer size, valve type or quantity is shown, and the existing pipe size at the connection is not stated.",
+   "question": "Provide the isolation valve size and type, the reducer size and the count for each tower inlet. Confirm the existing pipe size and material at the connection point so the transition can be priced.",
+   "kind": "missing",
+   "trade": "Mechanical / Plumbing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "PROVIDE ISOLATION VALVE AND PIPE REDUCER AS REQUIRED TO MATCH INLET SIZE OF COOLING TOWER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 3,
+   "title": "Chemical re-circulation piping: no size, material or route detail",
+   "detail": "The mechanical drawing calls for new re-circulating chemical feed water lines to the tower exterior perimeter. No pipe size, material, valve count or detail is given, and the schematic only shows the route along the south side.",
+   "question": "Provide the pipe size, material, valve arrangement and pipe support for the new chemical re-circulation lines, including the route and the connection points at the existing isolation valves.",
+   "kind": "missing",
+   "trade": "Mechanical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "INSTALL NEW RE-CIRCULATING CHEMICAL FEED WATER LINES TO TOWER EXTERIOR PERIMETER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 3,
+   "title": "Chemical treatment supplier not assigned in drawings or spec",
+   "detail": "The drawings show existing chemical injection ports for inhibitor, biocide and biocide acid. The mechanical spec says the contractor must coordinate with a named water treatment supplier. No pump, injection equipment or control is shown or priced, and no trade is assigned to supply it.",
+   "question": "Who supplies and installs the chemical injection pumps and controls for the new tower: the mechanical contractor, the water treatment supplier or the owner? Provide the equipment list or confirm the existing injection equipment is reused.",
+   "kind": "unclear",
+   "trade": "Mechanical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "EXISTING CHEMICAL INJECTION PORTS FOR INHIBITOR, BIOCIDE & BIOCIDE ACID",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 90,
+     "quote": "Contractor to coordinate with Jutzi Water Technologies for the necessary treatment of the system.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 3,
+   "title": "Overflow drain discharge into granular base: no detail or base spec",
+   "detail": "The mechanical drawing pipes the 100 mm overflow down to discharge into a granular base under the tower. No granular material, base size, depth, or discharge detail is given, and the base is not in any specification.",
+   "question": "Provide the granular base material, depth and extent under the tower, and the discharge detail for the overflow. Confirm who supplies and places the granular base.",
+   "kind": "missing",
+   "trade": "Mechanical / General contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "100 MM (4\") OVERFLOW DRAIN PIPED DOWN TO DISCHARGE INTO GRANULAR BASE UNDER COOLING TOWER.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 3,
+   "title": "Pressure gauge on make-up water line required by spec, not on drawings",
+   "detail": "The plumbing spec requires a pressure gauge graduated from 1 to 1100 kPa on the main water line downstream of the water meter, with a gauge valve. The mechanical make-up drawings show a PRV and bypass but no pressure gauge or gauge valve.",
+   "question": "Confirm whether a pressure gauge and gauge valve are to be provided on the new make-up line downstream of the meter, as the plumbing spec requires, and provide the gauge range and location.",
+   "kind": "missing",
+   "trade": "Plumbing",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 84,
+     "quote": "A pressure gauge graduated from 1 to 1 100 kPa",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 3,
+   "title": "Make-up meter: existing meter to remain, or new metered system to be provided",
+   "detail": "The mechanical drawing says the existing water meter for the south tower metered make-up system remains. The same drawing also requires a new opening in the tower wall for a new metered make-up system.",
+   "question": "Is the existing water meter reused for the new tower make-up, or is a new metered make-up system to be supplied? If new, provide the meter size, model and location, and who supplies it.",
+   "kind": "conflict",
+   "trade": "Plumbing / Mechanical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "EXISTING WATER METER FOR SOUTH COOLING TOWER METERED WATER MAKE-UP SYSTEM TO REMAIN.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "MECHANICAL CONTRACTOR TO PROVIDE ADDITIONAL OPENING IN COOLING TOWER WALL TO PROVIDE A NEW METERED WATER MAKE-UP SYSTEM.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 3,
+   "title": "Catwalk and support cutting and temporary piping support: nobody assigned",
+   "detail": "The demolition drawing says the existing catwalk supports are welded to the base framing and must be cut. It also requires temporary support of the condenser piping until the new tower is connected. No trade is named for the cutting, welding, temporary shoring or temporary support design.",
+   "question": "Who cuts the welded catwalk supports, who designs and installs the temporary shoring for the catwalk and the condenser piping, and who inspects it? Confirm whether this is in the mechanical, structural or general contractor scope.",
+   "kind": "unclear",
+   "trade": "Mechanical / General contractor / Structural",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "WILL NEED TO BE CUT TO REMOVE",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "PROVIDE PROPER TEMPORARY SUPPORT OF PIPING UNTIL IT CAN BE CONNECTED TO NEW TOWER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 3,
+   "title": "Safety railing reconnection: welding or bolted bracket not chosen",
+   "detail": "The mechanical drawing allows the reinstated safety railing to be reconnected to the structural base by either welding or a bolted bracket system. The choice affects the labour, the fasteners and whether a welder is required, and no option is selected.",
+   "question": "Which method is required to reconnect the upper safety railing to the structural base: welding or bolted brackets? If bolted, provide the bracket detail and the fastener type.",
+   "kind": "unclear",
+   "trade": "Mechanical / Structural",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "SUPPORTS TO BE BE RECONNECTED TO STRUCTURAL BASE BY EITHER WELDING OR BOLDED BRACKET SYSTEM",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 3,
+   "title": "Low-water cutoff and level alarms missing from BAS point list",
+   "detail": "The new tower has a LWCO sensor and a three-probe water level package with a standpipe. The controls point list has no low-water cutoff, water level alarm or pan heater status point, and the alarm list does not include them.",
+   "question": "Confirm whether the LWCO and water level signals are to be wired to the BAS. If so, provide the points to be added to the point list and the alarm requirements for low water and pan heater failure.",
+   "kind": "missing",
+   "trade": "Controls",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "LWCO SENSOR",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 109,
+     "quote": "PART 5 POINTS LIST",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 3,
+   "title": "Crane lift for tower replacement: lift route and crane provider not stated",
+   "detail": "The electrical spec requires crane lifts to be planned with the general contractor. The mechanical spec says each contractor chooses its own hoisting method. No crane, lift route, lift radius or temporary access for the new tower is shown on any sheet.",
+   "question": "Who provides the crane or hoist to set the new tower and the cabinet, and who plans the lift route through the catwalk and the existing structure? Provide the lift location and access width if known.",
+   "kind": "unclear",
+   "trade": "All / General contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 48,
+     "quote": "All lifting operations requiring the use of a crane must be planned in coordination with the General Contractor",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 24,
+     "quote": "The Contractor is entirely responsible for the chosen method(s) to hoist and install the equipment covered by their contract.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 3,
+   "title": "Standpipe heat tracing 'by others': no trade or circuit assigned",
+   "detail": "The tower spec says the standpipe may need heat tracing by others in cold weather. No heat tracing circuit, cable or control is shown on the electrical drawings, and 'others' is not defined.",
+   "question": "Who supplies, installs and powers the standpipe heat tracing, and is it required for this project? If it is required, provide the cable size, length, circuit and thermostat.",
+   "kind": "unclear",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 101,
+     "quote": "Standpipe may require heat tracing by others in cold weather applications.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 4,
+   "title": "Completion date March 31, 2027 against seasonal and weekend-only shutdown windows",
+   "detail": "The bid form requires completion by March 31, 2027. The mechanical spec allows shutdowns of existing services only from midnight Friday to 6:00 a.m. Monday, and the tower replacement needs the cooling season off. A bidder cannot schedule the tie-ins and the winter-sensitive buried PEX work without knowing when the cooling system can be off.",
+   "question": "Confirm the cooling season and the dates when the chilled water and condenser systems can be shut down, and whether shutdowns outside weekends are allowed. Confirm whether the March 31, 2027 completion date allows for the winter-sensitive work.",
+   "kind": "unclear",
+   "trade": "General contractor / Mechanical",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 61,
+     "quote": "The Contractor must perform and complete the Work by March 31,2027.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 64,
+     "quote": "Generally, shut-downs may be performed only between the hours of 12:00 midnight Friday until 6:00 a.m. Monday morning.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 4,
+   "title": "Closing time zone is CST while site visit is Eastern Time",
+   "detail": "The cover page gives the solicitation closing time in CST. The site visit is set for 10:00 AM Eastern Time at the London site. A bidder cannot be sure of the closing time it is working to.",
+   "question": "Confirm the time zone that applies to the solicitation closing time: CST as on the cover page, or Eastern Time as used for the site visit. Confirm the closing time in Eastern Time for the bid submission.",
+   "kind": "conflict",
+   "trade": "Bid documents",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "CST",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 5,
+     "quote": "10:00AM (Eastern Time)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Taxes: cover page prices include GST/HST, bid form excludes Applicable Taxes",
+   "detail": "The cover page says all prices must include applicable customs duties and GST/HST, with the tax shown separately. The bid form asks for a total bid amount excluding Applicable Taxes. A bidder must decide whether its price includes or excludes GST/HST.",
+   "question": "Should the bid price include GST/HST or exclude Applicable Taxes? Confirm the tax treatment so all bidders price the same basis, and whether provincial sales tax on incorporated material is included.",
+   "kind": "conflict",
+   "trade": "Bid documents",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "all prices quoted must include all applicable Canadian customs duties, GST/HST, excise taxes",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 61,
+     "quote": "excluding Applicable Taxe(s).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Lump-sum bid form only: no breakdown or unit prices provided",
+   "detail": "The bid form asks for a single total bid amount. The contract says a detailed cost breakdown is needed before the first progress payment, and that some work may be under a unit price arrangement. No unit price table or breakdown form is included.",
+   "question": "Confirm whether any part of the work is to be priced as a unit price item, and provide the unit price table or confirm the entire work is lump sum. Confirm the format for the cost breakdown that the bid must include.",
+   "kind": "unclear",
+   "trade": "Bid documents",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 61,
+     "quote": "for the Total Bid Amount of",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 12,
+     "quote": "Before requesting the first progress payment, the Contractor must submit a detailed cost breakdown",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Business number: form field present, section left blank",
+   "detail": "The bid and acceptance form has a BN field. The General Instructions section on the business number is marked as intentionally left blank. A bidder cannot tell whether a business number must be entered.",
+   "question": "Is a business number required on the bid and acceptance form? If so, which number, and does it need a supporting document?",
+   "kind": "conflict",
+   "trade": "Bid documents",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 61,
+     "quote": "Telephone: Fax: BN:",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 15,
+     "quote": "This section is intentionally left blank.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Appendix 2 listing: which divisions and suppliers must be named",
+   "detail": "Appendix 2 asks for subcontractors and suppliers for any division of the work, and failure to name them disqualifies the bid. It lists only four divisions and does not say whether the cooling tower manufacturer, the VFD supplier or own-forces work must be named.",
+   "question": "Which subcontractors and suppliers must be named on Appendix 2, including the cooling tower manufacturer, the VFD supplier, the seismic restraint engineer and the BAS supplier? Confirm how own-forces work is to be indicated.",
+   "kind": "missing",
+   "trade": "Bid documents",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 63,
+     "quote": "The Bidder must submit the list of Subcontractors and Suppliers for any division of the Work as listed in the table below.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "Escort limit of 5 days a year against a site-wide work escort requirement",
+   "detail": "The security clause says contractor staff must not have unescorted access to the premises and must be escorted at all times. The escort may be provided for only five days per calendar year. The work will take multiple weeks with many trades, so the escort cost and availability are not known.",
+   "question": "How will escorts be provided for the full duration of the work, given the five-day annual limit on escorts? Confirm the escort rate, who provides the escort, and whether it is charged to the contractor.",
+   "kind": "conflict",
+   "trade": "General contractor / All",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 59,
+     "quote": "MUST NOT have unescorted access to Agriculture and Agri-Food Canada premises",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 59,
+     "quote": "The escort can be for only 5 days per calendar year.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Municipal development charges excluded from bid, spec says contractor pays permits",
+   "detail": "The bid instructions exclude special municipal development, redevelopment or other charges from the bid amount. The mechanical spec says the contractor pays for permits. A bidder cannot tell whether any development or redevelopment charge is expected for the tower work.",
+   "question": "Confirm whether any municipal development, redevelopment or similar charge applies to this tower replacement. If so, who pays it, and is it to be excluded from the bid amount?",
+   "kind": "conflict",
+   "trade": "General contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 10,
+     "quote": "The Bidder shall not include any monies in the bid amount for special municipal development, redevelopment or other fees or charges",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 14,
+     "quote": "The Contractor must pay for permits.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 4,
+   "title": "Hazardous materials: contractor disposal in spec, Canada decides in tender",
+   "detail": "The electrical spec makes the contractor responsible for handling and disposing of PCBs or asbestos found in an existing building. The mechanical demolition spec warns that sumps and interceptors may contain unidentified hazardous waste. The tender says Canada decides whether a contaminated site condition exists. No hazardous materials survey is in the package.",
+   "question": "Has a hazardous materials survey been done for the existing tower, the sump, the catwalk paint and the piping? Provide the survey, or confirm who determines and pays for any removal and disposal of hazardous materials found.",
+   "kind": "conflict",
+   "trade": "All",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 32,
+     "quote": "such as PCBs or asbestos in an existing building, it is their responsibility",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 69,
+     "quote": "may contain unidentified hazardous waste",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 35,
+     "quote": "Canada shall promptly determine whether a contaminated site condition exists",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 4,
+   "title": "Other contractors may be sent onto the site: none identified",
+   "detail": "The tender reserves Canada's right to send other contractors or workers onto the site, with or without plant and material. The drawings do not identify any other work in the same basement or on the same tower, so a bidder cannot price coordination or delay from those trades.",
+   "question": "Identify any other contractors or Canada's own workers expected on the site during this work, including the basement mechanical room and the tower area, and the dates they will be present.",
+   "kind": "unclear",
+   "trade": "General contractor / All",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 32,
+     "quote": "Canada reserves the right to send other contractors or workers, with or without Plant and Material, onto the site of the Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 4,
+   "title": "Subsurface and buried service locations stated as approximate, no geotechnical report",
+   "detail": "The mechanical spec says the locations and inverts of existing site services shown are approximate and must be confirmed by the contractor. The tender does not warrant any subsurface report and none is included in the package. The PEX and buried condenser piping depend on this.",
+   "question": "Is there a geotechnical report or a survey of the buried condenser and make-up water lines? If not, will the owner allow a locate or trial excavation before bid close, and who pays for locates and any change caused by unknown buried services?",
+   "kind": "missing",
+   "trade": "General contractor / Mechanical",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 42,
+     "quote": "Canada does not warrant the content expressed in any subsurface report available for the perusal of the Contractor",
+     "state": "other page"
+    },
+    {
+     "file": 4,
+     "page": 64,
+     "quote": "The inverts and locations shown are approximate",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 4,
+   "title": "New material required by tender, but reused items named in the cooling tower spec",
+   "detail": "The tender says all material incorporated in the work must be new unless the contract says otherwise. The cooling tower spec says the contractor is to reuse the existing plenum walkway, access ladder, handrail and ladder safety cage. A bidder cannot tell whether a damaged reused item must be replaced at its own cost.",
+   "question": "Confirm which existing items (walkway, ladder, handrail, safety cage, catwalk, pipe supports) are to be reused and what happens if one is damaged or fails inspection. Confirm who pays for refurbishment or replacement.",
+   "kind": "unclear",
+   "trade": "Mechanical / General contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 32,
+     "quote": "Unless otherwise specified in the Contract, all Material incorporated in the Work shall be new.",
+     "state": "other page"
+    },
+    {
+     "file": 4,
+     "page": 103,
+     "quote": "Contractor to reuse existing plenum walkway.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 4,
+   "title": "Removed material disposal and salvage: not fully defined",
+   "detail": "The mechanical demolition spec says all removed existing materials are to be removed and disposed of unless relocated or reused, and that only the sump pump is handed to the owner. The tender says materials the contractor buys become Canada's property. The removal of the old tower, piping and catwalk parts is not assigned.",
+   "question": "Confirm that the removed cooling tower, condenser piping, catwalk members and other existing materials are to be removed and disposed of by the contractor, with the sump pump only going to the owner. Confirm whether any other item is to be salvaged or kept by the owner.",
+   "kind": "unclear",
+   "trade": "Mechanical / General contractor",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 68,
+     "quote": "Unless otherwise specified, remove from the site and dispose of all existing materials which have been removed and are not to be relocated or reused.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 32,
+     "quote": "all Material and Plant and the interest of the Contractor in all real property",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 4,
+   "title": "Owner-supplied equipment referenced in drawings but not identified",
+   "detail": "A general note on the mechanical drawings refers to owner-supplied equipment that the contractor must review and complete. The tender's insurance terms require the builder's risk limit to cover material and equipment supplied by Canada. No owner-supplied item is named, so the insurance value and the installation scope cannot be set.",
+   "question": "List every item the owner will supply for this work, with its value and delivery location. Confirm which items are excluded from the contractor's material and insurance cost.",
+   "kind": "missing",
+   "trade": "General contractor / All",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 1,
+     "quote": "FOR ALL OWNER SUPPLIED EQUIPMENT, CONTRACTOR SHALL REVIEW AND PROVIDE ALL ADDITIONAL",
+     "state": "not found"
+    },
+    {
+     "file": 5,
+     "page": 70,
+     "quote": "all material and equipment supplied by Canada at the site of the project",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 4,
+   "title": "Working hours and site use: no restriction in electrical, shutdown windows in mechanical",
+   "detail": "The electrical spec says the site may be used without restriction until substantial completion. The mechanical spec says shutdowns may generally be performed only from midnight Friday to 6:00 a.m. Monday. No work hours or noise restrictions are given for the demolition or the crane lift.",
+   "question": "What working hours apply to the tower removal, the crane lift and the noisy demolition work: unrestricted site use (electrical spec), or weekend-only shutdown windows (mechanical spec)? Confirm any noise or hours limits set by the owner.",
+   "kind": "conflict",
+   "trade": "All",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "The site may be used without restriction until substantial completion of the work.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 64,
+     "quote": "Generally, shut-downs may be performed only between the hours of 12:00 midnight Friday until 6:00 a.m. Monday morning.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 4,
+   "title": "Pipe freezing for tie-ins to existing piping: required or not, and by whom",
+   "detail": "The mechanical spec says pipe freezing may be used to connect new piping without draining, and that where connecting to existing hydronic piping it must be assumed freezing is required. It also warns that shut-off valves may be seized. The freezing equipment, its supplier and its cost are not stated in the drawings.",
+   "question": "Is pipe freezing required for each tie-in to the existing condenser and make-up piping? If so, who supplies and operates the freezing equipment, and are the existing valves to be tested before the freeze?",
+   "kind": "unclear",
+   "trade": "Mechanical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 64,
+     "quote": "Where connecting to existing hydronic piping, it is to be assumed that pipe freezing will be required.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 4,
+   "title": "Commissioning agent named in spec but not identified or scoped",
+   "detail": "The mechanical spec requires the training plan to be approved by the Engineer, a commissioning agent or the owner, one month in advance. No commissioning agent is named, and the commissioning scope and cost are not shown in any document.",
+   "question": "Who is the commissioning agent for this project, and what is its scope and cost? Confirm whether the commissioning agent is a separate contract or part of the mechanical and electrical scope.",
+   "kind": "missing",
+   "trade": "All",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 17,
+     "quote": "Submit the training plan for approval by the Engineer, Commissioning Agent or Owner one month in advance.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 4,
+   "title": "Utility connection fees: owner pays 'if applicable', no fees named",
+   "detail": "The mechanical spec says the owner is responsible for any connection fees charged by public utilities, if applicable. It does not name any utility connection needed for this work, such as a new water meter or a service change.",
+   "question": "Identify any utility connection or metering work needed for this tower replacement, such as the water meter or electrical service, and state which connection fees the owner will pay directly.",
+   "kind": "unclear",
+   "trade": "General contractor / Plumbing",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 15,
+     "quote": "The Owner is responsible for any connection fees charged by public utilities, if applicable.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 4,
+   "title": "Interpretation of drawings: Canada decides in tender, Engineer decides in spec",
+   "detail": "The tender says questions about the meaning of the drawings and specifications are decided by Canada. The electrical spec says the Engineer who prepared the plans is the only one authorized to interpret their exact meaning. A bidder cannot tell whose interpretation will govern an ambiguity in the drawings.",
+   "question": "Confirm who will rule on drawing or specification interpretation during construction: Canada's Departmental Representative (tender) or the Engineer (specifications). Confirm how a disputed interpretation is raised before bid close.",
+   "kind": "conflict",
+   "trade": "All",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 27,
+     "quote": "the question shall be decided, subject to the provisions of GC8, \"Dispute Resolution\", by Canada.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 29,
+     "quote": "is the only one authorized to interpret their exact meaning",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 4,
+   "title": "Contract security: bond option affects holdback, and the choice is not made",
+   "detail": "The tender lets the contractor choose between performance and labour and material bonds at 50 percent of the contract amount, or a deposit or letter of credit at 20 percent. The progress holdback is 95 percent with a labour and material bond and 90 percent without. The bid cannot price the bond cost and the cash flow without knowing which option applies.",
+   "question": "Which contract security option does Canada require for this contract: the bonds at 50 percent, or the deposit or letter of credit at 20 percent? Confirm whether the bond is required at bid submission, and confirm the bond form to be used.",
+   "kind": "unclear",
+   "trade": "General contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 57,
+     "quote": "a performance bond and a labour and material payment bond each in an amount that is equal to not less than 50 percent of the Contract Amount",
+     "state": "other page"
+    },
+    {
+     "file": 5,
+     "page": 37,
+     "quote": "if a labour and material payment bond has been furnished by the Contractor",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 4,
+   "title": "Subcontracting: tender allows any part, mechanical spec needs prior Engineer permission",
+   "detail": "The tender lets the contractor subcontract any part of the work, subject to notice to Canada and its right to object within six days. The mechanical and electrical specs require the contractor to obtain the Engineer's permission before any part of the work goes to another party, unless already known at contract signing.",
+   "question": "Which approval applies to subcontracting: the notice and six-day objection process in the tender, or the prior Engineer permission in the specifications? Confirm the subcontractor approval process before award.",
+   "kind": "conflict",
+   "trade": "General contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 32,
+     "quote": "the Contractor may subcontract any part of the Work but not the whole of the Work.",
+     "state": "other page"
+    },
+    {
+     "file": 4,
+     "page": 15,
+     "quote": "they must first obtain permission from the Engineer",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 4,
+   "title": "Warranty start: from substantial performance in tender, from provisional acceptance in spec",
+   "detail": "The tender makes the contractor correct defects within 12 months from the date of substantial performance. The mechanical spec says the warranty period begins when the Engineer or Architect issues the provisional acceptance certificate. The two dates can differ and change the warranty period.",
+   "question": "Does the one-year warranty start on the date of substantial performance (tender) or on the provisional acceptance certificate (spec)? Confirm the start date for the cooling tower, the electrical and the controls warranties.",
+   "kind": "conflict",
+   "trade": "All",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 34,
+     "quote": "within 12 months from the date of Substantial Performance",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 19,
+     "quote": "The warranty period begins when the Engineer or Architect issues the provisional acceptance certificate",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 4,
+   "title": "Provincial sales tax on materials incorporated into real property",
+   "detail": "The tender says the contractor must pay applicable provincial sales tax and commodity tax on taxable goods and services, including material incorporated into real property. The contractor is not to use Canada's tax exemptions. The bid price basis for provincial tax is not clear from the bid form.",
+   "question": "Confirm whether provincial sales tax on the incorporated material is to be included in the bid price, given the contractor must pay it under the tender, and whether any exemption certificate can be used for the tower equipment.",
+   "kind": "unclear",
+   "trade": "General contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 24,
+     "quote": "including for material incorporated into real property",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 4,
+   "title": "Delivery terms on the cover page make no sense for construction",
+   "detail": "The cover page has delivery required and delivery offered fields, and says prices are to be delivered Delivery Duty Paid to the destination. This is written for goods. The tower and electrical work is construction, so a bidder cannot tell whether delivery charges are priced separately.",
+   "question": "Confirm that the delivery fields and the Delivery Duty Paid wording on the cover page do not apply to this construction contract, and that all delivery of equipment and material is included in the bid price.",
+   "kind": "unclear",
+   "trade": "Bid documents",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "Delivery required: Delivery offered:",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "are to be delivered Delivery Duty Paid",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 5,
+   "title": "Maximum outage duration for condenser and cooling service not stated",
+   "detail": "The mechanical spec requires a list of anticipated shutdown times with their maximum duration after award. The package gives no outage length, so a bidder cannot price the temporary arrangements or the overtime needed to keep the chilled water plant down for as short a time as possible.",
+   "question": "State the longest outage the owner will accept for the condenser water and chilled water system during the south tower swap, and for each tie-in. Confirm whether the owner will provide a planned outage window or require the contractor to propose one.",
+   "kind": "missing",
+   "trade": "Mechanical / General contractor",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 64,
+     "quote": "Upon award of a Contract, submit a list of anticipated shut-down times and their maximum duration.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 5,
+   "title": "Chillers during tower swap: spec says keep operating, drawings say system off until reinstated",
+   "detail": "The controls spec says existing chiller sequences shall remain operational except where modified. The demolition drawing says the system is to be reinstated after the new tower is installed. The package does not say whether the chillers run during the swap or with what temporary cooling.",
+   "question": "Will the chillers operate during the tower replacement, and if so on what temporary condenser arrangement? If the plant must be off, confirm the owner's cooling plan for the research spaces during the outage.",
+   "kind": "conflict",
+   "trade": "Controls / Mechanical / Owner",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 105,
+     "quote": "Existing chiller sequences shall remain operational except where modified by this specification.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "SYSTEM TO BE REINSTATED AFTER COMPLETION OF THE NEW TOWER INSTALLATION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "turn": 5,
+   "title": "Temporary heating or cooling for the building: no temporary provision shown",
+   "detail": "The mechanical spec prohibits using permanent heating and ventilation systems to provide temporary heat or ventilation for the building under construction. The temporary services clause makes the general contractor responsible for temporary heating and ventilation, but no temporary system is shown for the work area or the basement.",
+   "question": "Who provides temporary heating, ventilation and cooling for occupied areas if the basement or chilled water service is affected during the tower work? Provide the temporary system requirements, or confirm the owner will provide them.",
+   "kind": "missing",
+   "trade": "General contractor / Mechanical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 38,
+     "quote": "It is prohibited to use permanent heating and ventilation installations and systems to provide temporary heating or ventilation for the building under construction.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 15,
+     "quote": "The General Contractor is responsible for temporary services (electricity, heating, ventilation, fire protection, etc.).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "turn": 5,
+   "title": "Condition of existing chillers, pumps and controls not surveyed",
+   "detail": "The controls spec assumes the existing condenser water sensors can be reused subject to field verification, and it lists existing tower inlet valves as removed from service. No condition report, test record or age is given for the chillers, condenser pumps, sensors or the existing MCC equipment that stays in service.",
+   "question": "Provide condition records or test results for the existing chillers, condenser pumps, sensors, bypass valves and starters that are to stay in service, or confirm the contractor may assume they are in working order.",
+   "kind": "missing",
+   "trade": "Controls / Mechanical / Electrical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 105,
+     "quote": "Existing condenser water sensors associated with the chilled water plant.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "turn": 5,
+   "title": "Which cabinet holds the existing splitter and isolation switches",
+   "detail": "The electrical note says to replace the splitter and isolation switches in the existing controls cabinet. The mechanical demolition drawing shows an existing outdoor electrical cabinet to remain at the tower. The package does not say whether these are the same cabinet or whether the cabinet is inside or outside.",
+   "question": "Confirm whether the existing controls cabinet and the existing outdoor electrical cabinet are the same unit. State its location, size and contents, and whether the contractor is to replace the whole cabinet or only the switches inside it.",
+   "kind": "conflict",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "IN THE EXISTING CONTROLS CABINET",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "EXISTING OUTDOOR ELECTRICAL CABINET - TO REMAIN",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "turn": 5,
+   "title": "Feeder from north tower circuit must stay live during the work",
+   "detail": "The electrical note takes the new receptacle feeder from an existing 120 V circuit against the north cooling tower, marked as existing to remain. The package does not say how this circuit is kept energized while the south tower and its catwalk are removed, or whether the north tower's own power is affected.",
+   "question": "Confirm that the 120 V circuit feeding the new receptacle from the north tower area stays energized throughout the work. If it must be interrupted, state the outage period and who arranges the temporary power.",
+   "kind": "unclear",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXISTING 120V CIRCUIT THAT IS AGAINST THE NORTH COOLING TOWER (EXISTING TO REMAIN)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "turn": 5,
+   "title": "Small tower: no services or controls shown",
+   "detail": "The drawings say the existing north cooling tower and a small tower remain. No electrical circuit, condenser piping connection, fan control or BAS point is shown for the small tower, and the controls spec covers only the replacement towers.",
+   "question": "Identify the power supply, control points and piping connections for the small tower, and confirm whether any of them are affected by the south tower work.",
+   "kind": "missing",
+   "trade": "Electrical / Controls / Mechanical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "EXISTING NORTH COOLING TOWER AND SMALL TOWER TO REMAIN",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "turn": 5,
+   "title": "Buried chemical feed piping: kept on one drawing, removed on another",
+   "detail": "The new tower schematic shows existing re-circulating chemical feed piping buried below grade to and from the tower, to be connected to. The demolition drawing says the existing re-circulating chemical feed lines along the exterior perimeter are removed. The buried section's status is not stated.",
+   "question": "Is the buried re-circulating chemical feed piping to be kept and reconnected, or removed? If kept, confirm its condition and that it is available for the new connection.",
+   "kind": "conflict",
+   "trade": "Mechanical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "EXISTING RE-CIRCULATING CHEMICAL FEED PIPING BURIED BELOW GRADE TO AND FROM COOLING TOWER",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "REMOVE EXISTING RECIRCULATION CHEMICAL FEED WATER LINES TO TOWER ALONG EXTERIOR PERIMETER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "turn": 5,
+   "title": "Protection of operating chillers and pumps during demolition not defined",
+   "detail": "The electrical spec requires the normal use of the building to be kept undisturbed during the work, and it says the contractor pays for extra measures. The demolition plans run next to the existing chillers, condenser pumps and operating electrical gear, but no protection or barrier requirement is stated.",
+   "question": "What protection is required for the operating chillers, condenser pumps and electrical gear next to the demolition? Confirm whether barriers, dust control or lockout procedures are to be provided by the contractor, and who approves them.",
+   "kind": "missing",
+   "trade": "All",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 32,
+     "quote": "not disturbed during the work",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "turn": 5,
+   "title": "Removed sump pump: storage and handover point not stated",
+   "detail": "The demolition spec says the tower basin sump pump is handed over to the owner at the site. No storage location, handover point, or date is given, and the pump is also shown to be reinstalled on the drawings.",
+   "question": "Where and when is the removed sump pump to be delivered to the owner, and who stores it until then? Confirm the handover form and whether the owner will inspect it before removal.",
+   "kind": "missing",
+   "trade": "Mechanical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 69,
+     "quote": "handed over to the Owner at the site",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "turn": 5,
+   "title": "Laydown, storage and crane pad area not shown on site plan",
+   "detail": "The site key plans show the building and the tower but no laydown area, material storage, crane set-up or staging area for the tower, cabinet and pipe. The spec requires materials to be stored indoors or in a weatherproof shelter, but no storage area is designated.",
+   "question": "Identify the laydown area, the material storage (indoor or weatherproof shelter) and the crane or lift set-up area for the new tower and cabinet. Confirm whether the owner will allocate parking or yard space for the contractor's trailers.",
+   "kind": "missing",
+   "trade": "General contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "SITE KEY PLAN",
+     "state": "other page"
+    },
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "Store materials intended for indoor installation indoors or in a weatherproof shelter.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "turn": 5,
+   "title": "Tower performance test: manufacturer representative needed, cost not assigned",
+   "detail": "The tower spec requires the cooling tower manufacturer's representative to supervise a performance test under actual operating conditions to the CTI standard. The test cost, the test load required and who provides the chillers' heat load are not stated.",
+   "question": "Who pays for the manufacturer's representative and the CTI performance test, and what heat load and chiller operation will be available for the test? Confirm the test duration and the reporting requirement.",
+   "kind": "missing",
+   "trade": "Mechanical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 104,
+     "quote": "to supervise a tower performance test under actual operating conditions",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "turn": 5,
+   "title": "VFD startup must be by an authorized local provider: none named",
+   "detail": "The VFD spec requires startup for each VFD by an authorized local service provider and a manufacturer's technician to verify the connections. No local service provider is named in the package, and the service cost is not assigned.",
+   "question": "Identify the authorized local service provider for the VFD startup, and confirm whether its cost is included in the electrical or mechanical scope. Confirm the number of visits expected, including the return visit after the VFDs run.",
+   "kind": "missing",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 99,
+     "quote": "Startup must be performed for each VFD by an authorized local service provider.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "turn": 5,
+   "title": "Tower manufacturer's local service agency must be named with submittal",
+   "detail": "The tower spec requires the name and address of the manufacturer's local service representative, with the shop drawings and a parts-stocked service agency available seven days a week. No local agency is named in the package.",
+   "question": "Confirm the manufacturer's local service agency that the tower submittal must name, and whether an approved agency list exists for the bidders to use.",
+   "kind": "missing",
+   "trade": "Mechanical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 99,
+     "quote": "Submit the name and address of the tower manufacturer’s local (to project) service representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "turn": 5,
+   "title": "Seismic restraint engineer required at contractor's expense, not identified",
+   "detail": "The seismic spec requires each contractor to hire, at its own expense, a licensed engineer with recognized seismic expertise to design the restraint system and sign the design and compliance reports. No engineer is named, and the cost of that engineer is not priced in any drawing.",
+   "question": "Is the seismic restraint engineer to be retained by each contractor separately, or is one engineer to serve all trades? Confirm the qualifications the owner accepts and when the engineer must be named.",
+   "kind": "missing",
+   "trade": "All",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "each Contractor must, at their own expense, hire an Engineer with recognized expertise in seismic protection",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "turn": 5,
+   "title": "Welding of condenser piping: CWB-certified welders required, no welding scope stated",
+   "detail": "The mechanical spec requires welded joints to be made by CWB-certified, licensed journeyman welders with a qualification for each procedure. The condenser and make-up piping drawings show no weld locations, and the welding procedure is not stated.",
+   "question": "Which joints on the condenser piping are to be welded, and which are mechanical or grooved? Confirm the welding procedure qualification and inspection required from the CWB-certified welders.",
+   "kind": "missing",
+   "trade": "Mechanical",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 55,
+     "quote": "Welded joints are to be made by CWB certified, licensed journeyman welders",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "turn": 5,
+   "title": "Licensed electrical contractor and master electrician requirement",
+   "detail": "The electrical spec requires that electrical work be carried out by licensed electricians qualified by a master electrician or a licensed electrical contractor in Ontario. The bid form has no field for a licence number or master electrician, and the requirement is not tied to any named contractor.",
+   "question": "Confirm the licence evidence the owner requires from the electrical contractor at bid, and whether a master electrician must be named for the work.",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 27,
+     "quote": "Electrical work must be carried out by licensed electricians, qualified by a master electrician",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "turn": 5,
+   "title": "Insulation installer experience and TIAC qualification required",
+   "detail": "The insulation spec requires the installer to be a field expert with at least three years of similar experience and to hold the TIAC qualifications. The package does not state the TIAC qualification level or the proof the owner will accept at bid.",
+   "question": "Which TIAC qualification level is required for the insulation installer, and what proof of experience must be submitted with the bid?",
+   "kind": "missing",
+   "trade": "Mechanical / Insulation",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 71,
+     "quote": "The installer must be a field expert, with at least three years of proven experience",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "turn": 5,
+   "title": "Firestopping specialist required at each contractor's expense",
+   "detail": "The electrical spec requires each contractor's firestopping to be done in collaboration with a firestopping specialist at its own expense, with the method approved by the architect. No firestop specialist is named, and no firestop penetration list is provided for the new basement wall and floor penetrations.",
+   "question": "Who is the firestopping specialist for the new penetrations, and is a firestop penetration schedule to be prepared by the contractor? Confirm the architect approval step and its timing.",
+   "kind": "missing",
+   "trade": "Electrical / Mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 40,
+     "quote": "in collaboration with a firestopping specialist at the expense of each Contractor",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "turn": 5,
+   "title": "Trane chiller service needed for BACnet integration: not stated who pays",
+   "detail": "The controls spec says the existing Trane chiller BACnet integration must remain operational. The chiller is a Trane unit, and changes to its BACnet points may need the manufacturer's service. The package does not say whether Trane support is needed or who pays for it.",
+   "question": "Will Trane service be needed to verify or modify the chiller BACnet points during the tower work, and who pays for it? Confirm the chiller points that must stay available to the BAS during the swap.",
+   "kind": "unclear",
+   "trade": "Controls / Owner",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 107,
+     "quote": "Existing Trane chiller BACnet integrations shall remain operational.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "turn": 5,
+   "title": "Existing BAS controllers: capacity assumed, upgrade cost not assigned",
+   "detail": "The controls spec assumes the existing FEC2610 and IOM4711 controllers have sufficient capacity for the new programming. If they do not, the spec only says the contractor must notify the consultant. No upgrade scope or cost is assigned.",
+   "question": "Confirm the controller capacity has been checked. If the FEC2610 or IOM4711 controllers are short on capacity, who supplies and pays for the upgrade, and what is the notification process before bid close?",
+   "kind": "unclear",
+   "trade": "Controls",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 109,
+     "quote": "Existing FEC2610 and IOM4711 controllers have sufficient capacity to accommodate the required programming modifications.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "turn": 5,
+   "title": "Client's waste requirements referenced but not in package",
+   "detail": "The electrical spec says to refer to the client's specific requirements for waste removal and management. No waste management plan or client requirements are included, and the mechanical spec requires a waste management and reduction plan before work starts.",
+   "question": "Provide the owner's specific waste management and recycling requirements, and confirm the waste management and reduction plan format the owner expects before work starts.",
+   "kind": "missing",
+   "trade": "All",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 52,
+     "quote": "Refer to the client’s specific requirements.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "turn": 5,
+   "title": "Winterization of new piping and tower: owner maintenance staff, scope unclear",
+   "detail": "The make-up water drawing says the buried PEX piping is drained and winterized by the owner's maintenance staff, with cover of only 600 mm. The tower drain and winterizing valves are shown, but the package does not say which trade fills, drains or tests the new tower for winter.",
+   "question": "Confirm that the owner's maintenance staff will drain and winterize the new PEX and tower each season, and whether the contractor must provide the drain valves, the freeze protection and a winterization procedure at handover.",
+   "kind": "unclear",
+   "trade": "Mechanical / Owner",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "PIPING IS DRAINED AND WINTERIZED BY MAINTENANCE STAFF, COVERAGE ONLY NEED TO BE 600 mm.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "turn": 5,
+   "title": "Manufacturer's representatives: contractor pays, but which equipment is named",
+   "detail": "The electrical spec requires the contractor to retain and pay for the manufacturer's authorized representatives for equipment installed on site, to supervise start-up and calibration. The package does not name which equipment needs a representative, so the number of visits cannot be priced.",
+   "question": "List the equipment that needs a manufacturer's representative on site (tower, VFDs, starters, MCC, chiller controls, pan heater panel) and the number of visits expected for each.",
+   "kind": "missing",
+   "trade": "All",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 43,
+     "quote": "must retain and pay for the services of authorized representatives of the Manufacturer’s equipment",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "turn": 5,
+   "title": "Utility approval of shop drawings: which utility and what number of sets",
+   "detail": "The electrical spec requires shop drawings and specifications to be submitted to the electrical inspection service and the electricity supplier involved. It does not name the local electricity supplier or say how many sets each reviewer requires.",
+   "question": "Name the electricity supplier that must review the electrical shop drawings for this project, and state the number of drawing sets and any approval fee the owner expects the contractor to pay.",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 30,
+     "quote": "Submit to the electrical inspection service and the electricity supplier involved the necessary number of shop drawings",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

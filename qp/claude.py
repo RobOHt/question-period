@@ -8,7 +8,9 @@ from __future__ import annotations
 
 import base64
 import json
+import math
 import os
+import struct
 import subprocess
 import tempfile
 import threading
@@ -40,6 +42,33 @@ def picture(path: Path) -> dict:
     return {"type": "image", "source": {"type": "base64", "media_type": kind, "data": data}}
 
 
+def weight(content: list[dict]) -> int:
+    """The fewest tokens a message can cost. A picture costs one for every 28 by 28 pixels."""
+    tokens = 0
+    for part in content:
+        if part["type"] == "image":
+            raw = base64.b64decode(part["source"]["data"][:64])
+            if part["source"]["media_type"] != "image/png":
+                continue
+            width, height = struct.unpack(">II", raw[16:24])
+            tokens += min(4784, math.ceil(width / 28) * math.ceil(height / 28))
+        else:
+            tokens += len(part["text"]) // 8
+    return tokens
+
+
+def arrived(sent: list[dict], usage: dict) -> None:
+    """Refuses an answer when the bill is too small for everything that was sent."""
+    billed = sum(
+        usage.get(k) or 0 for k in ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens")
+    )
+    least = weight(sent)
+    if billed < least:
+        raise ClaudeError(
+            f"only {billed} tokens were billed and at least {least} were sent, so pictures are missing"
+        )
+
+
 def ask(
     turns: list[list[dict]],
     *,
@@ -66,14 +95,12 @@ def ask(
         args += ["--json-schema", json.dumps(schema)]
     if effort:
         args += ["--effort", effort]
-    env = {
-        **os.environ,
-        "CLAUDE_CODE_DISABLE_AUTO_MEMORY": "1",
-        "ENABLE_TOOL_SEARCH": "false",
-        "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
-    }
+    env = {**os.environ, "CLAUDE_CODE_DISABLE_AUTO_MEMORY": "1", "ENABLE_TOOL_SEARCH": "false"}
     env.pop("CLAUDECODE", None)
+    # With this one set, the CLI leaves pictures out of a large request and does not say so.
+    env.pop("CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC", None)
     done: list[Turn] = []
+    sent: list[dict] = []
     with tempfile.TemporaryDirectory(prefix="qp-") as cwd, tempfile.TemporaryFile("w+") as err:
         child = subprocess.Popen(
             args, cwd=cwd, env=env, text=True, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=err
@@ -87,6 +114,8 @@ def ask(
                 child.stdin.write(json.dumps(message) + "\n")
                 child.stdin.flush()
                 done.append(_result(child, err, started, sum(t.cost_usd for t in done)))
+                sent += content
+                arrived(sent, done[-1].usage)
             child.stdin.close()
             child.wait(timeout=30)
         finally:

@@ -1,0 +1,2344 @@
+{
+ "model": "claude-sonnet-5-6",
+ "files": [
+  "Annex A - New Orchard Ave Bridges Rehab IFT Specs.pdf",
+  "Annex B - New Orchard IFT Dwgs May 1 2026.pdf",
+  "Appendix A - Contract NCC-DC-040796-RFP-NEW Orchard Twin Bridge EN.pdf",
+  "NCC-DC-040796-RFP-New Orchard Twin Bridge - Appendix E - Bid Form.pdf",
+  "NCC-DC-040796-RFP-New Orchard Twin Bridge_0.pdf"
+ ],
+ "cost_usd": 3.2099,
+ "seconds": 459,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Bridge barrier drawings S11 and S12 are marked preliminary, not for construction",
+   "detail": "Both barrier sheets in the tender set carry a \"PRELIMINARY NOT FOR CONSTRUCTION\" watermark. The barrier is a lump sum item, so the steel, anchorage and coating cannot be priced firmly from them.",
+   "question": "Please issue S11 and S12 as final tender drawings without the preliminary watermark, or identify everything on them that is still subject to change.",
+   "kind": "unclear",
+   "trade": "metal fabrication",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "PRELIMINARY NOT FOR CONSTRUCTION",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 14,
+     "quote": "PRELIMINARY NOT FOR CONSTRUCTION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Stage 1 half differs: structural shows south, civil staging shows north",
+   "detail": "S03, S04, S06, S07 and S14 put Stage 1 on the south half of each bridge, with the bearing seats built full width in that stage. C01 closes the north lane on both bridges in Stage 1 (work zones and lane-closure signs), and C02 closes the south lanes in Stage 2.",
+   "question": "Which half of each structure is built in Stage 1? Please reconcile S03 to S07 and S14 with C01 and C02, including construction joint location and stage widths.",
+   "kind": "conflict",
+   "trade": "traffic control and structural",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "IMPLEMENT TRAFFIC MANAGEMENT FOR STAGE 1 (SEE ROADWAY DRAWINGS)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 19,
+     "quote": "SUGGESTED STAGING PLAN",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "STAGE 1 REMOVALS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "No bid item or mix for the 60 mm concrete deck overlay",
+   "detail": "S08 and S03 require a new concrete overlay on the deck. The bid form has deck concrete for curbs only, with no overlay item, and neither the drawings nor Section 03 30 00 identifies an overlay mix.",
+   "question": "Under which item is the 60 mm deck overlay paid (or will an item be added for each bridge), and what concrete mix, curing and bonding requirements apply to it?",
+   "kind": "missing",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "NEW 60 mm CONCRETE OVERLAY (TYP)",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 2,
+     "quote": "Concrete in deck (curbs)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Section 02 83 10 Lead Paint Abatement is listed but not included",
+   "detail": "The table of contents lists Section 02 83 10, but it is not in the specifications. Paint is to be abrasive-blasted from both bridges and lead is identified as potentially present.",
+   "question": "Please issue Section 02 83 10, and state the measured lead content of the existing concrete paint and the required abatement classification, containment and disposal.",
+   "kind": "missing",
+   "trade": "abatement and coatings",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "02 83 10 Lead Paint Abatement",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "Existing white paint coatings shall be fully removed from both bridges using abrasive blast-cleaning.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Section 03 33 00 for patches and refacing is missing",
+   "detail": "The bid form prices concrete patches, refacing and curb wall replacement under Section 03 33 00, and Section 04 05 00 invokes its quality control. No such section is in the package or its table of contents.",
+   "question": "Please issue Section 03 33 00, covering materials, placement method (including form and pump), anchorage, curing, testing and measurement for patch repairs and refacing.",
+   "kind": "missing",
+   "trade": "concrete repair",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 2,
+     "quote": "Concrete patches - formed surface",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 78,
+     "quote": "The quality control requirements of Section 03 33 00 – Cast-in-Place Concrete shall apply",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Required 2.4 m pathway clearance exceeds the existing clearance under both bridges",
+   "detail": "S01 and S02 require 2.4 m vertical clearance throughout construction, but show existing minimum clearances of 2100 (WB) and 1950 (EB). Temporary overhead protection and access platforms would reduce these further.",
+   "question": "What minimum vertical clearance must be kept under each bridge with overhead protection and platforms in place, and may the pathway be lowered, shifted or temporarily closed or detoured to achieve it?",
+   "kind": "conflict",
+   "trade": "access and temporary works",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "3 m HORIZ. CLEARANCE AND 2.4 m VERT. CLEARANCE",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "EXIST. MIN. VERT. CLEARANCE = 2100±",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "EXIST. MIN. VERT. CLEARANCE = 1950±",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Excavated soil: reuse on site or dispose of as contaminated?",
+   "detail": "Section 01 74 19 and the civil notes require excavated soil to be reused or managed on site. Section 01 74 00 declares all excavated material and pumped water contaminated and to be disposed of.",
+   "question": "Please confirm whether excavated soil and water are presumed clean and reused on site, or contaminated and removed. If contaminated, who pays for testing, haul and disposal, and under which item?",
+   "kind": "conflict",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 38,
+     "quote": "all excavated material and pumped water are",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 42,
+     "quote": "All excavated soils shall be re-used on site",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "No test results for suspected asbestos in sidewalk voids, asphalt and waterproofing",
+   "detail": "Asbestos is only assumed or suspected, all related work is incidental, and no designated substances survey is provided. The voided sidewalks, asphalt and waterproofing are all to be removed.",
+   "question": "Please provide the designated substances survey with sample results. If none exists, will asbestos abatement be paid as extra should it be found?",
+   "kind": "missing",
+   "trade": "abatement",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "Assumed that the void forms in the existing sidewalks may contain",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 56,
+     "quote": "All work and provisions related to designated substances arising from existing conditions or",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "C04 and C06 titles name the wrong structure for the work zones shown",
+   "detail": "C04 is titled north structure but hatches the work zone on the eastbound (south) bridge, and C06 is titled south structure but shows it on the westbound (north) bridge. The specification drawing list gives the opposite names to the title blocks.",
+   "question": "For the median cross-over option, which structure is rehabilitated in each of stages 1.1, 1.2, 2.1 and 2.2? Please correct C03 to C06 and the drawing lists.",
+   "kind": "conflict",
+   "trade": "traffic control",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "STAGE 1.2 - NORTH STRUCTURE REHABILITATION",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "Bidirectional Traffic – Stage 1.2 – South Structure Rehabilitation",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 24,
+     "quote": "STAGE 2.2 - SOUTH STRUCTURE REHABILITATION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Structural scope and items under the median cross-over option are not defined",
+   "detail": "Roadway protection and mechanical connectors may not apply under cross-over staging, yet both sit in Parts 2 and 3, which are common to both option totals. The structural drawings show half-and-half staging only.",
+   "question": "Under Option 2, how should protection systems, mechanical connectors and other staging-dependent items in Parts 2 and 3 be priced, and do construction joints, jacking and bearing seat sequencing change?",
+   "kind": "unclear",
+   "trade": "structural",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "Some contract items may or may not be applicable depending on the",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 6,
+     "quote": "Option 2: TOTAL CONSTRUCTION PRICE (Part 1+2+3+5)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Reinforcing grade: 500W on drawings, Grade 400 in specification",
+   "detail": "S01 requires Grade 500W, while Section 03 20 00 specifies Grade 400 unless indicated otherwise. The contract says specifications govern over drawings.",
+   "question": "Which grade applies to black and to galvanized reinforcing: 400W or 500W?",
+   "kind": "conflict",
+   "trade": "reinforcing steel",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "REINFORCING STEEL SHALL BE GRADE 500W.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 64,
+     "quote": "Reinforcing steel: billet steel, Grade 400, deformed bars to CSA G30.18, unless indicated otherwise.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Curb concrete class: C-1 35 MPa or C-2 32 MPa",
+   "detail": "The structural general note gives C-1 35 MPa for the bridge work. Section 03 30 00 specifies 32 MPa C-2 for curbs and sidewalks.",
+   "question": "What concrete class applies to the new integral curbs on the deck, wingwalls and approach slabs, and to the curb walls?",
+   "kind": "conflict",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "CLASS OF CONCRETE: C-1 35 MPa.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 71,
+     "quote": "Concrete for curbs and sidewalks: 32 MPa class C-2.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Bearing material: neoprene on drawings, natural rubber elsewhere",
+   "detail": "S06 calls for a new 200 wide neoprene bearing pad. S10 and Section 05 50 01 require natural rubber.",
+   "question": "Are the new bearing strips to be natural rubber or neoprene?",
+   "kind": "conflict",
+   "trade": "bearings",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "NEOPRENE BEARING PAD",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "NEW BEARING STRIPS TO BE NATURAL RUBBER.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 85,
+     "quote": "New elastomeric bearings shall be virgin natural polyisoprene (natural rubber).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Staged lanes are 3.0 m but Bike Days require 3.3 m",
+   "detail": "S03 and C01 show 3.0 m lanes past the work zones, including on the bridges. Section 01 55 26 requires at least 3.3 m for all Weekend Bike Days, which run May to October.",
+   "question": "Are 3.0 m staged lanes acceptable on Weekend Bike Days? If not, how is the 3.3 m width to be provided within the staged deck width?",
+   "kind": "conflict",
+   "trade": "traffic control",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 36,
+     "quote": "Maintain a smooth and clean riding surface with a minimum width of 3.3m within the",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "3000",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 19,
+     "quote": "3.0",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Box beam guide rail standard: OPSD 914.132 or 914.100",
+   "detail": "The bid item and Section 34 71 13.28 name OPSD 914.132. The civil drawings call for OPSD 914.100 (1983), with transitions to OPSD 914.110 and 914.111.",
+   "question": "Which guide rail standard, post type and post spacing is to be priced under the box beam guide rail item?",
+   "kind": "conflict",
+   "trade": "guide rail",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 4,
+     "quote": "Box beam guide rail OPSD 914.132",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 27,
+     "quote": "BOX BEAM GUIDE RAIL SYSTEM, OPSD",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Roadway curb type: OPSD 600.010 or 600.110",
+   "detail": "The bid items and C11 give OPSD 600.010, C09 labels the new barrier curb OPSD 600.110, and the cross-over notes reinstate median curbs to OPSD 600.100.",
+   "question": "Which OPSD curb applies to the new roadside curb and which to the reinstated median curb?",
+   "kind": "conflict",
+   "trade": "curbs",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 27,
+     "quote": "CONCRETE BARRIER CURB, OPSD 600.110 (TYPICAL)",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 4,
+     "quote": "Concrete curb, OPSD 600.010",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 21,
+     "quote": "BARRIER CURBS PER OPSD 600.100.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Topsoil measured in m2 on bid form, m3 in specification",
+   "detail": "The bid form lists permanent topsoil as 4300 m2, while Section 32 91 19.13 measures it by volume. The median cross-over topsoil quantity of 310 against 3100 of seeding looks like m3.",
+   "question": "Please confirm the unit and quantity for each topsoil item (Parts 4 and 5).",
+   "kind": "conflict",
+   "trade": "landscaping",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 128,
+     "quote": "by volume in cubic metres",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 4,
+     "quote": "Topsoil, imported 100 mm thick 4300",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 5,
+     "quote": "(median crossovers)\n310",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Permanent subdrain quantity differs between Option 1 and Option 2",
+   "detail": "The same permanent perforated subdrain is 321 in Part 4 and 334 in Part 5, while the other matching permanent roadwork quantities are identical.",
+   "question": "What is the correct subdrain quantity, and should it differ between the staging options?",
+   "kind": "conflict",
+   "trade": "drainage",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 4,
+     "quote": "321",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 5,
+     "quote": "334",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Relocation of existing sidewalk barriers: quantity, payment and details missing",
+   "detail": "S03 requires the existing temporary barriers on both bridges to be moved to the Parkdale Avenue overpass, in stages, with further details to come from NCC. No quantity or pay item is identified for this.",
+   "question": "How many metres and what type of existing barrier must be moved, where exactly is it to be placed or installed, and under which item is it paid?",
+   "kind": "missing",
+   "trade": "traffic control",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "NCC TO",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "EXISTING TEMPORARY CONCRETE BARRIERS ON THE SIDEWALKS AT BOTH BRIDGES ARE TO BE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Overlapping curb wall pay items",
+   "detail": "The bid form has both \"Concrete in curb walls\" and \"Remove and replace curb walls\", each in m3, for the curb wall on the north bridge.",
+   "question": "What work is included in each of the two curb wall items, and which covers removal, excavation, backfill, concrete and reinforcing?",
+   "kind": "unclear",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 2,
+     "quote": "Concrete in curb walls",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 2,
+     "quote": "Remove and replace curb walls",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Payment for barrier to guide rail transition sleeves and connections",
+   "detail": "S13 shows custom painted steel sleeves joining the bridge barrier to the roadside guide rail. C12 shows a blockout transition within the guide rail measurement limit. It is not stated which item carries these, or whether both arrangements are required.",
+   "question": "Which connection governs, S13 or C12 details A and B, and are the sleeves, blockouts and hardware paid under the metal bridge barrier lump sum or the guide rail item?",
+   "kind": "unclear",
+   "trade": "metal fabrication and guide rail",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 15,
+     "quote": "CUSTOM-FABRICATED STEEL SLEEVE",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 30,
+     "quote": "MEASUREMENT LIMIT FOR BOX BEAM GUIDE RAIL CONTRACT ITEM",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Ditch inlet at the pathway is referenced but not detailed",
+   "detail": "C10 grades the pathway down to a ditch inlet at grade 56.35. No ditch inlet appears in the structure table or bid form, and no type, location or outlet is given.",
+   "question": "Is a new ditch inlet required under the pathway? If so, provide its location, type, outlet pipe and pay item.",
+   "kind": "missing",
+   "trade": "drainage",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 28,
+     "quote": "DITCH INLET GRADE 56.35.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "C10 shows no pavement design elevations",
+   "detail": "C10 is titled pavement elevation grading and drainage, and its notes refer to elevations at 10 m stations, but none are shown on the plan.",
+   "question": "Please issue the finished pavement elevations and cross-falls for the approaches and tie-ins.",
+   "kind": "missing",
+   "trade": "roadwork",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 28,
+     "quote": "ELEVATIONS ARE LOCATED ON 10m STATIONING, UNLESS OTHERWISE NOTED.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Flexible delineator post colour: blue or green",
+   "detail": "Section 01 55 26 specifies a blue post with white bands. The cross-over staging drawings specify a green post.",
+   "question": "What post colour is required for the flexible delineators?",
+   "kind": "conflict",
+   "trade": "traffic control",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "blue post with four white reflective bands",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 21,
+     "quote": "GREEN POST WITH FOUR WHITE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 1,
+   "title": "Designer excludes guide rail design from seal: who is responsible?",
+   "detail": "C09, C11 and C12 state that the specified guide rail does not fully meet current standards and that the engineer's seal excludes its design. The package does not say whether the contractor takes on any design or certification responsibility.",
+   "question": "Please confirm that the contractor is to install the guide rail as drawn with no design responsibility, certification or liability for its compliance.",
+   "kind": "unclear",
+   "trade": "guide rail",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 27,
+     "quote": "THE PROFESSIONAL SEAL AFFIXED TO THIS DRAWING EXCLUDES THE DESIGN OF THE ROADSIDE GUIDERAIL SYSTEM",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Is the new box beam guide rail to be painted?",
+   "detail": "Section 34 71 13.28 requires the guide rail to be galvanized and then given the same three-coat paint system as the bridge barrier. The civil drawings call up standard OPSD guide rail and show no paint.",
+   "question": "Is all new roadside guide rail, including posts, terminals and end treatments, to be painted under Section 05 50 00? If so, what colour?",
+   "kind": "unclear",
+   "trade": "guide rail and coatings",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 152,
+     "quote": "Vehicle box beam guiderails shall be be include a coating system consisting of galvanizing",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 27,
+     "quote": "BOX BEAM GUIDE RAIL SYSTEM, OPSD",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Permanent marking paint: alkyd or water-borne",
+   "detail": "Section 32 17 23 bans water-borne paint for final markings and requires solvent-based or alkyd paint. The same section then gives application requirements for water-borne paint and imposes a seasonal VOC limit from May to October.",
+   "question": "What marking material is required for permanent markings, including those applied between May 1 and October 15?",
+   "kind": "conflict",
+   "trade": "pavement marking",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 123,
+     "quote": "Do not use latex/water borne based paint for final pavement markings.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 126,
+     "quote": "Water-Borne Traffic Paint:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Permanent line colour: yellow only in specification, white on drawings",
+   "detail": "Section 32 17 23 describes the final permanent markings as yellow. C09 shows white solid and dashed lines.",
+   "question": "Please confirm the colour of each permanent line, and whether any yellow markings are required.",
+   "kind": "conflict",
+   "trade": "pavement marking",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 123,
+     "quote": "Material for final permanent markings to be alkyd traffic coating in yellow colour",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 27,
+     "quote": "SOLID LINE - WHITE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Sealed groove size differs between specification and approach slab details",
+   "detail": "Section 07 14 13 requires a 20 x 20 mm groove at joints and approach slab ends. S14 shows a 20x40 saw cut at the end of the approach slab and a 20x90 formed groove beside the barrier.",
+   "question": "What groove size applies at each location, and which of these are paid under \"Form and fill grooves\"?",
+   "kind": "conflict",
+   "trade": "waterproofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 92,
+     "quote": "a 20 mm wide and 20 mm deep",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "20x40 mm DEEP SAW-CUT.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "FORM 20x90 GROOVE IN ASPHALT AND FILL",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Bearing rubber tensile strength given as 400 MPa minimum",
+   "detail": "The bearing property table requires a tensile strength of at least 400 MPa, which no natural rubber can meet. The figure looks like an elongation value in percent.",
+   "question": "Please correct the tensile strength and ultimate elongation requirements for the elastomeric bearings.",
+   "kind": "unclear",
+   "trade": "bearings",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 85,
+     "quote": "minimum 400",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Cold weather: insulated tarps allowed, or heated enclosures at 5°C",
+   "detail": "One clause permits insulated tarps down to -15°C. Another requires temperature-controlled enclosures wherever concrete is placed at 5°C or lower.",
+   "question": "Between 5°C and -15°C, are insulated tarps acceptable, or are heated enclosures mandatory?",
+   "kind": "conflict",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 76,
+     "quote": "Insulated tarps may be used for cold weather protection",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 76,
+     "quote": "Provide temperature-controlled enclosures for areas where concrete is placed whenever",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Form stripping time for deck curbs conflicts",
+   "detail": "Section 03 10 00 allows stripping at 70% of 28-day strength. Section 03 30 00 requires curb-on-deck forms to come off within 24 hours.",
+   "question": "Which stripping requirement applies to the deck, wingwall and approach slab curbs?",
+   "kind": "conflict",
+   "trade": "concrete forming",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 62,
+     "quote": "Remove formwork when concrete has reached 70% of its 28-day design strength",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 73,
+     "quote": "shall be removed no later than",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Impact noise limits appear to restrict concrete removals severely",
+   "detail": "Repetitive impact noise is capped at 12 minutes per hour at 70 dB and 3 minutes per hour at 80 dB, with no measurement location. Chipping hammers are mandatory for partial-depth removals, and night and weekend work is expected.",
+   "question": "Where are these limits measured, do they apply to concrete removal, and what working hours are permitted for noisy work?",
+   "kind": "unclear",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 25,
+     "quote": "Repetitive impact noise at the work site shall not exceed the following dB limitations:",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 51,
+     "quote": "Only chipping hammers shall be used for all partial depth concrete removals.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Seeding window is dated 2023 and establishment runs past completion",
+   "detail": "The seeding window cites 2023, and the warranty with watering and mowing runs a full growing season. The RFP requires demobilization by July 30, 2027.",
+   "question": "Please give the current seeding windows and confirm whether maintenance continues after demobilization, when final acceptance occurs, and whether it is included in the seeding price.",
+   "kind": "unclear",
+   "trade": "landscaping",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 131,
+     "quote": "Schedule hydraulic seeding from April 15 to June 15 2023",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 132,
+     "quote": "the 12-month warranty period is extended to one full growing season.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 19,
+     "quote": "demobilization by July 30th, 2027.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Structure excavation: plan quantity or field measured",
+   "detail": "The bid form marks structure excavation as a plan quantity (P). Section 31 00 99 says excavation is paid by volume measured on site.",
+   "question": "Which measurement basis applies to structure excavation and to the roadway excavation items?",
+   "kind": "conflict",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "Payment for excavation shall be by cubic metre as measured on site.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 2,
+     "quote": "Earth excavation for structure m3 (P)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Extent of membrane reinforcement: full deck or joints only",
+   "detail": "Section 07 14 13 reads as if a reinforcing sheet goes over the whole membrane base layer. The bid form measures it in linear metres, and S06 shows it at construction and deck joints.",
+   "question": "Please confirm where membrane reinforcement is required and at what width.",
+   "kind": "unclear",
+   "trade": "waterproofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 91,
+     "quote": "The membrane reinforcement shall be placed directly over the waterproofing membrane base",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 2,
+     "quote": "Membrane reinforcement m",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "MEMBRANE REINFORCEMENT AT CONSTRUCTION JOINT AND AT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Pay item and mix for bridge deck asphalt are not identified",
+   "detail": "Parts 2 and 3 have no asphalt paving item. S03 specifies Level E mixes for the deck without FC2, while the roadway surface item is SP 12.5 FC2.",
+   "question": "Is deck asphalt included in the Superpave tonnage items in Parts 4 and 5, and is the deck surface course to be FC2?",
+   "kind": "unclear",
+   "trade": "asphalt paving",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "SURFACE COURSE TO BE PERFORMANCE GRADED",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 4,
+     "quote": "12.5 mm FC2 Level E (PG 70-34)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Median cross-over asphalt tonnages do not match the required lifts",
+   "detail": "C03 requires one 50 mm wear course and two 50 mm binder courses on reinstatement. The bid form carries equal tonnages, 35 t each, of SP 12.5 and SP 19.",
+   "question": "Please check the cross-over asphalt quantities and confirm the lift structure to be reinstated.",
+   "kind": "conflict",
+   "trade": "asphalt paving",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 21,
+     "quote": "UPPER BINDER: 50mm SUPERPAVE 19.0 LEVEL E (PG 70-34)",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 5,
+     "quote": "(median crossovers)\n35",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Temporary pavement: structure and payment for base and removal",
+   "detail": "C02 sets a minimum of 90 mm asphalt on 150 mm Granular A and 200 mm Granular B. The specification leaves temporary asphalt to the contractor and pays it by area only.",
+   "question": "Are excavation, granulars and later removal for temporary widening paid separately or included in the temporary asphalt m2 price?",
+   "kind": "unclear",
+   "trade": "roadwork",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 20,
+     "quote": "A MINIMUM HOT MIX ASPHALT DEPTH OF 90mm OVER 150mm GRANULAR",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 109,
+     "quote": "Temporary asphalt shall be selected by Contractor",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Equipment loads allowed on the deck during staging are unclear",
+   "detail": "S03 permits 2 kPa construction live load in work zones while the deck is on temporary supports. Section 02 41 13 allows milling equipment up to 26 tonnes, and no other equipment limits are given.",
+   "question": "What vehicle and equipment loads are allowed on the deck on its bearings, on temporary supports, and after sidewalk and overhang removal?",
+   "kind": "unclear",
+   "trade": "structural temporary works",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "CONSTRUCTION LIVE LOAD OF 2 kPa IS PERMISSIBLE",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 50,
+     "quote": "the weight of milling equipment shall be limited to 26",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Design load for overhead protection is ambiguous",
+   "detail": "The protection must resist 100 kN per metre, without saying per metre of what. This is unusually heavy and drives the temporary works design.",
+   "question": "Please confirm the 100 kN per metre value and the direction and width over which it is applied.",
+   "kind": "unclear",
+   "trade": "access and temporary works",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 48,
+     "quote": "unfactored downward force of 100 kN",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Required condition of the bridges at winter shutdown is not defined",
+   "detail": "Four lanes must be open from November 30 to April 1. Nothing states what temporary barrier, pavement, railing or pathway arrangement is acceptable if a stage is incomplete, or whether work under the deck may continue.",
+   "question": "What must be complete before shutdown, are temporary lane widths and barriers acceptable over winter, and may work below the deck continue?",
+   "kind": "unclear",
+   "trade": "general contractor and traffic control",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 36,
+     "quote": "Maintain 4 lanes of traffic, 2 lanes in each direction during winter shutdown period.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 20,
+     "quote": "No lane closure is permitted between Nov 30th 2026 and April 01st 2027",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Length and layout of pathway fencing not shown",
+   "detail": "Fencing is required on both sides of the pathway and paid as a lump sum, but no drawing gives its limits. C01 shows only pedestrian barricades to be shifted as required.",
+   "question": "Please show the required fencing limits and relocations, or give the length to be priced.",
+   "kind": "missing",
+   "trade": "site fencing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "1.8 m steel interlocking fencing shall be provided along both sides of the pathway",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 19,
+     "quote": "PEDESTRIAN BARRICADES",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "No laydown, trailer or staging area is identified",
+   "detail": "The contractor must set up a laydown area and a meeting trailer, but neither the drawings nor the specifications show where they may go or how to access them.",
+   "question": "Which areas are available for laydown, trailers, parking and stockpiles, what access points may be used, and what restoration applies?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 18,
+     "quote": "Setup and removal of site laydown",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "Provide sufficient area in the Contractors trailer",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "NCC environmental and waste audit forms are not included",
+   "detail": "The statement of work binds the contractor to a Mitigation Measures Form, clean equipment protocol and waste audit protocol, plus a monthly audit report form. None is in the package.",
+   "question": "Please issue the Mitigation Measures Form, clean equipment protocol, waste audit protocol and audit report form.",
+   "kind": "missing",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 19,
+     "quote": "Mitigation Measures Form, clean equipment protocol",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 19,
+     "quote": "NCC Green Demolition Waste Audit Report Form",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 2,
+   "title": "Scope of traffic sign reinstatement is not identified",
+   "detail": "The cross-over option has a lump sum for signage reinstatement, but no drawing shows which signs are affected. The NCC standard details 910.1.1 and 910.3 cited are not included.",
+   "question": "Please identify the signs and supports to be removed and reinstated, state which may be reused, and issue details 910.1.1 and 910.3.",
+   "kind": "missing",
+   "trade": "signage",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 5,
+     "quote": "Traffic signage reinstatement",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 97,
+     "quote": "Drawings 910.1.1 and 910.3.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 2,
+   "title": "No specification or locations for portable message signs",
+   "detail": "Message signs are paid by the week with a bid quantity, but no size, type, number or location is specified or shown.",
+   "question": "Please specify the message sign requirements, how many are needed, where, and for how long.",
+   "kind": "missing",
+   "trade": "traffic control",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 4,
+     "quote": "Portable Variable Message Sign",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 34,
+     "quote": "Measurement for and payment for each PVMS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 2,
+   "title": "Backfill section 31 23 33.01 is referenced but not included",
+   "detail": "Curb backfill and catch basin excavation and backfill are to follow Section 31 23 33.01, which is not in the package.",
+   "question": "Please issue Section 31 23 33.01 or confirm that Section 31 00 99 governs this work.",
+   "kind": "missing",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 120,
+     "quote": "Section 31 23 33.01",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 140,
+     "quote": "Excavate and backfill in accordance with Section 31 23 33.01",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 2,
+   "title": "Temporary controls section 01 57 00 is missing",
+   "detail": "Section 01 35 43 relies on Section 01 57 00 for erosion, sediment, stormwater, pest and dust controls. It is not included, and the drawings show no erosion and sediment control measures.",
+   "question": "Please issue Section 01 57 00 and any required minimum erosion and sediment control measures.",
+   "kind": "missing",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 21,
+     "quote": "Coordinate with Section 01 57 00 - Temporary Controls",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 3,
+   "title": "Existing 1965 and 2008 bridge drawings are not in the package",
+   "detail": "Section 00 31 00 says these are made available to bidders, but they are not included. Demolition, post-tensioning, jacking and dimension-dependent pricing all rely on them.",
+   "question": "Please issue the 1965 original and 2008 rehabilitation drawings.",
+   "kind": "missing",
+   "trade": "general contractor, demolition and structural",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "Original 1965 bridge drawings by McCormick and Rankin Limited.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Existing services near the excavations have no depths or protection requirements",
+   "detail": "Plans show storm pipes, including a 900 mm concrete sewer, crossing near the abutments and approaches. No inverts, clearances or load restrictions are given for excavation, protection piling or jacking supports.",
+   "question": "Please give the location and depth of all existing services in the work area, and any owner restrictions on piling, excavation or loading over them.",
+   "kind": "missing",
+   "trade": "excavation and temporary works",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "THE CONTRACTOR IS RESPONSIBLE FOR UTILITY LOCATES, UTILITY COORDINATION AND",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 26,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Deck drains are referred to but none are shown",
+   "detail": "The waterproofing section requires work around deck drains and drainage tubes and cleaning of plugged ones. No drain appears on the structural drawings and no drain product or item is given.",
+   "question": "Are there existing or new deck drains or drainage tubes? If so, show their number, location and detail, and state who supplies and pays for them.",
+   "kind": "unclear",
+   "trade": "waterproofing and metal",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 90,
+     "quote": "Drainage holes through the deck shall not be plugged or covered by either waterproofing",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "GPR locating of post-tensioning ducts has no pay item",
+   "detail": "S15 makes the contractor locate and mark the ducts by GPR before removals. No bid item covers it, and no extent or reporting requirement is given.",
+   "question": "Under which item is GPR scanning paid, and must it cover the deck top, soffit and deck ends on both bridges?",
+   "kind": "unclear",
+   "trade": "concrete scanning",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 17,
+     "quote": "DELINEATE THE EXISTING POST-TENSIONING DUCTS USING GPR TECHNIQUES.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "No material or item for post-tensioning anchorage mortar repair",
+   "detail": "S15 requires deteriorated mortar at the anchorages to be removed. It gives no replacement material, anchor head protection, number of anchorages or pay item.",
+   "question": "What repair mortar and corrosion protection are required at the anchorages, how many are expected, and how is the work paid?",
+   "kind": "missing",
+   "trade": "concrete repair and post-tensioning",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 17,
+     "quote": "REMOVE DETERIORATED MORTAR AT POST-TENSIONING ANCHORAGE (TYP)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Deck end joint blockout concrete has no material or item",
+   "detail": "S06 requires new 100 mm x 150 mm concrete across the full deck width for the new joint seal. It is not clear whether this is ordinary concrete, proprietary material or part of the joint seal item.",
+   "question": "What material is required for the deck end blockout, and is it paid under joint seals, a concrete item or a patch item?",
+   "kind": "unclear",
+   "trade": "concrete and joint seals",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "NEW 100 mm HIGH X 150 mm WIDE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Cover for reinforcing in the thin deck overlay is not given",
+   "detail": "S09 places G20M and 15M bars in the area of the 60 mm overlay. The cover note only says to match existing on the deck top, which does not dimension the new bar positions.",
+   "question": "Please give the bar layering, top cover and minimum concrete thickness for the overlay reinforcing.",
+   "kind": "missing",
+   "trade": "reinforcing steel and concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 11,
+     "quote": "G20M @ 300",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "NEW 60 mm CONCRETE OVERLAY (TYP)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "DECK TOP MATCH EXISTING",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Provisional welded wire fabric has no location or specification of use",
+   "detail": "Both bridges carry a provisional welded wire fabric item, but no structural repair detail shows mesh. The only mesh drawn is under the flagstone on the north bridge side slopes.",
+   "question": "Where is the welded wire fabric to be used on each bridge, what size and finish is it, and how is it anchored?",
+   "kind": "unclear",
+   "trade": "reinforcing steel",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 3,
+     "quote": "Welded wire fabric (provisional)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 18,
+     "quote": "NEW 152x152 WELDED WIRE MESH",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "Boundary between structural and roadway removals, excavation and granulars",
+   "detail": "Structural Parts 2 and 3 and roadway Parts 4 and 5 each carry excavation, granulars and asphalt removal. No station or line shows where one ends, particularly at the approach slabs.",
+   "question": "Please define the pay limits between structural and roadway items for asphalt removal, excavation, Granular A and Granular B at each approach.",
+   "kind": "unclear",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "PAY LIMIT OF EXCAVATION",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 2,
+     "quote": "Earth excavation for structure",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 4,
+     "quote": "including all removals",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Guide rail posts at the approach slab: no detail or responsibility",
+   "detail": "S14 requires guide rail posts to be set before the approach slab is formed and the slab to follow the rail curve. There is no detail of how posts pass through or beside the slab and curb.",
+   "question": "Please detail the post and slab interface, including sleeves or blockouts and waterproofing, and state which item carries it.",
+   "kind": "missing",
+   "trade": "guide rail and concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "SHALL SET THE GUIDERAIL POSTS PRIOR TO FORMING THE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Approach slab curb transition dimension A is not given",
+   "detail": "The approach slab curb section shows dimension \"A\", described only as a transition from the bridge curb. No value or transition length is given, nor where this curb hands over to the roadway curb.",
+   "question": "Please give dimension A, the transition length and the limit between approach slab curb and the roadway curb item.",
+   "kind": "missing",
+   "trade": "concrete and curbs",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "DIMENSION \"A\" SHALL BE A TRANSITION BETWEEN CURB ON",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Barrier anchor plate width: 24 mm or 240 mm",
+   "detail": "S11 labels the anchor plate 10x24x330, while S12 labels it 10x240x330.",
+   "question": "Please confirm the anchor plate size.",
+   "kind": "conflict",
+   "trade": "metal fabrication",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "ANCHOR PLATE 10x24x330",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 14,
+     "quote": "ANCHOR PLATE 10x240x330",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "Extent of new bridge barrier \"on approaches\" is unclear",
+   "detail": "S01 and S02 call for bridge barrier on deck and approaches. S11 dimensions the barrier only to the wingwall ends, and guide rail starts beyond.",
+   "question": "Is any bridge barrier required beyond the wingwall ends, for example on the approach slabs? Please confirm the barrier length on each of the four sides.",
+   "kind": "unclear",
+   "trade": "metal fabrication and guide rail",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "NEW METAL BRIDGE BARRIERS ON DECK AND APPROACHES (TL-4)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "END OF WINGWALL",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "Median cross-overs lack geometry, grading and drainage details",
+   "detail": "C03 to C06 show the cross-overs in plan only, with no lengths, taper geometry, elevations, cross-falls or median drainage treatment.",
+   "question": "Please provide cross-over layout dimensions, grades, sections and drainage requirements, or confirm that the contractor designs them under a stated item.",
+   "kind": "missing",
+   "trade": "roadwork and traffic design",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 21,
+     "quote": "SAWCUT CONCRETE CURBS AND CONSTRUCT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 3,
+   "title": "Maintenance hole to be adjusted is not located",
+   "detail": "Part 5 includes one maintenance hole adjustment, but no maintenance hole to be adjusted is identified on the civil drawings.",
+   "question": "Where is the maintenance hole, what is it, and how much adjustment is required?",
+   "kind": "missing",
+   "trade": "drainage",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 5,
+     "quote": "Adjusting maintenance hole",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 3,
+   "title": "Temporary lighting under the bridges is not addressed",
+   "detail": "The pathway stays open beneath overhead protection and access platforms. Nothing says whether temporary lighting is required, to what level, or who powers it.",
+   "question": "Is temporary pathway lighting required under the protected areas? If so, give the lighting level, hours, power source and pay item.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 36,
+     "quote": "Pedestrian and Cycling Traffic shall be maintained on multi-use pathway including",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 48,
+     "quote": "pedestrians under the bridge shall be protected with",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 3,
+   "title": "Concrete refacing and substructure concrete items are not delineated",
+   "detail": "Refacing is measured in m2 and substructure concrete in m3. It is not stated which covers the curtain walls, wingwall tops, abutment ends, bearing seats and ballast walls, or their removals.",
+   "question": "Please list the elements and limits included in concrete refacing and in concrete in substructure.",
+   "kind": "unclear",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 2,
+     "quote": "Concrete refacing",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 2,
+     "quote": "Concrete in substructure",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 3,
+   "title": "Pathway removal and reinstatement versus keeping it open at all times",
+   "detail": "C08 removes the pathway asphalt under both bridges and C09 rebuilds it, while the pathway must stay paved and 3.0 m wide at all times. No temporary route or phasing is shown.",
+   "question": "When may the pathway be removed and rebuilt, and is a temporary paved path required? If so, show its route and pay item.",
+   "kind": "unclear",
+   "trade": "asphalt paving and pedestrian control",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 26,
+     "quote": "ASPHALT SIDEWALK/",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 36,
+     "quote": "A minimum bi-directional paved surface width of 3.0m is",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 4,
+   "title": "Construction dates need to be confirmed",
+   "detail": "The RFP targets mobilization from July 27 to August 17, 2026 and completion by July 16, 2027. Against today's date of December 25, 2026, the mobilization window has passed and the winter closure period has begun.",
+   "question": "Please confirm the current mobilization, substantial performance and demobilization dates, and whether prices should allow for a revised seasonal sequence.",
+   "kind": "unclear",
+   "trade": "general contractor and scheduling",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 4,
+     "quote": "The targeted mobilization date is between July 27, 2026, and August 17, 2026",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 4,
+   "title": "Completion date under the sequential median cross-over option",
+   "detail": "The cross-over option does not allow Stages 1 and 2 to run together, but the RFP gives one set of completion dates for both options.",
+   "question": "Do the same milestone and completion dates apply if Option 2 is selected? If not, what dates apply?",
+   "kind": "unclear",
+   "trade": "general contractor and scheduling",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 36,
+     "quote": "Stage 1 and Stage 2 may not occur simultaneously.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 4,
+     "quote": "demobilization completed by July 30th, 2027.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 4,
+   "title": "Award on the cheaper option, but NCC chooses staging after award",
+   "detail": "The lowest total of either option wins, yet the specification says NCC directs the staging approach after award. A bidder could win on one option and be directed to build the other.",
+   "question": "Which option total determines ranking and the contract price, when will the staging choice be made, and is either bid option binding if selected?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 25,
+     "quote": "the proponent with the lowest total price of either option 1 (Part 1+2+3+4) or",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 33,
+     "quote": "Representative will direct the contractor on the required approach following contract award.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 4,
+   "title": "Fixed maximum fee in a unit price contract",
+   "detail": "The contract form caps the total payable, including taxes, while the specification pays estimated unit price quantities as measured.",
+   "question": "How is the maximum fee set, and will it be amended when measured quantities exceed the estimates?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "the total amount payable by the NCC to the Supplier under the",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "Construct Work under unit rates and lump sum prices as per the Tender Table.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 4,
+   "title": "Pricing basis for extra work and Task Authorizations",
+   "detail": "The contract provides for as-and-when work priced from rates for key personnel, but the bid form asks for no rates. The amount reserved for this work and any markups are not stated.",
+   "question": "Will Task Authorizations apply to this construction contract? If so, what rates, markups and reserved amount apply, and must bidders submit them?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "basis through Task Authorizations",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "To be completed prior to award based on the Supplier’s proposal",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 4,
+   "title": "Governing general conditions are not in the package",
+   "detail": "The contract form relies on Standard Terms on the NCC website, and the specification gives precedence to General and Supplemental Conditions. Neither is issued with the package.",
+   "question": "Please issue the Standard Terms and any General and Supplementary Conditions that will apply, and confirm which order of precedence governs.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "the Standard Terms and Conditions (found on the NCC’s website at",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "the General and Supplemental Conditions of",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 4,
+   "title": "Holdback and progress payment terms are not stated",
+   "detail": "The contract form provides monthly payment net 30 but says nothing about holdback, its release or the Ontario Construction Act, although the required bonds use that Act's forms.",
+   "question": "Will holdback apply, at what rate and release terms, and does the Construction Act govern payment?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "The NCC will pay the Supplier on a monthly basis",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 23,
+     "quote": "provided on Construction Act of Ontario (Form 31)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 4,
+   "title": "Surety letter is asked to promise insurance policies",
+   "detail": "The bonding letter from a surety must list liability and builder's risk insurance as well as bonds. The insurance letter also cites Annex C of the contract, which is the Task Authorization form.",
+   "question": "Please confirm the surety letter need cover only the two 50% bonds, and that the insurance letter should follow Schedule 1, Section H.",
+   "kind": "conflict",
+   "trade": "bonding and insurance",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 23,
+     "quote": "Commercial General Liability Insurance in an amount equal to 5 million dollars",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 23,
+     "quote": "Annex C – Insurance Requirements of the Contract",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Asbestos, pollution and vehicle insurance requirements are incomplete",
+   "detail": "Section 02 82 00 requires proof of asbestos liability insurance, but the contract insurance section states no such cover or limit, and names no pollution or vehicle cover.",
+   "question": "Which additional policies are required, with what limits and additional insureds?",
+   "kind": "missing",
+   "trade": "insurance and abatement",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 54,
+     "quote": "Submit proof of Contractor's Asbestos Liability Insurance.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "The Supplier shall maintain Commercial General Liability insurance",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Builder's risk: value of existing bridges and NCC-supplied material",
+   "detail": "The builder's risk limit must include the declared value of NCC-supplied material, but no value is declared for the NCC low wall barriers. Cover for the existing structures is not addressed.",
+   "question": "What value should be declared for NCC-supplied material, and must the policy cover the existing bridges?",
+   "kind": "missing",
+   "trade": "insurance",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "declared value (if any) set forth in",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "Low Wall Traffic Barriers shall be supplied by the NCC",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "No construction warranty period is stated",
+   "detail": "The seeding section refers to extending a 12-month warranty, but the bidding documents set no general warranty or any for waterproofing, coatings, joint seals or concrete repairs.",
+   "question": "What warranty period applies to the work and to individual systems, and when does it start for each stage?",
+   "kind": "missing",
+   "trade": "general contractor, waterproofing and coatings",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 132,
+     "quote": "the 12-month warranty period is extended",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Consequences of late completion are not stated",
+   "detail": "Time is of the essence and only contractors able to meet the dates may bid, but no liquidated damages or lane occupancy charges are given.",
+   "question": "Will liquidated damages, lane rental or other delay charges apply? If so, at what amounts and to which milestones?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "Only Contractors with the capability of meeting the contract timing and completion",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "times of completion are of essence of this",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "Who needs Site Access clearance, and how long it takes",
+   "detail": "Clearance with fingerprints is required for access to sensitive work sites, without saying whether this site is one or whether subcontractors, drivers and suppliers are covered. No processing time is given.",
+   "question": "Who on this project needs Site Access clearance, what is the processing time, and may uncleared workers be escorted?",
+   "kind": "unclear",
+   "trade": "all trades",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "minimum Site Access status.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 21,
+     "quote": "including fingerprints,",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Responsibility for permits, approvals and noise exemptions",
+   "detail": "The package names the Notice of Project and disposal permits only. It does not say who obtains federal land or environmental approvals, municipal road or noise exemptions for night work, or any waterway approvals.",
+   "question": "Which permits and approvals has NCC obtained, which must the contractor obtain and pay for, and what conditions come with them?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 17,
+     "quote": "File Notice of Project with regulatory authorities prior to beginning work.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 40,
+     "quote": "obtain permits from AHJs for disposal of waste as required.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 4,
+   "title": "Weekend Bike Days and special events are not defined",
+   "detail": "The contractor must accommodate Bike Weekends and other unnamed special events within a lump sum. Hours, closure arrangements and limits on work are not given.",
+   "question": "Please list the event dates and hours, the traffic arrangement during each, and any work stoppages required.",
+   "kind": "missing",
+   "trade": "traffic control",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 34,
+     "quote": "accommodation of special events including but not limited to NCC Bike Weekends,",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 36,
+     "quote": "Weekend Bike days are scheduled to occur",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 4,
+   "title": "Bird nesting and environmental timing windows",
+   "detail": "Work must respect timing windows that are not dated. Nests found on site are referred to others, with no statement on whether bridge work stops or who bears the delay.",
+   "question": "What are the restricted periods, are there known nests on the bridges, and will delay and deterrent measures be paid?",
+   "kind": "unclear",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 22,
+     "quote": "Schedule vegetation removal and management or removal of hazardous trees or tree",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 24,
+     "quote": "the NCC Representative will contact ECCC",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 4,
+   "title": "Unlimited quality assurance testing at the contractor's cost",
+   "detail": "Several sections require the contractor to carry out quality assurance testing whenever NCC asks, with no number, type or pay item, although quality assurance is elsewhere NCC's role.",
+   "question": "Is NCC-requested quality assurance testing paid extra? If not, state the tests and frequencies to be allowed for.",
+   "kind": "unclear",
+   "trade": "testing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 64,
+     "quote": "The Contractor shall conduct Quality Assurance testing at the request of the NCC Representative to",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 28,
+     "quote": "NCC Representative may carry out own Quality Assurance Inspections and testing",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 4,
+   "title": "Bid form tax line and referenced offer form",
+   "detail": "The bid form says to transfer the total to an Invitation to Tender and Acceptance Form that is not in the RFP. The RFP asks for HST to be itemized, but the form has no HST line.",
+   "question": "Is any other offer form required, and where should HST be shown?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "item 2 – THE OFFER of this Invitation to Tender & Acceptance Form",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 25,
+     "quote": "HST, which should be itemized separately.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 4,
+   "title": "Half-half temporary asphalt quantity looks too small",
+   "detail": "Part 4 carries 100 m2 of temporary asphalt, while C02 shows temporary widening strips along both approaches of both bridges. This affects the unit price.",
+   "question": "Please verify the Part 4 temporary asphalt quantity against the widening shown on C02.",
+   "kind": "unclear",
+   "trade": "asphalt paving",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 4,
+     "quote": "Temporary asphalt",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 20,
+     "quote": "TEMPORARY ROADWAY WIDENING CONSTRUCTED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 4,
+   "title": "Site power and water supply are not addressed",
+   "detail": "The RFP mentions generators, but nothing says whether NCC power or water is available on site.",
+   "question": "Are power and water connections available, where, and at whose cost? May generators run at night?",
+   "kind": "unclear",
+   "trade": "general contractor and electrical",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 18,
+     "quote": "Setup and removal of site laydown, including fencing, generators",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 4,
+   "title": "Age limit for reference projects: five or ten years",
+   "detail": "The reference form asks for clients from the last five years, while the rated criteria accept and favour projects within ten years.",
+   "question": "May the three scored projects and their references be up to ten years old?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 34,
+     "quote": "in the last five",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 24,
+     "quote": "completed within the past 10 years",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 5,
+   "title": "No condition survey of the existing concrete",
+   "detail": "Repair sketches are schematic and NCC marks out the areas later. No inspection report, delamination survey or chloride data shows the current condition behind the estimated repair quantities.",
+   "question": "Please issue the latest inspection report and condition surveys for both bridges and state how the repair quantities were estimated.",
+   "kind": "missing",
+   "trade": "concrete repair",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 17,
+     "quote": "REPAIR AREAS SHOWN ARE SCHEMATIC ONLY. THE LOCATIONS AND LIMITS OF",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 5,
+   "title": "Condition of post-tensioning tendons is unknown",
+   "detail": "The package warns about damaging tendons but says nothing about their present condition, or what happens if voided ducts or corroded strands or anchorages are found.",
+   "question": "Has the post-tensioning been investigated, and how will defects found during the work be handled, paid and allowed for in the schedule?",
+   "kind": "unclear",
+   "trade": "structural and post-tensioning",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "WHICH ARE CRITICAL IN CONTAINING THE POST-TENSIONING TENDONS EMBEDDED IN THE DECK.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 5,
+   "title": "Existing roadway pavement thickness is not given",
+   "detail": "The earthworks section says existing pavement type, thickness and reinforcement are specified in the Contract Documents. The roadway drawings give only new and minimum replacement depths.",
+   "question": "Please provide existing pavement core data for the approaches and median cross-over areas.",
+   "kind": "missing",
+   "trade": "asphalt removal and paving",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "The existing pavement type, thickness, and, if any, size of reinforcement shall",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 5,
+   "title": "No subsurface data for designing protection systems and temporary works",
+   "detail": "No geotechnical report is available, yet the contractor must design roadway protection with strict movement limits and supports on the existing footings.",
+   "question": "Please provide soil parameters, groundwater level and allowable footing pressures for temporary works design, and say how differing ground conditions will be paid.",
+   "kind": "missing",
+   "trade": "shoring",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "No geotechnical reports are available.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 48,
+     "quote": "The Contractor shall be responsible for the complete detailed design of the temporary protection",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 5,
+   "title": "Ownership and storage of removed items",
+   "detail": "Bridge railings, guide rail, signs, catch basin frames and flagstone are removed. Apart from possible reuse of some items, it is not said which NCC keeps or where they are delivered.",
+   "question": "List any items NCC wants salvaged, with delivery location and storage duration, and confirm that all others, including scrap value, belong to the contractor.",
+   "kind": "unclear",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 43,
+     "quote": "Recycle metal materials at metal recycling facilities.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 97,
+     "quote": "Existing signs and hardware in acceptable condition may be salvaged",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 5,
+   "title": "Availability and condition of NCC low wall barriers",
+   "detail": "The contractor collects and returns NCC barriers, but quantity on hand, condition, end pieces, pickup timing and responsibility for unusable or damaged units are not stated.",
+   "question": "Please confirm the quantity and condition of barriers and end pieces available, notice for pickup, and how damaged units are handled.",
+   "kind": "unclear",
+   "trade": "traffic control",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "The contractor shall pickup and",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 5,
+   "title": "Repair of barriers and attenuators hit by the public",
+   "detail": "The contractor must maintain traffic devices at all times, but payment for replacing units damaged by traffic collisions is not addressed.",
+   "question": "Will collision damage to temporary barriers, attenuators and delineators be paid as extra?",
+   "kind": "unclear",
+   "trade": "traffic control",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "Contractor shall be responsible for maintaining traffic control",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 5,
+   "title": "Winter maintenance within the work limits",
+   "detail": "The work spans a winter shutdown with altered lanes, barriers and a fenced pathway. It is not said who plows, salts or clears the parkway and pathway within the work limits.",
+   "question": "Who performs snow clearing and de-icing of the lanes, shoulders, bridges and pathway during construction and shutdown?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 35,
+     "quote": "Keep travelled way graded, free from pot holes",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 20,
+     "quote": "No lane closure is permitted between Nov 30th 2026 and April 01st 2027",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 5,
+   "title": "Night paving requires approval while night shifts are expected",
+   "detail": "Bidders are told to expect night and weekend work, but asphalt is to be placed in daylight unless NCC approves artificial light.",
+   "question": "Will night paving be approved, particularly for tie-ins and cross-overs, and are any operations required to be done at night?",
+   "kind": "unclear",
+   "trade": "asphalt paving",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 111,
+     "quote": "Schedule delivery of material for placing in daylight, unless NCC Representative approves artificial",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "need for multi-shifts, night shifts and work on",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 5,
+   "title": "NCC inspection and marking-out turnaround",
+   "detail": "Work waits for NCC to mark repair areas and inspect completed removals, with no response time stated. This affects crew standby and the lane-closure duration.",
+   "question": "What turnaround will NCC commit to for demarcation and inspections, including nights and weekends?",
+   "kind": "unclear",
+   "trade": "concrete repair",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 51,
+     "quote": "Upon completion of the concrete removals in the demarcated areas, the Contractor shall notify",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 5,
+   "title": "Other contracts working in or near the site",
+   "detail": "The specification refers to other contractors' work, but no concurrent NCC, city or utility projects or their traffic restrictions are identified.",
+   "question": "Will other contractors work on the parkway, pathway or nearby bridges during this contract, and who coordinates shared traffic control and access?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 32,
+     "quote": "Make good other Contractor's work damaged by such removals or replacements promptly.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "turn": 5,
+   "title": "Mandatory subcontractors and subcontracting restrictions",
+   "detail": "Some trades have qualification wording, such as manufacturer-approved waterproofing applicators and \"well known\" marking installers. No nominated firms, subcontracting limits or naming requirement is stated.",
+   "question": "Are any subcontractors or suppliers mandatory, must any be named with the proposal, and is there a self-performance minimum?",
+   "kind": "unclear",
+   "trade": "all trades",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 90,
+     "quote": "applicator approved by the manufacturer of the",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 122,
+     "quote": "Well known and recognized company that carrier work in the past for",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "turn": 5,
+   "title": "Unit price adjustment for large quantity changes",
+   "detail": "Quantities are estimated and much of the repair work is determined on site. No threshold for renegotiating unit prices, or treatment of deleted or provisional items, is stated.",
+   "question": "At what variation from estimated quantities may unit prices be renegotiated, and how are deleted and provisional items treated?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "Quantities in Contract are estimated.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "turn": 5,
+   "title": "Price adjustment for asphalt cement and fuel",
+   "detail": "The work runs over two seasons and asphalt is paid by the tonne. No price index adjustment is mentioned.",
+   "question": "Will there be an asphalt cement or fuel price adjustment, and if so what is the base index?",
+   "kind": "unclear",
+   "trade": "asphalt paving",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 108,
+     "quote": "Measurement of asphalt paving shall be in tonnes of each material incorporated into Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "turn": 5,
+   "title": "Survey control and design files for layout",
+   "detail": "Roadway elevations are approximate and based on aerial mapping. No benchmarks, control points or electronic design files are identified.",
+   "question": "Will NCC provide survey control, benchmarks and CAD or surface files?",
+   "kind": "missing",
+   "trade": "survey",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 28,
+     "quote": "ALL DESIGN ELEVATIONS ARE CONSIDERED APPROXIMATE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "turn": 5,
+   "title": "Where excess excavated soil may be spread",
+   "detail": "Soil is to be spread on federal land along the parkway, but no areas, capacity, haul distance or finished grades are shown.",
+   "question": "Please identify the placement areas and their capacity, and say what happens to any surplus that cannot be accommodated.",
+   "kind": "missing",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 42,
+     "quote": "Areas for distribution of excavated soils shall be approved by the NCC",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "turn": 5,
+   "title": "Tree and vegetation removal within grading areas",
+   "detail": "Tree removal is limited to areas indicated or designated, and the drawings show protection barriers but no removals. It is not clear whether any clearing is needed for embankment grading or access.",
+   "question": "Are any trees to be removed, including for access under the bridges, and who pays for removal and compensation planting?",
+   "kind": "unclear",
+   "trade": "landscaping",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 24,
+     "quote": "Restrict tree removals to areas indicated or designated by the NCC Representative.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 26,
+     "quote": "PROTECT ALL TREES DURING",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "turn": 5,
+   "title": "Public notices and project information signs",
+   "detail": "The contractor supplies traffic signs, but responsibility for advance notices to residents and pathway users and for any project information boards is not stated.",
+   "question": "Are project signboards or public notices required from the contractor, and if so in what number, design and lead time?",
+   "kind": "unclear",
+   "trade": "traffic control and signage",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 35,
+     "quote": "Meet with NCC Representative prior to commencement of Work to prepare list of signs and",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2541 @@
+{
+ "model": "claude-sonnet-5-6",
+ "files": [
+  "20048865_DRAWINGS_Tender_EN 2026-05-20.pdf",
+  "APPENDIX _2_ - INTEGRITY PROVISIONS.pdf",
+  "Appendix A - Reference Documents (ENGLISH) 2026-05-20.pdf",
+  "BIA_Clowes Weir Rehab_June 12_ 2026_FINAL DRAFT.pdf",
+  "ITT - 2 ENV 5P468-26-0042A - Clowes Weir - BC.pdf",
+  "MITIGATION LIST_Clowes_June 15_ 2026.pdf",
+  "SPECIFICATIONS - Clowes Weir - Eng -  2026-05-20.pdf"
+ ],
+ "cost_usd": 2.6085,
+ "seconds": 387,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "No price item for the Phase 1 (north) cofferdam and turbidity curtains",
+   "detail": "S02 has a north cofferdam installed and removed in Phase 1. The only cofferdam lines in the price form (items 7 and 8) are labelled Phase 2.",
+   "question": "Where is the Phase 1 north/downstream cofferdam, its turbidity curtains, dewatering and removal to be priced? Please add Phase 1 lines or revise items 7 and 8.",
+   "kind": "conflict",
+   "trade": "cofferdam and dewatering",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "4. INSTALL NORTH COFFERDAM.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 31,
+     "quote": "Phase 2: Supply, install and maintain",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Drawing for the new water level control steel gain is missing",
+   "detail": "Scope note 13 has the contractor supply, install and later remove a steel gain, but refers to \"DWG XX\" by Patterson. No such drawing is issued and the price form has no clearly matching item.",
+   "question": "Please issue the Patterson drawing for the steel gain (size, material, anchorage, loads), confirm who designs it, and state which price item carries it.",
+   "kind": "missing",
+   "trade": "metal fabrications",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "NEW WATER LEVEL CONTROL STEEL GAIN, SEE DWG XX BY PATTERSON SUPPLY AND INSTALL STEEL GAIN, AND REMOVE AT END OF PROJECT.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Length and specification of the ten replacement DF logs are not given",
+   "detail": "The log length is printed as \"XX\". No price item names these logs, and the drawing does not give a timber grade.",
+   "question": "What length and grade are the ten 13\" x 16\" Douglas fir logs, and under which price item are their supply and the two deliveries to and from Central Shops (state its address) to be carried?",
+   "kind": "missing",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "CONTRACTOR TO SUPPLY 10 NEW 13\" x 16\" x XX LONG DF LOGS.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "New stone unit quantity of 9 m² is below the drawing allowances",
+   "detail": "Each of the two temporary gain notes allows 5 m² of new stone behind the liner (10 m² in total). S03 adds another 1.0 m² plus the NS stones shown on the elevations, but the price form carries 9.0 m².",
+   "question": "Please confirm the new stone quantity, including whether the 5 m² behind each temporary gain liner is included in the 9.0 m², and revise the unit price table.",
+   "kind": "conflict",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "ALLOW FOR 5m2 NS, 5",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "ALLOW FOR ADDITIONAL 1.0 m² OF NEW STONE",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 33,
+     "quote": "Sq. m 9.0",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Remove-and-reset quantities exceed 3.2 m², and RR repairs have no item",
+   "detail": "S03 adds 1.5 m² of R and 5 m² of RR (clean out core, rebuild, reset with anchors) beyond what the elevations show. The unit table has only 3.2 m² of remove and reset and no RR item.",
+   "question": "Is RR work paid under unit item 1 or a separate item, and what are the correct estimated quantities for R and RR?",
+   "kind": "conflict",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "ALLOW FOR ADDITIONAL 5m² OF REMOVE, CLEAN AND RESET.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "ALLOW FOR ADDITIONAL 1.5 m² OF STONE REMOVE AND RESET",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 32,
+     "quote": "Remove and reset displaced",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Extent of wall grouting conflicts, and may not match 1000 litres",
+   "detail": "S01 says to assume grouting on 100% of all walls. S03 refers to grouting where the back of the wall is excavated, and the unit table carries 1000 litres.",
+   "question": "Is grouting required on 100% of all wall areas or only where the walls are excavated behind, and is 1000 litres the correct estimated quantity for that extent?",
+   "kind": "conflict",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "ASSUME GROUTING IS REQUIRED ON 100% OF ALL WALLS..",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "GROUT IN AREAS WHERE THE BACKSIDE OF THE WALL IS EXCAVATED",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 34,
+     "quote": "Liters 1000",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Safety boom specification 35 59 23 and PCA buoy standard are missing",
+   "detail": "Price items 19 and 20 cite Section 35 59 23, which is not in the specifications. Figure 1 also relies on a PCA standard drawing and specification for the buoys that is not included.",
+   "question": "Please issue Section 35 59 23 and the PCA standard buoy drawing and specification, covering floats, break-away connectors, anchors, existing boom removal and the installation phase.",
+   "kind": "missing",
+   "trade": "marine",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 32,
+     "quote": "19 35 59 23 Boom Anchor: Supply and installation as per",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "(AS PER PCA STANDARD DRAWING AND SPECIFICATIONS )",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "PCA Bailey bridge: phases, erection duties and capacity are not defined",
+   "detail": "S01 says remove the bridge at end of project, while S02 has it installed and removed within Phase 1. No span, width, load rating, components, bearing details or erection responsibility is given.",
+   "question": "Is the bridge erected once or once per phase? Please provide its components, span, load rating and bearing requirements, and confirm who designs, erects and removes it and under which price item.",
+   "kind": "unclear",
+   "trade": "site access",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "INSTALL BAILEY BRIDGE BETWEEN LOCK WALLS. REMOVE AT END OF PROJECT. BAILEY BRIDGE TO BE SUPPLIED BY PCA.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "3. INSTALL AND REMOVE BAILEY BRIDGE.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Specified PCP and CCA preservatives conflict with the environmental approval",
+   "detail": "Section 06 05 73 requires pentachlorophenol for deck timbers and stringers. The treated wood approval appended to the BIA says PCP-treated wood must not be used.",
+   "question": "Which preservative, use category and wood species apply to each deck, stringer, log lifter and railing member on S06, given the BIA prohibits pentachlorophenol?",
+   "kind": "conflict",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 125,
+     "quote": "shall be treated with the oil borne preservative",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 109,
+     "quote": "creosote and/or pentachlorophenol treated wood must not be used.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Heating fuel is both in the lump sum and billed to the Contractor",
+   "detail": "The price form asks for all fuel and electricity in the heating lump sum. Section 01 51 23 says fuel usage is recorded monthly and billed to the Contractor at cost.",
+   "question": "Is heating fuel to be included in price item 10, or is it charged or reimbursed separately at cost? If included, what heating period should be assumed?",
+   "kind": "conflict",
+   "trade": "temporary heating",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 31,
+     "quote": "Heating: Includes any and all fuels /",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 43,
+     "quote": "Heating fuel usage quantities will be recorded monthly and the Contractor will be",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Cofferdam rock berm conflicts with ban on loose aggregate",
+   "detail": "Detail 2/S02 shows a sheet pile cofferdam with a rock berm. The mitigation list says cofferdams must not be composed of loose aggregate, granular or earth materials.",
+   "question": "Is the rock berm shown on 2/S02 permitted? If so, what stone requirements apply; if not, what support concept should be priced?",
+   "kind": "conflict",
+   "trade": "cofferdam and dewatering",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "ROCK BERM",
+     "state": "found"
+    },
+    {
+     "file": 6,
+     "page": 13,
+     "quote": "cofferdams shall not be composed of loose aggregate/granular/earth",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Completion date: May 30, 2028 or two weeks before navigation",
+   "detail": "S02 requires work complete two weeks before the navigation season, which opens on the Victoria Day weekend (early May deadline in 2028). The bid form gives May 30, 2028.",
+   "question": "Which completion date governs, and what are the required finish dates for Phase 1 and Phase 2?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "NO LATER THAN 2 WEEKS PRIOR TO THE START OF NAVIGATION SEASON.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 28,
+     "quote": "The Contractor must perform and complete the Work by May 30, 2028.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "In-water work restriction ends July 15 or July 30",
+   "detail": "Section 01 35 43 bans in-water work to July 30 in one clause. Section 31 23 19 and the mitigation list say July 15.",
+   "question": "Does the in-water work restriction end on July 15 or July 30?",
+   "kind": "conflict",
+   "trade": "cofferdam and dewatering",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 28,
+     "quote": "No in-water works permitted between March 15 – July 30 in any given year.",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 141,
+     "quote": "No in-water work permitted between March 15 and July 15.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Small Dutchman size differs between S03 and the price form",
+   "detail": "S03 gives an average small Dutchman of 400 x 200 x 125 mm for pricing. The price form gives 300 x 160 x 100 mm.",
+   "question": "Which average size should the small Dutchman unit rate (item 4) be based on?",
+   "kind": "conflict",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "IS 400mm by 200mm (0.08m²) by 125mm Dp.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 33,
+     "quote": "300x160x100mm deep.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Depth of hard Portland mortar to be removed: 75 or 150 mm",
+   "detail": "Detail 11/S04 says to assume hard mortar averages 150 mm thick. The repointing section assumes the outer 75 mm and requires removal to 75 mm.",
+   "question": "What depth of hard cement mortar should be assumed and removed for the raking and repointing lump sum?",
+   "kind": "conflict",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "ASSUME AVERAGE DEPTH OF HARD MORTAR IS 150mm THICK.",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 81,
+     "quote": "It is assumed that the outer 75 mm of mortar",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Concrete repairs: on the apron or on the walls?",
+   "detail": "S01 places 2 m² deep and 2 m² shallow repairs on the concrete apron. Unit items 8 and 9 describe repairs on a wall surface.",
+   "question": "Are unit items 8 and 9 for the concrete apron or the walls, and if both exist, what are the quantities for each?",
+   "kind": "conflict",
+   "trade": "concrete repair",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "OF SHALLOW CONCRETE REPAIRS AT CONCRETE APRON.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 34,
+     "quote": "Shallow concrete repair on",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Bentonite backfill zone and material differ between detail and specification",
+   "detail": "4/S05 mixes bentonite with existing soil out to 900 mm from the wall. Section 31 00 00.01 gives a 600 mm minimum width and also calls for granular backfill behind retaining walls.",
+   "question": "Is the bentonite-mixed zone 600 or 900 mm wide, and does the Granular A/B requirement behind retaining walls apply to the weir wall trenches?",
+   "kind": "conflict",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "BEYOND 900mm FROM FACE OF WALL, BACKFILL",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 139,
+     "quote": "Bentonite to backfill for a minimum width of 600 mm behind back face of stone",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 139,
+     "quote": "Use Granular A crushed stone or Granular B Type II.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Stop log liners: temporary gain replacement and liner lengths unclear",
+   "detail": "Price item 12 says to supply new liners in weir gains, including the temporary gain. S03 says the temporary gain liner is removed and handed to PCA. Detail 4/S06 gives no liner height.",
+   "question": "How many gains receive new stainless liners (does the temporary gain get one?), and what is the height of each liner?",
+   "kind": "unclear",
+   "trade": "metal fabrications",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 31,
+     "quote": "Remove existing steel liner and anchors",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "REMOVE LINER AND HAND OVER TO PCA.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "CONFIRM DIMENSIONS ON SITE. CONSTRUCT IN 2 PIECES AS SHOWN.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Construction fence: 1.8 m or 2.3 m modular steel",
+   "detail": "The drawings call for a 1.8 m construction fence. Section 01 56 00 requires a 2300 mm modular steel fence.",
+   "question": "Which fence height and type is required around the work, staging and septic areas?",
+   "kind": "conflict",
+   "trade": "temporary works",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "FENCE ALL WORK AREAS AND STAGING ZONES, WITH 1.8m HIGH CONSTRUCTION FENCE",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 47,
+     "quote": "2300 mm high modular steel construction fence.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Signs: reinstate existing signs or install new PCA signs",
+   "detail": "Scope note 19 has existing signs stored and refastened on two new posts. The photo notes say to replace signs with new ones from PCA and deliver the old ones to Smiths Falls.",
+   "question": "For each sign, is the existing one reinstated on new posts or replaced with a PCA-supplied sign, and what size are the stainless T-bar posts?",
+   "kind": "conflict",
+   "trade": "site signage",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "CAREFULLY REMOVE EXISTING SIGNS FASTENED TO THE FACE OF THE STONE WALL, PROTECT AND STORE.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "REMOVE EXISTING SIGNS AND REPLACE WITH NEW SIGNS PROVIDED BY PCA.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Environmental Standards and Guidelines document is not in the package",
+   "detail": "Section 01 35 43 says the Ontario Waterways ESG is appended to the specifications and must be read with it. It is not included.",
+   "question": "Please issue the Environmental Standards and Guidelines – Ontario Waterways (2017) referred to as appended to the specifications.",
+   "kind": "missing",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 26,
+     "quote": "(ESG), appended to these Specifications.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Temporary walkway and road: width, extent and construction unclear",
+   "detail": "Scope note 16 calls for a temporary walkway built to 9/S05, but 9/S05 is a 4000 mm wide gravel road. The plan gives no lengths or laydown widening.",
+   "question": "Is the route marked 16 a pedestrian walkway or a 4 m gravel road per 9/S05, and what are its length, width and any widened areas?",
+   "kind": "unclear",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "INSTALL TEMPORARY WALKWAY AS PER 9/S05.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "4000mm, EXCEPT INCREASE WIDTH AT LAYDOWN LOCATIONS AS REQUIRED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Face stone depth for replacement stone is inconsistent",
+   "detail": "Price item 2 assumes 600 mm, the S04 details estimate 600 to 900 mm, and detail 7/S05 also notes an average stone depth of 450 mm.",
+   "question": "What stone depth should new and reset stone rates be based on?",
+   "kind": "conflict",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 33,
+     "quote": "600mm for walls",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "ESTIMATE STONE DEPTH IS 600 TO 900mm DEEP",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "AVERAGE STONE DEPTH: 450mm",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Sandblasting of winch and bracket steel is both required and prohibited",
+   "detail": "S06 requires brackets to be sandblasted and painted, and Section 09 91 00 requires commercial blast cleaning. Section 01 35 43 says sandblasting is not permitted on site.",
+   "question": "Must the winches and brackets be removed for off-site blasting and painting, or is contained on-site blasting allowed? Is the existing coating known to contain lead?",
+   "kind": "conflict",
+   "trade": "painting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "METAL BRACKET TO BE REUSED. SANDBLAST AND PAINT",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 34,
+     "quote": "Do not use explosives. Sandblasting is not permitted on the site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 1,
+   "title": "Referenced step detail 8/S06 does not exist",
+   "detail": "Photo note 8.1 sends the bidder to 8/S06 for the two new steps. S06 has no detail 8; a step sketch appears under a second detail numbered 3, \"RAILING DETAIL\", without overall dimensions.",
+   "question": "Please confirm which S06 detail shows the two new steps and give their length, rise, run, member sizes and support on grade.",
+   "kind": "missing",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "REPLACE SINGLE STEP WITH TWO STEPS. SEE 8/S06.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PROVIDE WOOD SLEEPERS AT 900mm c/c TO SUPPORT STEPS.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Minimum masonry and heating temperatures differ between sections",
+   "detail": "Section 04 03 05.21 requires masonry at 10 to 25°C and 04 05 13 allows work above 5°C. Section 04 05 10 requires heating when the average air temperature falls below -4°C and masonry above 0°C for 28 days.",
+   "question": "What enclosure and masonry temperatures must be maintained during placing and curing, and for how many days must heating continue after pointing and grouting?",
+   "kind": "conflict",
+   "trade": "temporary heating",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 83,
+     "quote": "Maintain masonry temperature between 10 degrees C and 25 degrees C for duration of",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 75,
+     "quote": "Execute work when ambient temperature is above 5° Celsius.",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 111,
+     "quote": "Provide heating of masonry work when the average air temperature falls",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Is the drawn sheet pile and rock berm cofferdam mandatory?",
+   "detail": "Section 31 23 19 lists several acceptable cofferdam types, including metre bags, but also says to use the same construction methodology as the schematic on the drawings.",
+   "question": "May bidders price any of the cofferdam types listed in 2.1, or must the upstream cofferdam be sheet pile driven to refusal as shown on 2/S02?",
+   "kind": "unclear",
+   "trade": "cofferdam and dewatering",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 143,
+     "quote": "The contract drawings provide a concept schematic of the proposed construction staging",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 144,
+     "quote": "Material must include cellular cofferdam, structural sheet steel with drilled/embedded",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "DRIVE SHEET PILE TO REFUSAL IN ROCK",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Additional 6-inch pump item conflicts with lump sum dewatering",
+   "detail": "Section 31 23 19 puts all dewatering in the cofferdam lump sum. The unit table separately pays six weeks of an additional 6-inch pump without saying when it applies.",
+   "question": "What pumping capacity is deemed included in the lump sum, and what condition triggers payment for the additional 6-inch pump?",
+   "kind": "unclear",
+   "trade": "cofferdam and dewatering",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 140,
+     "quote": "for payment and shall be paid by lump sum under the item",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 34,
+     "quote": "Additional 6” pump.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Extent of underwater rapid-setting grout repointing is not quantified",
+   "detail": "Specifications require a proprietary underwater mortar below water and at active seepage, assumed placed three times per location. Neither the drawings nor the price form gives locations or a quantity.",
+   "question": "What length of joint should be allowed for underwater or seepage repointing, including repeat applications, and is it part of the repointing lump sum?",
+   "kind": "missing",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 87,
+     "quote": "completed an average of three times per joint location",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 76,
+     "quote": "Underwater stone joints and stone joints above waterline with active",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Working hours: up to 11 pm or daylight only",
+   "detail": "Section 01 10 00 allows work from 7 am to 11 pm and double shifts. The BIA, which the Contractor must follow, limits construction to daylight hours without further approval.",
+   "question": "Are night hours and double shifts permitted, or must the work be priced for daylight hours only?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 10,
+     "quote": "Work can only be performed between 7:00 am and 11:00 pm, Monday to Friday and",
+     "state": "other page"
+    },
+    {
+     "file": 4,
+     "page": 14,
+     "quote": "Construction activities will be limited to daylight hours",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Bentonite injection at trench base has no mix or method",
+   "detail": "Detail 4/S05 calls for injecting bentonite 400 mm into the existing clay to a specified mixture. Section 31 00 00.01 only gives a mix for backfill and no injection requirement.",
+   "question": "What injection method, spacing, dosage and acceptance test apply to the 400 mm clay treatment at the base of the trench?",
+   "kind": "missing",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "AT BASE OF TRENCH, INJECT SODIUM BENTONITE",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 138,
+     "quote": "Sodium Bentonite mix as follows: 5% per volume",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Filter bags for dewatering: required or prohibited",
+   "detail": "Section 01 35 43 provides for filter bags at discharge points. The mitigation list says geotextile filter or sediment bags will not be permitted.",
+   "question": "Are filter bags allowed for treating dewatering discharge? If not, what treatment is expected and where may settling tanks or ponds be located?",
+   "kind": "conflict",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 30,
+     "quote": "Flow dissipaters and/or filter bags, or equivalent, shall be placed at water",
+     "state": "found"
+    },
+    {
+     "file": 6,
+     "page": 13,
+     "quote": "filter/sediment bags will not be permitted.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Upstream cofferdam design submission timing conflicts",
+   "detail": "Section 01 33 00 requires cofferdam shop drawings within 15 working days of award. The S02 phasing lists submission of the upstream design as the last step of Phase 1.",
+   "question": "When is the upstream cofferdam design due: within 15 working days of award or at the end of Phase 1?",
+   "kind": "conflict",
+   "trade": "cofferdam and dewatering",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 16,
+     "quote": "Submit Cofferdam Shop Drawings within 15 working days of Contract award.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "7. SUBMIT UPSTREAM COFFERDAM DESIGN.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Limestone and sandstone locations are not identified",
+   "detail": "Dutchman stone must match the base stone, and unit rates differ by type. The elevations do not show which stones are sandstone, and there is only a limestone new-stone item.",
+   "question": "Please identify the sandstone areas on the S03 elevations and say whether any sandstone full-stone replacement is expected and how it is paid.",
+   "kind": "missing",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "WHERE BASE IS SANDSTONE, PROVIDE SANDSTONE DUTCHMAN.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 33,
+     "quote": "New Stone (Limestone):",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Threshold for full face Dutchman differs",
+   "detail": "S03 requires a full face Dutchman above one third of stone height or one half of width. Section 04 03 43.13 sets the threshold at 60% of the stone size.",
+   "question": "Which threshold governs when a partial Dutchman becomes a full face Dutchman?",
+   "kind": "conflict",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "WHERE A SINGLE DUTCHMAN REPAIR EXCEEDS ONE THIRD OF THE STONE HEIGHT, OR ONE HALF OF THE STONE WIDTH",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 97,
+     "quote": "Where Dutchman size exceeds 60% of the failed stone size",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Backpointing inspection depth: 100 mm or 125 to 150 mm",
+   "detail": "Detail 10/S04 holds deep backpointing at 100 mm from the face for inspection. Section 04 03 05.21 puts the approval point at 125 to 150 mm.",
+   "question": "At what depth from the stone face is the backpointing hold point for inspection?",
+   "kind": "conflict",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "BACKPOINT TO 100mm FROM FACE OF STONE AND HAVE DEPARTMENTAL",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 89,
+     "quote": "after it is installed to a depth of 125 mm to 150 mm from the stone face",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Core grout mix proportions are unclear",
+   "detail": "The grout clause says to add casein to the specified mortar mix of 1:3:7, but the only specified limestone mortar mix is 1:1:6.",
+   "question": "Please confirm the grout binder, the 1:3:7 proportions by component and the required strength.",
+   "kind": "unclear",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 76,
+     "quote": "Add casein to the specified mortar mix (1:3:7)",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 76,
+     "quote": "Limestone: 1:1:6 cement: lime: aggregate mix for all joints.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Fuel-fired heaters allowed, but open flame forbidden",
+   "detail": "Section 01 51 23 allows gas and diesel heating. Section 04 05 10 forbids open flame for heating.",
+   "question": "Are vented or indirect-fired gas or diesel heaters acceptable for the masonry enclosure, or must heating be flameless or electric?",
+   "kind": "conflict",
+   "trade": "temporary heating",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 43,
+     "quote": "Use electricity, gas, diesel oil or other fuels approved by the Departmental",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 111,
+     "quote": "The use of open flame to provide heating is strictly forbidden.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Specified 50 mm deck screws cannot fix 100 mm planks",
+   "detail": "Section 06 10 00 calls for 50 mm long No. 10 screws. Detail 2/S06 shows a 100 mm thick plank deck on timber stringers.",
+   "question": "What fastener type, diameter, length and pattern are required to fix the 100 mm deck planks to the stringers?",
+   "kind": "conflict",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 128,
+     "quote": "Screws: No.10 stainless steel screws, 50mm long.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PLANK DECK",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Winch refurbishment scope goes undefined beyond clean and paint",
+   "detail": "The specification says to refurbish all steel winch components, while the photo notes only call for cleaning, painting and removing loose scale. No repairs, parts or function testing are defined.",
+   "question": "Does winch refurbishment include dismantling, replacing worn or broken parts, lubrication and testing, or only cleaning and painting in place?",
+   "kind": "unclear",
+   "trade": "metal fabrications",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 6,
+     "quote": "Refurbish all steel winch components.",
+     "state": "other page"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "CLEAN AND PAINT STEEL WINCHES",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "New tree planting has no species, size or specification",
+   "detail": "S01 calls for new trees, but no planting section, species, size or warranty is provided. The price form item covers removal only.",
+   "question": "How many trees are to be planted, of what species and size, with what maintenance and warranty, and under which price item?",
+   "kind": "missing",
+   "trade": "landscaping",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "PLANT NEW TREES",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 30,
+     "quote": "Tree and shrub removal, as shown on",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Helical wall ties are specified but not shown",
+   "detail": "Sections 04 05 19 specifies helical ties with sizes and locations on the drawings. No drawing shows them.",
+   "question": "Are helical wall ties required? If so, give locations, size, length and quantity and how they are paid.",
+   "kind": "missing",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 116,
+     "quote": "Helical Wall Ties: stainless steel helical anchors to Grade 304, sizes as shown on",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Dutchman dowel adhesive: epoxy grout or lime-casein",
+   "detail": "Details 5/S04 and 6/S04 set Dutchman dowels in epoxy grout. Section 04 03 43.13 specifies a lime and casein adhesive mix as well as proprietary stone adhesive.",
+   "question": "Which adhesive is required for Dutchman dowels and bonding faces: epoxy, NHL 3.5 with casein, or a named proprietary product?",
+   "kind": "conflict",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "STAINLESS STEEL DOWELS, SET IN EPOXY GROUT.",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 95,
+     "quote": "Adhesive mix: NHL 3.5 Hydraulic Lime and Casein.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Fractured stone dowel holes: 80 mm or 60 mm",
+   "detail": "Detail 1/S04 drills 80 mm holes in each section for 100 mm dowels. Section 04 03 43.13 gives 60 mm holes.",
+   "question": "What hole depth applies to 100 mm dowels in removed fractured stones?",
+   "kind": "conflict",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "HOLES, 80mm LONG IN EACH SECTION",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 96,
+     "quote": "Drill 13 mm diameter holes, 60 mm long in each section at fracture",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "Crack repair is specified without quantity or price item",
+   "detail": "Section 04 03 43.13 describes crack injection and requires a crack repair mock-up. The elevations show no cracks as such and the unit table has no crack repair item.",
+   "question": "Is crack injection, separate from fracture repair, part of the work? If so, give the quantity and payment item.",
+   "kind": "missing",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 93,
+     "quote": "Crack repair",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 97,
+     "quote": "Drill injection ports and seal fracture as per Article 3.5",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 2,
+   "title": "Topsoil depth under sod: 100 mm or 75 mm",
+   "detail": "Detail 4/S05 requires at least 100 mm of topsoil. Section 32 91 19.13 gives 75 mm for sodded areas.",
+   "question": "What topsoil depth applies to the trench areas and to other sodded areas?",
+   "kind": "conflict",
+   "trade": "landscaping",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "INSTALL MINIMUM 100mm DEPTH OF TOPSOIL AND RESOD AS SPECIFIED.",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 150,
+     "quote": "75 mm for sodded areas.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 2,
+   "title": "Most of Specification Appendix A appears to be missing",
+   "detail": "The contents list Appendix A at 207 pages. The Appendix A file issued has only six pages: the test hole plan and five borehole logs.",
+   "question": "Please issue the complete Appendix A, including the geotechnical report and other reference documents, or confirm that the six pages are all of it.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 3,
+     "quote": "APPENDIX A – REFERENCE DOCUMENTS (Geotechnical, Bathymetry, etc.)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 2,
+   "title": "Archaeological Overview Assessment is not in the bid documents",
+   "detail": "Section 01 35 43 requires compliance with the assessment's requirements and says it is attached. It is not included; the BIA only summarizes it.",
+   "question": "Please issue the Parks Canada Archaeological Overview Assessment referred to in 01 35 43 clause 1.5.",
+   "kind": "missing",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 27,
+     "quote": "Adhere to the requirements outlined in the Parks Canada Archaeological Overview",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 2,
+   "title": "Dewatering section places cofferdams at the lock",
+   "detail": "Section 31 23 19 describes temporary cofferdams upstream and downstream of the lock, while the same section and drawings elsewhere refer to the weir, and the lock is not in the contract.",
+   "question": "Please confirm that no cofferdam or dewatering of Lock 20 is required and that \"lock\" in Section 31 23 19 means the weir.",
+   "kind": "conflict",
+   "trade": "cofferdam and dewatering",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 140,
+     "quote": "downstream of the lock, according to the Professional Engineer’s design",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "LOCK 20 MASONRY N.I.C.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 2,
+   "title": "Stainless steel grade of the stop log liner plate is not given",
+   "detail": "Detail 4/S06 calls for 7.9 mm stainless bent plate without a grade or finish. Section 05 50 00 gives a grade for stainless angles but not for plate.",
+   "question": "What stainless steel grade and standard apply to the liner plate and its anchors?",
+   "kind": "missing",
+   "trade": "metal fabrications",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "STEEL BENT PLATE.",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 120,
+     "quote": "Stainless steel angles: to ASTM A276, Grade 304.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Riverbed sediment removal has no area, disposal basis or price item",
+   "detail": "Bidders are told to assume removing 600 mm of sediment to seal the cofferdam. No footprint, volume, waste classification or payment line is given, and the BIA reports contaminants in site sediment.",
+   "question": "Over what area or volume is the 600 mm removal to be assumed, what disposal class applies, and which price item pays for removal, testing and disposal in each phase?",
+   "kind": "missing",
+   "trade": "cofferdam and earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "ASSUME REMOVAL OF 600mm OF RIVER BOTTOM SEDIMENT TO OBTAIN SEAL OF COFFERDAM.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Rear face repointing is not clearly assigned to a price item",
+   "detail": "Detail 4/S05 requires raking and repointing the exposed back face. Item 13 covers weir walls generally, while excavation item 14 mentions only cleaning the rear face to prepare for repointing.",
+   "question": "Is rear face and buttress raking, repointing and stone repair included in lump sum item 13, in item 14, or measured separately?",
+   "kind": "unclear",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "RAKE OUT AND REPOINT ALL EXPOSED JOINTS AS PER 10 & 11/S04. INCLUDE FOR STONE BUTTRESSES.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 31,
+     "quote": "Include cleaning rear face of weir walls, to",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "East return masonry has no elevation or extent",
+   "detail": "The east return is in scope but is only referred to a photograph, with no height, length or repair markings.",
+   "question": "Please give the dimensions of the east return and the repointing and stone repairs required on it.",
+   "kind": "missing",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "FOR MASONRY ON EAST RETURN, SEE PHOTO 16/S07. MASONRY WORK SCOPE AS FOR NORTH FACE.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Size and number of rear stone buttresses are not defined",
+   "detail": "Buttresses are only assumed to be 1200 thick at about 6600 spacing. Their projection, depth, height and number are not shown, which affects excavation and repointing.",
+   "question": "Please give the number, locations, projection and height of the buttresses to be allowed for.",
+   "kind": "missing",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "STONE BUTTRESS BEHIND WALLS AT INTERVALS OF 6600mm APPROX, TO REMAIN.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Drainage tile depth and type are not given",
+   "detail": "The tile location is approximate and its depth is not shown, so bidders cannot tell whether it lies within the 1500 mm excavation or in the access and staging loads.",
+   "question": "What are the depth, material and size of the drainage tile, and who pays for protecting, supporting or replacing it where it crosses the work?",
+   "kind": "missing",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "APPROXIMATE LOCATION OF DRAINAGE TILE. CARE MUST BE TAKEN NOT TO DAMAGE THIS DRAINAGE TILE.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Reinstatement and payment for 600 mm removal at north wall",
+   "detail": "4/S03 requires removing loose stone and soil 600 mm below grade and repointing, but does not give the width, reinstatement material or payment item.",
+   "question": "What trench width and reinstatement are required at this wall, and is it included in excavation item 14?",
+   "kind": "unclear",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "REMOVE LOOSE STONE/SOIL ADJACENT TO WALL TO DEPTH OF 600mm BELOW GRADE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Carved Dutchman has no profile, size or location",
+   "detail": "The price form carries 5 m² of carved Dutchman, all as an additional allowance. Nothing shows what is carved or the profile to be reproduced.",
+   "question": "Which stones need carved Dutchman repairs, and what profile, typical piece size and depth should be priced?",
+   "kind": "missing",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "ALLOW FOR ADDITIONAL 5m² OF CARVED DUTCHMAN",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "Weir floor debris quantity and payment item are not given",
+   "detail": "Detail 7/S05 requires all built-up debris and zebra mussels to be removed from the weir floor. No depth or volume is given, and cleaning item 15 refers to walls.",
+   "question": "What depth or volume of floor debris should be allowed, how is it to be disposed of, and which price item covers it?",
+   "kind": "missing",
+   "trade": "general labour",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "REMOVE ALL BUILT-UP DEBRIS AND",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Deck stringer bearing and anchorage on masonry are not detailed",
+   "detail": "The new 300x400 stringers have no bearing, seat, anchor or elevation detail at the stone walls, and it is not said whether the mason alters or repairs the pockets.",
+   "question": "Please detail stringer bearings and anchorage, and state who does any stone cutting or repair at the bearings.",
+   "kind": "missing",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "300x400 STRINGERS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Removal and resetting of winches for new deck is unassigned",
+   "detail": "The winches sit on the log lifters being replaced. Item 16 refurbishes metal parts and item 18 supplies the new lifters, but neither mentions dismantling, lifting, storing and recommissioning the winches.",
+   "question": "Under which item are the winches removed, stored, reset and tested, and how many are there with what weight?",
+   "kind": "unclear",
+   "trade": "metal fabrications",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "SIDES TO SUIT",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 32,
+     "quote": "Refurbish metal components of weir",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Log slide hinges, rail lengths and end fixings are not detailed",
+   "detail": "The plan shows stainless S75x11 rails joined by a hinge to 89x89 wood brackets. No hinge product, rail length, stainless grade or connection is given.",
+   "question": "Please detail the hinge, rail lengths, material grade and fixings, and confirm who supplies these items.",
+   "kind": "missing",
+   "trade": "metal fabrications",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PROVIDE HINGE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "Jacking pins have no size, material or anchorage",
+   "detail": "Detail 7/S06 gives only two small dimensions and says to match the existing elevation. It does not say whether this is a steel pin, a pocket or a notch, or who provides it.",
+   "question": "Please detail the jacking pin or pocket, including material, size, embedment, quantity and the trade responsible.",
+   "kind": "missing",
+   "trade": "metal fabrications",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "LOCATE JACKING PIN",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "Salvaged deck wood: reuse, delivery and storage not stated",
+   "detail": "Item 17 says to salvage wood for reuse, but no drawing or specification says which members, reused by whom, or where they go.",
+   "question": "Which deck members are to be salvaged, and where are they to be delivered or stored? Are any to be reused in the new deck?",
+   "kind": "unclear",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 31,
+     "quote": "Remove existing weir deck, salvage wood",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 3,
+   "title": "Finish for new timber railings and lifters is not specified",
+   "detail": "The painting section specifies a system for exterior metal only. No paint, stain or sealer is given for the new railings, deck or log lifters.",
+   "question": "Are any new timber members to be painted, stained or sealed? If so, specify the system, colours and areas.",
+   "kind": "missing",
+   "trade": "painting",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 133,
+     "quote": "For exterior metal surfaces, use paint materials",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 3,
+   "title": "Who removes and replaces the stop logs during the work",
+   "detail": "PCA keeps access to operate stop logs, but the package does not say who pulls, stores, reinstalls and seals the logs while the deck, gains and liners are replaced.",
+   "question": "Will PCA remove and reinstall all stop logs, or is this Contractor work? If Contractor work, give quantity, weight, storage location and lifting method.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "PCA REQUIRES SITE ACCESS TO OPERATE STOP LOGS FOR WATER MANAGEMENT PURPOSES.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 3,
+   "title": "Winter enclosure extent: whole weir or along walls",
+   "detail": "The specification calls for an enclosure above the weir enclosing all masonry walls. Detail 7/S05 shows only a suggested enclosure along the front face, leaving the excavated rear face uncovered.",
+   "question": "Must the heated enclosure cover the whole weir, the deck work and the excavated rear faces, or only the front faces being worked?",
+   "kind": "unclear",
+   "trade": "temporary works",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 47,
+     "quote": "Provide weather tight enclosure above the weir, enclosing all masonry walls, in",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "SUGGESTED SCAFFOLD AT WEIR WALLS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 3,
+   "title": "Construction yard and crane pad sizes and load limits missing",
+   "detail": "S01 shows a yard and a possible crane location without dimensions. No allowable surcharge is given for ground beside the lock and weir walls.",
+   "question": "What are the permitted yard and crane pad dimensions, and what load limits apply near the lock and weir walls?",
+   "kind": "missing",
+   "trade": "site works",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "POSSIBLE CRANE LOCATION. PROVIDE BASE SIMILAR TO 9/S05",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "PROPOSED FENCED CONSTRUCTION YARD WITH LOCKED GATE. PROVIDE BASE SIMILAR TO 9/S05",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 3,
+   "title": "Site office and lunch trailer location is not shown",
+   "detail": "The specification refers to the drawings for the trailer location, but no drawing marks it. The staging area on S00 and the yard on S01 are in different places.",
+   "question": "Where may the site office, lunch trailer, toilet and waste bins be placed, and is a granular base required there?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 13,
+     "quote": "trailer can be located as noted on Drawings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 3,
+   "title": "Number of concrete boom anchor blocks is unclear",
+   "detail": "The cross section shows two chained concrete blocks, one under the buoy and one for the mooring. The plan numbers five anchor points, only some with a buoy anchor offset.",
+   "question": "Please state the number of concrete anchor blocks, buoys, floats and break-away connectors, and the chain length at each anchor point.",
+   "kind": "unclear",
+   "trade": "marine",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "CONCRETE ANCHOR",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 3,
+   "title": "Land-based boom anchor has no detail",
+   "detail": "A note says anchor 5 should be on land, but the only anchor detail is a submerged precast block. No burial, connection or restoration detail is given for shore anchors.",
+   "question": "Please detail the shore anchorage at anchor 5, and at anchor 1 if it is on land, including excavation and any archaeological requirements.",
+   "kind": "missing",
+   "trade": "marine",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "ANCHOR 5 SHOULD BE LOCATED ON LAND, WITHIN PARKS CANADA PROPERTY.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 3,
+   "title": "Boom bathymetry survey is not assigned to anyone",
+   "detail": "Figure 1 requires a survey to confirm water depth at every anchor before the chain lengths can be fixed. It does not say who performs or pays for it.",
+   "question": "Is the anchor-location bathymetry survey Contractor work, and under which price item?",
+   "kind": "unclear",
+   "trade": "marine",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "BATHYMETRY SURVEY MUST BE COMPLETED TO CONFIRM WATER DEPTH FOR ALL ANCHOR LOCATIONS.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 3,
+   "title": "Environmental monitoring is given to both Owner and Contractor",
+   "detail": "Section 01 10 00 says the Owner engages and pays agencies that regularly inspect EMP requirements. The mitigation list requires the Contractor to engage an independent Environmental Monitor.",
+   "question": "Which monitoring, sampling and laboratory costs are the Contractor's, and how often must its Environmental Monitor be on site?",
+   "kind": "conflict",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 11,
+     "quote": "regularly inspecting the EMP requirements",
+     "state": "found"
+    },
+    {
+     "file": 6,
+     "page": 11,
+     "quote": "The Contractor must engage an appropriately qualified and independent Environmental",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 3,
+   "title": "Milkweed and pollinator planting is required but not quantified",
+   "detail": "The mitigation list requires restoration planting of Common Milkweed and butterfly-friendly flowers. The drawings and landscaping sections show only sod and trees.",
+   "question": "What area, species mix and density of milkweed and flower planting should be priced, if any, and under which item?",
+   "kind": "missing",
+   "trade": "landscaping",
+   "evidence": [
+    {
+     "file": 6,
+     "page": 22,
+     "quote": "Rehabilitation and replantation efforts shall include the planting of Common",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 4,
+   "title": "Flood risk and cofferdam breaching for water management are not allocated",
+   "detail": "The BIA says the upstream cofferdam may have to be breached to pass high water through the weir. Section 31 23 19 rejects claims for inadequate cofferdams and requires dewatering to be repeated after flooding.",
+   "question": "If PCA requires a breach, or water exceeds 95.88 m, who pays for breaching, reinstatement, re-dewatering, damage and delay, and at what water level can this be ordered?",
+   "kind": "unclear",
+   "trade": "cofferdam and dewatering",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 7,
+     "quote": "the cofferdam may have to be breached in order to pass water through the weir.",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 143,
+     "quote": "No claims will be considered at the time of construction for",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 4,
+   "title": "No award date or phase seasons to schedule from",
+   "detail": "Bids close September 29, 2026 and stay valid 30 days, while the BIA expects work to start mid-October 2026. Permits, management plans and cofferdam design must come first, and the bid documents fix only the final date.",
+   "question": "What award date should be assumed, is Phase 1 to be built in the 2026-27 or 2027-28 winter, and what are the access dates for each phase?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 1,
+     "quote": "September 29, 2026",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 2,
+     "quote": "The project is currently anticipated to begin in mid-October",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 28,
+     "quote": "The Contractor must perform and complete the Work by May 30, 2028.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Integrity Provisions form cannot be read",
+   "detail": "The Appendix 2 file shows only a viewer placeholder message. SI05 also does not say whether this form goes in Submission 1 or 2.",
+   "question": "Please reissue Appendix 2 in a readable format and state which submission it belongs in.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "If this message is not eventually replaced by the proper contents of the document",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 35,
+     "quote": "This document is attached as a separate pdf.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Canadian content breakdown sits in the technical submission",
+   "detail": "Annex D goes in Submission 1 but asks for labour costs on every price line, while pricing belongs in Submission 2. It is also unclear whether subcontractor and supplier fabrication labour must be traced.",
+   "question": "Should Annex D, with line-by-line labour dollar values, stay in Submission 1, and how is subcontractor and off-site fabrication labour to be reported?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 10,
+     "quote": "Annex D - Canadian Content Attestation Form.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 61,
+     "quote": "please provide a line-item breakdown of the bid proposal",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Site superintendent experience requirements differ",
+   "detail": "The mandatory bid criterion asks for two multi-discipline in-water projects over $1,000,000. Section 04 05 10 also requires the site superintendent to have ten years of historic masonry conservation experience.",
+   "question": "Must the superintendent named in the bid also meet the ten-year heritage masonry requirement and hands-on test in 04 05 10?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 38,
+     "quote": "Operational experience as Site Superintendent successfully completing a minimum of two (2)",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 109,
+     "quote": "For heritage work: The principal stone mason and site superintendent engaged by",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Schedule section cited by the ITT is not in the specifications",
+   "detail": "The rated schedule must follow Section 01 32 16.19, which is not issued.",
+   "question": "Please issue Section 01 32 16.19 or confirm that the schedule requirements in Section 01 10 00 apply.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 40,
+     "quote": "Section 01 32 16.19 Construction Progress Schedule",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "DFO Letter of Advice was based on 2025-26 work",
+   "detail": "The letter reviewed cofferdams in place from fall 2025 to winter 2026. The work will now run across two later winters.",
+   "question": "Has DFO confirmed that the Letter of Advice, including in-water work to March 14, applies to both construction winters?",
+   "kind": "unclear",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 111,
+     "quote": "Cofferdams to remain in place from fall 2025",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Treated wood approval may lapse before the deck is built",
+   "detail": "The approval for CEPA-listed preservatives was signed in 2022 for five years. The BIA places new deck construction in 2027-28.",
+   "question": "Will the treated wood approval be renewed for the deck installation, and could the preservative requirements change after bid?",
+   "kind": "unclear",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 15,
+     "quote": "was meant to be in force for a period of 5 years before review.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 10,
+     "quote": "Construct new weir timber deck (using treated wood)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 4,
+   "title": "Status of the environmental assessment is not confirmed",
+   "detail": "Bidders must follow the BIA, but the copy issued is labelled a final draft in its file name and its approval signature block is blank.",
+   "question": "Is the BIA approved? Please issue the signed version and confirm any changes to the mitigation measures.",
+   "kind": "unclear",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 72,
+     "quote": "Determination Approved by:",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 26,
+     "quote": "Impact Analysis report attached in the Bid Documents",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 4,
+   "title": "No existing services information for excavation and access",
+   "detail": "The Contractor is made responsible for diverting or relocating any interfering utilities, but no drawing shows buried or overhead services.",
+   "question": "Please provide utility locations, and confirm that relocation of services not shown will be paid as a change.",
+   "kind": "missing",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "THE CONTRACTOR IS RESPONSIBLE FOR DIVERTING OR RELOCATING OF CONDUITS, WATER, SEWER OR POWER LINES",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 136,
+     "quote": "Pay costs of relocating services.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 4,
+   "title": "Dates when the lock may be bridged are not given",
+   "detail": "The Bailey bridge sits between the lock walls, yet boat traffic may not be interfered with and no navigation closing date or lock water condition is stated.",
+   "question": "What are the earliest installation and latest removal dates for the bridge each winter, and will the lock be watered or dewatered beneath it?",
+   "kind": "missing",
+   "trade": "site access",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "CONTRACTOR NOT TO INTERFERE WITH BOATER TRAFFIC USE OF THE LOCK.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "INSTALL BAILEY BRIDGE BETWEEN LOCK WALLS.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 4,
+   "title": "90-day pre-weathering of treated wood is absent from specifications",
+   "detail": "The BIA requires treated wood to be pre-weathered at least 90 days before arriving on site. Section 06 05 73 does not mention it, although it affects procurement and storage.",
+   "question": "Is 90-day pre-weathering required, where may it take place, and does it apply to every treated member?",
+   "kind": "conflict",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 66,
+     "quote": "Treated wood is to be pre-weathered for 90 days (at minimum) prior to arrival on site",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 125,
+     "quote": "Cutting, framing, drilling, and grooving of wood shall be performed prior to Preservative",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 4,
+   "title": "Planting monitoring runs beyond the contract completion date",
+   "detail": "The mitigation list requires inspections and replacement for two growing seasons after planting. The bid form requires completion by May 30, 2028.",
+   "question": "Is two-season monitoring and replacement the Contractor's obligation, and if so how is it priced and secured after completion?",
+   "kind": "unclear",
+   "trade": "landscaping",
+   "evidence": [
+    {
+     "file": 6,
+     "page": 20,
+     "quote": "for the first two growing seasons",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 28,
+     "quote": "The Contractor must perform and complete the Work by May 30, 2028.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 4,
+   "title": "Vegetation clearing restriction ends August 28 or August 31",
+   "detail": "The drawings and the mitigation list give different end dates for the nesting restriction.",
+   "question": "Does the clearing restriction end on August 28 or August 31?",
+   "kind": "conflict",
+   "trade": "landscaping",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "BETWEEN APRIL 1ST AND AUGUST 28TH",
+     "state": "found"
+    },
+    {
+     "file": 6,
+     "page": 17,
+     "quote": "sensitive bird nesting times - April 1st to August 31st.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 4,
+   "title": "Turbidity limit for releasing wastewater differs",
+   "detail": "The mitigation list requires wastewater to be below 2 NTU before release under its concrete measures. Section 01 35 43 uses a limit of 8 NTU above background for released water.",
+   "question": "Which discharge limit applies to concrete, mortar and grout wash water and to cofferdam dewatering?",
+   "kind": "conflict",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 6,
+     "page": 15,
+     "quote": "must be measured to be less than 2 NTU (5 mg/L)",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 29,
+     "quote": "turbidity readings of 8 nephelometric turbidity units (NTU)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 4,
+   "title": "Contractor's own QA testing agency has no defined scope",
+   "detail": "The drawings refer to a Contractor QA inspection and testing agency. The specifications only describe testing engaged and paid by the Departmental Representative.",
+   "question": "Must the Contractor retain an independent QA testing agency? If so, list the tests, frequencies and reporting required.",
+   "kind": "unclear",
+   "trade": "testing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "IN ADDITION TO CONTRACTOR'S QA INSPECTION AND TESTING AGENCY.",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 37,
+     "quote": "Cost of such",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 4,
+   "title": "No designated substances or hazardous materials survey is provided",
+   "detail": "Section 01 10 00 requires hazardous materials abatement as the Departmental Representative recommends, but no survey identifies what is present on the structure.",
+   "question": "Please issue a designated substances survey for the deck, steelwork, coatings, caulking and existing mortar, or confirm that any abatement will be paid as a change.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 11,
+     "quote": "Provide all measures and procedures for hazardous materials abatement in",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 4,
+   "title": "Value of PCA-supplied items for builder's risk is not declared",
+   "detail": "The builder's risk limit must include the declared value of Canada-supplied material and equipment. No value is given for the Bailey bridge or other PCA items.",
+   "question": "What value should be declared for PCA-supplied items, including the Bailey bridge, and who carries the risk of damage during transport and use?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 58,
+     "quote": "plus the declared value (if any) set forth in the",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "BAILEY BRIDGE TO BE SUPPLIED BY PCA.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 4,
+   "title": "Mooring permit fee amounts are not stated",
+   "detail": "Mooring at the wharf or lock needs approval and fees will apply, but no rate is given.",
+   "question": "What mooring fees apply to work boats, barges and the rescue boat, or will they be waived for this contract?",
+   "kind": "missing",
+   "trade": "marine",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "MOORING PERMIT FEES WILL APPLY.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 4,
+   "title": "Extended concrete warranty refers to items never listed",
+   "detail": "Section 03 30 00 requires written extended guarantees for \"the listed items\", but lists no items or duration.",
+   "question": "Is an extended warranty required for concrete work? If so, identify the items and the period.",
+   "kind": "missing",
+   "trade": "concrete repair",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 66,
+     "quote": "materials for the listed items.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 4,
+   "title": "Pre-award stone availability confirmation has no bid procedure",
+   "detail": "Section 04 03 43.16 requires written confirmation before award that enough stone is available. The bid submission list does not ask for it.",
+   "question": "Who must submit the stone availability confirmation, when, in what form, and does it need to cover both limestone and sandstone?",
+   "kind": "unclear",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 100,
+     "quote": "Confirm in writing prior to Contract award, that sufficient quantity of stone type included",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 4,
+   "title": "Two copies of the price form are issued",
+   "detail": "The ITT and the specifications each contain price tables with different numbering of appendices, and in the ITT Appendix 2 is the Integrity Provisions.",
+   "question": "Please confirm that only the ITT Appendix 1 Combined Price Form is to be submitted and that the copy bound in the specifications is void.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 30,
+     "quote": "APPENDIX 1 - COMBINED PRICE FORM",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 159,
+     "quote": "BID AND ACCEPTANCE FORM – APPENDIX 2",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 4,
+   "title": "Supplier eligibility form is called both Annex E and Annex F",
+   "detail": "SI04 requires an Annex F declaration, but the package contains it as Annex E and has no Annex F.",
+   "question": "Please confirm that Annex E is the required Supplier Eligibility Attestation and that no Annex F is to be submitted.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 9,
+     "quote": "Annex F- Declaration- Supplier Eligibility Attestation Form duly completed",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 67,
+     "quote": "ANNEX E - DECLARATION- SUPPLIER ELIGIBILITY ATTESTATION FORM",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 4,
+   "title": "Waste diversion targets are shown in unconfirmed brackets",
+   "detail": "The 90% general and 75% plastic diversion targets appear in square brackets, as if not finalized. They affect hauling and sorting costs.",
+   "question": "Please confirm the diversion targets and whether treated wood and contaminated material are excluded from the calculation.",
+   "kind": "unclear",
+   "trade": "waste management",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 50,
+     "quote": "Target for this project is [90%] by weight diversion from landfills",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 4,
+   "title": "Specification Appendix B templates are not included",
+   "detail": "The contents list two pages of templates and examples in Appendix B, which were not issued. The waste section also refers to an example tracking matrix.",
+   "question": "Please issue Appendix B, including any waste, GHG and health and safety templates that bidders must use.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 3,
+     "quote": "APPENDIX B – TEMPLATES AND EXAMPLES",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 5,
+   "title": "Will PCA stop flow through the weir for diving and cofferdam work?",
+   "detail": "Flow is diverted to the lock and spillway during construction, and diving is to be avoided where a pressure differential may exist. It is not said when PCA will close the weir or for how long.",
+   "question": "Will PCA close the weir for diving, cofferdam installation and removal, on what dates and notice, and for how long at a time?",
+   "kind": "unclear",
+   "trade": "cofferdam and dewatering",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 7,
+     "quote": "water flow will be diverted to the adjacent lock and",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 22,
+     "quote": "Avoid diving in conditions where pressure differential may exist.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "turn": 5,
+   "title": "No water level or flow records are provided for cofferdam design",
+   "detail": "The BIA says gauges record levels above and below the site and that high fluctuation is to be expected, but no records or design flows are issued.",
+   "question": "Please provide gauge records for recent October to March periods, upstream and downstream, and any design flows to be used.",
+   "kind": "missing",
+   "trade": "cofferdam and dewatering",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 7,
+     "quote": "There is an automated gauge just above the spillway dam that records water levels in the",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "turn": 5,
+   "title": "Downstream winter drawdown is described but not promised",
+   "detail": "The downstream reach is typically drawn down by stripping the Upper Nicholsons stop logs. The size of the downstream cofferdam and pumping depends on whether this will happen.",
+   "question": "Will PCA draw down the downstream reach in each construction winter, to what expected level and between which dates?",
+   "kind": "unclear",
+   "trade": "cofferdam and dewatering",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 7,
+     "quote": "The stoplogs in the Upper Nicholsons weir downstream is typically stripped for",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "turn": 5,
+   "title": "PCA stop log access while the deck is removed",
+   "detail": "PCA needs access to operate stop logs, possibly on short notice. It is not said whether a temporary operating platform or lifting means must stay in place while the deck and winches are out.",
+   "question": "Must stop logs remain operable during deck replacement and cofferdam work? If so, what temporary platform, lifting equipment and response time are required?",
+   "kind": "unclear",
+   "trade": "temporary works",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "CONTRACTOR MAY BE REQUIRED TO PROVIDE ACCESS ON SHORT NOTICE.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "turn": 5,
+   "title": "Whether the existing safety boom must stay in service",
+   "detail": "The boom is to be replaced near the upstream work, but the package does not say when it may be taken out or whether temporary public protection is needed.",
+   "question": "When may the existing boom be removed, and must a temporary boom or warning system be maintained until the new one is in?",
+   "kind": "unclear",
+   "trade": "marine",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXISTING SAFETY BOOM TO BE REPLACED.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "turn": 5,
+   "title": "Freedom to change the two-phase sequence",
+   "detail": "Phase 2 is only described as everything not done in Phase 1. It is not said whether both ends may be worked in one winter, or which deck, liner and boom work belongs to which phase.",
+   "question": "Is the two-winter sequence mandatory, which items must be done in each phase, and may work be advanced or done at both ends in one winter?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "ALL WORK NOT COMPLETE IN PHASE 1.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "turn": 5,
+   "title": "What may remain on site between the two phases",
+   "detail": "Access roads and staging are to be removed after each phase. Storage of materials, scaffold, stone and cofferdam parts over the summer is not addressed.",
+   "question": "May any materials, equipment, trailers or granular bases remain on site between phases, where, and who is responsible for their security?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 31,
+     "quote": "Remove after completion of each phase",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "turn": 5,
+   "title": "Other contracts at the lockstation during the work",
+   "detail": "The specification mentions separate contractors, but no concurrent work at Lock 20, the dam or the access route is identified.",
+   "question": "Will other contractors or PCA crews work at or use the lockstation during either winter, and how are access and safety responsibilities shared?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 7,
+     "quote": "Work of Departmental Representative or separate contractor.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "turn": 5,
+   "title": "No condition investigation of wall cores and backup masonry",
+   "detail": "Scope is said to depend on site conditions, and raking depths, voids and grout are only assumed. No core investigation, condition report or past repair record is issued.",
+   "question": "Please provide any condition assessments, cores, probes and records of earlier repointing or grouting of these walls.",
+   "kind": "missing",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "THE SCOPE OF THE WORK DEPENDS ON THE SITE CONDITIONS.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "turn": 5,
+   "title": "No existing drawings of wall footings or weir floor",
+   "detail": "The work includes dewatering around footings and scaffolding on the floor, but nothing shows the foundations or floor construction.",
+   "question": "Please provide any existing drawings showing footings, weir floor and sill construction, and state any loading limits on the floor.",
+   "kind": "missing",
+   "trade": "temporary works",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 31,
+     "quote": "Include for dewatering at base of walls",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "turn": 5,
+   "title": "Early access to measure and order replacement stone",
+   "detail": "Stones must be measured before ordering, and many repairs are below water, visible only after dewatering in the winter window.",
+   "question": "Can stones be measured and marked before dewatering, or may standard sizes be ordered in advance, with PCA accepting surplus stone?",
+   "kind": "unclear",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "ALL STONE SIZE TO BE MEASURED PRIOR TO ORDERING REPLACEMENT STONE, TO MATCH EXISTING.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "turn": 5,
+   "title": "No turnaround time for marking and approving repairs",
+   "detail": "Work stops while the Departmental Representative marks repairs and approves each stage. No response time is committed.",
+   "question": "Within how many working days will repairs be marked and hold points released, and will standby be paid if this is exceeded?",
+   "kind": "unclear",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "NOTIFY DEPARTMENTAL REPRESENTATIVE TO INSPECT, MARK AND RECORD ALL REPAIRS ON WALL.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "turn": 5,
+   "title": "Payment for archaeological stoppages is not stated",
+   "detail": "Archaeologists may monitor and stop excavation, but the duration to allow and any payment for standby are not given.",
+   "question": "Who engages the archaeologists, how much standby time should be carried, and are stoppages for finds paid as delays?",
+   "kind": "unclear",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 34,
+     "quote": "All excavation work may be monitored by Archeologists, who may stop",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "turn": 5,
+   "title": "Public access to the lockstation during construction",
+   "detail": "The public must be kept from the work area, but it is not said whether the grounds and dam remain open, or which crossings or paths must stay usable.",
+   "question": "Will the lockstation be closed to the public during each phase? If not, which routes must remain open and what protection or traffic control is required?",
+   "kind": "unclear",
+   "trade": "temporary works",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 5,
+     "quote": "Provide protective barricades to the work site to prevent public access to the",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "turn": 5,
+   "title": "Neighbours' use of the right of way and driveway",
+   "detail": "Adjacent property and the right of way are protected, but it is not said who shares the access and must be kept passable.",
+   "question": "Who has access rights over the entrance and driveway, what access must be maintained for them, and are there delivery restrictions?",
+   "kind": "unclear",
+   "trade": "site access",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "DO NOT ACCESS ADJACENT HOMEOWNERS' PROPERTY OR STORE MATERIAL IN RIGHT OF WAY.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "turn": 5,
+   "title": "Existing access road capacity and baseline condition are unknown",
+   "detail": "The gravel road is to be kept in its current condition, with no load limit, clear width or record of what is under it.",
+   "question": "What vehicle loads and widths can the existing road and gate take, and is strengthening or reinstatement after heavy haulage paid separately?",
+   "kind": "missing",
+   "trade": "site access",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "EXISTING GRAVEL ACCESS ROAD TO WEIR. MAINTAIN IN CURRENT CONDITION.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "turn": 5,
+   "title": "Responsibility for snow clearing is not stated",
+   "detail": "Work runs through winter. Paths to the work must be kept safe, but snow clearing of the entrance, road, parking and bridge is not assigned.",
+   "question": "Does the Contractor clear snow from the whole access route, parking and PCA areas, and what de-icing materials are permitted?",
+   "kind": "unclear",
+   "trade": "site works",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 23,
+     "quote": "Ensure access paths to area of work are maintained in a safe condition,",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "turn": 5,
+   "title": "Whether river water may be used for cleaning and curing",
+   "detail": "No running water is on site and the Contractor must supply potable water. Wall cleaning and curing need large volumes, and no source rule is given.",
+   "question": "May canal water be pumped for low-pressure cleaning, curing and dust control, and with what intake and discharge conditions?",
+   "kind": "unclear",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 12,
+     "quote": "Running water is not available on site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "turn": 5,
+   "title": "Launch point for rescue boat, divers and floating equipment",
+   "detail": "A rescue boat must be kept on site and boom anchors need marine work, but no launch location or waterside access is shown.",
+   "question": "Where may boats, barges and dive equipment be launched and recovered, including after the lock and navigation season close?",
+   "kind": "missing",
+   "trade": "marine",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 22,
+     "quote": "Maintain a rescue boat at site at all times, compliant with OHSA",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "turn": 5,
+   "title": "Ownership of removed heritage stone and other materials",
+   "detail": "Unit prices include disposal of existing stone, but heritage fabric may be wanted by PCA. Reuse of sound pieces for Dutchman repairs is also contemplated.",
+   "question": "Is removed stone to be disposed of, stored on site or delivered to PCA, and may it be reused for Dutchman repairs?",
+   "kind": "unclear",
+   "trade": "masonry",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 100,
+     "quote": "removal and disposal of existing stone",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 97,
+     "quote": "Where possible, salvage from existing",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "turn": 5,
+   "title": "Delivery location for items handed over to PCA",
+   "detail": "Temporary gain liners and the temporary steel gain go back to PCA, with no place of delivery given.",
+   "question": "Where are the liners and steel gain to be handed over, and do the Contractor's loading and hauling costs apply?",
+   "kind": "unclear",
+   "trade": "metal fabrications",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "REMOVE LINER AND HAND OVER TO PCA.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "turn": 5,
+   "title": "PCA turnaround and installation of the new repair logs",
+   "detail": "PCA cuts the logs and fits brackets at Central Shops. The time needed and who places the finished logs in the weir are not stated.",
+   "question": "How long will PCA need for the log fabrication, by what date must logs be delivered, and who installs them?",
+   "kind": "unclear",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "PCA WILL CUT ENDS TO SIZE AND INSTALL METAL BRACKETS.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "turn": 5,
+   "title": "After-hours site attendance: continuous or periodic",
+   "detail": "The heating section requires a Watchperson in attendance whenever workers are absent. The dewatering section calls for a Watchkeeper making periodic checks.",
+   "question": "Is a person required on site around the clock while heating or dewatering, or are periodic checks with remote alarms acceptable?",
+   "kind": "conflict",
+   "trade": "temporary works",
+   "evidence": [
+    {
+     "file": 7,
+     "page": 41,
+     "quote": "Appoint a Watchperson to be in attendance, when workers are not present",
+     "state": "found"
+    },
+    {
+     "file": 7,
+     "page": 146,
+     "quote": "designating a Watchkeeper to make periodic checks",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

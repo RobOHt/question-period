@@ -1,0 +1,2160 @@
+{
+ "model": "claude-haiku-5-5",
+ "files": [
+  "Appendix A - 1998 Compound Warden Office Renovations and Additions - J98R8 - Excerpt.pdf",
+  "ITT 26-0219A.pdf",
+  "SOW - JNP Compound Rescon Roof Replacement 2026-10-01 - English.pdf"
+ ],
+ "cost_usd": 0.4058,
+ "seconds": 345,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "No roof plan showing roof planes, slopes, drains or penetrations",
+   "detail": "The drawings are only elevations, building sections and wall details. No sheet shows the Rescon roof or the Law Enforcement Shed in plan, so roof planes, slope directions, drains and the penetrations that must be flashed cannot be located or counted.",
+   "question": "Please issue a roof plan for the Rescon roof and the Law Enforcement Shed showing each roof plane with its slope direction, every roof penetration (vents, equipment curbs, hatches) and the drain or gutter layout.",
+   "kind": "missing",
+   "trade": "Roofing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Replacement and proper flashing of all roof penetrations.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "EXRTERIOR ELEVATIONS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Roof pitch: SOW says 3/12, drawings show 12 over 1 callouts",
+   "detail": "The SOW gives the roof pitch as 3/12. The wall sections on A-11 carry slope triangles labelled 12 and 1, which is a 1:12 pitch, a much flatter roof. The pitch sets the metal panel type, the snow guard design and the drainage.",
+   "question": "Which roof pitch governs the Rescon roof, 3/12 or 1:12? Please confirm the slope for each roof plane, and the Law Enforcement Shed slope too.",
+   "kind": "conflict",
+   "trade": "Roofing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "with a 3/12 pitch.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "12",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Roof form: shed, gable and flat roofs all appear in the package",
+   "detail": "The SOW says some snow guards are not needed over the flat roof section, but the drawings show single-slope roof sections on A-10, a gable at the corridor on sheet A2 and a flat roof with joists at the warden office. The package does not say which roof form is the Rescon roof.",
+   "question": "Please identify on a plan which roof areas are sloped and which are flat, and confirm whether the flat roof sections are inside the metal roof scope.",
+   "kind": "conflict",
+   "trade": "Roofing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "Guards are not necessary where snow/ice would fall onto the flat roof section of the building.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "SECTION AT CORRIDOR",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "SECTION AT WARDEN OFFICE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Ridge vents specified, but the shed-type sections show no ridge",
+   "detail": "The SOW requires matching ridge vents and caps. The A-10 building sections show single-slope roofs with no ridge line, while the corridor section on sheet A2 shows a peak. Ridge vent scope depends on which form is correct.",
+   "question": "Does the Rescon roof have a ridge? If not, is the ridge vent and ridge cap item to be deleted, and does the Law Enforcement Shed have a ridge?",
+   "kind": "conflict",
+   "trade": "Roofing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "matching ridge vents and caps, Class A fire-rated assembly.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "BUILDING SECTION",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Gutters: SOW requires replacement, and also allows reuse",
+   "detail": "One SOW clause makes the contractor replace gutters and downspouts as required, while a later clause says the existing gutters and downspouts can be reused. The price differs greatly between the two readings.",
+   "question": "Are the existing gutters and downspouts to be replaced or reused? If reused, who inspects their condition and which party pays for repair or metal screens required by the permitted materials list?",
+   "kind": "conflict",
+   "trade": "Sheet metal",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Replacement of all flashings, trims, ridge caps, fascia, gutters, downspouts",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "Existing gutters and downspouts can be reused.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Law Enforcement Shed has no drawing, pitch or roof area",
+   "detail": "The only shed data is a 3.7 m by 3.7 m footprint. No plan, section, pitch, eave or fascia detail for the shed is in the drawings, and no drawing is labelled as the shed.",
+   "question": "Please provide plan, section and elevation drawings of the Law Enforcement Shed with roof pitch, roof area, eave and fascia detail, and identify which elevation sheet shows it.",
+   "kind": "missing",
+   "trade": "Roofing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "The footprint of this shed is approximately 3.7 m x 3.7 m.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "NORTH ELEVATION",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "R-1 keynote and roof assembly are not defined anywhere",
+   "detail": "The wall sections call out R-1 and ex keynotes, but no legend, keynote schedule or assembly build-up defines them. The SOW requires a Class A fire-rated assembly, so the assembly layers and listing are needed to price and to confirm compliance.",
+   "question": "Please define the R-1 and ex keynotes and provide the roof assembly build-up (deck, insulation, underlayment, ice and water shield, panel) with the Class A fire-rated assembly listing reference.",
+   "kind": "missing",
+   "trade": "Roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "R-1",
+     "state": "in pieces"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Class A fire-rated assembly.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Product specifications missing: panel profile, clips, underlayment",
+   "detail": "The ITT lists drawings and specifications as Contract Documents, but no specification sections are in the package. Panel profile, clip type and spacing, thermal blocks and underlayment products are not defined anywhere.",
+   "question": "Please provide the roofing and sheet metal specification sections, including panel profile and width, clip type and spacing, underlayment and ice and water shield products, and sealant and closure requirements.",
+   "kind": "missing",
+   "trade": "Roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "e. Drawings and Specifications;",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "underlayment, ice & water shield, ridge vents, and all associated hardware.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Sheets A-13 and A-14 are referenced but not in the package",
+   "detail": "Building section bubbles on A-10 and wall section bubbles on A-11 point to sheets A-13 and A-14, which are not included. The roof edge and eave details may be on those sheets.",
+   "question": "Please provide sheets A-13 and A-14 (and any other sheet the detail bubbles point to), or confirm which sheet holds the roof edge and eave details.",
+   "kind": "missing",
+   "trade": "Roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "BUILDING SECTION",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "WALL SECTION",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Current status of 1998 drawings: not as-built, and revisions do not match",
+   "detail": "The SOW says the 1998 drawings are not as-built. Sheet A2 is an option sketch with a window-change revision, while A-9, A-10 and A-11 have empty revision blocks. It is unclear which sheets reflect the building that will be roofed.",
+   "question": "Are the A-9, A-10, A-11 and A2 sheets the current issued set? Please confirm which sheets govern, and whether the window change revision on A2 applies to the roof drawings.",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "Note the drawings are not as-built drawings.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "LAB, WINDOW CHANGE",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "OPTION #6",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Which portion is the Rescon roof? Dashed areas are unclear",
+   "detail": "The SOW places the Rescon office on the south end of the building. The south elevation on sheet A2 shows the lab addition as dashed, meaning proposed or unbuilt, so the roof limits are not clear on the drawings.",
+   "question": "Please identify on a plan the Rescon roof limits. Is the dashed lab addition built, or proposed and outside this contract?",
+   "kind": "unclear",
+   "trade": "Roofing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "The Rescon office area on the south end of the building is an addition built in 1998.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "LAB ADDITION (PHASE E)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Lab addition labelled Phase E in one place and Phase 2 in another",
+   "detail": "Sheet A2 labels the lab addition PHASE E on the east and south elevations and PHASE 2 on the longitudinal section.",
+   "question": "Which phase label is correct for the lab addition, and is the addition part of the roof replacement scope?",
+   "kind": "conflict",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "LAB ADDITION (PHASE E)",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "LAB ADDITION (PHASE 2)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Roof-mounted mechanical equipment shown but not in the SOW",
+   "detail": "A2 labels MECH. EQUIP. above the roofs in the east elevation and warden office section. The SOW does not say who disconnects, removes, reinstalls or re-flashes roof-mounted equipment.",
+   "question": "Is any roof-mounted mechanical equipment on the Rescon roof or shed? If so, who disconnects and reinstalls it, who supplies new curbs and flashing, and is the mechanical trade in this contract?",
+   "kind": "unclear",
+   "trade": "Mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "MECH. EQUIP.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "MECH EQUIP.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Loading canopy at 100'-0 shown in sections; scope not stated",
+   "detail": "Wall section 1 on A-11 shows a canopy at a level labelled 100'-0 loading, and the A-10 section shows a sloped canopy with diagonal brackets. The SOW does not mention a canopy.",
+   "question": "Is the loading canopy roof, with its brackets and fascia, inside the metal roof scope, or is it excluded?",
+   "kind": "unclear",
+   "trade": "Roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "loading",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "BUILDING SECTION",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Roof framing and design snow load not provided",
+   "detail": "No sheet gives rafter or joist size, spacing, deck thickness or the design snow load. The sheathing allowance is 10 percent, and the snow guard anchorage and spacing cannot be designed without these values.",
+   "question": "Please provide roof framing sizes and spacing, deck thickness, and the design snow and ice load for the roof, for the snow guard design and sheathing assessment.",
+   "kind": "missing",
+   "trade": "Structural",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "It is estimated that a maximum of 10% of roof sheathing may be required to be replaced",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "BUILDING SECTION",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Roof insulation: removal and replacement not stated",
+   "detail": "The wall sections show insulation in the roof build-up. The SOW requires removal of the shingles and associated roofing materials but does not say whether the insulation is removed, replaced or left in place.",
+   "question": "Is the existing roof insulation to be removed and replaced, or left in place? If replaced, what R-value and product?",
+   "kind": "unclear",
+   "trade": "Roofing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Removal and disposal of the existing asphalt shingles, flashing, and associated roofing materials.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "R-1",
+     "state": "in pieces"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Fascia scope on Rescon roof not stated",
+   "detail": "Fascia replacement is listed for the shed, and fascia is listed in a general replacement clause. The Rescon roof fascia material and size are not specified, and the permitted materials list requires non-combustible fascia.",
+   "question": "Is the Rescon roof fascia to be replaced? If so, what size and non-combustible material is required?",
+   "kind": "unclear",
+   "trade": "Sheet metal",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "Replacement of facia boards.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "Fascia must be non-combustible.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Signed and sealed drawings promised but approval blocks are blank",
+   "detail": "The ITT says the successful contractor receives sealed and signed drawings, but the approval blocks on the issued sheets are empty.",
+   "question": "Please provide the sealed and signed drawings promised in SI13, or confirm the package is the final issued set.",
+   "kind": "conflict",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "one electronic copy of the sealed and signed drawings",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "approved by/approuve par",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Project number differs between drawing sheets",
+   "detail": "Sheet A-9 gives Public Works project number 657733, while sheets A-10 and A-11 give 65773.",
+   "question": "Which Public Works Canada project number is correct for this drawing set, and should sheets A-10 and A-11 be corrected?",
+   "kind": "conflict",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "PUBLIC WORKS CANADA PROJECT NO: 657733",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "PUBLIC WORKS CANADA PROJECT NO: 65773",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Drawing dimensions in feet and inches; SOW in metres",
+   "detail": "The drawings use feet and inches on the call-outs, such as 100'-0, 11'-0 and 9'-0. The SOW gives the roof as approximately 43 m by 16 m. The units to price against are not confirmed.",
+   "question": "Which unit governs the dimensions? Please confirm the roof and shed dimensions in metres and confirm they match the drawing call-outs.",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "Dimensions of the roof is approximately 43 m long by 16 m wide.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "11'-0",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Referenced Builders Guide and permitted materials list not in package",
+   "detail": "The SOW requires compliance with the Jasper Builders Guide and the permitted exterior building materials document. Neither is in the package, so the Class A and fascia requirements cannot be checked against the source.",
+   "question": "Please provide the Jasper Builders Guide (August 2026) and the Jasper National Park permitted exterior building materials document referenced in the SOW.",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 9,
+     "quote": "Compliance with latest copy Jasper Builders Guide Jasper_Builders_Guide_August 2026.pdf.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "Jasper National Park Development Office: Permitted exterior building materials and colours",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Three different contacts named for approvals and submittals",
+   "detail": "The SOW names the PCR, the PCA Project Authority and the ITT names a Departmental Representative. It is unclear who approves submittals, snow guard proposals and colour selection.",
+   "question": "Who approves submittals, snow and ice guard proposals and colour selection: the PCR, the PCA Project Authority, or the Departmental Representative?",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "proof of disposal at recycling facility to PCR.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 20,
+     "quote": "The Departmental Representative may order that a replacement stop performing the Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 2,
+   "title": "Colour rule: flashing must match roof or only blend with it",
+   "detail": "SOW 3.1.1.10 requires roofing, flashing and snow/ice guards to match in colour. The permitted materials table only asks flashing to blend with the roof colour. The bidder cannot tell whether an exact match or a near match is priced, and the final colour is not chosen until after award.",
+   "question": "Must the flashing and snow/ice guards exactly match the roof colour, or is a blend acceptable under the permitted materials table? Please confirm the colour rule so the finish can be priced.",
+   "kind": "conflict",
+   "trade": "Sheet metal",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Colour of the roofing, flashing, and snow/ice guards must match.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "Metal flashing only, painted or finished to blend with the roof colour.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 2,
+   "title": "Paint finish system and coating warranty not specified",
+   "detail": "The SOW requires a painted finish on the panels and a 10-year ARCA warranty, but gives no paint system, coating type, gloss or colour-fastness standard. The warranty does not say whether it covers finish failure.",
+   "question": "Please specify the paint finish system (e.g. coil-coat type and minimum film thickness), the standard it must meet, and whether the ARCA warranty covers colour and finish failure.",
+   "kind": "missing",
+   "trade": "Metal roofing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "painted finish and matching ridge vents and caps",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Providing a ten (10) year ARCA warranty on the roofing system.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 2,
+   "title": "Fastening method unclear: concealed clips or exposed screws",
+   "detail": "A double lock standing seam panel is normally fixed with concealed clips, but the SOW lists pan head screws and bonded washer screws among the required items. The fastening method for the panels is not stated.",
+   "question": "Is the panel fixed with concealed clips, exposed screws, or both? If clips, what clip type, spacing and substrate fastener should be assumed?",
+   "kind": "unclear",
+   "trade": "Metal roofing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "pan head screws, underlayment, backing rod, mastic, sealants, bonded washer screws",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "24-gauge mechanically seamed double lock standing seam metal roofing system",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Snow guards named two ways: perimeter guards or retention guards",
+   "detail": "SOW 3.1.1.3 calls for perimeter snow and ice guards, while 3.2.1.6 calls for snow/ice retention guards with a length and size to be proposed. It is unclear whether these are one product on the perimeter or a different system.",
+   "question": "Are the perimeter snow and ice guards in 3.1.1.3 the same as the retention guards in 3.2.1.6? If not, where does each go and what is its extent?",
+   "kind": "unclear",
+   "trade": "Sheet metal",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "perimeter snow and ice guards",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "Snow/ice retention guards are required to prevent snow/ice from falling to the ground",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Safety plan due dates differ between SOW sections",
+   "detail": "SOW 3.1.1.9 requires a safety management plan before mobilization. SOW 6.1.1 requires a site-specific Health and Safety Plan 7 days before work starts. The two plans and their dates are not reconciled.",
+   "question": "Is the safety management plan in 3.1.1.9 the same document as the Health and Safety Plan in 6.1.1? If not, which is due before mobilization and which seven days before commencement?",
+   "kind": "conflict",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "A construction schedule, safety management plan and shop drawings and submittals for all materials installed must be provided to the project authority prior to construction mobilization.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "The Contractor to submit site specific Health and Safety Plan, 7 days prior to commencement of Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Order of precedence between NBCC, Builders Guide and permitted materials",
+   "detail": "The SOW requires compliance with the latest NBCC, the latest Jasper Builders Guide, and the permitted exterior materials list. It does not say which governs if they conflict, for example on fire rating or fascia material.",
+   "question": "If the NBCC, the Jasper Builders Guide and the Parks permitted materials list conflict, which governs? Please state the order of precedence.",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 9,
+     "quote": "Compliance with latest National Building Code of Canada (NBCC) for all capital and maintenance activities.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 9,
+     "quote": "Compliance with latest copy Jasper Builders Guide Jasper_Builders_Guide_August 2026.pdf.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Building or roofing permit not assigned to a party",
+   "detail": "The SOW makes the contractor responsible for a business licence and makes PCA responsible for a Development Permit. No clause says who obtains a building or roofing permit, if one is required for re-roofing.",
+   "question": "Is a separate building or roofing permit required for this work, and if so, who applies for it and who pays the fee?",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "Business license is required and is the requirement of the contractor to pay for and obtain prior to work beginning.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "The PCA Project Authority will apply for and obtain a Development Permit through the Parks Canada Development Office.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Recommended FireSmart items: included in price or optional?",
+   "detail": "The permitted materials table marks several FireSmart items as recommended, including 3 mm mesh at vents, metal screening in roof gaps, gutter screens and soffit perforation limits. The SOW does not say whether these are in the bid scope.",
+   "question": "Are the items marked recommended in the permitted materials table (vent mesh, gap screening, gutter screens) included in the bid price, or are they optional?",
+   "kind": "unclear",
+   "trade": "Sheet metal",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "Install 1/8-inch (3mm) stainless steel or aluminum mesh at vents and openings to reduce ember intrusion.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "Additional recommended FireSmart best practices",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Soffit scope unclear: no soffit shown or required",
+   "detail": "The permitted materials table sets soffit material and perforation limits, but the SOW does not say whether the roof has soffits. The drawing eave details show no soffit lines that are labelled.",
+   "question": "Do the Rescon roof or the shed have soffits? If yes, are they in scope to replace, and what material and perforation size applies?",
+   "kind": "unclear",
+   "trade": "Sheet metal",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "Use non-combustible soffit materials such as metal, fibre cement and stainless steel or aluminum.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "R-1",
+     "state": "in pieces"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Wall siding not specified, but drip edge must be flush with it",
+   "detail": "SOW 3.2.1.3 requires the drip edge to be flush with the face of the siding. Neither the SOW nor the drawings name the siding product, thickness or reveal, so the flush dimension cannot be set.",
+   "question": "What is the siding product, thickness and face dimension at the eave? Please give the drip edge projection and reveal needed to meet the flush requirement.",
+   "kind": "missing",
+   "trade": "Sheet metal",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "The installed drip edge flashing must be flush with the face of the siding to prevent any exposed wood.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "EXRTERIOR ELEVATIONS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Asphalt shingle recycling facility not named",
+   "detail": "SOW 3.3.3 requires asphalt shingles to go to a recycling facility and proof of disposal to PCR. The facility is not named or located, so haul distance and tipping cost cannot be priced. SOW 3.3.4 separately requires other debris to go outside the park.",
+   "question": "Which recycling facility must take the asphalt shingles, and where is it? Is there a fixed facility or haul route required for the shingles?",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "Asphalt shingles must be disposed at a facility for recycling asphalt shingles.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "this debris must be disposed of outside of Jasper National Park",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Staging area outside perimeter fence; site security unclear",
+   "detail": "SOW 4.2.3 says the perimeter fence does not include the front parking lot, and 4.3.1 puts the staging area there with 24/7 access. SOW 4.1.1 requires temporary fencing or safe management of the site. It is unclear if the staging area needs its own fence.",
+   "question": "Must the staging area in the front parking lot be fenced or enclosed by the contractor, or is it covered by the existing compound fence?",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "The perimeter fencing around the Compound does not include the front parking lot area.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "Temporary fencing or safe management of the construction site is a requirement of the contractor.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Daylight-only hours conflict with weekday gate hours",
+   "detail": "SOW 4.2.2 limits work to daylight hours. SOW 4.2.3 says the main gate is open Monday to Friday from 6:30am to 5:30pm, and outside those times access must be prearranged. Weekend and out-of-gate-hours work are not addressed.",
+   "question": "Is weekend work permitted, and if so, do gate hours restrict access? Will prearranged access be charged or required in advance for each occurrence?",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "The contractor shall work only during daylight hours.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "Access within the perimeter will be through the main gates which are open Monday to Friday from 6:30am to 5:30pm.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Winter installation requirements not stated for completion date",
+   "detail": "The contract must be completed by February 1, 2027, in Jasper, with daylight-only work. The SOW gives no cold-weather requirements for sealants, mastic, underlayment or metal panel installation at low temperature.",
+   "question": "Are there cold-weather installation limits for sealants, mastic, ice and water shield and panel installation? What temperature limits and protection, if any, must be provided?",
+   "kind": "missing",
+   "trade": "Metal roofing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "The Contractor must perform and complete the Work by February 1, 2027.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "The contractor shall work only during daylight hours.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Sheathing above 10% has no unit price basis",
+   "detail": "SOW 3.1.1.7 says sheathing above 10 percent is handled by change order. The Bid and Acceptance Form has no unit rate for sheathing, and the price breakdown is only requested before award.",
+   "question": "What unit price basis should be used for replacing sheathing above the 10 percent allowance, and should a sheathing unit rate be included in the bid breakdown?",
+   "kind": "missing",
+   "trade": "Roofing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Any amount above this shall be dealt with through a change order.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "Canada reserves the right to request a price breakdown prior to award.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Lifting and crane access not defined for panel install",
+   "detail": "SOW 3.1.1.3 makes all lifting or other equipment the contractor's responsibility. No crane, hoist or material lift location is shown on any drawing or site plan, and the building height and access routes are not stated.",
+   "question": "Where may a crane or material hoist be set up, what access route and clearances apply, and are any road or parking closures required?",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "All lifting or other equipment required for this work shall be the responsibility of the Contractor.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "BUILDING SECTION",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Roof finish colour choice limited by permitted palette",
+   "detail": "The permitted materials table asks for subdued natural colours, but SOW 3.1.1.10 says PCA will select the final colour after award. It is not clear whether the colour options offered must come from the permitted palette.",
+   "question": "Must the colour options submitted after award come from the Development Office palette of subdued natural colours? Please confirm the palette to be used.",
+   "kind": "unclear",
+   "trade": "Metal roofing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 6,
+     "quote": "Non-combustible materials such as metal, cement, fibre-cement, slate or Class A rated asphalt or rubber shingles in subdued natural colours.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "The final colour will be selected and approved by the PCA Project Authority.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 3,
+   "title": "Roof-to-wall flashing at the high wall has no detail",
+   "detail": "On wall section 1 the roof meets a wall that rises above it, but no counterflashing, step flashing or cap detail is drawn at that junction. Sheet metal cannot price the flashing or counterflashing for that edge.",
+   "question": "Please provide the roof-to-wall flashing and counterflashing detail at the high wall shown on wall section 1, with material, lap and height above the roof.",
+   "kind": "missing",
+   "trade": "Sheet metal",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "WALL SECTION",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Replacement of all flashings, trims, ridge caps, fascia, gutters, downspouts",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 3,
+   "title": "Ice and water shield extent is not dimensioned",
+   "detail": "The SOW requires ice and water shield, but no drawing or text gives its width at eaves, valleys or penetrations, or the roof area it covers. Roofing cannot take off the quantity.",
+   "question": "What width and locations of ice and water shield are required at the eaves, rakes, valleys and penetrations, and what roof area does it cover?",
+   "kind": "missing",
+   "trade": "Roofing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "underlayment, ice & water shield, ridge vents, and all associated hardware.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 3,
+   "title": "Edge nailers and blocking at eaves and rakes not shown",
+   "detail": "Wall sections 2 and 5 show the roof edge at the eave, but no nailer, blocking or edge support is drawn for fixing the panel edge, trim and snow guards. Carpentry and sheet metal cannot tell whether blocking is required.",
+   "question": "Is edge blocking or a nailer required at the eaves and rakes? If so, please show its size, material and fixing.",
+   "kind": "missing",
+   "trade": "Carpentry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "WALL SECTION",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 3,
+   "title": "Snow guard attachment to the structure not specified",
+   "detail": "The SOW requires snow and ice guards, but no drawing shows how they are fixed to the roof structure or to sheathing. The attachment load depends on the framing and snow load, which are not given.",
+   "question": "How are the snow and ice guards to be fixed, to which framing members, with what fastener and spacing, and what load must the attachment carry?",
+   "kind": "missing",
+   "trade": "Structural",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "Appropriate length and size of guards is to be proposed and reviewed by the project authority prior to installation.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 3,
+   "title": "Roof access route not defined; building access restricted",
+   "detail": "The SOW says there is no building access for contractors unless accompanied by Parks Canada staff. No roof access point, ladder location or lift position is shown, so the way up to the roof, and how materials reach it, is not set.",
+   "question": "How is the contractor to reach the roof: exterior ladder, lift or scaffold? Please identify the access location on a plan and confirm whether the building interior can be used for access.",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "There is no building access for contractors unless accompanied by Parks Canada staff.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 3,
+   "title": "Power source for the work not located",
+   "detail": "The SOW says the contractor may use electrical power on site, but no exterior receptacle or power point is shown on any drawing. Electrical cannot tell whether a temporary supply or generator must be priced.",
+   "question": "Where is the nearest exterior power point available for the contractor's use, and what capacity is available? If none is available, is a temporary generator or supply the contractor's cost?",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "The contractor may use the electrical power on site for the purposes of this project.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 3,
+   "title": "Downspout outlet and discharge route not specified",
+   "detail": "The SOW says gutters must be repositioned and downspouts reconnected. No drawing shows where the downspouts discharge, whether to storm, to grade or to splash blocks, so the discharge work has no owner.",
+   "question": "Where do the downspouts discharge, and is the connection to storm, to a splash block or to grade? Who installs the discharge piping or extensions?",
+   "kind": "unclear",
+   "trade": "Plumbing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "The contractor must remove gutters and reposition appropriately after the installation of the metal roof",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 3,
+   "title": "Debris container location and containment not stated",
+   "detail": "The SOW requires daily debris pickup and the site to be left safe each day. It does not say where waste containers may be placed or whether they sit inside the fenced area or in the staging area.",
+   "question": "Where may the debris container be placed on site, inside the fenced area or in the front parking staging area, and who supplies the container and its hauling?",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "Daily pick up and removal of debris associated with this work shall be the responsibility of the Contractor.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "At the end of each working day the site must be cleaned up and left in a safe condition prior to workers leaving the project site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 3,
+   "title": "No hazardous materials survey for the existing roof",
+   "detail": "The existing roof is a 1998 build-up with shingles, flashing, mastic and sealants, and photos show existing underlayers. The package has no hazardous materials survey, and the SOW asks only for WHMIS sheets.",
+   "question": "Has a hazardous materials survey been done for the existing shingles, underlayers, flashing mastic and sealants? If so, please issue it; if not, who will commission and pay for one?",
+   "kind": "missing",
+   "trade": "Hazardous materials",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "Submit copies of incident and accident reports, as well as WHMIS MSDS - Material Safety Data Sheets.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 15,
+     "quote": "9.1.8 Existing underlayers",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 3,
+   "title": "Foundations, footings and slabs shown with no trade assigned",
+   "detail": "Wall sections 1, 3, 4, 6 and 7 show footings, foundation walls, slab-on-grade and grade beams, but the SOW covers only the roofing. A bidder cannot tell whether any of this foundation work is in or out of the contract.",
+   "question": "Are the footings, foundation walls and slabs shown on the wall sections in the scope of this contract, or are they shown for reference only?",
+   "kind": "unclear",
+   "trade": "Concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "WALL SECTION",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Supply labour and all materials to strip and replace existing roof system with metal roofing",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 3,
+   "title": "Earth berm and ramp shown on east elevation, no scope",
+   "detail": "The east elevation labels an EARTH BERM and a RAMP, but no SOW clause or drawing gives their size, material or work. Earthwork and concrete trades cannot tell whether these are in this contract.",
+   "question": "Are the earth berm and the ramp shown on the east elevation in this contract? If yes, please provide their size, grading, and the paving or concrete detail.",
+   "kind": "unclear",
+   "trade": "Earthwork",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "EARTH BERM",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "RAMP",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Windows and doors shown on elevations with no schedule or sizes",
+   "detail": "The elevations show windows, doors and glazed panels with no door or window schedule, no sizes and no product. Glazing and door trades cannot price any of them, and it is unclear whether any are in scope.",
+   "question": "Is there a window and door schedule for the elevations? Are the windows and doors shown on the elevations in this contract, and if so, what are their sizes, glazing and hardware?",
+   "kind": "missing",
+   "trade": "Glazing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "NORTH ELEVATION",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "SOUTH ELEVATION",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Law Enforcement Shed doors and overhead door are unsized",
+   "detail": "The north elevation shows a personnel door and a large overhead-style door on the small shed, with no sizes, frame, operator or hardware. The SOW does not mention these doors at all.",
+   "question": "Are the door and overhead door on the shed in this contract? If yes, please give their sizes, type, operator and hardware, and whether they are to be replaced.",
+   "kind": "missing",
+   "trade": "Overhead doors",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "NORTH ELEVATION",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "Replacement of facia boards.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Wall insulation shown in sections but absent from the SOW",
+   "detail": "Wall sections show insulation in the exterior walls, shown as a separate layer behind the siding. The SOW covers only roofing and does not say whether any wall insulation is replaced or repaired.",
+   "question": "Is the exterior wall insulation shown on the wall sections in this contract? If it is to be exposed or replaced, what product and thickness applies?",
+   "kind": "unclear",
+   "trade": "Insulation",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "WALL SECTION",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Metal wall cladding shown on elevations, scope not given",
+   "detail": "The elevations show vertical metal cladding on the walls, but the SOW does not say whether the wall cladding is replaced, repaired or left in place. It matters for the drip edge, trim and flush detail.",
+   "question": "Is the wall cladding shown on the elevations to be replaced, repaired or left as is in this contract? If replaced, please give the product and gauge.",
+   "kind": "unclear",
+   "trade": "Siding",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "EXRTERIOR ELEVATIONS",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "flush with the face of the siding",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Dashed outlines on sections with unknown content",
+   "detail": "Dashed lines appear on the building sections and wall sections, for example a dashed looped outline below a footing on wall section 4 and dashed roof lines on section A. No legend says whether these are existing, hidden, future or to be removed.",
+   "question": "What do the dashed outlines on the building sections and wall sections represent? Please confirm which are existing, removed or future, and whether any dashed item is in this contract.",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "BUILDING SECTION",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "WALL SECTION",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Temporary weather protection during tear-off over occupied offices",
+   "detail": "The building has approximately 100 staff and the work is above occupied space. The SOW does not say who provides temporary covering, weatherproofing or interior protection when the existing roof is open during tear-off.",
+   "question": "Who provides temporary weather protection and interior protection while the existing roof is open, and what standard must it meet during tear-off and wet weather?",
+   "kind": "missing",
+   "trade": "Roofing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "It is an operational building critical to Jasper National Park with approximately 100 staff.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Removal and disposal of the existing asphalt shingles, flashing, and associated roofing materials.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Roof edge fall protection method not specified",
+   "detail": "The SOW requires safety measures and fencing before mobilization, but it does not name the fall protection method for roof edges, such as guardrails, anchors, nets or harnesses. Each method has a different cost and lead time.",
+   "question": "What fall protection method is required at the roof edges: guardrails, anchor points, nets or personal fall arrest? Is any of this to be supplied by Parks Canada?",
+   "kind": "unclear",
+   "trade": "Safety",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "Signage, fencing and other safety measures are required prior to mobilization.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 4,
+   "title": "Completion date: 30 days from mobilization or February 1, 2027",
+   "detail": "The SOW schedule gives completion within 30 business days of mobilization. The Bid and Acceptance Form fixes completion by February 1, 2027. The bidder cannot tell which governs or how the two are to be read together.",
+   "question": "Which completion requirement governs, the 30 business days from mobilization in the SOW schedule or the February 1, 2027 date in BA06? Please confirm how the two are to be read together.",
+   "kind": "conflict",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "Completion Within 30 days of Mobilization",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "The Contractor must perform and complete the Work by February 1, 2027.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 4,
+   "title": "Insurance certificate timing: before work or within 30 days",
+   "detail": "SC02 says the certificate must be deposited before work starts and also says no later than 30 days after award. The two timings do not agree on when the certificate is due.",
+   "question": "Is the certificate of insurance due before work begins, or within 30 days after contract award? Please confirm the single date the contractor must meet.",
+   "kind": "conflict",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "Before commencement of the Work, and no later than thirty (30) days after contract award",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 4,
+   "title": "Bid security amount not stated",
+   "detail": "BA07 requires bid security to be enclosed with the bid in accordance with GI08. No percentage or dollar amount is stated anywhere in the package, so the bidder cannot size the bond.",
+   "question": "What is the amount of bid security required, as a percentage of the bid or as a fixed dollar value?",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 23,
+     "quote": "The Bidder must enclose bid security with its bid",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 4,
+   "title": "Performance and payment bond amounts not stated",
+   "detail": "SC07 requires a performance bond and a labour and material payment bond, but gives no percentage or dollar amount for either. The bonding cost cannot be priced.",
+   "question": "What value must the performance bond and the labour and material payment bond each be, as a percentage of the contract price?",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 20,
+     "quote": "A performance bond (form PWGSC-TPSGC 505) and a labour and material payment bond (form PWGSC-TPSGC 506)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 4,
+   "title": "Scope: 'replace two roofs' against 'all work as described in the drawings'",
+   "detail": "BA01 limits the requirement to replacing two asphalt shingle roofs. BA03 says the bid must include all work described in the drawings and the SOW. The drawings show windows, doors, lab addition and other work, so the bid scope is open.",
+   "question": "Does the bid cover only the two roof replacements, or all work shown on the 1998 drawings? If only the roofs, please confirm which drawing items are excluded.",
+   "kind": "conflict",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "replace two (2) asphalt shingle roofs with a standing seam metal roof system",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "Bidders are reminded that it is their responsibility to include in their bid all work as described in the drawings and Statement of Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 4,
+   "title": "Tax treatment not shown on the bid form",
+   "detail": "BA03 asks for a total bid excluding applicable taxes, and GI04 covers applicable taxes, but the package does not say how GST or any provincial tax is to be shown or whether it is carried separately.",
+   "question": "How should applicable taxes be shown on the bid: separately from the total bid amount, or included? Please confirm which taxes apply to this work in Jasper, Alberta.",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "excluding Applicable Tax(es).",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "GI04 Applicable Taxes",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 4,
+   "title": "No schedule of prices or breakdown format for the bid",
+   "detail": "BA03 says Canada may request a price breakdown before award, but the package gives no format, item list or schedule of values. Bidders will break down the price in different ways, which makes evaluation hard.",
+   "question": "Please provide the price breakdown format or schedule of values Canada will use, with the item list that must be priced.",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "Canada reserves the right to request a price breakdown prior to award.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 4,
+   "title": "Liquidated damages for late completion not stated",
+   "detail": "The contract requires completion by February 1, 2027, but the package has no liquidated damages clause or daily rate for late completion, so the risk of delay cannot be priced.",
+   "question": "Do liquidated damages apply for late completion, and if so, what daily rate or cap applies?",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "The Contractor must perform and complete the Work by February 1, 2027.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 4,
+   "title": "Shutdowns and service interruptions for an occupied building not set out",
+   "detail": "The SOW describes an operational building with about 100 staff. No clause sets out shutdown notice, power or alarm interruption rules, or permitted noisy or disruptive work hours for the occupied building.",
+   "question": "What shutdown and service interruption rules apply to the occupied building, including notice periods and any noisy work restrictions during staff hours?",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "It is an operational building critical to Jasper National Park with approximately 100 staff.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 4,
+   "title": "Testing and inspection requirements not stated",
+   "detail": "The SOW requires a Class A fire-rated assembly and a roofing warranty, but it sets no water test, wind uplift test, or quality control inspection requirement. Testing cost and responsibility cannot be priced.",
+   "question": "What testing and inspections are required for the roofing system, such as water testing, wind uplift or Class A listing verification, and who pays for each?",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Class A fire-rated assembly.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 4,
+   "title": "Environmental and wildlife requirements not stated",
+   "detail": "The site is inside a national park. The SOW requires a magnet sweep within 30 m for nails, but it gives no spill response, waste handling, stormwater, or wildlife or bear-safety requirements.",
+   "question": "What environmental and wildlife requirements apply to this work in the national park, including spill response, bear safety and stormwater control?",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 5,
+     "quote": "A rolling magnet is to be used on the ground surface all around the building within a 30-meter radius",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 4,
+   "title": "Site standing orders and rules referenced but not supplied",
+   "detail": "SC04 requires compliance with security measures, standing orders, policies and rules in force at the site. None of these documents is in the package, so the bidder cannot price the rules they impose.",
+   "question": "Please provide the site standing orders, security measures and any policies that apply to contractors on the Compound.",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 19,
+     "quote": "comply with all security measures, standing orders, policies or other rules in force at the site where the Work is performed.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 4,
+   "title": "Workers' compensation clearance requirement not stated",
+   "detail": "SC02 requires the contractor to hold insurance at its own expense, and Annex C covers health and safety. The package does not mention a workers' compensation clearance or account requirement for Alberta.",
+   "question": "Is a workers' compensation clearance or account in good standing required before the work starts, and must subcontractors provide the same?",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "The Contractor must, at the Contractor's expense, obtain and maintain insurance contracts",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 4,
+   "title": "Campground for crew: winter availability and fees unclear",
+   "detail": "SOW 5.3.3 says Wabasso is available until October 12, 2026, and Wapiti after that for winter. It does not confirm Wapiti is available for the full contract term or who may book it, including subcontractor crew.",
+   "question": "Is Wapiti Campground available for the full contract period, at what fee, and can it be booked for subcontractor crew?",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "Contractor RV camping is available for a fee on a first come first serve basis for the duration of the contract",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 4,
+   "title": "Warranty inspection: cost, repairs and timing not stated",
+   "detail": "SOW 3.2.1.4 says Parks Canada selects and retains the ARCA inspector, and the warranty letter is due before final completion. It does not say who pays for re-inspection if repairs are needed, or how long that takes.",
+   "question": "If the ARCA inspection finds defects, who pays for repairs and re-inspection, and how long must the contractor allow for it before final completion?",
+   "kind": "unclear",
+   "trade": "Roofing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "The independent ARCA accepted roofing inspector will be selected and retained by Parks Canada.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Warranty letter must be signed and dated and provided prior to final completion.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 4,
+   "title": "Notice periods differ: immediate versus ten working days",
+   "detail": "SOW 5.2.1 requires immediate notice of any circumstance affecting the schedule. GC6.5 requires written notice within ten working days of a delay. The trigger for each is not reconciled.",
+   "question": "Does notice to Parks Canada of a schedule impact follow the immediate notice in SOW 5.2.1, or the ten working day written notice under GC6.5? Please confirm which applies to a claim.",
+   "kind": "conflict",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "The Contractor shall immediately notify Parks Canada of any circumstances that may impact the project schedule.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 18,
+     "quote": "within ten working days of the date the neglect or delay first occurred",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 4,
+   "title": "Business days and working days used for the same periods",
+   "detail": "The SOW says its schedule days are business days, while GC6.5 uses working days for notice. Bidders cannot tell whether the two terms mean the same thing or differ, which changes the schedule.",
+   "question": "Are business days in the SOW schedule and working days in GC6.5 the same period? Please define both.",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "Days indicated above are business days.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 18,
+     "quote": "within ten working days of the date the neglect or delay first occurred",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 4,
+   "title": "IPP reporting frequency: monthly heading, every-second-month text",
+   "detail": "Annex A's heading says monthly or bi-monthly progress reports, while its text requires a report every second month. The reporting cadence for the IPP is not clear.",
+   "question": "Is the Indigenous Participation Plan report due monthly or every second month? Please confirm the cadence and the report dates tied to progress payments.",
+   "kind": "conflict",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 40,
+     "quote": "1.2 Indigenous Participation Plan Monthly/ Bi-Monthly Report with Progress Payments",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 40,
+     "quote": "The Contractor must provide a detailed report every second month detailing the benefits accomplished to date.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Final payment conditions and final completion not tied together",
+   "detail": "Final payment depends on the IPP achievement report and final completion depends on the warranty letter, but the package does not list the steps in order or say which holds back payment.",
+   "question": "Please list, in order, what must be delivered before final completion and before final payment, including the IPP report, the warranty letter and the inspection.",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 40,
+     "quote": "The IPP Certification and IPP Achievement Reports must be submitted prior to final payment",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Warranty letter must be signed and dated and provided prior to final completion.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Commercial-only qualification projects: residential work unclear",
+   "detail": "Form 1 asks for two commercial standing seam roofing projects of at least $75,000 within five years. The package does not say whether a project on a public or institutional building meets the commercial test, or if a building type limit applies.",
+   "question": "Do public, institutional or government roofing projects qualify as commercial for Form No. 1? Is there a minimum roof area for the reference projects?",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 27,
+     "quote": "Select 2 projects undertaken within the last 5 years that demonstrate commercial standing seam roofing replacements with a minimum contract value of $75,000 or more.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Site security requirement stated as none, but site rules apply",
+   "detail": "SC01 says there is no security requirement applicable to the contract. SC04 requires compliance with security measures and rules in force at the site. The contractor cannot tell whether security clearance or escort rules apply.",
+   "question": "Is any security clearance, escort or badge required for contractor staff on the Compound, given SC01 says none applies but SC04 refers to site security measures?",
+   "kind": "conflict",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "There is no security requirement applicable to this Contract.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 19,
+     "quote": "comply with all security measures, standing orders, policies or other rules in force at the site",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Pre-award site visit attendance and post-award kickoff both required",
+   "detail": "SI03 makes the pre-bid site visit optional. The SOW requires an on-site inspection and kickoff within 10 days of award. The package does not say whether attendance at the site visit affects the post-award inspection.",
+   "question": "Does attendance at the optional site visit change any post-award inspection or kickoff requirement?",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "There will be a site visit on Wednesday, October 14, 2026 at 1:00pm (MDT).",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "Site Inspection and Kickoff Meeting – On-Site Within 10 days of Contract Award",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 5,
+   "title": "Services in the roof space and walls are not shown",
+   "detail": "The sections show the roof build-up and walls but no conduit, cable, pipe, sprinkler line or other service in the roof space or wall cavity. Removal and reinstatement of any such service cannot be priced or planned.",
+   "question": "Are there any electrical, communication, plumbing or fire protection services in the roof space or wall cavity at the Rescon roof or shed? If so, please show them, and say who disconnects, protects and reconnects them.",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "BUILDING SECTIONS",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Verifying all dimensions and existing site conditions.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 5,
+   "title": "Exterior services at the eaves and walls not shown",
+   "detail": "The elevations show doors, windows and cladding but no exterior light, camera, alarm cable, conduit or junction box at the eaves, fascia or walls. Gutter and fascia removal could damage or disconnect these services.",
+   "question": "Are there any exterior lights, cameras, alarm cables, conduit or junction boxes at the eaves, fascia or walls that will be affected? If so, please show them and say who disconnects and reinstates each.",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "EXRTERIOR ELEVATIONS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 5,
+   "title": "Roof-top items to stay in service not identified",
+   "detail": "No drawing shows antennas, radio masts, satellite dishes, roof hatches, fixed roof ladders or permanent fall anchors on the Rescon roof or the shed. A bidder cannot tell which items must be kept, protected or moved.",
+   "question": "Are there any antennas, masts, dishes, roof hatches, fixed ladders or fall anchors on the Rescon roof or the shed? Which of these must stay in service, and who moves or protects them?",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "NORTH ELEVATION",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "BUILDING SECTIONS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 5,
+   "title": "No existing roof condition report or leak history",
+   "detail": "The package gives no condition report for the existing roof, no leak history, and no record of past repairs. The SOW leaves the sheathing condition to be found after award, so the bid cannot allow for it.",
+   "question": "Please provide any condition survey, leak history, maintenance record or repair history for the existing roofs, including the sheathing condition found in any opening.",
+   "kind": "missing",
+   "trade": "Roofing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Contractor must alert the Project Authority of any deteriorated or damaged sheathing prior to repair.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 5,
+   "title": "Protection of existing finishes during tear-off not defined",
+   "detail": "The contract refers to standard General Conditions protective measures, but gives no project-specific protection for siding, windows, doors, landscaping and paving during tear-off, gutter removal and debris handling.",
+   "question": "What specific protection is required for existing siding, windows, doors, landscaping, paving and vehicles during tear-off and debris handling, and who provides it?",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 15,
+     "quote": "GC4 Protective Measures R2840D (2008-05-12);",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 5,
+   "title": "Salvage and ownership of removed materials not stated",
+   "detail": "The SOW requires removal and disposal of the shingles, flashing and roofing materials, and says existing gutters may be reused. It does not say whether any removed item, such as sheathing, flashing, trim or fasteners, is to be salvaged or kept by Parks Canada.",
+   "question": "Does Parks Canada want to keep, inspect or salvage any removed item, such as trim, flashing, gutters or sheathing? If so, which items, and where are they to be stored?",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Removal and disposal of the existing asphalt shingles, flashing, and associated roofing materials.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 5,
+   "title": "Loss of front parking for staging and crew not addressed",
+   "detail": "The staging area is in the front parking lot. The SOW does not say how many spaces are lost, whether vehicles must be moved, or who provides crew parking for the duration.",
+   "question": "How many parking spaces are lost to the staging area, who moves any vehicles, and where may the crew park for the duration of the work?",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "A staging area will be set aside for the Contractor in the front parking lot area",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "2) Approximate Staging Area",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 5,
+   "title": "Underground services and ground bearing not located",
+   "detail": "The staging area and parking lot may have buried utilities. No utility locates or ground bearing data are given for crane outriggers, mats, or heavy equipment on the parking surface.",
+   "question": "Are there buried services in the front parking lot or the staging area, and has a utility locate been done? What ground bearing capacity applies to crane or lift outriggers?",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "A staging area will be set aside for the Contractor in the front parking lot area",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 5,
+   "title": "Material route from staging area to roof not defined",
+   "detail": "The SOW says materials may be stored in the staging area but does not say how panels and bundles are moved from the staging area to the roof, or where they may be placed on the roof during work.",
+   "question": "How are panels and materials moved from the staging area to the roof, and where may they be laid out on the roof during work?",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Contractor shall supply all equipment needed to safely complete the work.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "PCA is not responsible for any material or equipment stored on PCA property.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 5,
+   "title": "Roof load limits for stored material and equipment not stated",
+   "detail": "The existing roof framing is not sized in the package, and the SOW does not say how much material or equipment may be stored or placed on the existing roof during the work.",
+   "question": "What maximum load may be placed on the existing roof during the work, including stored panels, bundles and equipment? Is a load limit stated for the framing?",
+   "kind": "missing",
+   "trade": "Structural",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Contractor shall supply all equipment needed to safely complete the work.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "BUILDING SECTIONS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 5,
+   "title": "Site roll-forming of panels not addressed",
+   "detail": "The SOW specifies a 24-gauge mechanically seamed standing seam system but does not say whether panels are formed on site or pre-manufactured. Site forming needs space, power and a mobile roll former.",
+   "question": "Are the standing seam panels to be roll-formed on site or supplied pre-formed? If on site, where may the roll former be set up and what power is available?",
+   "kind": "unclear",
+   "trade": "Metal roofing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "Supply and installation of a complete 24-gauge mechanically seamed double lock standing seam metal roofing system",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 5,
+   "title": "Water supply for the work not provided",
+   "detail": "The SOW says no water facilities will be provided by Parks Canada. The contractor needs water for dust control, washdown and cleaning, and the package does not say whether a tap or hydrant is available.",
+   "question": "Is any water supply available on site for dust control, washdown and cleaning? If yes, where and under what conditions may it be used?",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "No washroom, lunchroom, water facilities or indoor spaces will be provided by Parks Canada for the purposes of this project.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 5,
+   "title": "Portable toilet location not designated",
+   "detail": "The contractor may install portable toilets, pending Parks Canada approval, but no location is given and no servicing frequency or screening is stated.",
+   "question": "Where may the portable toilets be placed, who approves the location, and who services them?",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "The contractor may install contained portable toilets on site for the duration of the project, pending approval by Parks Canada.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 5,
+   "title": "Pedestrian and vehicle access to building entries not addressed",
+   "detail": "Site access is to be coordinated with the Parks Canada Representative, but the SOW does not say whether building entrances, sidewalks or vehicle routes must be kept open, or whether traffic control is needed.",
+   "question": "Must building entrances, sidewalks and vehicle routes stay open during the work, and is traffic control or a covered walkway required at any entrance?",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "Site access shall be coordinated with the Parks Canada Representative (PCR).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 5,
+   "title": "Other work in the compound during this contract not stated",
+   "detail": "The drawings show a lab addition marked as proposed, and the compound has other activities. The SOW does not say whether other contractors or Parks work will be active in the compound during the roof work.",
+   "question": "Will other contractors or Parks projects be working in the compound during this roof work? If so, which areas, and how is coordination handled?",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "LAB ADDITION (PHASE E)",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "Site access shall be coordinated with the Parks Canada Representative (PCR).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 5,
+   "title": "Law Enforcement Shed operation during the work not stated",
+   "detail": "The shed is identified as a roof to be replaced, but the package does not say whether it stays in use, is locked out, or must be emptied during the work.",
+   "question": "Is the Law Enforcement Shed occupied or in use during the work? Must it be emptied or locked out, and for how long?",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "3) Law Enforcement Shed",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "The footprint of this shed is approximately 3.7 m x 3.7 m.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 5,
+   "title": "Contents and equipment near the work zone not addressed",
+   "detail": "The package does not say whether contents, stored equipment or vehicles are near the eaves or within the drop zone of the tear-off, or who moves them.",
+   "question": "Are there any contents, stored equipment or vehicles within the work zone or the drop zone at the eaves? Who moves them and where are they to be stored?",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "There is no building access for contractors unless accompanied by Parks Canada staff.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 5,
+   "title": "Parks-furnished items: none stated",
+   "detail": "The SOW says PCA is not responsible for material or equipment stored on PCA property. It does not say whether Parks will supply any item, such as spare panels, fasteners or snow guards, for this work.",
+   "question": "Will Parks Canada supply any material, equipment or spare parts for this work? If none, please confirm all materials are supplied by the contractor.",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "PCA is not responsible for any material or equipment stored on PCA property.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 5,
+   "title": "Parks-required contractors not identified",
+   "detail": "The SOW says Parks Canada will select and retain the ARCA roofing inspector. No other contractor, such as a hazardous materials or electrical contractor, is named as required or designated by Parks.",
+   "question": "Besides the ARCA inspector retained by Parks Canada, are any other contractors or trades required to be used, such as hazardous materials, electrical or alarm contractors?",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 4,
+     "quote": "The independent ARCA accepted roofing inspector will be selected and retained by Parks Canada.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 5,
+   "title": "Indigenous partner use: required or only recommended",
+   "detail": "The ITT says it is recommended that contractors work with Indigenous partners, and separately scores them. It does not say whether using a named partner or local Indigenous firm is mandatory for any trade.",
+   "question": "Is working with the named Indigenous partners required for any trade, or is it only recommended and scored? Please confirm whether any trade must be subcontracted to them.",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 11,
+     "quote": "It is recommended that contractors work with these partners where possible",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "turn": 5,
+   "title": "Subcontractor listing requirement not stated in the package",
+   "detail": "The ITT includes GI07 Listing of Subcontractors and Suppliers by reference, but the package does not say whether the bid must name subcontractors and suppliers, or by when.",
+   "question": "Must the bid name the subcontractors and suppliers, and if so, which trades and by what date?",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "GI07 Listing of Subcontractors and Suppliers",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "turn": 5,
+   "title": "Winter snow clearance on site and at staging area not stated",
+   "detail": "The work must be completed by February 1, 2027 in Jasper, and the staging area is open 24 hours. The SOW does not say who clears snow from the roof edges, the staging area or access routes.",
+   "question": "Who clears snow from the roof, the staging area and the access routes during the work, and must that be included in the bid?",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "The Contractor must perform and complete the Work by February 1, 2027.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "The contractor shall work only during daylight hours.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "turn": 5,
+   "title": "Dust and noise control near occupied offices not stated",
+   "detail": "The building has about 100 staff in an operational building. The SOW does not set dust, noise or vibration limits during tear-off, panel cutting or fastening, or the controls required.",
+   "question": "What dust, noise and vibration limits apply during tear-off and cutting near the occupied building, and what controls are required?",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "It is an operational building critical to Jasper National Park with approximately 100 staff.",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

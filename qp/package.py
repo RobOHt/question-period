@@ -21,9 +21,9 @@ import pypdfium2 as pdfium
 
 SHEET_INCHES = 16.5  # a page with a longer side than this is a drawing sheet
 RICH_TEXT = 1000  # printed characters that make a second look at the small print unnecessary
-EDGE = 2576  # longest edge the models read, in pixels
+EDGE = 2000  # longest edge of a picture in pixels, a little under what the models can read
 TOKENS = 4784  # most tokens one picture can cost
-LEGIBLE_DPI = 100  # below this the notes on a sheet can no longer be read
+LEGIBLE_DPI = 86  # below this the notes on a sheet can no longer be read
 PLENTY_DPI = 150  # above this a page gets larger and not clearer
 
 # PDFium brings the whole process down, without a word, when two threads are in it at once.
@@ -133,7 +133,7 @@ def tiles(page: Page) -> list[tuple[float, float, float, float]]:
 def render(package: Package, page: Page, box: tuple[float, float, float, float], folder: Path) -> Path:
     """Draws one tile of a page and keeps it on disk."""
     name = hashlib.sha256(
-        f"{package.files[page.file - 1]}|{page.number}|{box}|{page.width}".encode()
+        f"{package.files[page.file - 1]}|{page.number}|{box}|{page.width}|{EDGE}".encode()
     ).hexdigest()[:20]
     path = folder / f"{name}.png"
     if path.exists():

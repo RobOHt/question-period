@@ -17,7 +17,7 @@ function el(tag, props = {}, ...children) {
     else if (key === "class") node.className = value;
     else node.setAttribute(key, value === true ? "" : value);
   }
-  node.append(...children.flat().filter((c) => c !== null && c !== undefined && c !== false));
+  node.append(...children.flat(Infinity).filter((c) => c !== null && c !== undefined && c !== false));
   return node;
 }
 
@@ -38,7 +38,7 @@ function showPair(pairs, index) {
     el(
       "div",
       { class: "left" },
-      el("p", { class: "when" }, el("b", {}, "On the list"), `from the package of ${day(pair.issued)}`),
+      el("p", { class: "when" }, el("b", {}, "On the list"), el("span", {}, `from the package of ${day(pair.issued)}`)),
       el("h2", {}, pair.title),
       el("p", {}, pair.detail),
       el(
@@ -57,7 +57,7 @@ function showPair(pairs, index) {
     el(
       "div",
       { class: "right" },
-      el("p", { class: "when" }, el("b", {}, "Asked by a bidder"), `answered on ${day(pair.answered)}`),
+      el("p", { class: "when" }, el("b", {}, "Asked by a bidder"), el("span", {}, `answered ${day(pair.answered)}`)),
       el(
         "dl",
         { class: "said" },
@@ -81,6 +81,116 @@ function showPair(pairs, index) {
       ),
     ),
   );
+}
+
+/* The findings */
+
+function bar(parts) {
+  const total = parts.reduce((sum, [, n]) => sum + n, 0);
+  return [
+    el(
+      "div",
+      { class: "bar", "aria-hidden": "true" },
+      parts.filter(([, n]) => n).map(([kind, n]) => el("span", { class: kind, style: `flex:${n / total}` }, n)),
+    ),
+    el(
+      "ul",
+      { class: "key" },
+      parts.map(([kind, n, words]) => el("li", {}, el("i", { class: kind }), el("span", {}, `${n} ${words}`))),
+    ),
+  ];
+}
+
+function table(head, rows) {
+  return el(
+    "div",
+    { class: "table" },
+    el(
+      "table",
+      {},
+      el("thead", {}, el("tr", {}, head.map((h, i) => el("th", { scope: "col", class: i ? "n" : "" }, h)))),
+      el(
+        "tbody",
+        {},
+        rows.map((row) =>
+          el("tr", {}, row.map((cell, i) => (i ? el("td", { class: "n" }, cell) : el("th", { scope: "row" }, cell)))),
+        ),
+      ),
+    ),
+  );
+}
+
+const KINDS = [
+  ["conflict", "Two places disagree"],
+  ["missing", "Something is missing"],
+  ["unclear", "Can be read two ways"],
+];
+
+function findings(front) {
+  const c = front.coverage.all;
+  const { questions: n, hits, named } = c.gaps;
+  const noise = front.noise;
+  document.querySelector('[data-n="headline"]').textContent =
+    `The model that read the package raised ${percent(hits.sonnet / n)} of what bidders asked about. A model that never opened it raised ${percent(hits.blind / n)}.`;
+  const figures = [
+    el(
+      "div",
+      {},
+      el("h3", {}, "An old list of questions flatters any tool"),
+      el(
+        "p",
+        {},
+        `Bidders asked ${c.questions} questions, and ${n} of them were about gaps in the documents. The same model wrote a second list from the title and the notice alone. Many questions come up on every job, such as when the power can be off and who pays for the permit, so it did well without reading anything.`,
+      ),
+      bar([
+        ["both", hits.both, "raised by both lists"],
+        ["only-read", hits.only_read, "only by the model that read the package"],
+        ["only-blind", hits.only_blind, "only by the one that did not"],
+        ["neither", hits.neither, "by neither"],
+      ]),
+    ),
+    el(
+      "div",
+      {},
+      el("h3", {}, "Reading pays off where the documents are wrong"),
+      el(
+        "p",
+        {},
+        "An item can ask the right question without knowing that anything is wrong. Counting only the items that also say what is wrong, such as which two sheets disagree, the lists come apart.",
+      ),
+      table(
+        ["Kind of gap", "Asked", "Read", "Not read"],
+        [
+          ...KINDS.map(([kind, words]) => {
+            const row = c.kinds[kind];
+            return [words, row.questions, percent(row.named.sonnet / row.questions), percent(row.named.blind / row.questions)];
+          }),
+          ["All", n, percent(named.sonnet / n), percent(named.blind / n)],
+        ],
+      ),
+    ),
+    noise
+      ? el(
+          "div",
+          {},
+          el("h3", {}, "Most of a list written blind has been answered already"),
+          el(
+            "p",
+            {},
+            `I drew ${noise.sonnet.drawn} questions from each list and had a larger model look for the answers in the whole package, without telling it which list they came from.`,
+          ),
+          table(
+            ["", "Read", "Not read"],
+            [
+              ["Still has to be asked", percent(noise.sonnet.open / noise.sonnet.drawn), percent(noise.blind.open / noise.blind.drawn)],
+              ["The package answers it", percent(noise.sonnet.answered / noise.sonnet.drawn), percent(noise.blind.answered / noise.blind.drawn)],
+              ["Does not apply", percent(noise.sonnet.idle / noise.sonnet.drawn), percent(noise.blind.idle / noise.blind.drawn)],
+            ],
+          ),
+        )
+      : null,
+  ];
+  $("figures").replaceChildren(...figures.filter(Boolean));
 }
 
 /* The orders */
@@ -170,6 +280,16 @@ function orders(front, first = "written") {
     ...ORDERS.map(([name, label]) => el("button", { "data-order": name, onclick: () => choose(name) }, label)),
   );
   choose(first);
+}
+
+function ordersWords(front) {
+  const all = front.orders.all;
+  const ranked = ORDERS.map(([name, label]) => [name, label, all[name][20].share]).sort((a, b) => b[2] - a[2]);
+  document.querySelector('[data-n="orders-headline"]').textContent = front.words.orders;
+  $("orders-lede").textContent = front.words.ordersLede
+    .replace("{items}", Math.round(front.coverage.all.items.sonnet / front.tenders.length))
+    .replace("{best}", percent(ranked[0][2]))
+    .replace("{random}", percent(all.random[20]));
 }
 
 /* One tender */
@@ -322,6 +442,8 @@ async function start() {
   const front = await load("front");
   const pairs = await load("pairs").catch(() => []);
   if (pairs.length) showPair(pairs, 0);
+  findings(front);
+  ordersWords(front);
   orders(front);
   $("which").replaceChildren(
     ...[

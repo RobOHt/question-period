@@ -1,0 +1,2353 @@
+{
+ "model": "claude-sonnet-5-6",
+ "files": [
+  "26-58165_ITT_Sanitary and Storm Sewer Separation _ Phase 4_0.pdf",
+  "26-58165_NPP-APM.pdf"
+ ],
+ "cost_usd": 2.9806,
+ "seconds": 432,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Unit price soil quantities total 1,255 m3, but 7,400 m3 excess soil is anticipated",
+   "detail": "The price form carries 785 m3 contaminated and 470 m3 non-contaminated soil. Appendix D estimates 7,400 m3 of excess soil for the project, and the form says all work not in the unit price table is in the lump sum.",
+   "question": "Please confirm the Phase 4 excess soil volume. Is the difference between 1,255 m3 and the total volume to be hauled and disposed of under the lump sum, reused on site, or should the estimated quantities be revised?",
+   "kind": "conflict",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 72,
+     "quote": "m3 785",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 72,
+     "quote": "m3 470",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 369,
+     "quote": "an estimated 7,400 m3 of excess soil is anticipated to be",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Soil unit price items do not cover all the soil quality categories found",
+   "detail": "Item 1 is soil exceeding Table 3.1 and item 2 is soil meeting Table 2.1 except salt. Soil between Tables 2.1 and 3.1, and salt-impacted soil generally, is not clearly assigned, and the RPI or ICC criteria are not stated.",
+   "question": "Which price item pays for soil that exceeds Table 2.1 but meets Table 3.1, and for soil exceeding only EC/SAR? Do the items use the RPI or ICC standards, and how will each volume be measured?",
+   "kind": "unclear",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 72,
+     "quote": "(Exceeding Table",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 72,
+     "quote": "Except Salt",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 370,
+     "quote": "The results indicated concentrations of EC and/or SAR parameters above the applicable Table 3.1",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Site lighting is in the scope but has no drawings or specification",
+   "detail": "The Summary of Work lists site lighting and the notes mention light standard footings and reinstatement. There is no electrical drawing, light standard schedule, footing detail or electrical specification.",
+   "question": "Is there any site lighting work in Phase 4? If so, please issue drawings and specifications showing poles, luminaires, bases, conduit, wiring, power source, and items to be removed or reinstated.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 107,
+     "quote": "Site lighting;",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "Structural fill: (light standard footprints",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "STM-209 outlet invert is higher than its inlet at the tunnel crossing",
+   "detail": "STM-209 shows 93.995 in and 94.570 out, and STM-210 shows 94.805 in and 94.025 out. This creates a sag in the 675 mm storm sewer where the profile shows a tunnel.",
+   "question": "Are the inverts at STM-209 and STM-210 correct? If this is an intentional inverted siphon under the tunnel, please provide its manhole and pipe details; otherwise issue corrected inverts.",
+   "kind": "conflict",
+   "trade": "site services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "INV. 93.995 (NE)",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "INV. 94.570 (SW) OUT",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "INV. 94.025 (SW) OUT",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Drop structure type at SAN-23 and SAN-21A contradicts note 11.23",
+   "detail": "The drops are about 1.56 m at SAN-23 and 1.72 m at SAN-21A. The profiles call for OPSD 1003.010 (tee), while note 11.23 requires the OPSD 1003.020 wye above 1200 mm.",
+   "question": "Should SAN-23 and SAN-21A have drop structures to OPSD 1003.010 or OPSD 1003.020?",
+   "kind": "conflict",
+   "trade": "site services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "DROP MH AS PER OPSD 1003.010",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "A drop structure wye is to be used as per OPSD 1003.020 when the drop exceeds",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "STM-215A outlet invert is higher than both inlets",
+   "detail": "STM-215A shows inlets at 102.500 and 102.400 and an outlet at 102.688, so it cannot drain by gravity as drawn.",
+   "question": "Please confirm the inverts, flow direction and downstream connection at STM-215A.",
+   "kind": "conflict",
+   "trade": "site services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "INV. 102.500 (NE)",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "INV. 102.400 (SE)",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "INV. 102.688 (NW) OUT",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Jack-and-bore casing under jet fuel lines is not specified",
+   "detail": "The profile requires a bored casing extending 3.5 m each side of the fuel line. No casing diameter, material, wall thickness, spacers, grouting, pit limits or fuel line owner requirements are given.",
+   "question": "Please specify the casing pipe size, material and wall thickness for the storm and sanitary crossings, the annular fill, and any fuel line protection, shutdown or monitoring requirements.",
+   "kind": "missing",
+   "trade": "trenchless",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "JACK AND BORE CASING PIPE",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "AT LEAST 3.5m ON BOTH SIDE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Trenchless method required at tunnel crossings is unclear",
+   "detail": "Note 12.1 requires directional drilling below tunnels. The profiles show jack and bore at the jet fuel line, which the plan places inside a tunnel, and show no trenchless method at other tunnel crossings.",
+   "question": "List each tunnel crossing and state whether it is to be open cut, jack and bored or directionally drilled, with the lengths. Does note 12.1 apply to the 675 mm storm sewer?",
+   "kind": "conflict",
+   "trade": "trenchless",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "Where proposed pipes cross below exist. tunnels and/or watermain (diam.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "JACK AND BORE CASING PIPE",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "INSIDE TUNNEL",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Watermain relocation at Marion crossing has no design or extent",
+   "detail": "The profile calls for a temporary watermain, shutdown and relocation \"as required\". No relocated alignment, length, depth, material, fittings or temporary supply extent is shown.",
+   "question": "Is the watermain relocation at about 70+150 included in the lump sum? If so, please issue its design, materials, testing requirements, and the buildings and fire services needing temporary supply.",
+   "kind": "missing",
+   "trade": "watermain",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "INSTALL TEMP. WATERMAIN, SHUT",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "RELOCATE WATERMAIN AT",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Septic tanks connected to buildings are labelled for full removal",
+   "detail": "Note 3.11 requires partial removal where a tank is connected to a building. The plans call for full removal, including at tanks by M16 and M17 where new building connections run through the tank.",
+   "question": "For each septic or holding tank shown, please state whether it is to be fully or partially removed and whether it is still in service.",
+   "kind": "conflict",
+   "trade": "site services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "For those existing tanks connected to a building, the tanks must be decommissioned and",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "FULLY REMOVE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Septic tank list does not match the tanks shown on the plans",
+   "detail": "Appendix C lists three tanks at M-10 and one at M-19 and none at M-8, and does not list M-9. The plans do not identify all these tanks and show tanks near M9 and M8. Note 3.11 also points to Appendix D instead of Appendix C.",
+   "question": "Please provide a plan identifying every tank to be removed, with building, size, depth, contents and treatment, including who pumps out and disposes of the contents.",
+   "kind": "conflict",
+   "trade": "site services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 363,
+     "quote": "M-10 3",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 96,
+     "quote": "SEPTIC TANK",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "Refer to Appendix D of the",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Extent of work inside buildings for new connections is not defined",
+   "detail": "The plans and note 3.13 require connections to building plumbing, but no mechanical drawings show the termination point, inside plumbing, wall penetrations or existing inverts.",
+   "question": "Where does the Contractor's work end at each building connection? If interior plumbing, core drilling, waterproofing or pumps are included, please issue drawings showing them.",
+   "kind": "unclear",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "connect the new sewer connection to the building plumbing system.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "CONNECT TO BUILDING",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Appendix 3 lists no divisions for subcontractor and supplier names",
+   "detail": "Failure to list subcontractors disqualifies the bid, but the table has only blank rows numbered 1 to 4 and no divisions or parts of the work.",
+   "question": "Which divisions or parts of the Work must have a named subcontractor or supplier in Appendix 3?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 76,
+     "quote": "for any division of the Work as listed in the table",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "Failure to do so will result in the disqualification of its bid.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Wrap-up liability limits are TBD and builder's risk terms are absent",
+   "detail": "The certificate gives no wrap-up limits. It mentions Builder's Risk but sets no amount or coverage terms, so premiums cannot be priced.",
+   "question": "Are Wrap-Up Liability and Builder's Risk required from the Contractor? If so, please give the limits, insured values, deductibles and coverage terms.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 383,
+     "quote": "(a) $ (TBD) Each Occurrence Limit; and",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 383,
+     "quote": "Each of Wrap-Up General Liability and Builder’s Risks shall cover",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Disturbed subgrade remediation locations are not shown on the drawings",
+   "detail": "Note 14.1 requires blast rock and granular remediation at locations \"specified in the drawings\", but no sheet identifies any location, length or depth.",
+   "question": "Please identify the locations, lengths and depth of subgrade remediation to carry in the price, or add a unit price item.",
+   "kind": "missing",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "at various locations specified in the drawings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Sampling manholes SAN-22A and SAN-23A are scheduled but not drawn",
+   "detail": "The manhole table lists three 900 mm sampling manholes. SAN-21B appears on the plan, but SAN-22A and SAN-23A are not located on the building connections.",
+   "question": "Please show the locations of SAN-22A and SAN-23A, or confirm that they are to be deleted.",
+   "kind": "missing",
+   "trade": "site services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "SAN-22A*",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "SAN-23A*",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Trees to be removed, transplanted or replaced are not identified",
+   "detail": "Note 1.22 requires transplanting smaller trees and 2:1 replacement of larger ones, but no drawing marks which trees are affected or where they go. Note 3.8 refers to removals shown on the drawings.",
+   "question": "Please identify the trees to be removed or transplanted, the number and species of new trees, and their planting locations.",
+   "kind": "missing",
+   "trade": "landscaping",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "than 300 mm that must be removed must be transplanted.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "New trees will be planted at a location indicated by the NRC Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Timing and limits of work by others near M17 are unknown",
+   "detail": "The roof drain must be connected after others reroute it inside the building, and items in the paved area are marked for removal by others. No timing or interface is given.",
+   "question": "When will the roof drain rerouting and the removals by others be completed, and who makes the final connection and penetration at the wall?",
+   "kind": "unclear",
+   "trade": "site services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "DRAIN (REROUTED INSIDE BUILDING",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 97,
+     "quote": "TO BE REMOVED BY",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Sidewalk details SC4 and SC20 and sidewalk limits are not provided",
+   "detail": "Notes require 2.4 m concrete and asphalt sidewalks to City details that are not on C408-1. The grading plan does not identify where either type applies or its extent.",
+   "question": "Please include Details SC4 and SC20 and show the location, type and width of each sidewalk to be built or reinstated.",
+   "kind": "missing",
+   "trade": "concrete and paving",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "Concrete sidewalk to be constructed as per City of Ottawa Detail",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "Asphalt sidewalk to be constructed as per City of Ottawa Detail SC20.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Excess soil study area extends beyond the Phase 4 drawing limits",
+   "detail": "The Appendix D figures include Whitby Lane up to near Legget Avenue in the Phase 4 project area. The civil drawings show work only on Kuhring Avenue and Marion Street.",
+   "question": "Is any Whitby Lane work part of this contract? If not, please restate the excess soil volumes and categories for the drawn Phase 4 limits only.",
+   "kind": "conflict",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 375,
+     "quote": "",
+     "state": "seen"
+    },
+    {
+     "file": 1,
+     "page": 91,
+     "quote": "WORK AREAS (PHASE 4)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 366,
+     "quote": "with an area of approximately 11,678 m2",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Match line refers to sheet C407-6, which is not included",
+   "detail": "C407-2 directs the reader to C407-6 beyond 70+300, listed as not included, while an insert shows Phase 4 storm work beyond 70+300.",
+   "question": "Please confirm that all Phase 4 work beyond 70+300 is shown in the C407-2 insert, or issue the missing information.",
+   "kind": "missing",
+   "trade": "site services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "5097-C407-6",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "INSERT – PLAN VIEW BEYOND 70+300",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 91,
+     "quote": "(NOT INCLUDED)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Discharge limit and treatment for contaminated groundwater are unsettled",
+   "detail": "Groundwater at BH16-105E exceeds the 500 ug/L PHC limit, and whether that limit applies is left to the City. This determines whether hydrocarbon treatment must be priced.",
+   "question": "Has the City confirmed the PHC discharge limit? If not, what treatment should bidders allow for, and will treatment or off-site disposal be paid as an extra?",
+   "kind": "unclear",
+   "trade": "dewatering",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "The applicability of this limit for this project",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 202,
+     "quote": "The PHC concentration at borehole location BH16-105E exceeds",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Scope for converting existing combined sewer to storm is not given",
+   "detail": "An existing combined sewer along M19 is to become a storm sewer. No cleaning, inspection, repair or lining requirements are stated for it or its manholes.",
+   "question": "What work is required on the retained combined sewer and manholes beyond changing covers, and how will any repairs be paid?",
+   "kind": "unclear",
+   "trade": "site services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "COMBINE SEWER TO BE",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "TRANSITIONNED INTO",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Minimum number of parking spaces to maintain is blank",
+   "detail": "The staging requirements call for a minimum number of parking spaces during business hours but give no number or location.",
+   "question": "How many parking spaces must remain available during each zone of work, and where?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 108,
+     "quote": "Maintain a minimum parking spots during all phases of construction during",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 1,
+   "title": "Bollard sign Detail 402 is not located or quantified on any plan",
+   "detail": "C408-1 details a concrete-filled bollard sign \"according to site plan\", but no plan shows a location, quantity or sign type.",
+   "question": "Are any Detail 402 bollard signs required? If so, please give their quantity, locations and sign types.",
+   "kind": "missing",
+   "trade": "site works",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 100,
+     "quote": "BOLLARD SIGN",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 100,
+     "quote": "SIGN ACCORDING TO",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "No technical or payment specifications for the construction work",
+   "detail": "The table of contents has general sections and 02 42 00 only, with nothing for earthworks, sewers, watermain, concrete or paving. The price form says unit items are described in a referenced specification section, but it refers to a soil memorandum with no measurement or payment rules.",
+   "question": "Please issue the technical specification sections and a measurement and payment section, or confirm that the drawing notes and OPSS alone govern, and define how the soil unit items are measured and what they include.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 102,
+     "quote": "Section 02 42 00 Removal and Salvage of Construction Materials",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 72,
+     "quote": "Work included in each item is as described in the referenced specification section.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Required temporary road widths do not fit the streets being excavated",
+   "detail": "Section 01 55 26 requires 7 m two-way and 5 m one-way temporary roadways through the work. The grading plan shows streets about 6.5 to 7 m wide with sewer trenches in them.",
+   "question": "May Kuhring Avenue and Marion Street be fully closed by zone? If not, where are the temporary roadways or detours to be built?",
+   "kind": "conflict",
+   "trade": "traffic control",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 143,
+     "quote": "Provide 7 m wide minimum temporary roadway for traffic in two-way sections",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 97,
+     "quote": "6.5m",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Catch basin lead slope is 2% in notes but 1% on plans",
+   "detail": "Note 11.22 sets a 2.0% minimum unless otherwise noted, while the lead labels read 1.00% (MIN). The catch basin inverts and crossings depend on which is used.",
+   "question": "Are catch basin leads to be laid at the 1.0% shown on the plans or at 2.0% minimum per note 11.22?",
+   "kind": "conflict",
+   "trade": "site services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "All catch basin leads to be 200 mm diameter, PVC SDR-35 with a minimum slope of",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "2.7m @1.00%(MIN)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Three-month paving deferral conflicts with the zone phasing limits",
+   "detail": "Note 9.10 allows or requires surface paving to be deferred three months where wet material is reused. The phasing plan requires Zone A, including paving, to be finished within 120 days and before Zone B starts.",
+   "question": "If surface course is deferred, may Zone B start before it is placed, and is the deferral period excluded from the 120 days? Are the 120 days calendar or working days?",
+   "kind": "conflict",
+   "trade": "paving",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "defer final paving of surface course for 3 months to allow the trench backfill",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 93,
+     "quote": "ALL WORK WITHIN ZONE A SHALL BE COMPLETED IN ITS ENTIRETY BEFORE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Unclear whether excavated soil with exceedances may be reused as backfill",
+   "detail": "Note 9.6 requires frost-zone backfill to match the trench walls. Appendix D limits on-site reuse to certain areas because of exceedances, so imported fill may be needed.",
+   "question": "Which excavated soils may be reused as trench backfill, and in which areas? Where reuse is not allowed, what imported material is required and how is it paid?",
+   "kind": "unclear",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "The backfill materials within this zone must match the materials exposed on the trench walls.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 371,
+     "quote": "the potential for on-site reuse of excavated soil is",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Extent of temporary water supply near existing watermains is open-ended",
+   "detail": "Note 10.1 requires depressurizing and temporary potable and fire supply wherever work is near a watermain or when requested. Watermains run beside much of the trench work.",
+   "question": "Which watermain sections must be shut down and temporarily supplied in each zone, and which buildings, hydrants and fire services are affected?",
+   "kind": "unclear",
+   "trade": "watermain",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "Where work is proposed near an existing watermain and/or when requested by",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "the existing watermain must be depressurized and",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "No flow data or bypass requirements for keeping live sewers in service",
+   "detail": "Building service must be maintained at all times while the combined sewers are removed and replaced. No flows, bypass pumping arrangement or allowable outage is given.",
+   "question": "What existing flows, including laboratory and process discharges, must be bypassed, and are short planned outages permitted for building connections?",
+   "kind": "missing",
+   "trade": "site services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "Working on live active sewer and connections: service to buildings must be maintained at all",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Unclear which old combined sewers are removed and which are abandoned",
+   "detail": "The scope lists combined sewer removal and note 3.7 describes filling and capping abandoned pipes. The plans show removal symbols on some lengths and plugs elsewhere, leaving other lengths unidentified.",
+   "question": "Please identify, by length and diameter, the existing sewers and manholes to be removed, filled and abandoned, or left in service.",
+   "kind": "unclear",
+   "trade": "site services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "Sewer / watermain pipes to be abandoned must be cut, filled with unshrinkable backfill",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 107,
+     "quote": "Combine sewer removal;",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "REMOVE EXIST.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Asbestos assumption applies even to pipes identified as PVC",
+   "detail": "Note 3.5 says to assume all pipes of 300 mm or less contain asbestos. The survey identifies several of these as PVC, which changes removal and disposal cost considerably.",
+   "question": "Must pipes identified as PVC or cast iron be handled as asbestos waste? Is there a designated substances survey that can be issued?",
+   "kind": "unclear",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "The Contractor is to assume that all existing pipes having a 300mm diameter, or less,",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 96,
+     "quote": "200mmø COMB – PVC",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Pipe insulation locations are not shown on plans or profiles",
+   "detail": "Notes require insulation where storm cover is under 1.5 m or sanitary cover under 1.8 m. Some shallow runs, such as the CB-38A and CB-41 leads, appear to fall below this, but no insulation is marked.",
+   "question": "Please identify the runs and lengths requiring insulation under Details 314A and 314F, and any manholes needing the Detail 306 insulated cover.",
+   "kind": "unclear",
+   "trade": "site services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "When a minimum cover of 1.5 meters is not reached on storm sewers, frost protection",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "CB-38A",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Specifications differ on when service interruptions may be done",
+   "detail": "Section 01 14 00 requires interruptions after occupants' normal hours, preferably weekends. Section 01 11 00 says times directed by governing authorities.",
+   "question": "Must all service shutdowns and tie-ins be priced as evening or weekend work? If only some, which services?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 112,
+     "quote": "interruptions after normal working hours of occupants, preferably on weekends.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 108,
+     "quote": "times as directed by governing authorities with minimum disturbance to tenant",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Status and protection of buried oil line crossing the work",
+   "detail": "The survey shows a buried oil line across the parking area where new storm sewer and paving are planned. No note says whether it is live, how deep it is or how to cross it.",
+   "question": "Is the buried oil line active or abandoned? Give its depth, the protection or clearance required, and whether any part is to be removed with its contents.",
+   "kind": "missing",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 96,
+     "quote": "BURIED OIL LINE",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "BURIED OIL LINE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Governing vibration limits near tunnels, watermains and laboratories are unclear",
+   "detail": "Note 5.2 allows 5 to 50 mm/s by frequency and says stricter limits may apply. Note 13.1 sets alarms at 5 and 15 mm/s without saying whether work must stop, and no laboratory equipment limits are given.",
+   "question": "What vibration level requires hoe ramming to stop, and are there stricter limits or restricted hours for particular buildings or equipment?",
+   "kind": "unclear",
+   "trade": "rock excavation",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "damage to freshly placed (uncured) concrete or vibration sensitive equipment or utilities.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "1st trigger level set at 5mm/s to trigger a flashing light;",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "STM-210 benching conflicts with the storm manhole sump requirement",
+   "detail": "The profile calls for dead-end benching at STM-210, while note 11.15 requires all storm manholes to have 300 mm sumps.",
+   "question": "Is STM-210 to have dead-end benching or a 300 mm sump?",
+   "kind": "conflict",
+   "trade": "site services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "WITH DEAD END BENCHING",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "Storm maintenance holes and maintenance hole/catch basins shall be equipped with",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Items to be salvaged for NRC are not identified",
+   "detail": "Section 02 42 00 covers salvage, storage and turnover of identified items, but none are identified. Note 3.9 gives demolition material to the Contractor unless specified otherwise.",
+   "question": "Are any frames, covers, grates, hydrants, valves, signs or other items to be salvaged? If so, list them and the delivery location.",
+   "kind": "missing",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 177,
+     "quote": "for careful removal and salvage, and reconditioning",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "All materials, products and others coming from the demolition belong to the Contractor, unless",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Referenced sediment and erosion control drawings are not included",
+   "detail": "Section 01 52 00 requires controls according to sediment and erosion control drawings, but the drawing list has none.",
+   "question": "Please issue the sediment and erosion control drawings, or confirm that section 2.0 of the drawing notes is the whole requirement.",
+   "kind": "missing",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 142,
+     "quote": "erosion control drawings.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 104,
+     "quote": "List of Civil Drawings:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "No staging or stockpile area is designated",
+   "detail": "The notes require stockpiling soil and granulars on site, and section 01 11 00 makes the Contractor obtain and pay for additional areas. No drawing shows what area NRC provides.",
+   "question": "Please show the areas available for trailers, laydown and stockpiles, and state whether NRC charges for any of them.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 108,
+     "quote": "Obtain and pay for use of additional storage or work areas needed for operations under",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "The location of stockpiles on site must be to the satisfaction of the",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Subexcavation spread differs between drawing note and geotechnical report",
+   "detail": "Note 9.2 requires a 2 horizontal to 1 vertical spread of granular below the pipe. The geotechnical report recommends 1 horizontal to 2 vertical, a much smaller volume.",
+   "question": "Which spread applies to subexcavation below pipes, 2H:1V or 1H:2V?",
+   "kind": "conflict",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "must be sized to allow a 2 horizontal to 1 vertical spread of granular material down and",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 203,
+     "quote": "excavations should be sized to allow a 1 horizontal to 2 vertical spread of granular material",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Bedding compaction is 95% in one note and 98% in another",
+   "detail": "Notes 8.5 and 9.3 require 95% SPMDD for bedding. Note 14.1 requires 98% for Granular A bedding over blast rock.",
+   "question": "Please confirm that 98% applies only to remediated disturbed subgrade and 95% to all other bedding.",
+   "kind": "conflict",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "The subbedding, bedding and cover materials must be compacted in maximum 200",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "Granular A bedding material, compacted to 98% of SPMDD (min). In lifts of",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "Granular B type is not specified for light duty pavement",
+   "detail": "Detail 202 calls for Granular B Type II, but Detail 203 shows only Granular B at 300 mm.",
+   "question": "Is the Granular B in Detail 203 to be Type I or Type II?",
+   "kind": "unclear",
+   "trade": "paving",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 100,
+     "quote": "OPSS GRANULAR 'B'",
+     "state": "other page"
+    },
+    {
+     "file": 1,
+     "page": 100,
+     "quote": "THICKNESS 300mm",
+     "state": "in pieces"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 2,
+   "title": "Project sign has no design or size",
+   "detail": "Section 01 52 00 requires a project sign, but no size, construction, artwork or content is given.",
+   "question": "Please provide the project sign size, construction, artwork and quantity.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 141,
+     "quote": "Provide and erect project sign, within three weeks of signing Contract",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 2,
+   "title": "Bidder eligibility differs between SI12 and Appendix 6",
+   "detail": "SI12 makes contractors of a non-trading partner eligible. Appendix 6 limits the solicitation to Canadian and applicable trading partner contractors, which also affects who may be listed or partnered with.",
+   "question": "Are contractors of a non-trading partner eligible to bid? Does the limit also apply to subcontractors and suppliers?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "Partner and Contractors of a Non-Trading Partner",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 89,
+     "quote": "This solicitation of offers is only open to Canadian Contractors and to Contractors of an Applicable Trading Partner",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 2,
+   "title": "Fences and gates to be replaced are not shown",
+   "detail": "Notes require chain-link fences and swing gates to match existing, but the plans do not identify any to be removed, reinstated or added.",
+   "question": "Please give the locations, lengths and gate sizes of any fencing to be removed, reinstated or newly installed.",
+   "kind": "missing",
+   "trade": "fencing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "All chain-link fences and swing gates to match existing",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 2,
+   "title": "Operating manuals are English in one clause, bilingual and bound in another",
+   "detail": "Article 1.2 of section 01 78 00 requires electronic manuals in English. Article 1.5 requires bilingual manuals bound in hard cover binders.",
+   "question": "Are the manuals to be English or bilingual, and are bound paper copies required?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 170,
+     "quote": "electronic draft copies of operating and maintenance manuals in English.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 172,
+     "quote": "Provide electronic, bilingual maintenance manuals upon completion of the work",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 3,
+   "title": "Number of building connections needing storm or sanitary tracing is unknown",
+   "detail": "The plans leave the Contractor to find out whether existing connections are storm or sanitary and connect them accordingly. No list of connections or tracing records is given, and unexpected ones would add pipe and excavation.",
+   "question": "Please provide building drainage records and list the connections to be traced. How will connections not shown, or found to carry both flows, be paid?",
+   "kind": "unclear",
+   "trade": "site services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "THE CONTRACTOR MUST DETERMINE ON SITE IF EXIST.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Existing connection sizes are left to be confirmed on site",
+   "detail": "Several connections have no confirmed size, including a 300 mm storm and a 250 mm sanitary noted for site verification. Pipe, fittings and manhole openings depend on these sizes.",
+   "question": "What sizes and materials should bidders carry for connections marked to be confirmed, and how will differences be adjusted?",
+   "kind": "missing",
+   "trade": "site services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "INV. AND SIZE TO BE CONFIRMED ON SITE",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "INV., SIZE AND EXACT LOCATION",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "STM-211B inlet invert and STM-215B top elevation are not set",
+   "detail": "The manhole table gives TBD for one STM-211B invert and leaves the STM-215B top to be confirmed on site. Manhole depths cannot be finalized.",
+   "question": "Please give the STM-211B inlet invert and STM-215B top elevation, or the depths to carry.",
+   "kind": "missing",
+   "trade": "site services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "TBD",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "CONFIRMED ON SITE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Trench drains CB-38A and CB-41 lack length, width and detail",
+   "detail": "A product series is named and inverts are given, but there is no length, channel width, grate type, load class, sump arrangement or installation detail.",
+   "question": "Please give the length, width, grate, load class and outlet arrangement for CB-38A and CB-41, with an installation detail.",
+   "kind": "missing",
+   "trade": "site services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "TRENCH DRAIN",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "are to be Z886-HDG by ZURN or",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Temporary sanitary connection between zones has no design",
+   "detail": "A temporary 200 mm sanitary connection to the combined sewer is noted, without inverts, material, manhole requirements or removal and restoration details.",
+   "question": "Please give the inverts, length, material and structures for the temporary connection, and say when it is removed or abandoned.",
+   "kind": "missing",
+   "trade": "site services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "TEMPORARY Ø200mm SANITARY",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Testing of existing private sewers before connection is unclear",
+   "detail": "Note 8.1 asks for CCTV, leakage and deformation test results on private sewers before connection. It is not clear whether this means new pipe only or existing building drains, or who repairs failures.",
+   "question": "Which private sewers must be tested, including any existing building drains, to what length, and who pays for repairs to those that fail?",
+   "kind": "unclear",
+   "trade": "inspection and testing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "results must include C.C.T.V. inspection of sewers, infiltration/exfiltration tests for",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Bedrock level and rock quantity are not shown",
+   "detail": "Rock excavation is anticipated, but the profiles have no bedrock line and there is no rock unit price. Each bidder would have to interpolate from the 2016 boreholes.",
+   "question": "Please provide the bedrock profile or a rock quantity to carry, or add a unit price item for rock excavation.",
+   "kind": "missing",
+   "trade": "rock excavation",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "Bedrock excavation is anticipated along the proposed service trenches",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "BH 15-12B",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "No survey control points or benchmarks are provided",
+   "detail": "Section 01 71 00 says reference points are indicated on a land survey, and the drawings require official benchmarks. No control points, benchmarks or manhole coordinates are on the drawings, although the design is invert sensitive.",
+   "question": "Please provide the control points, benchmarks and structure coordinates, or the CAD survey file.",
+   "kind": "missing",
+   "trade": "surveying",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 156,
+     "quote": "Existing base horizontal and vertical reference points are indicated on land",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 96,
+     "quote": "BE COMPLETED USING THE OFFICIAL BENCHMARKS OF AN",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "High voltage, cable and duct crossings lack depth and handling requirements",
+   "detail": "The plans show high voltage lines and a 15 kV cable across the work. The Contractor must support, remove or reinstate utilities, but depths, duct bank sizes and outage availability are not given.",
+   "question": "Which electrical and communication services must be supported, relocated or de-energized, what are their depths and sizes, and who performs work on the cables?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "The Contractor is responsible for the removal and reinstatement and/or temporary",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 96,
+     "quote": "15KV CABLE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Gas line crossings have no stated owner or protection requirements",
+   "detail": "A buried gas line runs across and along the work area. The package does not say whether it belongs to NRC or a utility, or who supports or relocates it.",
+   "question": "Who owns the gas line, what are its depth and clearance requirements, and who performs and pays for any support, shutdown or relocation?",
+   "kind": "unclear",
+   "trade": "gas",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 92,
+     "quote": "GAS LINE (APPROX. LOC.)",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 127,
+     "quote": "Working near live gas lines.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Existing structures to be adjusted are not identified or counted",
+   "detail": "Note 7.5 requires adjusting valves, hydrants, manholes and catch basins to new grades where required, without marking which ones.",
+   "question": "Please list or mark the existing structures to be adjusted or rebuilt, including those in non-NRC ownership.",
+   "kind": "missing",
+   "trade": "site services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "Where required, the Contractor must adjust existing structures (valves, hydrants,",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Heavy and light duty pavement limits are not shown",
+   "detail": "Two pavement structures are specified for roads and parking, but the grading plan uses one shading for all new asphalt.",
+   "question": "Please mark the limits of Detail 202 and Detail 203 pavement, including the parking areas off Kuhring Avenue and Marion Street.",
+   "kind": "missing",
+   "trade": "paving",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "Asphalt pavement to be constructed per Detail 202 (Heavy Duty for roads) and",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 97,
+     "quote": "NEW ASPHALT TO PROPOSED GRADE",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "Frost tapers and extra subexcavation have no quantity or locations",
+   "detail": "Frost heave treatment may be required where existing trenches have heaved, to be assessed during construction. There is nothing to price it against.",
+   "question": "Are frost tapers and related subexcavation to be in the lump sum? If so, give locations and quantities; otherwise say how they are paid.",
+   "kind": "unclear",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "granular frost tapers (sloped at 5 horizontal to 1 vertical) and/or subexcavation of",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "Accessible stall markings, signs and ramps are not detailed",
+   "detail": "The parking layout shows accessible symbols and hatched areas, but no sign, curb ramp, tactile indicator, paint colour or dimension details. Note 3 only says to match existing markings.",
+   "question": "Please provide the marking plan, accessible parking signs and any curb ramp or tactile indicator details.",
+   "kind": "missing",
+   "trade": "pavement marking",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "",
+     "state": "seen"
+    },
+    {
+     "file": 1,
+     "page": 97,
+     "quote": "CONTRACTOR MUST REINSTATE PAVEMENT MARKINGS PER",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 3,
+   "title": "Paved stone reinstatement has no product or detail",
+   "detail": "Paved stone areas beside M19 lie where connections and grading are planned, with no paver type, base or extent.",
+   "question": "Are the paved stone areas to be lifted and relaid with the existing units or replaced? Give the area, product and base.",
+   "kind": "missing",
+   "trade": "unit paving",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 97,
+     "quote": "PAVED STONE",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 3,
+   "title": "Landscape reinstatement areas are not delineated",
+   "detail": "Notes require topsoil and sod on disturbed landscape areas, including new side slopes at the parking lot, but no plan shows limits or areas.",
+   "question": "Please show the areas to receive topsoil and sod, including the 3:1 slopes, and state any maintenance period.",
+   "kind": "missing",
+   "trade": "landscaping",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "Landscape areas to be reinstated with 150 mm of topsoil and sod in accordance",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 97,
+     "quote": "MATCH EXISTING AT",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 3,
+   "title": "Number and spacing of vibration sensors are not given",
+   "detail": "Geophones with lights and horns are required on watermains and tunnels at regular intervals, with no spacing or count.",
+   "question": "What spacing or number of monitoring stations should be priced, and how will access inside tunnels and onto watermains be provided?",
+   "kind": "missing",
+   "trade": "vibration monitoring",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "Geophone sensors must be placed directly on top of",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 3,
+   "title": "Buildings needing pre-construction condition surveys are not listed",
+   "detail": "Surveys are required of nearby structures and buried services, without a distance limit or list. Interior access to secure buildings could affect cost considerably.",
+   "question": "Which buildings, tunnels and services need condition surveys, and are interior surveys required?",
+   "kind": "unclear",
+   "trade": "vibration monitoring",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "The Contractor must perform pre-construction condition surveys of nearby structures",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 3,
+   "title": "Responsibility for compaction and material testing is not clearly assigned",
+   "detail": "The drawing notes give inspection and approvals to the Departmental Representative's geotechnical engineer. Section 01 45 00 refers to testing by agencies the Contractor retains, without listing tests or frequencies.",
+   "question": "Which geotechnical, concrete and asphalt tests does the Contractor pay for, at what frequency, and which does NRC provide?",
+   "kind": "unclear",
+   "trade": "inspection and testing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "Earth removal shall be inspected by the Departmental Representative",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 135,
+     "quote": "performed by Contractor-retained inspection and testing agencies",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 3,
+   "title": "Loading docks and accesses to keep open are not identified",
+   "detail": "Daytime access to loading docks and garbage enclosures must be kept while trenches run along building frontages. Their locations and any trench bridging loads are not given.",
+   "question": "Please identify the docks, garbage enclosures and entrances to be kept open, and the vehicle loads any temporary trench crossing must carry.",
+   "kind": "missing",
+   "trade": "traffic control",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "Contractor must maintain a day time access to loading docks and garbage enclosures.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 4,
+   "title": "Which bid documents go in the technical and financial attachments?",
+   "detail": "Financial information in the technical proposal disqualifies the bidder, but the package lists many forms without assigning them to an attachment. Bid security and subcontractor listing placement matter most.",
+   "question": "Please list which forms and appendices go in the Technical attachment and which in the Financial attachment, including the BA form, Appendices 2, 3, 5 and 6, and the bid bond.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "in one section/attachment and the proposed price",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 78,
+     "quote": "All financial information must be fully contained in the Financial Proposal, and only in",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 4,
+   "title": "Mandatory criteria are described as both pass/fail and scored",
+   "detail": "SI06 says requirements are pass or fail with award to the lowest price. Appendix 4 says the bid will be evaluated and scored.",
+   "question": "Please confirm that the mandatory criteria are pass/fail only, or publish the scoring method.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "evaluated on a Pass or Fail basis.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 78,
+     "quote": "will be evaluated and scored in accordance with specific evaluation",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 4,
+   "title": "Is the insurance certificate required with the bid?",
+   "detail": "The submission requirements list Annex C, while Annex C says it is not required at closing.",
+   "question": "Must a completed Certificate of Insurance be submitted with the bid?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "Submission Requirement: Annex C - Certificate of Insurance",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 382,
+     "quote": "(Not required at solicitation closing)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 4,
+   "title": "Phase 2 outlet sewers must be in place for Phase 4",
+   "detail": "Phase 4 sewers connect to Phase 2 at the west limit of Kuhring Avenue. The package does not say whether that work is built, accepted and available, or what stubs and inverts exist.",
+   "question": "Is Phase 2 complete? Please provide as-built inverts and stub locations, or the date they will be available and who makes the connection if not.",
+   "kind": "unclear",
+   "trade": "site services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "CONNECT TO",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "PHASE 2",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 4,
+   "title": "Concurrent contracts and constructor responsibility are not identified",
+   "detail": "The Contractor must co-operate with other contractors and take the constructor role. No concurrent projects, their areas or schedules are identified.",
+   "question": "What other work will take place in or beside the Phase 4 zones, and will this Contractor be constructor over it?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 107,
+     "quote": "Co-operate with other Contractors in carrying out their respective works",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 129,
+     "quote": "Contractor will be responsible and assume the role Constructor",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 4,
+   "title": "Expected award, start date and winter work are not stated",
+   "detail": "The work must finish within 52 weeks of award, so the season of each zone depends on the award date. The notes contemplate winter construction, which affects heating, backfill and paving prices.",
+   "question": "What are the expected award and site start dates? Is winter construction expected, or may the Contractor suspend over winter with the completion date adjusted?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 70,
+     "quote": "within 52 weeks from the date of notification of acceptance of the",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "During winter construction (freezing temperatures) service trenches must be opened",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Consequences of missing the 120-day zone limits are not stated",
+   "detail": "The phasing plan imposes 120 days per zone, while the conditions provide damages only for late completion of the Work.",
+   "question": "Are the 120-day zone periods contractual milestones, and what damages or remedies apply if one is exceeded?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 93,
+     "quote": "PROSECUTE THE WORK CONTINUOUSLY AND COMPLETE ALL WORK WITHIN ZONE",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 43,
+     "quote": "If the Contractor does not complete the Work by the day fixed for its completion",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Warranty start for the first completed zone is unclear",
+   "detail": "Zone A will be in use before Zone B starts. Warranty runs from Substantial Performance or Completion of the Work, with no partial acceptance by zone mentioned.",
+   "question": "Will Zone A receive partial acceptance with its own 12-month warranty start, or does all warranty start at Substantial Performance of the whole contract?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 36,
+     "quote": "those parts of the Work described in the Certificate of Substantial Performance within",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 168,
+     "quote": "date of Owner's acceptance of",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Which municipal permits and fees apply on this federal campus?",
+   "detail": "Notes require road cut, sewer use and water-taking permits, and GC1.8 requires tendering building permit fees. It is not stated which apply to on-campus work or whether any application has been made.",
+   "question": "Which permits are required, which has NRC already applied for, and is any building permit or road cut fee to be carried?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "including but not limited to Road Cut permit, Sewer Use permit and Permit to",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 25,
+     "quote": "equal to all fees and charges that would be lawfully payable to that municipal authority",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "City of Ottawa watermains in the work area are not identified",
+   "detail": "Vibration monitoring is required on City and NRC watermains, but the drawings do not show which mains are City owned or any City approval conditions.",
+   "question": "Which watermains belong to the City, what City approvals, access arrangements or inspection fees apply, and are any sensors required outside the campus?",
+   "kind": "unclear",
+   "trade": "watermain",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "(both City of Ottawa and NRC",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "Handling of fuel-impacted soil near BH16-105E is not settled",
+   "detail": "The geotechnical report allows on-site remediation or off-site disposal as waste under Regulation 347. The price form has only a generic contaminated soil item based on Table 3.1.",
+   "question": "Is the petroleum-impacted soil near BH16-105E paid under unit item 1 or as hazardous or waste soil, and is on-site treatment permitted?",
+   "kind": "unclear",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 210,
+     "quote": "transported offsite for disposal as waste in accordance",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 72,
+     "quote": "Contaminated soil",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Soil characterization and destination reports are not issued",
+   "detail": "Appendix D only summarizes four reports and says it does not replace them. The Contractor's QP and bidders need borehole logs and laboratory results to price disposal.",
+   "question": "Please issue the Assessment of Past Uses, Sampling and Analysis Plan, Soil Characterization Report and Preliminary ESDAR.",
+   "kind": "missing",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 365,
+     "quote": "(2025c), Soil Characterization Report, Sanitary & Storm",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 366,
+     "quote": "or to replace the need for the",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 4,
+   "title": "Sewer acceptance testing requirements are incomplete",
+   "detail": "Note 11.10 requires CCTV of all sewers and section 01 43 00 requires testing all installations. Leakage, deflection and manhole tests for new mains are not clearly listed.",
+   "question": "Which acceptance tests are required for new mains, laterals and manholes, and are flushing and CCTV repeated before the end of warranty?",
+   "kind": "unclear",
+   "trade": "inspection and testing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "inspected by the Contractor per OPSS.MUNI 409.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 134,
+     "quote": "test all installations in the presence of the Departmental",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 4,
+   "title": "Referenced commissioning section 01 91 13 is not included",
+   "detail": "Section 01 78 00 refers to test and balancing reports under 01 91 13, which is not in the table of contents.",
+   "question": "Is any commissioning required? If so, please issue Section 01 91 13; otherwise delete the reference.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 173,
+     "quote": "Section 01 91 13 - General Commissioning Requirements.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 4,
+   "title": "Does the 90% waste diversion target include soil and asbestos pipe?",
+   "detail": "The target is 90% by weight of all construction and demolition waste. Contaminated soil and pipe assumed to contain asbestos cannot normally be diverted.",
+   "question": "Please confirm that excess soil, contaminated material and asbestos waste are excluded from the 90% calculation.",
+   "kind": "unclear",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 166,
+     "quote": "Divert at least 90% (by weight) of all construction and demolition waste from",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "contain asbestos and that, if removed, these pipes are to be properly disposed off-site",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 4,
+   "title": "Source and cost of construction and temporary water are unclear",
+   "detail": "The Contractor must arrange water with a utility company and pay costs, on a federal campus where hydrant use needs authorization.",
+   "question": "May water be taken from NRC hydrants or buildings, at what locations and charge, including for temporary potable supply?",
+   "kind": "unclear",
+   "trade": "watermain",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 138,
+     "quote": "Provide continuous supply of potable water for construction use.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 114,
+     "quote": "Do not use fire hydrants, standpipes and hose systems for other than fire fighting",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 4,
+   "title": "Use of unscreened or escorted personnel needs confirmation",
+   "detail": "SI11 bars anyone without the required security level from site, while the SRCL provides for possible unscreened personnel. The text available does not show clearly which level and answers are marked.",
+   "question": "Please confirm the organization and personnel screening levels, and whether drivers, suppliers and subcontractor crews may work unscreened under escort, and who provides and pays for escorts.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "security will not be allowed on site.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 380,
+     "quote": "May unscreened personnel be used for portions of the work?",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 4,
+   "title": "30-day bid validity against clearance required before award",
+   "detail": "Bids are held for 30 days, but the bidder must hold a security clearance before award and processing may take longer.",
+   "question": "If the lowest bidder's clearance is not granted within 30 days, will validity be extended or the bid rejected?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 70,
+     "quote": "The bid must not be withdrawn for a period of 30 days",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "Before award of a contract, the Bidder must hold a valid Security Clearance",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 4,
+   "title": "Security registration form covers Canadian firms only",
+   "detail": "Appendix 5 is for Canadian legal entities, although trading partner contractors are eligible. The form says foreign firms must use a different process.",
+   "question": "What must an eligible foreign bidder submit at closing in place of the Appendix 5 form?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 79,
+     "quote": "APPLICATION FOR REGISTRATION (AFR) FOR CANADIAN LEGAL ENTITIES",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 80,
+     "quote": "ALL Foreign based firms must contact the International Industrial",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 4,
+   "title": "Vehicle entry points and security procedures are not defined",
+   "detail": "Contractor vehicles are limited to Blair Road and Montreal Road, with no gate, hours, inspection or haul route given for truck traffic.",
+   "question": "Which gate and haul route must be used, and what hours, screening or load restrictions apply?",
+   "kind": "unclear",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 112,
+     "quote": "Ingress and egress of Contractor vehicles at site is limited to Blair Road and Montreal",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 4,
+   "title": "Specification calls it Stipulated Price; price form includes unit prices",
+   "detail": "Section 00 21 13 describes a Stipulated Price contract, while Appendix 1 combines a lump sum with two unit price items.",
+   "question": "Please confirm that this is a combined lump sum and unit price contract as shown in Appendix 1.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 105,
+     "quote": "Stipulated Price",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 72,
+     "quote": "APPENDIX 1 - COMBINED PRICE FORM",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 5,
+   "title": "Maximum shutdown durations for building services are not stated",
+   "detail": "The package asks for interruptions to be kept to a minimum but gives no allowable duration or number for water, fire, power, gas, steam or communications. This determines temporary services and premium time.",
+   "question": "For each service and building affected, what is the longest permitted shutdown, how many are allowed, and which services may never be interrupted without temporary supply?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 112,
+     "quote": "Keep duration of interruptions minimum.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 5,
+   "title": "Steam pipe and service trenches in the work area are not described",
+   "detail": "A steam pipe and service trenches are shown near the new sewers with approximate locations only. Their size, depth, contents, condition and whether they are live are not given.",
+   "question": "Please give the depth, size, construction and contents of the steam and service trenches, and say what may be opened, supported or shut down.",
+   "kind": "missing",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 96,
+     "quote": "STEAM PIPE",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "STEAM TRENCH",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 5,
+   "title": "No record drawings or condition information for the tunnels",
+   "detail": "The Contractor must protect the tunnels' structural integrity, but they are shown only approximately, with no dimensions, cover, construction or condition.",
+   "question": "Please provide tunnel record drawings and condition reports, state what services they carry, and say whether the Contractor may enter them.",
+   "kind": "missing",
+   "trade": "trenchless",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 98,
+     "quote": "TUNNEL",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "The Contractor is responsible for protecting the structural integrity of the exist. tunnels",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 5,
+   "title": "Who locates NRC's private underground services?",
+   "detail": "The notes make the Contractor locate public utilities and verify all services by excavation. NRC's own campus services would not be located by public utility companies, and no NRC records are offered.",
+   "question": "Will NRC locate its own services or provide record drawings? If not, must the Contractor hire a private locator, and how many test pits should be carried?",
+   "kind": "unclear",
+   "trade": "utility locating",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "The Contractor is responsible for locating existing public utilities",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 96,
+     "quote": "THE UNDERGROUND FEATURES THAT APPEAR ON THE DRAWINGS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 5,
+   "title": "Are any NRC-designated contractors required for particular work?",
+   "detail": "Site rules must be followed, but the package does not say whether work such as high voltage, fire alarm, security, fuel lines or live watermains is reserved to named firms.",
+   "question": "Must any work be done by NRC-designated or specially authorized contractors? If so, name them, the work, and who pays them.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 68,
+     "quote": "standing orders, policies or other rules in force at the site",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 5,
+   "title": "Who operates existing valves is not stated",
+   "detail": "Valves must be handled with care in the Departmental Representative's presence, without saying whether NRC, the City or the Contractor operates them.",
+   "question": "Who operates NRC and City valves and hydrants for shutdowns, what notice and fees apply, and do the existing valves hold tight?",
+   "kind": "unclear",
+   "trade": "watermain",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "Existing valves must be manipulated with care in the presence of Departmental",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 5,
+   "title": "Contractor parking space and charges are not given",
+   "detail": "Parking is allowed where directed, with no location, number of spaces or cost. Remote parking would need shuttles.",
+   "question": "Where may workers and site vehicles park, how many spaces are available, and is there a charge?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 140,
+     "quote": "Parking will be permitted on site where directed by Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 5,
+   "title": "Location of the temporary power source is not shown",
+   "detail": "NRC provides power up to 30 A at 230 V from a source in the contract area, but the source is not located. Long runs or generators affect cost.",
+   "question": "Where is the power connection for each zone, and may it serve the site office and dewatering pumps?",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 137,
+     "quote": "A source of temporary power will be made available in the Contract area.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 5,
+   "title": "Snow removal limits between NRC and the Contractor are undefined",
+   "detail": "The Contractor must remove snow in the construction area, but the area is not bounded for loading docks, detours, completed zones or streets not yet started.",
+   "question": "Please define where and when the Contractor clears snow and applies abrasive, including Zone B before it starts and Zone A after completion.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "The Contractor is responsible for snow removal and spreading of abrasive throughout",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 142,
+     "quote": "Provide snow removal during period of Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "turn": 5,
+   "title": "Who moves NRC sheds, stored items and equipment from work zones?",
+   "detail": "Storage buildings and building-side areas sit beside or within the reinstatement limits. The package does not say what NRC will clear before work starts.",
+   "question": "Which structures, containers, equipment or stored materials are within the work zones, and who moves, stores and returns them?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 97,
+     "quote": "STORAGE BLDG",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "turn": 5,
+   "title": "Status of tanks and reservoirs beside the new sewers is unknown",
+   "detail": "Metal reservoirs are shown close to the new storm sewer and paving near M17. Their contents, foundations, fill access and whether they stay are not stated.",
+   "question": "What do the reservoirs contain, are they in service and staying, and what access, support or clearance must be kept for them?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 96,
+     "quote": "RESERVOIR",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 99,
+     "quote": "RESERVOIR",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "turn": 5,
+   "title": "Air intakes near excavation and paving are not identified",
+   "detail": "Ventilation grates are surveyed along a building beside the work. Dust, exhaust or asphalt fumes entering occupied areas must be prevented, but intakes are not identified.",
+   "question": "Which grates and louvres are air intakes, may NRC shut them during work, and what filtration or protection must the Contractor provide?",
+   "kind": "unclear",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 96,
+     "quote": "VENTILATION GRATE",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 138,
+     "quote": "Prevent accumulations of dust, fumes, mists, vapours, or gases in occupied",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "turn": 5,
+   "title": "Report on the Building M7 fuel oil spill is not provided",
+   "detail": "The geotechnical report refers to a separate report on a fuel oil spill at M7, near the Marion Street work. Its extent and any remaining impact are unknown.",
+   "question": "Please provide the M7 spill report and any remediation records, and say whether impacted soil or water is expected in the Phase 4 trenches.",
+   "kind": "missing",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 185,
+     "quote": "at the request of the NRC due to a fuel oil spill at Building M7.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "turn": 5,
+   "title": "Number of monitoring wells still to be decommissioned is not given",
+   "detail": "Wells encountered must be decommissioned by a licensed contractor. The package dates from installations in 2016 and does not say which still exist in Phase 4.",
+   "question": "How many monitoring wells remain within the Phase 4 limits, at what locations and depths?",
+   "kind": "missing",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 95,
+     "quote": "The monitoring wells (standpipe piezometers) encountered during work must be",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 210,
+     "quote": "All fifteen (15) monitoring wells",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "turn": 5,
+   "title": "Possible contamination inside existing sewers and tanks is not addressed",
+   "detail": "The buildings include laboratories, and designated substances may be encountered. No sampling results are given for sewer sediment or tank contents.",
+   "question": "Have sewer sediments and tank contents been tested for mercury, metals or other hazards? Who tests, cleans and disposes, and how is it paid?",
+   "kind": "unclear",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 113,
+     "quote": "the following designated substances may be encountered",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 363,
+     "quote": "Potential for metals contamination from grinding activities.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "turn": 5,
+   "title": "Foundations of buildings beside the trenches are not described",
+   "detail": "Excavation near existing buildings is identified as a hazard, but footing depths, foundation drains and any need for underpinning or shoring are not given.",
+   "question": "Please provide foundation drawings for buildings and retaining walls beside the trenches, and state whether foundation drains connect to the combined sewer.",
+   "kind": "missing",
+   "trade": "shoring",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 128,
+     "quote": "Excavation near existing buildings.",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

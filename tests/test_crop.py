@@ -17,7 +17,9 @@ def test_a_box_stays_on_the_words_when_the_page_is_turned(turn, tmp_path):
     wide, high = page.get_size()
     left, bottom, right, top = turned(text.get_rect(text.count_rects(0, 8) - 1), turn, wide, high)
     image = page.render(scale=2).to_pil().convert("L")
-    inside = image.crop((int(left * 2), int((high - top) * 2), int(right * 2) + 1, int((high - bottom) * 2) + 1))
+    inside = image.crop(
+        (int(left * 2), int((high - top) * 2), int(right * 2) + 1, int((high - bottom) * 2) + 1)
+    )
     ink = sum(image.histogram()[:128])
     assert ink > 100
     assert sum(inside.histogram()[:128]) == pytest.approx(ink, rel=0.05)

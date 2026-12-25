@@ -1,0 +1,1911 @@
+{
+ "model": "claude-haiku-5-5",
+ "files": [
+  "25-58220 - Light Fixture and Panel Replacement - Tender Drawings - EN.pdf",
+  "25-58220 - Light Fixture and Panel Replacement - Tender Package - EN.pdf",
+  "25-58220_Notice of Proposed Procurement NPP - Publication d_un avis de projet de marche APM.pdf"
+ ],
+ "cost_usd": 0.6667,
+ "seconds": 405,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Quantity changes after on-site check: lump sum or unit price?",
+   "detail": "Price A is a lump sum for all work per drawings, and the Articles' unit price table is N/A. Yet the spec requires the contractor to validate quantities on site and send a corrected inventory. Bidders cannot tell whether quantity differences change the price.",
+   "question": "If the on-site validation finds quantities different from the E05 lighting table or the E03/E04 counts, will the lump sum be adjusted, or is Price A fixed regardless of the corrected quantities?",
+   "kind": "unclear",
+   "trade": "General / all trades",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 30,
+     "quote": "Validate the quantities on-site and send the corrected inventory.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "Lump sum pricing for all work as per specifications and drawings,",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 24,
+     "quote": "approximately $N/A",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Existing fixtures: contractor disposes of them or recovers them for storage?",
+   "detail": "Lighting table note 3 makes the contractor responsible for removal and all recycling or landfill costs. Spec 02 42 00 lists lighting fixtures as items to be recovered and stored on site for future relocation.",
+   "question": "Are the removed existing fixtures to be stored on site for the owner (per 02 42 00), or removed and recycled/disposed of by the contractor at its cost (per lighting table note 3)? If stored, where, and which fixture types?",
+   "kind": "conflict",
+   "trade": "Electrical / waste management",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "THE CONTRACTOR'S SERVICE COVERS THE REMOVAL OF EXISTING LIGHTING FIXTURES AS",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 57,
+     "quote": "Lighting fixtures to be recovered and reinstalled",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "RRR fixture: demolish it or convert it to bypass LED lamps?",
+   "detail": "The lighting table marks RRR as 'EXISTING TO BE DEMOLISHED', but its product note S1 says to convert the fixture to bypass LED lamps and reinstall it.",
+   "question": "Is the 1 RRR luminaire to be demolished and removed, or converted under note S1 (remove ballasts, install bypass LED lamps) and kept in place?",
+   "kind": "conflict",
+   "trade": "Electrical / lighting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "EXISTING TO BE DEMOLISHED",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "CONVERT THE LIGHT FIXTURE TO BYPASS LED LAMPS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "The 50 low-voltage switches are not located or identified",
+   "detail": "The tender prices 50 replacement 24V AC switches. The plans show the switch modification method (details B1, B2, A1) but no switch schedule or locations, so the 50 cannot be verified or priced by location.",
+   "question": "Please provide a schedule or marked plans identifying the 50 low-voltage wall switches to be replaced (room and switch ID), or confirm the count and the scope boundary.",
+   "kind": "missing",
+   "trade": "Electrical / lighting controls",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "Replacement work of (50) low voltage 24V ac switches",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PROPOSED MODIFICATION FOR EACH OF THE WALL SWITCHES TO BE REPLACED",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "PCB ballast count given, but no fixture is identified as PCB",
+   "detail": "The tender prices recycling of 307 PCB lamp ballasts, and spec 26 50 00 mentions disposal of old PCB-filled ballasts. The lighting table has no PCB flag and does not show which fixtures contain PCB ballasts.",
+   "question": "Which fixture types and locations contain the 307 PCB ballasts, and is this count to cover only the fixtures marked for replacement or also the 'replace ballast and tubes' fixtures?",
+   "kind": "missing",
+   "trade": "Electrical / hazardous materials",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "Specific recycling of 307 PCB lamp ballasts.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 89,
+     "quote": "Disposal of old PCB filled ballasts.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Minimum lighting level for areas where fixtures are removed",
+   "detail": "Lighting table note 8 requires the contractor to ensure the lighting level in areas where fixtures are removed meets a minimum required level. No level, standard, or area list is given.",
+   "question": "What minimum illuminance (lux) applies to each area type, and which standard should be used to verify it?",
+   "kind": "missing",
+   "trade": "Electrical / lighting design",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "MEETS THE MINIMUM REQUIRED LEVEL.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Ballast-and-tube fixtures: is the whole fixture replaced?",
+   "detail": "Fixture types NN, OO and PP are marked 'REPLACE BALLAST AND TUBES', but each lists a complete replacement fixture product. The zone legend says ballasts and tubes are replaced and the lighting is retained.",
+   "question": "For NN, OO and PP, do you want only the ballasts and tubes replaced, with the existing fixture body kept, or the whole fixture replaced with the listed product?",
+   "kind": "unclear",
+   "trade": "Electrical / lighting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "REPLACE BALLAST AND TUBES",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "INTERVENTION AREA FOR THE REPLACEMENT OF BALLASTS AND TUBES INCLUDING LIGHTING TO BE RETAINED",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Fixture identifier AA appears twice with different remarks",
+   "detail": "AA is listed as a suspended light, 120/347V, existing to keep (44 units). A second AA row is a 22W/38W 347V ceiling fixture, existing to be replaced (10 units) with AA-LED at 60. The E03 schedule shows AA at 347V.",
+   "question": "Which fixture is AA: the 44 existing-to-keep suspended lights or the 10 replacement ceiling fixtures? Please renumber the duplicate and confirm its voltage.",
+   "kind": "conflict",
+   "trade": "Electrical / lighting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "EXISTING TO KEEP",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "22W/38W",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Zone legend: which lights in the partial zone are replaced?",
+   "detail": "The zone legend has a 'partial intervention area' hatch, but the drawings do not say which fixtures inside it are replaced. Those areas are shown on the ground and level 1 plans.",
+   "question": "In partial intervention areas, which fixtures (by type or location) are replaced, and which are kept?",
+   "kind": "unclear",
+   "trade": "Electrical / lighting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "PARTIAL INTERVENTION AREA FOR THE REPLACEMENT OF LIGHTING LIGHTS",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Relay panel PR-A225 is on the plan but not in the existing relay table",
+   "detail": "The ground floor relay plan labels a panel near A-025 that appears to read PR-A225. The existing relay panel table lists ten panels, and none is PR-A225. (Label read from a low-resolution image.)",
+   "question": "Does panel PR-A225 exist? If so, please add it to the existing relay panel table with its dimensions, relay count, location, and replacement kit. If not, confirm the plan label is to be removed.",
+   "kind": "conflict",
+   "trade": "Electrical / relay panels",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PR-A225",
+     "state": "not found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "TOTAL EXISTING RELAYS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Relay total of 91 does not match the rows of the table",
+   "detail": "The existing relay table lists relay counts per panel that add to 93, but the total row states 91. (Figures read from a low-resolution image; confirm.)",
+   "question": "What is the correct number of existing relays to be replaced: 91 or 93? Please confirm the relay count for each panel in the table.",
+   "kind": "conflict",
+   "trade": "Electrical / relay panels",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "TOTAL EXISTING RELAYS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Fixture FF: 120V in the list, 347V in the table",
+   "detail": "The E03 list model FF is 120V, on gypsum, with one unit. The E05 lighting table has FF at 347V, existing to keep, with one unit.",
+   "question": "What is the voltage of fixture FF (120V or 347V), and does it stay or get replaced?",
+   "kind": "conflict",
+   "trade": "Electrical / lighting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "on gypsum",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "FF",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "CCC product listing ends in 'CHOICE'",
+   "detail": "The CCC replacement product is listed as 'STANPRO #LP-13-3090F-AMH/CHOICE' with 17 units to be replaced. The drawings do not say whether 'CHOICE' means the contractor's selection or a required option.",
+   "question": "Does the CCC fixture product number 'LP-13-3090F-AMH' fully define the replacement, or is a choice of variant to be made, and if so by whom?",
+   "kind": "unclear",
+   "trade": "Electrical / lighting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "AMH/CHOICE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Mock-up cost is bracketed and not decided",
+   "detail": "Section 26 05 00 requires sample fixtures in a mock-up ceiling, but leaves unresolved whether the mock-up cost is in the Contract price and where the mock-up goes.",
+   "question": "Is the cost of the mock-up included in the Contract price, and where should the mock-up ceiling be located (on site or elsewhere)?",
+   "kind": "unclear",
+   "trade": "Electrical / lighting",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 59,
+     "quote": "[Do not] include cost of mock-up in Contract price.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Photometric data required for which luminaires, and which 30 rooms?",
+   "detail": "Spec 26 50 00 requires independent photometric data 'where specified', but nothing specifies it. Section 3.03 says to measure about thirty rooms for submittal purposes without naming them.",
+   "question": "Which luminaires need independent photometric reports, and which thirty rooms must be measured?",
+   "kind": "missing",
+   "trade": "Electrical / lighting",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 88,
+     "quote": "for luminaires where specified",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 89,
+     "quote": "Plan on measuring roughly thirty rooms for submittal purposes.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "No product spec for the relay panel kit and BACnet controller",
+   "detail": "The relay panel table prices the kit on a Cristal Control CCLP series basis. The electrical sections (26 29 03, 26 09 24) are generic and do not define the kit or its BACnet IP controller.",
+   "question": "Which specification section defines the relay panel kit and BACnet IP controller (components, ratings, and enclosure), so that all bidders price the same product?",
+   "kind": "missing",
+   "trade": "Electrical / controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "The price of the relay panel kit quote is calculated using the Cristal Control CCLP-xx-347V-NEMA1 series relay panel kit.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Security screening level not marked on the SRCL",
+   "detail": "The tender requires Reliability Status for all personnel. The Security Requirements Check List has an unmarked screening-level section, so the required level is unclear.",
+   "question": "Please confirm the personnel screening level (Reliability Status only, or also site access or other levels) and complete the SRCL Part B screening field.",
+   "kind": "unclear",
+   "trade": "General / security",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "All personnel that will be involved with the project must be security screened to RELIABILITY",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 134,
+     "quote": "Personnel security screening level required",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Electrical Code edition differs between specification sections",
+   "detail": "Section 26 05 00 cites CSA C22.1 as the 22nd edition (F12), but section 26 05 31 cites the 20th edition (F06).",
+   "question": "Which edition of the Canadian Electrical Code (CSA C22.1) governs the work: the 22nd edition (F12) or the 20th edition (F06)?",
+   "kind": "conflict",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 59,
+     "quote": "CSA C22.1-[F12], Canadian Electrical Code, Part I (22nd Edition)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 77,
+     "quote": "CSA C22.1-[F06], Canadian Electrical Code, Part I, 20th edition.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Conductor size, voltage and jacket left as bracketed options",
+   "detail": "Section 26 05 21 leaves conductor minimum size, insulation voltage and cable type as unresolved bracketed choices.",
+   "question": "Confirm the minimum conductor size ([10] or [12] AWG), insulation voltage ([1000V]), and cable type ([RW90 XLPE] with or without jacket) for the building wiring.",
+   "kind": "unclear",
+   "trade": "Electrical / wiring",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 72,
+     "quote": "Minimum Size: [12] AWG.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 72,
+     "quote": "[RW90 XLPE] [without jacket]",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Relay load contact and control transformer voltage left bracketed",
+   "detail": "Section 26 09 24 gives the relay load contacts and control transformer input as '[120] [347] V' with no selection. These choices change the relay and transformer specified for the 120V and 347V circuits.",
+   "question": "Which voltage applies to the relay load contacts and the control transformer input (120V or 347V), and on which circuits?",
+   "kind": "unclear",
+   "trade": "Electrical / controls",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 83,
+     "quote": "Load contacts: 20 A, [120] [347] V, AC.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 83,
+     "quote": "input [120] [347] V, AC, 60 Hz",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Luminaire support method left bracketed",
+   "detail": "Section 26 50 00 3.03 gives two alternative methods for supporting luminaires in suspended ceilings, neither selected.",
+   "question": "Should luminaires in suspended ceilings be supported independently of the ceiling, or from the ceiling grid per local inspection requirements?",
+   "kind": "unclear",
+   "trade": "Electrical / lighting",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 89,
+     "quote": "[support luminaires independently of ceiling] [support luminaires from ceiling grid in accordance with local inspection requirements]",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Engineer contact in the spec differs from the drawing seal",
+   "detail": "The spec names [name] as consultant contact, while the drawings are signed and titled under [name], ing. Bidders need to know who answers technical questions and who is responsible for the design.",
+   "question": "Please confirm the engineer of record and the person who answers technical questions on the drawings and specification ([name] or [name]).",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 28,
+     "quote": "[name], ing.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "[name], ing.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Spec refers to E07 as 'the FLOOR' not Level 1",
+   "detail": "Section 01 10 00 lists plan E07 as showing PR panels 'on the FLOOR', but the drawing is titled as Level 1 (upper floor). The floor reference is not specific.",
+   "question": "Please confirm that E07 covers Level 1 (the upper floor) and that no other floor's PR panels are included.",
+   "kind": "unclear",
+   "trade": "Electrical / drawings",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 31,
+     "quote": "Plan 6666- E07 showing the location of the PR panels on the FLOOR",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "PLAN VIEW OF LEVEL 1 - LOCATION OF EXISTING PR PANELS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 2,
+   "title": "Which version governs: French or English? Bid instructions and drawings conflict",
+   "detail": "The specification cover and the drawing title blocks say the French version has priority in a discrepancy. Article 2(7) of the Instructions to Bidders says the English version takes precedence. Bidders cannot tell which text governs the scope.",
+   "question": "In a discrepancy between the English and French versions, which version governs: the French (as stated on the specification cover and drawings) or the English (as stated in Article 2(7) of the Instructions to Bidders)?",
+   "kind": "conflict",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 29,
+     "quote": "IN CASE OF DISCREPANCY BETWEEN THE ENGISH VERSION AND THE FRENCH VERSION, THE FRENCH VERSION HAS PRIORITY.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 14,
+     "quote": "the English version will take precedence.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 2,
+   "title": "Quebec sales tax: the tender form gives two opposite instructions",
+   "detail": "The tender form says Quebec Sales Tax is not to be included in the tender amount, and in the next sentence says tenderers should include the Quebec Sales Tax that cannot be refunded. The price basis for the sales tax is therefore unclear.",
+   "question": "Should the tender amount include the Quebec Sales Tax that cannot be recovered through an input tax refund, or should Quebec Sales Tax be excluded entirely?",
+   "kind": "conflict",
+   "trade": "General / pricing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "In the province of Quebec, the Quebec Sales Tax is not to be included in the tender amount",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 4,
+     "quote": "tenderers should include in their tender amount Quebec Sales Tax for which an Input Tax Refund is not available.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "HST stated as applicable, but Quebec does not use HST",
+   "detail": "Article 11 says HST is an applicable tax for this tender and the bidder must not include it. Quebec uses GST and QST, and Article 6 and the tender form treat Quebec sales tax differently. Bidders need to know which taxes are included.",
+   "question": "Please confirm that Article 11 (HST) does not apply to this Quebec project, and state which taxes the bidder must include in the price (GST or QST only).",
+   "kind": "unclear",
+   "trade": "General / pricing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "shall be considered an applicable tax for the purpose of this tender",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Subcontractor list due: 72 hours after bid acceptance or after award?",
+   "detail": "Section 01 10 00 requires the subcontractor list within 72 hours of bid acceptance. The security section requires named subcontractors within 72 hours of contract award. These are different triggers.",
+   "question": "Is the complete subcontractor list due within 72 hours of bid acceptance (01 10 00, section 10.1) or within 72 hours of contract award (security section 6.2)?",
+   "kind": "conflict",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "Within 72 hours of acceptance of the bid, submit a complete list of subcontractors",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "Within 72 hours of contract award, the General Contractor must name all of his sub-contractors",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Completion date placeholder in the Articles; completion limits given elsewhere",
+   "detail": "Article A2.1 leaves the completion date as a placeholder. Section 01 10 00 gives sixteen weeks from acceptance but no later than September 30, 2026. The Articles do not state which governs.",
+   "question": "What is the contract completion date to insert in Article A2.1, and does the sixteen-week period or the September 30, 2026 date govern if they differ?",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 23,
+     "quote": "the [End Date of Contract]",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 31,
+     "quote": "Complete all work of the transfer of loads within sixteen (16) week(s)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Departmental Representative not named; addresses left blank",
+   "detail": "The Articles designate the Departmental Representative but leave the name and the address blank. The General Conditions send notices to that address, and the Contractor's address (A4.1) is also blank.",
+   "question": "Please name the Departmental Representative and provide the address for notices, and the Contractor's address to be used under A4.1.",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "The Council hereby designates of",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Owner's representative titled three different ways in the specification",
+   "detail": "The specification uses 'departmental representative', 'NRC representative', and 'Ministerial Representative' or 'Ministry representative' for the owner's representative. It is not clear whether these are the same person or different people with different authority.",
+   "question": "Are the 'Ministerial Representative' and 'Ministry representative' the same person as the Departmental Representative, and who approves the 72-hour notices and waste plan?",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 36,
+     "quote": "Give 72 hours' written notice to the Ministerial Representative",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 51,
+     "quote": "Provide the Ministry representative with a preliminary analysis",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Designated materials report referenced but not in the package",
+   "detail": "Section 01 10 00 says the additional designated materials are listed in an attached report. No such report is in the package, so the contractor cannot know what hazardous materials are present.",
+   "question": "Please provide the 'attached report' listing the designated materials that may be on site.",
+   "kind": "missing",
+   "trade": "General / hazardous materials",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 32,
+     "quote": "SEE THE ATTACHED REPORT.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Owner-supplied materials not identified",
+   "detail": "Section 01 10 00 refers to materials supplied by the Owner and to items described elsewhere, but the package does not say which materials, if any, are Owner-supplied. The insurance clause also refers to material supplied by Her Majesty.",
+   "question": "Are any materials or fixtures to be supplied by NRC for this project? If so, please list them and their storage location.",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 34,
+     "quote": "Works and materials not included in this contract are described on the drawings and in the specifications.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 35,
+     "quote": "take possession of the materials supplied by the Owner at their place of storage",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Specification sections cross-referenced but not included",
+   "detail": "Section 26 09 24 refers to Sections 01 33 00 (Submittal Procedures) and 01 61 00 (Common Product Requirements), and to 'General Commissioning Requirements'. Sections 00 10 00 and 01 74 00 are also referenced. None are in the package.",
+   "question": "Please provide Sections 00 10 00, 01 33 00, 01 61 00, 01 74 00 and the General Commissioning Requirements referenced in 26 09 24.",
+   "kind": "missing",
+   "trade": "General / electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 82,
+     "quote": "in accordance with Section [01 33 00 – Submittal Procedures]",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 84,
+     "quote": "Refer to[General Commissioning Requirements]",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "'Transfer of loads' scope is not defined",
+   "detail": "Section 01 10 00 requires completion of all work of the transfer of loads within sixteen weeks, but does not say what a transfer of loads involves or who carries it out.",
+   "question": "What does 'transfer of loads' include, and is the transfer work (switching loads between old and new circuits or panels) part of the contractor's scope?",
+   "kind": "unclear",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 31,
+     "quote": "Complete all work of the transfer of loads within sixteen (16) week(s)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Who provides temporary power during relay panel outages?",
+   "detail": "Section 01 10 00 asks the contractor to provide diversions, bridges and alternate power sources to minimize disruption. The relay panel work causes power outages, but the package does not say who pays for or supplies alternate power.",
+   "question": "Will NRC supply temporary power or outage arrangements for relay panel shutdowns, or must the contractor provide alternate power and at what cost?",
+   "kind": "unclear",
+   "trade": "Electrical / temporary power",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 39,
+     "quote": "To minimize disruptions, provide diversions, bridges, alternate power sources, etc., as required",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Aluminum or copper conductors: the splice instructions conflict",
+   "detail": "Section 26 05 20 requires zinc-based joint paste on splices of aluminum cables. Section 26 05 21 specifies copper conductors. The package does not say whether aluminum conductors are used on this project.",
+   "question": "Are any aluminum conductors used on this project? If not, can the aluminum splice instruction in 26 05 20 be disregarded?",
+   "kind": "conflict",
+   "trade": "Electrical / wiring",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 70,
+     "quote": "Apply a layer of zinc-based joint paste to the splices of the aluminum cables",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 72,
+     "quote": "[Copper]] conductors",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Ceiling grid capacity check for fixture support is not assigned",
+   "detail": "Section 26 05 29 says to confirm that the T-channel suspension is strong enough before installing equipment, and section 26 50 00 leaves the support method unselected. The package does not say who checks the ceiling grid capacity for the replacement fixtures.",
+   "question": "Who verifies the ceiling grid capacity for the replacement fixtures, and is any ceiling reinforcement or independent fixture support included in the contract?",
+   "kind": "unclear",
+   "trade": "Electrical / ceilings",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 75,
+     "quote": "ensure that the suspension of the T-channels is strong enough to support the weight",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Light switch mounting height left in brackets",
+   "detail": "Section 26 05 00 gives the light switch mounting height as a bracketed value, and the replacement 24V switches are not otherwise located. The height to use is unclear.",
+   "question": "Is the mounting height for light switches 1400 mm, and does it apply to the replacement 24V AC wall switches?",
+   "kind": "unclear",
+   "trade": "Electrical / controls",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 65,
+     "quote": "Light Switches: [1400] mm.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Masonry anchor types left as bracketed options",
+   "detail": "Section 26 05 29 gives two options for masonry or plaster fixings, each in brackets, with no choice made. The fixing method for surface-mounted equipment is not settled.",
+   "question": "Which anchor type applies to hollow or solid masonry and plaster surfaces: lead anchors or nylon dowels?",
+   "kind": "unclear",
+   "trade": "Electrical / fixings",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 75,
+     "quote": "Secure equipment to [hollow] [solid] masonry, ceramic and plaster surfaces using [lead anchors] [or] [nylon dowels].",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Connector types for cables left as bracketed options",
+   "detail": "Section 26 05 20 lists clamps or connectors for armoured cables, teak cable and flexible conduit in brackets, with no selection. The term 'teak cable' looks like a typing error.",
+   "question": "Which cable types are used on this project (armoured cable, flexible conduit, or other), and was 'teak cable' meant to be a different cable type?",
+   "kind": "unclear",
+   "trade": "Electrical / connectors",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 69,
+     "quote": "Clamps or connectors for [armoured cables] [teak cable] [flexible conduits]",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Relay control switch rating is incomplete",
+   "detail": "Section 26 09 24 gives the remote control switch rating as 'rated 15 A, 25 V,' with a trailing comma and the duty class still in brackets. The rating is incomplete for purchase.",
+   "question": "What is the duty rating for the remote control switches (standard or heavy duty), and what is the complete rating?",
+   "kind": "missing",
+   "trade": "Electrical / controls",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 83,
+     "quote": "rated 15 A, 25 V,",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Luminaire conduit specified 'as indicated' but not indicated",
+   "detail": "Section 26 50 00 requires flexible or rigid conduit for luminaires 'as indicated', but the drawings show no conduit routes, types or sizes for the fixtures.",
+   "question": "What conduit type and routing applies to the luminaire connections, and is it to be taken from the existing circuits or new work?",
+   "kind": "missing",
+   "trade": "Electrical / conduit",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 89,
+     "quote": "Install flexible or rigid conduit for luminaires as indicated.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Draw boxes made optional by 'if required'",
+   "detail": "Section 26 05 31 says draw boxes are 'if required'. The drawings do not say where draw boxes are needed.",
+   "question": "Are draw boxes required on this project, and if so, where?",
+   "kind": "unclear",
+   "trade": "Electrical / boxes",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 77,
+     "quote": "DRAW BOXES (if required)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Equipment identification plate material left as bracketed options",
+   "detail": "Section 26 05 00 leaves the indicator plate thickness and material in brackets (laminate or lamicoid plastic, 3 mm), with no choice made.",
+   "question": "Which indicator plate thickness and material (laminate or lamicoid) applies to the equipment identification plates?",
+   "kind": "unclear",
+   "trade": "Electrical / identification",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 62,
+     "quote": "Indicator plates: [3] mm thick [laminate] [laminate] [lamicoid plastic]",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "Night and weekend work: who pays the escort and the after-hours cost",
+   "detail": "The schedule notes say fixtures are replaced during the day and at night, and section 01 10 00 says an escort may be required outside normal hours at the contractor's cost. Night work costs are not otherwise addressed.",
+   "question": "Please confirm whether night work for fixture replacement is priced by the contractor, and whether NRC provides escorts at no charge or the contractor covers the escort cost.",
+   "kind": "unclear",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 30,
+     "quote": "The replacement of light fixtures will be scheduled during the day and night",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "Cover the cost of this escort if requested by the NRC representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 3,
+   "title": "Relay panel dimensions shown as 'xx' in the existing panel table",
+   "detail": "Several existing panels have a width, height or depth shown as 'xx' in the relay panel table, so the kit and enclosure cannot be sized or priced for those panels.",
+   "question": "Please provide the actual width, height and depth for each existing relay panel marked 'xx' (including PR-S2-004, PR-L3/4-100-3 and PR-M001), so the replacement kits can be sized.",
+   "kind": "missing",
+   "trade": "Electrical / relay panels",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 3,
+   "title": "Pendant light bracket shown on detail D but not specified",
+   "detail": "Detail D shows a new light bracket screwed to the existing light block, but the bracket type, size, finish and fixing are not specified anywhere in the package.",
+   "question": "What bracket is to be supplied for the modified pendant lights in detail D (type, size, material, fixing), or is the bracket to be built by the contractor?",
+   "kind": "missing",
+   "trade": "Electrical / lighting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "PROPOSED LIGHT BRACKET, SCREWED TO THE EXISTING LIGHT BLOCK",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 3,
+   "title": "24V control transformer and rectifier are specified but not located",
+   "detail": "Section 26 09 24 requires a Class 2 control transformer and a selenium rectifier for the 24V AC system, but no drawing shows where they go, how many there are, or which panel they sit in.",
+   "question": "How many 24V AC control transformers and rectifiers are required, and where are they located (in the existing relay enclosures or in new enclosures)?",
+   "kind": "missing",
+   "trade": "Electrical / low-voltage controls",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 83,
+     "quote": "CONTROL TRANSFORMER",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 83,
+     "quote": "Selenium type: 24 V, AC, 60 Hz input",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 3,
+   "title": "No mounting heights for suspended fixtures or lift access",
+   "detail": "The lighting table includes many suspended lights, but no mounting height is given. Section 26 05 00 says the contractor must check mounting heights with the appropriate persons before installing, which leaves access equipment (lifts or scaffolding) unpriced.",
+   "question": "What is the mounting height (above floor) for each suspended light type in the lighting table, and does NRC supply lifts or scaffolding for work above suspended ceilings?",
+   "kind": "missing",
+   "trade": "Electrical / access",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "SUSPENDED LIGHT",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 65,
+     "quote": "In cases where the mounting height is not indicated, check with the appropriate persons before commencing installation.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 3,
+   "title": "Ceiling patching after embedded fixtures is not assigned",
+   "detail": "Many fixtures are shown as embedded in gypsum. Replacing them means cutting and patching the gypsum, and section 01 10 00 requires patching with identical materials. The package does not say whether the electrical contractor or a drywall/finishing trade does the patching or the painting.",
+   "question": "For fixtures embedded in gypsum, who cuts, patches, and paints the ceiling after replacement: the electrical contractor or a separate finishing trade?",
+   "kind": "unclear",
+   "trade": "Drywall / finishes / electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "embedded in gypsum",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 40,
+     "quote": "Patch and make good with identical materials",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "'Suspended ceiling en surface' is not a defined ceiling type",
+   "detail": "The lighting table has a ceiling type 'suspended ceiling en surface' for A-100. It is unclear whether this is a suspended grid with surface-mounted fixtures or a surface-mounted fixture on a ceiling.",
+   "question": "For A-100 (and any other 'suspended ceiling en surface' locations), is the fixture surface-mounted to a suspended ceiling, or suspended from it, and what is the grid type?",
+   "kind": "unclear",
+   "trade": "Electrical / ceilings",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "suspended ceiling en surface",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Tile size blank for many suspended ceiling fixtures",
+   "detail": "The tile dimension column in the lighting table is blank for many fixtures marked 'suspended ceiling'. The tile size sets the fixture frame or adapter, so these fixtures cannot be priced correctly.",
+   "question": "Please confirm the ceiling tile dimension (2x2, 2x4, or 1x4) for each suspended-ceiling fixture where it is blank in the lighting table.",
+   "kind": "missing",
+   "trade": "Electrical / ceilings",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "suspended ceiling",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Mixed tube lengths and types, including T12 and T5, in an LED replacement",
+   "detail": "The lighting table shows T12 and T5 tubes alongside T8 tubes, although the replacement is LED. It is unclear whether T12 and T5 fixtures are replaced entirely or receive tube or ballast work.",
+   "question": "For fixtures with T12 (s2-018) or T5 (PPP) tubes, are they fully replaced with the listed LED product or are tubes and ballasts replaced?",
+   "kind": "unclear",
+   "trade": "Electrical / lighting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "t12",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "t5",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Fire stopping at rated penetrations is specified but not assigned",
+   "detail": "Section 01 10 00 requires fire stop caulking and acoustic sealant at cable and conduit penetrations through rated walls and floors. No trade is named for this work, and it is not priced in the lighting or electrical scope.",
+   "question": "Is fire stopping and acoustic sealing at conduit and cable penetrations included in the electrical scope, or is it by a separate firestopping contractor?",
+   "kind": "unclear",
+   "trade": "Firestopping / electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 40,
+     "quote": "seal with fire stop caulking in accordance with CAN/CGSB-19.13-M87",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Fluorescent lamp disposal: quantity and party responsible not stated",
+   "detail": "Section 26 50 00 requires disposal and recycling of fluorescent lamps per local regulations, but no lamp count is given, and the lamp disposal is not clearly priced apart from the ballast item.",
+   "question": "How many fluorescent lamps are to be disposed of, and is their disposal and any mercury handling included in the lighting price or in the PCB ballast item?",
+   "kind": "missing",
+   "trade": "Electrical / hazardous waste",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 89,
+     "quote": "Disposal and recycling of fluorescent lamps as per local regulations.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Abandoned service lines referenced but none shown",
+   "detail": "Section 01 10 00 requires removal of abandoned service lines 'as indicated in the contract documents', but no drawing shows abandoned 24V AC wiring or conduit to be removed.",
+   "question": "Which abandoned 24V AC wiring or conduit is to be removed, and on which drawings or in which rooms is it shown?",
+   "kind": "missing",
+   "trade": "Electrical / demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 39,
+     "quote": "Remove all abandoned service lines as indicated in the contract documents",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Emergency and exit lighting not addressed in the package",
+   "detail": "The lighting table and drawings cover general luminaires only. No emergency battery units or exit signs are listed, so the bidder cannot tell whether they are in or out of scope.",
+   "question": "Are emergency lighting battery units and exit signs in the scope of replacement or left as they are?",
+   "kind": "missing",
+   "trade": "Electrical / life safety",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "Incandescent fixture count with no replacement product",
+   "detail": "The fixture list has an 'Incandescent Number' column with counts for many locations, but the lighting table does not say whether incandescent fixtures are replaced with LED or lamp-changed.",
+   "question": "For fixtures in the incandescent count, is the replacement an LED fixture (and which product) or a lamp and ballast change in the existing fixture?",
+   "kind": "unclear",
+   "trade": "Electrical / lighting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "Incandescent Number",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Product code QQQ/HX2-L is incomplete",
+   "detail": "The lighting table gives the replacement for suspended luminaire QQQ as 'STANPRO #HX2-L', which has no complete catalogue number, unlike the other products in the table.",
+   "question": "What is the complete catalogue number of the replacement product for QQQ (listed as #HX2-L) and its quantity of 7?",
+   "kind": "missing",
+   "trade": "Electrical / lighting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "HX2-L",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Abbreviation 'C/A' used in product descriptions without a legend",
+   "detail": "Several replacement products include 'C/A' (for example DD: '#70183 C/A #68457 L3FNB'). It is read as 'with reflector' in some places, but no legend defines it.",
+   "question": "Please confirm that 'C/A' means 'with reflector' and state whether the reflector is supplied with each DD fixture.",
+   "kind": "unclear",
+   "trade": "Electrical / lighting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "C/A #68457",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Relay panel mounting base and backboard supply not assigned",
+   "detail": "The relay kit is described as a mounting base with relays and a BACnet IP controller, to be installed in the existing enclosure. The package does not say who supplies the mounting base or backboard, or whether the existing enclosure needs modification.",
+   "question": "Is the mounting base for each relay panel kit to be supplied by the contractor, and does the existing enclosure need modification or replacement?",
+   "kind": "unclear",
+   "trade": "Electrical / relay panels",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "Mounting base + 16 relays + Bacnet IP controller",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "New cable count and size not shown for the 24V AC wiring",
+   "detail": "Details A1 and B1 show new cable runs between the relay panel, wall switch and light fixture, labelled as cable with a number of wires and a green or alternate conductor. The wire count and gauge are not given, so cable quantities cannot be taken off.",
+   "question": "What is the number of conductors, gauge and length allowance for each new 24V AC cable run shown in details A1 and B1?",
+   "kind": "missing",
+   "trade": "Electrical / low-voltage cabling",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "Conduit reuse versus new conduit on detail A1 and B1 not stated",
+   "detail": "The details show existing conduit runs labelled 'EXISTING ITEM CONDUIT' and some new cable runs, but do not say whether new cable is pulled through existing conduit or new conduit is needed.",
+   "question": "On details A1 and B1, can new cable be pulled through the existing conduit shown, or is new conduit required, and if so, which runs?",
+   "kind": "unclear",
+   "trade": "Electrical / conduit",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "EXISTING ITEM CONDUIT",
+     "state": "not found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 4,
+   "title": "Contract security deposit: formula can exceed the $250,000 cap",
+   "detail": "CS2.1.2.2 gives a security deposit of $25,000 plus 5% of the amount above $250,000. CS2.3 says the security deposit shall not exceed $250,000 regardless of contract amount. For a contract above about $4.75 million the two clauses give different amounts.",
+   "question": "Which governs the security deposit for this contract: the CS2.1.2.2 formula, or the $250,000 cap in CS2.3? Please state the maximum deposit amount.",
+   "kind": "conflict",
+   "trade": "General / contract security",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 131,
+     "quote": "$25,000 plus 5% of the part of the contract amount referred to in the Articles of Agreement that exceeds $250,000",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 131,
+     "quote": "shall not exceed $250,000 regardless of the contract amount",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 4,
+   "title": "Fair Wage Schedule marked N/A, but the Articles incorporate it",
+   "detail": "The table of contents lists Schedule D (Labour Conditions and Fair Wage Schedule) as N/A. The Articles of Agreement list the Fair Wage Schedules for Federal Construction Contracts as a contract document. A bidder cannot tell whether wage rates apply.",
+   "question": "Does the Fair Wage Schedule apply to this contract, and if so, which trades and wage rates must be used in the price?",
+   "kind": "conflict",
+   "trade": "General / labour",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "Labour Conditions and Fair Wage Schedule D",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 23,
+     "quote": "the document entitled Fair Wage Schedules for Federal Construction Contracts",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 4,
+   "title": "Insurer's certificate due in 30 days in one clause and 25 days in another",
+   "detail": "IC 1 requires the contractor to deposit the insurer's certificate within thirty days of acceptance. GIC 3 requires the insurer to deposit it within twenty-five days of acceptance. The deadlines differ.",
+   "question": "Is the insurer's certificate of insurance due within 25 days or 30 days after acceptance of the tender?",
+   "kind": "conflict",
+   "trade": "General / insurance",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 126,
+     "quote": "Within thirty (30) days after acceptance of the Contractor's tender",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 127,
+     "quote": "Within twenty five (25) days after acceptance of the Contractor's tender",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 4,
+   "title": "Required documents with the tender: form and security only, or also DOS and CNESST?",
+   "detail": "The CanadaBuys notice says the only documents required with the tender are the tender form and bid security. Section 6.2 says the Designated Organization Screening must be included with the tender, and section 9 requires a CNESST certificate with the tender or before award. Missing either may make the bid non-compliant.",
+   "question": "Must the Designated Organization Screening (DOS) and the CNESST certificate be submitted with the tender by the closing time, or can they be provided before contract award?",
+   "kind": "conflict",
+   "trade": "General / security / compliance",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "Unless otherwise specified, the only documents required to be submitted with the tender are the Tender form and the Bid Security.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "TO BE INCLUDED WITH THEIR TENDER OR PROVIDED PRIOR TO CONTRACT AWARD",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 4,
+   "title": "Questions route: Contracting Authority only, or the NRC representative?",
+   "detail": "The bidding conditions say questions are to be answered only by the Contracting Authority, and other information will be disregarded. Section 26 05 00 says electrical questions go to the NRC representative, who forwards them to the engineer.",
+   "question": "Through which channel should electrical technical questions be sent: the Contracting Authority ([name]) only, or the NRC representative who forwards them to the engineer?",
+   "kind": "conflict",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "Questions regarding any aspect of the project are to be addressed to and answered only by the Contracting Authority.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 61,
+     "quote": "send your request in writing to the NRC representative who will forward them to the engineer",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 4,
+   "title": "Electrical permit and inspection authority not named",
+   "detail": "Section 26 05 00 says permits and fees follow the contract terms, and section 01 10 00 requires inspections by 'interested inspection agencies'. The package names no permit authority or electrical inspection body for Boucherville, and no licence requirement is stated.",
+   "question": "Which authority issues the electrical permit and performs the electrical inspection for this work, and is the contractor to obtain the permit and pay the fees?",
+   "kind": "missing",
+   "trade": "Electrical / permits",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 60,
+     "quote": "Permits and fees: according to the terms and conditions of the contract.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 41,
+     "quote": "Obtain all certificates of acceptance or test results from the appropriate agencies",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 4,
+   "title": "Test witness left in brackets",
+   "detail": "Section 26 05 00 says tests are to be carried out in the presence of '[the Departmental Representative]', with the choice in brackets. Witnessing affects scheduling of each test shutdown and the staff needed.",
+   "question": "Who witnesses the lighting and circuit tests: the Departmental Representative, the DCC Representative, or the Consultant?",
+   "kind": "unclear",
+   "trade": "Electrical / testing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 67,
+     "quote": "Conduct the tests in the presence of [the Departmental Representative]",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 4,
+   "title": "Owner operator training: who receives it is in brackets",
+   "detail": "Section 26 05 00 says to instruct the Ministry Representative and operating staff, with both in brackets, so the training audience and duration are not set.",
+   "question": "Who receives start-up and operating training (the Ministry Representative, operating staff, or both), and how many hours of training are required?",
+   "kind": "unclear",
+   "trade": "Electrical / commissioning",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 67,
+     "quote": "Instruct [the Ministry Representative] [and] [operating staff]",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 4,
+   "title": "'The Inspector' is named but never defined",
+   "detail": "Section 01 10 00 says the Inspector must submit the annotated drawings with the final payment application. No 'Inspector' is defined in the General Instructions or the General Conditions, so the person responsible is unknown.",
+   "question": "Who is 'the Inspector' referred to in section 25.2 (the contractor's superintendent, a site inspector, or the Departmental Representative's inspector)?",
+   "kind": "unclear",
+   "trade": "General / as-built records",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 36,
+     "quote": "The Inspector must submit it to the Departmental Representative with the Application for Payment",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 4,
+   "title": "Laboratory entry: which labs, orientation time and who pays",
+   "detail": "Section 01 15 45 says an orientation is given if entry to a laboratory is required, following the laboratory manager's instructions. The work list includes laboratory modules, but the package does not say which labs need entry or how much time orientation takes.",
+   "question": "Which laboratories require entry for the work, how long is the safety orientation for each, and is the orientation time included in the contractor's price?",
+   "kind": "unclear",
+   "trade": "General / site access",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 44,
+     "quote": "If entry to a laboratory is required to perform its work, the Contractor shall be provided with an orientation session",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 4,
+   "title": "Approved work areas, staging and parking not identified",
+   "detail": "Section 01 10 00 limits work to areas approved at the time of bidding and limits parking to designated areas. The package does not identify the approved work areas, staging or laydown areas, or parking locations.",
+   "question": "Please identify the areas approved for work, the material staging and laydown area, and the designated parking for contractor vehicles.",
+   "kind": "missing",
+   "trade": "General / site logistics",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 35,
+     "quote": "Limit work on the site to areas approved by the departmental representative at the time of bidding.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 4,
+   "title": "Snow removal and temporary roads: responsibility stated twice, limits unclear",
+   "detail": "Section 01 10 00 requires the contractor to build and maintain temporary roads and to provide snow removal, and repeats the snow removal clause in the same section. The package does not say which roads, paths or areas are covered.",
+   "question": "Which roads, paths and lanes must the contractor maintain and clear of snow, and do these limits apply to the whole site or only to the work zone?",
+   "kind": "unclear",
+   "trade": "General / site works",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 35,
+     "quote": "Construct and maintain temporary roads during construction.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Waste recovery target of 90% with no stated penalty",
+   "detail": "Section 01 74 19 sets a project waste recovery target of 90% and says the subcontractor may be penalised. No penalty amount or basis is stated, so the bidder cannot price the risk of missing the target.",
+   "question": "What penalty applies if the 90% waste recovery target is missed, and how is it calculated?",
+   "kind": "unclear",
+   "trade": "General / waste management",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 54,
+     "quote": "The project's waste recovery target: 90%.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Cleaning standard for the lighting work is vague",
+   "detail": "Section 26 09 24 says the contractor must understand the complexity of the cleaning work and take the necessary measures, but sets no cleaning standard, method or extent. Section 26 50 00 likewise says only that complexity must be understood.",
+   "question": "What cleaning standard applies to the replaced fixtures, diffusers, and ceiling areas (for example dust-free, or wipe-down only), and who does the final clean in occupied labs?",
+   "kind": "unclear",
+   "trade": "General / cleaning",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 84,
+     "quote": "The contractor will need to understand the complexity of the cleaning work and take the necessary measures for its execution",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Declared value for Her Majesty's supplied material is blank",
+   "detail": "The builder's risk amount of insurance is the contract value plus 'the declared value (if any)' of material supplied by Her Majesty. No declared value is set in the package, so the insurance amount cannot be fixed.",
+   "question": "Is there any declared value of material supplied by Her Majesty to be included in the builder's risk insurance amount, and if so, what is it?",
+   "kind": "missing",
+   "trade": "General / insurance",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 129,
+     "quote": "declared value (if any)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Manufacturer warranty requirement not set for LED fixtures and relay kits",
+   "detail": "Section 01 10 00 gives the guarantee only by reference to General Conditions GC32 (12-month defect correction). No manufacturer warranty period is specified for the new fixtures, LED drivers or relay panel kits.",
+   "question": "What manufacturer warranty period is required for the LED fixtures, drivers and relay panel kits, in addition to the GC32 12-month defect period?",
+   "kind": "missing",
+   "trade": "General / warranties",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 42,
+     "quote": "See General Conditions C, Section GC32.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "Late completion damages have no daily rate",
+   "detail": "GC37 says damages for late completion are the actual cost of supervision, lost use and other expenses. No liquidated amount per day is set, so the bidder cannot price the risk of late completion.",
+   "question": "Is there a fixed or daily amount for late completion damages, or are damages limited to the actual costs described in GC37.2?",
+   "kind": "unclear",
+   "trade": "General / risk",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 113,
+     "quote": "Contractor shall pay Her Majesty an amount equal to the aggregate of",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Maintenance manuals: two options given, neither chosen",
+   "detail": "Section 01 10 00 section 48 asks for two bilingual copies of the service manuals, or two copies of each of the English and French versions. The alternatives are not resolved, so the quantity of printed and electronic copies is unclear.",
+   "question": "Which manual format is required: two bilingual copies, or two copies each in English and French, plus an electronic copy?",
+   "kind": "unclear",
+   "trade": "General / closeout",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 42,
+     "quote": "two (2) bilingual copies of the service manuals or two (2) copies of each of the English and French versions",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 5,
+   "title": "Relay panel outage: maximum duration and approved windows not stated",
+   "detail": "Relay panel replacements that cause a power outage 'should be scheduled outside of regular business hours'. The package gives no maximum outage length per panel, no number of outages allowed, and no approved window for each panel.",
+   "question": "What is the maximum power outage allowed for each relay panel replacement, how many outages may be taken, and which evening, night or weekend windows are approved for each panel?",
+   "kind": "missing",
+   "trade": "Electrical / shutdowns",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 30,
+     "quote": "The replacement of relay panels kit and relay panel that will cause a power outage should be scheduled outside of regular business hours",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 5,
+   "title": "Laboratory module work dates are left to the client",
+   "detail": "The client will coordinate with laboratory occupants and set work dates for each laboratory module. The package does not give the module list, the sequence, or the dates, so the bidder cannot plan crew scheduling or the 16-week duration.",
+   "question": "Please provide the laboratory module list, the required sequence, and the planned work dates or windows for each module.",
+   "kind": "missing",
+   "trade": "General / scheduling",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 30,
+     "quote": "The CLIENT will coordinate with the laboratory occupants and establish the work dates for each laboratory module.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 5,
+   "title": "Existing conditions accepted at start with no condition survey",
+   "detail": "The start of work is taken as acceptance of existing conditions. No survey of existing ceilings, fixtures, relay panels or wiring is provided, so the bidder cannot assess the condition of items that stay or are reused.",
+   "question": "Is a pre-start condition survey (ceilings, fixtures, relay enclosures, existing 24V wiring) available or required, and will the owner accept the contractor's photos as the baseline record?",
+   "kind": "unclear",
+   "trade": "General / existing conditions",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 35,
+     "quote": "The start of the work will mean acceptance of the existing conditions.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 5,
+   "title": "Existing service lines and circuits are not located",
+   "detail": "Section 01 10 00 requires the contractor to establish the location and extent of service lines before starting, but no existing circuit schedules, panel schedules or service route drawings are provided for the lighting and 24V circuits.",
+   "question": "Please provide the existing circuit and panel schedules for the lighting and 24V AC circuits, and the service line drawings, or confirm they are not available.",
+   "kind": "missing",
+   "trade": "Electrical / existing services",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 39,
+     "quote": "Before commencing work, establish the location and extent of service lines in the workspace",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 5,
+   "title": "Power source for new relay panel kits not identified",
+   "detail": "The relay panel kits are shown to be installed in the existing enclosure with a BACnet controller, but no source breaker, panel or circuit feeding each relay enclosure is shown, so the feeder for the new kits cannot be confirmed.",
+   "question": "Which existing breaker or panel feeds each relay enclosure, and is any new feeder or breaker needed for the replacement kits?",
+   "kind": "missing",
+   "trade": "Electrical / power supply",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "to be installed in the existing enclosure",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 5,
+   "title": "Moving and protecting lab equipment and furniture is not assigned",
+   "detail": "Section 01 10 00 requires equipment and furniture to be protected from dust with tarps taped to the floor. It does not say who moves lab equipment, furniture, or benches out of the way of the work, or who pays for that handling.",
+   "question": "Who moves and resets laboratory equipment, benches and furniture that block fixture or relay work, and is that handling in the contractor's scope?",
+   "kind": "unclear",
+   "trade": "General / lab operations",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 37,
+     "quote": "Protect equipment and furniture from dust with tarps and tape them to the floor to prevent dust from seeping in.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 5,
+   "title": "Storage location for materials returned to the owner not designated",
+   "detail": "Section 01 10 00 says materials returned to the owner must go to a storage location designated by the departmental representative. No location is named in the package, so the removal and haul-back distance cannot be priced.",
+   "question": "Where is the storage location for materials returned to NRC, and what is the maximum haul distance from the work areas?",
+   "kind": "missing",
+   "trade": "General / materials handling",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 34,
+     "quote": "All materials returned to the Owner must be transported to a storage location designated by the departmental representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 5,
+   "title": "Dust containment method and boundaries not defined",
+   "detail": "Section 01 10 00 requires dust screens to stop dust and debris leaving the work area, but gives no containment method, negative pressure, or boundary limits, which matter in occupied research areas.",
+   "question": "What dust containment method is required in occupied laboratory areas (for example polyethylene barriers or negative air), and where are the boundaries?",
+   "kind": "unclear",
+   "trade": "General / dust control",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 36,
+     "quote": "Erect dust screens to prevent dust and debris from spreading outside the boundaries of the work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 5,
+   "title": "Clean room ceiling fixtures: protocol for work in clean rooms not given",
+   "detail": "Several fixtures (OO, MM, NN and others) are in clean room ceilings. The package gives no clean room entry, gowning, particle control or cleaning requirements for work in these areas.",
+   "question": "What clean room protocol applies to the clean room ceiling fixtures (entry, gowning, tack-mats, cleaning, and any certification after the work)?",
+   "kind": "missing",
+   "trade": "Electrical / clean rooms",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "clean room ceiling",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 5,
+   "title": "Scope for fixtures marked 'existing to keep' is not stated",
+   "detail": "Many fixtures are marked 'existing to keep' in the lighting table (for example AA, M and K). The package does not say whether these need any work such as cleaning, relamping, lens replacement, or re-lensing, so bidders cannot tell whether they carry any price.",
+   "question": "For fixtures marked 'existing to keep', is any work included in this contract (cleaning, relamping, lens or diffuser replacement, or re-aiming), or is nothing to be done?",
+   "kind": "unclear",
+   "trade": "Electrical / lighting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "EXISTING TO KEEP",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 5,
+   "title": "Recovery list includes items with no link to lighting work",
+   "detail": "Section 02 42 00 lists items to be recovered, including carpet, office furniture, window blinds and wood cabinets. The package does not say which of these, if any, the lighting work touches, so the recovery scope is unclear.",
+   "question": "Which of the items listed for recovery under section 02 42 00 (for example carpet, furniture, blinds, partitions) actually apply to this lighting and panel work?",
+   "kind": "unclear",
+   "trade": "General / removal and recovery",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 57,
+     "quote": "Carpet Recovery",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 5,
+   "title": "Ceiling tile and grid removal and reinstatement not assigned",
+   "detail": "Access to many fixtures is through suspended ceiling tiles and grid. The package does not say who removes and reinstates tiles, grid and clips, or who replaces damaged tiles.",
+   "question": "Who removes and reinstalls the ceiling tiles and grid to access the fixtures, and who supplies replacement tiles if any are damaged?",
+   "kind": "unclear",
+   "trade": "General / ceilings",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "suspended ceiling",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 5,
+   "title": "Number of pendant lights needing modification is not stated",
+   "detail": "Details C and D show unmodified and modified pendant lights, but the drawings do not show how many pendant fixtures get the modified bracket, or which ones.",
+   "question": "How many pendant luminaires get the modified bracket in detail D, and which fixture IDs or rooms do they belong to?",
+   "kind": "missing",
+   "trade": "Electrical / lighting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 5,
+   "title": "Disposition of removed relay panels and relays not stated",
+   "detail": "The relay panel table lists each existing panel and its relays, but the package does not say whether the removed panels, relays and BACnet parts are returned to NRC, stored, or disposed of.",
+   "question": "Are the removed relay panels, relays and existing controllers to be returned to NRC, stored, or disposed of by the contractor?",
+   "kind": "missing",
+   "trade": "Electrical / relay panels",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "its location",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 5,
+   "title": "Spare parts and attic stock not specified",
+   "detail": "Section 01 10 00 requires supply of replacement lighting fixtures, but no spare fixtures, spare LED drivers, spare relays or spare lamps are called for, so the bidder does not know whether attic stock is to be delivered to NRC.",
+   "question": "Is attic stock or spare parts (fixtures, drivers, relays, switches) to be delivered to NRC at close-out, and if so, what quantities?",
+   "kind": "missing",
+   "trade": "General / close-out",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 30,
+     "quote": "Supply of replacement lighting fixtures.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 5,
+   "title": "Which trades need manufacturer on-site inspection is not stated",
+   "detail": "Section 26 05 00 requires a written manufacturer report and periodic manufacturer visits to verify installation. It does not say whether the relay kit manufacturer must install or only inspect, or which trades the requirement covers.",
+   "question": "Does the relay panel or fixture manufacturer have to attend site, install, or only inspect, and how many manufacturer visits are required?",
+   "kind": "unclear",
+   "trade": "Electrical / manufacturer requirements",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 67,
+     "quote": "Obtain a written report from the manufacturer confirming that the work meets the specified criteria",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 5,
+   "title": "Controls programming and BACnet commissioning responsibility not stated",
+   "detail": "The relay kit includes a BACnet IP controller, but the package does not say who programs, addresses, networks or commissions the controller, or whether the owner's BAS contractor is involved.",
+   "question": "Who programs, addresses and commissions the BACnet IP controllers, and does NRC's building automation contractor need to be engaged for network integration?",
+   "kind": "missing",
+   "trade": "Controls / BAS integration",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "Bacnet IP controller",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 5,
+   "title": "Owner may object to subcontractors within six days",
+   "detail": "GC4.4 lets the Departmental Representative object to an intended subcontract within six days of notice. Bidders need to know which trades are likely to be restricted, since the price depends on who does the work.",
+   "question": "Are there any trades or subcontractors that NRC will not accept for this work (for example relay panel installers or any firm requiring specific clearances), and should the bidder expect the six-day objection on any subcontract?",
+   "kind": "unclear",
+   "trade": "General / subcontracting",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 98,
+     "quote": "The Departmental Representative may object to the intended subcontracting by notifying the",
+     "state": "picture only"
+    }
+   ]
+  }
+ ]
+}

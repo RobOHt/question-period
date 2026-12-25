@@ -1,0 +1,2438 @@
+{
+ "model": "claude-haiku-5-5",
+ "files": [
+  "253056.01 SP01 IFT (Apr. 21_ 2026)_0.pdf",
+  "Appendix 1 - Integrity Provisions_0.pdf",
+  "CABOT TOWER_IFT_STRUC_2026.04.21_0.pdf",
+  "ITT - 5P468-26-0234.pdf"
+ ],
+ "cost_usd": 0.779,
+ "seconds": 605,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "New pole length: 6 m on drawings, 30 ft in structural note",
+   "detail": "The structural drawings show the replacement as a 6 m mast, but the note that tells bidders what to price assumes a 30 ft pole. Top and butt diameters and taper are not given anywhere in the package.",
+   "question": "Which length must we price for the new wooden signal mast: 6 m as drawn, or 30 ft (about 9.1 m) per note 4? Please also give the top and butt diameters and taper, or confirm the new pole is to match the measured existing pole.",
+   "kind": "conflict",
+   "trade": "Structural / wood pole",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "EX. 6m WOODEN SIGNAL MAST TO BE REMOVED AND REQUIRES REPLACEMENT",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "FOR BIDDING PURPOSES, THE CONTRACTOR IS TO ASSUME A 30ft LONG CLASS 1 POLE PER CSA O15 2024",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "NEW 6m HIGH SIGNAL MAST LINE WHERE TAPER BEGINS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Guy cables and swages: remove and dispose, or full replacement?",
+   "detail": "Section 02 41 19 says to remove and dispose of the guy swages and cable loops, while the structural drawing says full replacement of cable and swage is required at all locations. Cable size, grade and fitting type are not given.",
+   "question": "Are the guy cables and swage fittings only to be removed and disposed of, or fully replaced by the contractor? If replaced, please give the cable diameter, construction, grade, breaking strength, fitting and turnbuckle type, and who supplies them.",
+   "kind": "conflict",
+   "trade": "Rigging / steel",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 56,
+     "quote": "Remove and dispose of swage fitting and loop of cables for guy wires.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "FULL REPLACEMENT OF CABLE AND SWAGE FITTING REQUIRED AT ALL LOCATIONS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Roofing: no roofing specification, and removal versus reinstatement conflict",
+   "detail": "The drawings require reinstatement of the roof per the roof manufacturer, but the specification says to remove and dispose of roofing materials, and Division 07 has no roofing section. The membrane system, insulation and protection board are not specified in the package.",
+   "question": "Which roofing specification governs? Please name the membrane manufacturer and system to be reinstated, provide the missing section, and define how much roofing is to be removed and replaced.",
+   "kind": "missing",
+   "trade": "Roofing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "REINSTATE IN ACCORDANCE WITH THE ROOF MATERIALS MANUFACTURER.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 56,
+     "quote": "Remove and dispose of roofing materials to complete the work.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "DIVISION 07 – THERMAL AND MOISTURE PROTECTON",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Appendix A is a 2015 tender set with NEW and REMOVE notes",
+   "detail": "Appendix A holds the 2015 PWGSC roof-replacement tender sheets, which carry NEW and REMOVE notes. The structural drawings say CBCL cannot confirm their accuracy, and the drawing list in Section 01 11 00 names only S01 and S02.",
+   "question": "Are the works shown as NEW or REMOVE on the Appendix A sheets part of this contract, or are those sheets provided only as existing conditions? Are they as-built?",
+   "kind": "unclear",
+   "trade": "General / existing conditions",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "CBCL CANNOT CONFIRM THE ACCURACY OF THE EXISTING DRAWINGS, THEY ARE PROVIDED INFORMATION ONLY.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 90,
+     "quote": "REMOVE EXISTING ROOF CONST.:",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "APPENDIX A EXISTING DRAWINGS 7",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Parapet cap: concrete topping or stone caps?",
+   "detail": "The structural plan labels the parapet as concrete topping, but the 2015 roof plan shows 610 mm stone caps all around the low roof parapet. The cap type changes removal, reinstatement, flashing and guy-anchor work.",
+   "question": "Is the tower and roof parapet capped with concrete topping, as on the structural plan, or with 610 mm stone caps, as on the 2015 roof plan? Where are the guy anchors fixed: into concrete or into the cap stones?",
+   "kind": "conflict",
+   "trade": "Masonry / roofing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "EX. PARAPET CONCRETE TOPPING, TYP.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 89,
+     "quote": "610± mm WIDE STONE CAP ALL AROUND LOW ROOF PARAPET",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Completion date fixed at March 31, 2027, but timing still to be confirmed",
+   "detail": "The specification leaves the start time and completion date to Parks Canada and says the work will be in the off season. The Bid and Acceptance Form fixes completion at March 31, 2027. Winter work affects crane, roofing and pole installation.",
+   "question": "Is the March 31, 2027 completion date firm? What is the off-season window when the tower is closed, and are winter working conditions expected? What start date should we price from?",
+   "kind": "conflict",
+   "trade": "General / scheduling",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "Timing of work is yet to be confirmed but will be done in the off season when the tower is closed. Parks Canada to confirm start time and completion date.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 20,
+     "quote": "The Contractor must perform and complete the Work by March 31, 2027.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Central roof pole: wooden signal mast or flag pole?",
+   "detail": "The 2015 roof plan labels the central pole as an existing flag pole to remain, while the structural plan labels the same location as the wooden signal mast to be replaced. The 2015 set also has a parapet-mounted flag pole to be removed and reinstalled, and the package does not say whether that is in scope.",
+   "question": "Is the central pole the wooden signal mast being replaced, or the flag pole that stays? Is the parapet-mounted flag pole and its bracket to be removed and reinstalled under this contract?",
+   "kind": "conflict",
+   "trade": "General / steel",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 89,
+     "quote": "EXISTING FLAG POLE TO REMAIN. REMOVE EXISTING BASE FLASHINGS AND FRAMING AND INSTALL NEW.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 89,
+     "quote": "REMOVE EXISTING PARAPET FACE MOUNTED ALUM. FLAG POLE AND REINSTALL",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "EX. 6m WOODEN SIGNAL MAST TO BE REMOVED AND REQUIRES REPLACEMENT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Existing mast hardware and antennae: who owns and supplies them?",
+   "detail": "The package requires existing hardware to be removed for reuse and reconnected, and the 2015 roof plan requires antennae to be temporarily removed and reinstalled. No equipment list is given, and it is not clear who supplies missing or damaged parts or whether Parks Canada supplies any signal equipment.",
+   "question": "Please list every existing item on the mast and roof to be removed and reattached (antennae, brackets, cables, lights, others). Who owns them, who supplies any missing or damaged parts, and is any signal or radio equipment supplied by Parks Canada?",
+   "kind": "unclear",
+   "trade": "Signal / telecom",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "EXISTING HARDWARE ATTACHED TO THE EXISTING SIGNAL MAST TO BE CAREFULLY REMOVED TO BE REUSED",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 89,
+     "quote": "EXISTING ANTENNAE TO BE TEMPORARILY REMOVED AND REINSTALLED",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 56,
+     "quote": "carefully removing all existing hardware connected to it for reuse",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Electrical conduits and power or comms shutdown: responsibility not assigned",
+   "detail": "The 2015 roof plan shows existing electrical conduits at the mast. The specification requires approval for any shut-down of power or communications, but no electrical section is in the package and nothing says who disconnects, reroutes or reconnects them.",
+   "question": "Who disconnects, reroutes and reconnects the existing electrical conduits and any power or communications serving the mast? Is a licensed electrical trade part of this contract, and should we allow for it?",
+   "kind": "missing",
+   "trade": "Electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 89,
+     "quote": "EXISTING ELECTRICAL CONDUITS",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "Submit schedule to and obtain approval from the Departmental Representative for any shut-down or closure of active service or facility including power and communications services.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Crane position, laydown and storage contradict each other",
+   "detail": "The specification requires a crane and allows a laydown area only during mast removal and reinstallation, and says no material or equipment may stay on site for the whole work. It also requires lockable sheds for materials. The crane position and the route for lifting the pole onto the roof are not shown.",
+   "question": "Where may the crane be set up and where is the laydown area? How is the new pole to be lifted to the roof (crane over the parapet, or through the tower)? Given that no material may stay on site, may the contractor store materials in a shed for the duration, or is that not permitted?",
+   "kind": "conflict",
+   "trade": "Crane / general",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 36,
+     "quote": "Provide, operate, and maintain hoists and/or cranes required for moving of workers, materials and equipment.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "Due to limited space on Site, a laydown/staging area will only be permitted during removal and reinstallation of mast.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "Material and equipment will not be permitted be be on Site throughout the duration of the Work.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "Provide and maintain, in clean and orderly condition, lockable weatherproof sheds for storage of tools, equipment and materials.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "No specification for the wooden pole, its treatment or the boron rods",
+   "detail": "The structural notes call for CCA-treated CSA O15 Class 1 pole, boron rods and a painted preservative for cut areas. No wood or carpentry section is in the package, and the referenced Section 06 10 00 is absent.",
+   "question": "Please provide a specification for the wood pole: species, grade, CSA O15 class, treatment standard and retention, bored or drilled holes, boron rod count and placement, and the approved preservative for cut areas.",
+   "kind": "missing",
+   "trade": "Carpentry / wood pole",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "PRESSURE TREATMENT TO BE CHROMATED COPPER ARSENATE (CCA).",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "(BORON RODS TO BE SASCO PRODUCTS LIMITED BORON RODS, OR APPROVED EQUIVALENT).",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 81,
+     "quote": "Rough Carpentry: Section 06 10 00",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Metal collar and flashing: thickness, material, finish and colour not specified",
+   "detail": "The collar and flashing detail gives no thickness, material or finish, and says these must be site measured. The flashing colour is to match a roof colour in Section 07 61 00, which is not in the package.",
+   "question": "Please give the thickness, material, finish and colour for the metal collar, the prefinished metal flashing and the cap flashing, and the roof colour that Section 07 61 00 would set, or confirm that matching the existing by site measurement is the intended basis.",
+   "kind": "missing",
+   "trade": "Sheet metal",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "THICKNESSES, FINISHES NOT NOTED ON THIS DETAIL WILL NEED TO BE SITE MEASURED TO MATCH EXISTING.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 81,
+     "quote": "Colour: to match roof colour specified in Section 07 61 00.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Mast base pipe column: no schedule, and no repair responsibility",
+   "detail": "The detail keeps the A53 pipe column to remain and requires it to be exposed and reviewed before the new pole goes in. The specification calls for steel pipe of a schedule and finish that is not given, and nothing says who pays for repairs if the column or base is deficient.",
+   "question": "Please provide the pipe column schedule and finish. If the column or base plate is found deficient, who designs and pays for the repair? Also confirm whether the mast base support on the section is this pipe column, and whether it connects to the W250 column.",
+   "kind": "missing",
+   "trade": "Structural steel",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 73,
+     "quote": "Steel pipe to ASTM A53/A53M, Schedule and finish as scheduled.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "EX. A53 PIPE COLUMN 323.9 DIA. x 12.7 WALL TO REMAIN, SEE NOTE 2",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "EXISTING A53 PIPE COLUMN TO BE EXPOSED ON SITE AND REVIEWED BY STRUCTURAL ENGINEER PRIOR TO INSTALLATION OF NEW WOODEN SIGNAL MAST.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Eye-bolt epoxy and mastic system has no painting section in package",
+   "detail": "The eye-bolt repair procedure calls for two epoxy coats and a urethane mastic. The specification refers to Section 09 91 00 for painting, but that section is not in the package.",
+   "question": "Which section governs the epoxy and urethane mastic system on the eye-bolts and ring anchors (Section 09 91 00 or other)? Please provide it and confirm who applies it.",
+   "kind": "missing",
+   "trade": "Painting / coatings",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "APPLY 2 COATS TWO-COMPONENT, HIGH SOLIDS EPOXY COATING WITH THE BELOW CRITERIA, APPLY BY BRUSH/ROLLER:",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 72,
+     "quote": "Section 09 91 00 – Painting for Minor Works",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Hazardous materials survey not in package",
+   "detail": "The demolition section excludes hazardous materials removal and asbestos abatement, and the package contains no hazardous materials survey for the roof, flashings, mast or collar.",
+   "question": "Is there a hazardous materials survey (lead, asbestos) for the roof, flashings, mast and collar? If hazardous material is found, who abates it, and is abatement excluded from this contract?",
+   "kind": "missing",
+   "trade": "Hazardous materials / demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 59,
+     "quote": "Removal of hazardous materials or asbestos abatement.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Integrity Provisions appendix did not load",
+   "detail": "The Appendix 1 Integrity Provisions PDF in the package shows only a loading message. The tender says the document is attached separately and is requested at solicitation closing.",
+   "question": "Please re-issue Appendix 1 Integrity Provisions as a readable document.",
+   "kind": "missing",
+   "trade": "Administration",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 1,
+     "quote": "Please wait...",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 21,
+     "quote": "This document is attached as a separate pdf.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Several referenced specification sections are absent from the package",
+   "detail": "The package refers to sections that are not included: 01 74 19 (waste management), 06 10 00 (rough carpentry), 07 61 00 (roof colour), 09 91 00 (painting) and 02 41 16 (structure demolition). Section 07 62 00 also cites Section 01 00 00 for shop drawings, which is not the submittal section.",
+   "question": "Please confirm which referenced sections are part of the contract and issue them, or confirm they do not apply. Also confirm that Section 01 00 00 in 07 62 00 should read 01 33 00.",
+   "kind": "missing",
+   "trade": "General",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 30,
+     "quote": "Section 01 74 19 - Waste Management and Disposal.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 81,
+     "quote": "Submit shop drawings in accordance with Section 01 00 00.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 59,
+     "quote": "Section 02 41 16 – Structure Demolition",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Membrane section written for block walls, not stone or concrete parapet",
+   "detail": "Section 07 11 13 describes applying the membrane to primed block work between masonry reinforcing, while the drawings show the membrane on a stone or concrete parapet and at the mast collar.",
+   "question": "Does Section 07 11 13 apply to the stone or concrete parapet and the mast collar? If so, which membrane detail and product govern on those surfaces?",
+   "kind": "conflict",
+   "trade": "Waterproofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 79,
+     "quote": "Apply membrane horizontally to primed block work between projecting masonry reinforcing beginning at base of wall area.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "MEMBRANE WATER PROOFING BARRIER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Governing building code edition differs between sections",
+   "detail": "The structural general notes cite the 2025 National Building Code, while Section 05 12 23 cites NBCC-2020.",
+   "question": "Which building code edition governs this work: NBC 2025 (structural note 1) or NBCC 2020 (Section 05 12 23)?",
+   "kind": "conflict",
+   "trade": "General / structural",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "ALL WORK AND MATERIALS TO CONFORM TO THE REQUIREMENTS OF THE NATIONAL BUILDING CODE OF CANADA, 2025",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 67,
+     "quote": "NBCC-2020, National Building Code of Canada.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Bolt grade for the 19 mm collar bolts is ambiguous",
+   "detail": "The structural section calls for A325 bolts and the metal fabrication section calls for A307 bolts. The 19 mm bolts on the collar detail have no grade or standard noted.",
+   "question": "Which standard and grade apply to the 19 mm bolts at the collar: A325 (Section 05 12 23) or A307 (Section 05 50 00)?",
+   "kind": "conflict",
+   "trade": "Structural steel / metal fabrication",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 69,
+     "quote": "Bolts: to ASTM F3125/F3125M, Grade A325/A325M.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 74,
+     "quote": "Bolts, nuts, washers and anchors to ASTM A307, galvanized to CSA G164 for galvanized components.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "19 DIA. BOLTS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Responsibility for broken or missing walking pavers not stated",
+   "detail": "The collar detail requires an existing walking surface paver to be temporarily removed, stored and reinstated, but says nothing about breakage, loss or replacement.",
+   "question": "Who replaces any paver broken or lost during removal, and what paver type, size and bedding must the replacement match?",
+   "kind": "unclear",
+   "trade": "Landscape / paving",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "EX. WALKING SURFACE PAVER TO BE TEMPORARILY REMOVED, STORED IN A SAFE PLACE AND REINSTATED AFTER WORK IS COMPLETE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Gypsum ceiling: carrying channel spacing and whether ceiling work is in scope",
+   "detail": "The 2015 parapet detail gives carrying channels at 1200 mm, and the 2015 reflected ceiling plan gives 1220 mm. The reflected ceiling plan also calls for removing and replacing the suspended ceiling, but the package does not say whether that is in this contract.",
+   "question": "Is the suspended gypsum ceiling replacement part of this contract? If so, which carrying-channel spacing governs, 1200 mm or 1220 mm?",
+   "kind": "conflict",
+   "trade": "Gypsum / drywall",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 90,
+     "quote": "38 mm CARRYING CHANNELS @ 1200 O.C. MAX.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "38 mm CARRYING CHANNELS @ 1220 O.C. MAX.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "REMOVE EXISTING SUSPENDED GYPSUM BOARD CEILING SYSTEM AND INSTALL NEW SUSPENDED GYPSUM BOARD CEILING",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Rooftop equipment repairs listed in spec but absent from ITT scope",
+   "detail": "The Summary of Work includes rooftop equipment repairs, but the Invitation to Tender describes only removing and replacing the signal mast, and no repair scope is shown on the drawings.",
+   "question": "What rooftop equipment repairs are included beyond the signal mast? Please list them so they can be priced.",
+   "kind": "unclear",
+   "trade": "General / signal",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "The project is related to the replacement of the Signal Hill Cabot Tower Signal Mast, and rooftop equipment repairs.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 20,
+     "quote": "Remove existing, supply and install new signal mast atop of Cabot Tower.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Owner-supplied products heading left blank",
+   "detail": "The pre-construction agenda refers to owner-provided products, but no owner-supplied product is listed anywhere in the package.",
+   "question": "Are any products to be supplied by Parks Canada (pole, cable, antennae, fastenings)? If so, list them with delivery points. If not, confirm the contractor supplies all materials.",
+   "kind": "missing",
+   "trade": "General / procurement",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "Owner provided products.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 1,
+   "title": "Two different schedule section numbers cited",
+   "detail": "The pre-construction meeting section refers to Section 01 32 16.07 for the bar chart, while the table of contents lists the schedule section as 01 32 16.19.",
+   "question": "Which schedule section applies: 01 32 16.07 or 01 32 16.19?",
+   "kind": "conflict",
+   "trade": "General / scheduling",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "Schedule of Work: in accordance with Section 01 32 16.07 - Construction Progress Schedules - Bar (GANTT) Chart.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "01 32 16.19 CONSTRUCTION PROGRESS SCHEDULE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Winter temperature limits for painting and sealants versus off-season work",
+   "detail": "Painting is barred below 7 C and sealants and substrates must be at least 5 C, but the work is to be done in the off season with completion by March 31, 2027. No cold-weather procedure is given.",
+   "question": "What cold-weather procedures apply if the mast, collar, flashing or coating work has to be done below 7 C or 5 C? Is heating or enclosure to be allowed for and priced, and who provides it?",
+   "kind": "conflict",
+   "trade": "Painting / sealants / sheet metal",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 75,
+     "quote": "Do not paint when temperature is lower than 7°C.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 84,
+     "quote": "Sealant and substrate materials to be minimum 5°C.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "Timing of work is yet to be confirmed but will be done in the off season when the tower is closed.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Boron rod size in imperial units, against the SI-units requirement",
+   "detail": "The collar note gives the boron rods in inches while the specification requires SI units for submittals and the structural note sets all units to millimetres.",
+   "question": "Please confirm the boron rod size in millimetres (the note gives 1/2 x 4 inch deep), or confirm that the imperial size governs and state the conversion.",
+   "kind": "conflict",
+   "trade": "Wood pole / preservative",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "4 - 1/2\" x 4\" DEEP BORON RODS",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "ALL UNITS TO BE MILLIMETERS [mm] UNLESS NOTED OTHERWISE.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 18,
+     "quote": "Present shop drawings, product data, samples, and mock-ups in SI Metric units.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Structural steel grades for plates and channels differ between sections",
+   "detail": "Section 05 12 23 specifies Grade 300W for plates and Grade 350W for columns, beams and channels. Section 05 50 00 specifies Grade 350W for all steel sections and plates.",
+   "question": "Which steel grade applies to plates and to the channels and angles: Grade 300W or 350W (05 12 23), or Grade 350W for all sections and plates (05 50 00)?",
+   "kind": "conflict",
+   "trade": "Structural steel / metal fabrication",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 69,
+     "quote": "Structural steel: to CSA- G40.21 (Grade 345 MPa) and ASTM-A572 (Grade 350W) for columns, beams and channels, Grade 300 W for angles, plates",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 73,
+     "quote": "Steel sections and plates to CSA G40.20-13/G40.21-13, Grade 350W.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Design loads and importance category are not stated on the drawings",
+   "detail": "The structural note says design loads are noted on the drawings, and the specification says the importance category is as shown on the drawings. No load, wind, ice or importance category is shown anywhere in the package.",
+   "question": "Please state the design loads (wind, ice, dead and live loads on the mast and roof), the NBC importance category, and the design basis for the mast and guys, or confirm the contractor's engineer is to set them.",
+   "kind": "missing",
+   "trade": "Structural",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "ALL DESIGN LOADS NOTED ON DRAWINGS ARE UNFACTORED UNLESS NOTED OTHERWISE.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 68,
+     "quote": "National Building Code Importance Category: normal as denoted on the design drawings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Architectural top coat refers to drawings that are not in the package",
+   "detail": "Shop priming refers to architectural drawings for any top coat, but no architectural drawings are in the package.",
+   "question": "Is any architectural top coat required on the structural steel or metal? If so, please issue the architectural drawings or state the coating system.",
+   "kind": "missing",
+   "trade": "Painting / steel",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 70,
+     "quote": "For locations where an architectural top coat is required refer to architectural drawings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Surface preparation for the eye-bolts conflicts with the structural steel blasting standard",
+   "detail": "The eye-bolt repair note calls for SSPC-SP-11 power tool cleaning, while Section 05 12 23 cites SSPC-SP 10 near-white blast cleaning for structural steel. The package does not say which applies to the mast base and collar steel.",
+   "question": "Which surface preparation applies to the eye-bolts and pad eyes (SSPC-SP-11 as noted) and to the mast base and collar steel (SSPC-SP 10 as in Section 05 12 23)?",
+   "kind": "unclear",
+   "trade": "Painting / steel",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "SSPC-SP-11 POWER TOOL CLEAN TO BARE METAL.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 67,
+     "quote": "SSPC-SP 10-2006, Near-white Blast Cleaning.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Miscellaneous metal items included whether shown or not",
+   "detail": "The metal fabrication section requires all miscellaneous metal items to be provided whether shown or identified or not, with no list or quantity. This cannot be priced as a closed quantity.",
+   "question": "Please list the miscellaneous metal items you require, or confirm that the contractor must allow for items not shown and state any cap on that allowance.",
+   "kind": "unclear",
+   "trade": "Metal fabrication",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 76,
+     "quote": "Provide all miscellaneous metal items required for the project whether shown or identified or not.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Sealant and mastic products differ between sections and the collar detail",
+   "detail": "Section 05 50 00 calls for an aliphatic polyurethane sealant, Section 07 92 00 for a modified polyurethane caulk, Section 07 11 13 for a rubber-based mastic, and the collar detail labels MASTIC CAULK and CAULK without a product.",
+   "question": "Which sealant or mastic goes at each joint on the collar, flashing and reglet: the aliphatic polyurethane of 05 50 00, the modified polyurethane of 07 92 00, the rubber-based mastic of 07 11 13, or another product?",
+   "kind": "conflict",
+   "trade": "Sealants / waterproofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 74,
+     "quote": "Sealant: Single component pick-resistant moisture curing, aliphatic polyurethane sealant.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 85,
+     "quote": "Exterior caulking to CAN/CGSB-19.13, one-component, moisture curing, modified polyurethane, paintable, normal temperature range dry conditions, movement range to 10%.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 78,
+     "quote": "Mastic: single component rubber based mastic.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "MASTIC CAULK",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Membrane lap: 150 mm on the collar detail, 38 mm minimum in the specification",
+   "detail": "The collar detail shows a 150 mm lap, while Section 07 11 13 gives a minimum overlap of 38 mm and an average of 50 mm.",
+   "question": "Which lap governs the membrane at the mast collar: the 150 mm shown on the collar detail, or the 38 mm minimum and 50 mm average in Section 07 11 13?",
+   "kind": "conflict",
+   "trade": "Waterproofing",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "LAP",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 79,
+     "quote": "Minimum overlap shall be 38 mm.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Membrane section requires one manufacturer but names two",
+   "detail": "Section 07 11 13 requires all components from one manufacturer, but the same section names two membrane manufacturers as the basis, with an 'or approved equivalent' option.",
+   "question": "Which single manufacturer's system is required for the membrane and all accessories: Grace or Bakor, or an approved equivalent from one manufacturer?",
+   "kind": "conflict",
+   "trade": "Waterproofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 77,
+     "quote": "Components used in this section shall be sourced from one manufacturer, including sheet membrane, air barrier sealants, primers, mastics, and adhesives.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 78,
+     "quote": "Specifications for this Section are based on Perma-barrier sheet membrane water proofing barrier membrane and accessories supplied by Grace Membrane Systems and Bakor Blueskin WP200 Water Proof Membrane or approved equivalent.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Section 07 11 13 is written as air barrier, but drawings show a roof vapour barrier",
+   "detail": "Section 07 11 13 is titled waterproofing and refers to an air barrier, while the roof drawings show a self-adhering vapour barrier and an extended new vapour barrier. The package does not say whether the section covers the roof vapour barrier.",
+   "question": "Does Section 07 11 13 cover the self-adhering vapour barrier and the new vapour barrier extended up the parapet on the roof drawings, or is a separate roof vapour barrier section needed?",
+   "kind": "conflict",
+   "trade": "Roofing / air-vapour barrier",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 90,
+     "quote": "SELF-ADHERING VAPOUR BARRIER",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 77,
+     "quote": "Submit manufacturer's complete set of standard details for air barrier.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Full site access required, but barricades around crane and work area also required",
+   "detail": "The traffic section requires full access to the site, while the barrier section requires guard rails and barricades around the crane and work area throughout the mast removal and reinstallation.",
+   "question": "Given the barricades around the crane and work area during the mast work, what access must the contractor keep open, and who approves the access route?",
+   "kind": "conflict",
+   "trade": "General / site access",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "Allow full access to the site.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 39,
+     "quote": "Provide secure, rigid guard rails and barricades around crane and Work area throughout the removal and reinstallation of the mast.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Site security cross-referenced to a section that has no security content",
+   "detail": "The project meeting agenda refers site security to Section 01 56 00, but that section covers only temporary barriers and guard rails. Site security is actually in Section 01 52 00.",
+   "question": "Please confirm that site security is governed by Section 01 52 00, and state the security hours and duration the contractor must provide.",
+   "kind": "conflict",
+   "trade": "General / security",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "Site security in accordance with Section 01 56 00 - Temporary Barriers and Enclosures.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "Provide and pay for responsible security personnel to guard site and contents of site after working hours and during holidays.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Statutory declaration required with the first claim or not",
+   "detail": "The specification excludes the first application from the statutory declaration requirement and names a federal construction form. The federal contract conditions require a statutory declaration with each progress claim and name no form.",
+   "question": "Is a statutory declaration required with the first progress claim, and which form governs: CCDC 9A from the specification, or the declaration under the federal conditions?",
+   "kind": "conflict",
+   "trade": "Administration / payment",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "Submit a statutory declaration in the form of CCDC 9A – Statutory Declaration of Progress Payment Distribution by Contractor with each application for payment except the first.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 17,
+     "quote": "28 days after receipt by Canada of both a progress claim and a statutory declaration referred to in paragraph 1) of GC5.4",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Health and safety coordinator experience requirement refers to bridge construction",
+   "detail": "The health and safety section requires the coordinator to have experience in bridge construction. The work here is a tower mast and roof replacement, so the requirement appears to be carried over from another project.",
+   "question": "Please confirm the experience the health and safety coordinator must have for this tower and roof work, or confirm that bridge construction is intended.",
+   "kind": "conflict",
+   "trade": "Health and safety",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 25,
+     "quote": "Have site-related working experience specific to activities associated with Bridge Construction.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Historical and cultural resource information not provided for Signal Hill",
+   "detail": "The environmental section requires historical, archaeological and cultural resource information known on site, but none is included, and the site is a National Historic Site.",
+   "question": "Please provide the known historical, archaeological and cultural resource information for the tower and Signal Hill, and state any heritage approvals or procedures the contractor must follow.",
+   "kind": "missing",
+   "trade": "Environmental / heritage",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 29,
+     "quote": "Provide historical, archaeological, cultural resources, biological resources, and wetlands information that defines procedures for identifying and protecting historical, archaeological, cultural resources, biological resources and wetlands known to be on project site.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "Cabot Tower Signal Mast Replacement, Signal Hill National Historic Site",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Occupational health and safety regime: provincial or federal",
+   "detail": "The structural note requires work under the Newfoundland and Labrador OH&S Act, while the health and safety section lists both the NL regulations and the federal Canada Labour Code.",
+   "question": "Which occupational health and safety regime governs this work: the Newfoundland and Labrador Act, the federal Canada Labour Code, or both? If both, which governs where they differ?",
+   "kind": "unclear",
+   "trade": "Health and safety",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "ALL WORK TO BE CARRIED OUT IN ACCORDANCE WITH THE OCCUPATIONAL HEALTH AND SAFETY ACT OF NEWFOUNDLAND AND LABRADOR.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 25,
+     "quote": "Comply with Canada Labour Code, Canada Occupational Safety and Health Regulations.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Structural note relies on concrete strengths, but no concrete section is included",
+   "detail": "The structural note limits loads on concrete until the specified strength is reached, but the package has no concrete specification and no concrete strength is given.",
+   "question": "Is any concrete work or concrete repair included? If so, please issue the concrete specification and the specified strengths, or confirm no concrete work is part of this contract.",
+   "kind": "missing",
+   "trade": "Concrete",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "FULL LOADS ON CONCRETE STRUCTURES MAY ONLY BE APPLIED AFTER SPECIFIED STRENGTH IS REACHED U.N.O..",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "DIVISION 05 - METALS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Spare parts and extra stock quantities not specified",
+   "detail": "The closeout section requires spare parts, extra stock and special tools in quantities stated in individual sections, but no section states any quantity.",
+   "question": "Please state the quantities of spare parts, extra stock materials and special tools required, or confirm that none are required for this contract.",
+   "kind": "missing",
+   "trade": "Closeout",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 53,
+     "quote": "Provide spare parts, in quantities specified in individual specification sections.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "Warranty period and warranty terms not stated",
+   "detail": "The closeout sections refer to warranty periods and warranty requirements, but no warranty length or warranty contents are given in the package.",
+   "question": "What is the warranty period for the mast, flashing, roofing and the other work, and what warranty terms apply beyond the general closeout requirements?",
+   "kind": "missing",
+   "trade": "Closeout / warranty",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 48,
+     "quote": "Commencement of Warranty Periods: date of Owner's acceptance of submitted declaration of Substantial Performance to be date for commencement for warranty period.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 2,
+   "title": "Demolition section contains generic building text that does not fit this tower",
+   "detail": "The selective building demolition section refers to elevators, loading docks, building entries and Mechanical and Electrical Divisions, none of which are on this tower roof. It is not clear which parts of the section apply.",
+   "question": "Which parts of Section 02 41 19.13 apply to this tower roof? Please confirm that elevator, loading dock, entry and Mechanical and Electrical Division requirements do not apply, or identify where they apply.",
+   "kind": "unclear",
+   "trade": "Demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 63,
+     "quote": "Coordinate with Mechanical and Electrical Divisions for shutting off, disconnecting, removing, and sealing or capping utilities.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 65,
+     "quote": "Comply with Departmental Representative's requirements for using and protecting elevators, stairs, walkways, loading docks, building entries, and other building facilities during selective demolition operations.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 2,
+   "title": "Pole shop drawing held until old pole removed, but work held until submittals reviewed",
+   "detail": "The structural note requires the pole shop drawing only after the existing mast is removed, and the submittal rules stop affected work until review is complete, with five working days allowed for review. This sequence may hold up the pole installation.",
+   "question": "May the pole shop drawing and pole order be submitted before the existing mast is removed, so that review does not hold up the installation? If not, how long should the contractor allow for review and the pole's delivery?",
+   "kind": "unclear",
+   "trade": "Submittals / wood pole",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "THE CONTRACTOR IS TO PROVIDE A SHOP DRAWING OF THE POLE ONCE THE EXISTING IS REMOVED AND FIELD DIMENSIONS HAVE BEEN OBTAINED.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 18,
+     "quote": "Do not proceed with Work affected by submittal until review is complete.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 19,
+     "quote": "Allow for five (5) working days for the Departmental Representative's review of each submission.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 2,
+   "title": "Exterior fastener finish conflicts between the common product rules and the steel bolts",
+   "detail": "Section 01 61 00 requires hot-dip galvanized or stainless fasteners for exterior work unless the technical section requests otherwise. Section 05 12 23 calls for A325 bolts, which are not galvanized or stainless, and does not request an exception.",
+   "question": "Which finish applies to the bolts at the collar, the eye-bolt and cable connections, and any exterior steel: hot-dip galvanized or stainless per Section 01 61 00, or the A325 finish per Section 05 12 23?",
+   "kind": "conflict",
+   "trade": "Fasteners / structural steel",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 43,
+     "quote": "Use non-corrosive hot dip galvanized steel fasteners and anchors for securing exterior work, unless stainless steel or other material is specifically requested in affected specification Section.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 69,
+     "quote": "Bolts: to ASTM F3125/F3125M, Grade A325/A325M.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 3,
+   "title": "Anchor bolts called for but no size or layout shown",
+   "detail": "The steel section says anchor bolts are as noted on the drawings, but no sheet gives an anchor bolt size, count, embedment or layout. The base connection cannot be priced until these are known.",
+   "question": "Please give the anchor bolt size, grade, count, embedment and layout for any new anchorage at the mast base, or confirm that no new anchor bolts are required.",
+   "kind": "missing",
+   "trade": "Structural steel",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 69,
+     "quote": "Anchor bolts: as noted on drawings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 3,
+   "title": "Base plate shown but not sized; grout called for with no location",
+   "detail": "The detail labels an existing base plate but gives no size, thickness or anchorage, and it is not clear whether it is to be reused. Grout is specified in Section 05 50 00 but no drawing shows where it is placed.",
+   "question": "Is the existing base plate to be reused as is, or replaced? Please give its size and thickness if new, and state where the non-shrink grout is to be placed.",
+   "kind": "missing",
+   "trade": "Structural steel / masonry",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "EX. BASE PLATE",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 74,
+     "quote": "Grout: Non-shrink, non-metallic, flowable, 24-hour, MPa 15, pull-out strength 7.9 MPa.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Connection of new pole into the base is not detailed",
+   "detail": "The structural note says the new pole is to be installed into the existing mast base support, but no detail shows how the pole bears on or fixes into that base, or what bearing, shims or fasteners are used.",
+   "question": "Please provide the connection detail for the new pole into the existing mast base, showing bearing, fixings and any shims, or confirm the contractor is to design it under the engineer's review.",
+   "kind": "missing",
+   "trade": "Wood pole / structural",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "NEW SIGNAL MAST TO BE INSTALLED INTO EXISTING MAST BASE SUPPORT STRUCTURE.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Collar and reglet: no plan dimensions and reglet material not given",
+   "detail": "The collar detail is a section only, with no collar diameter, plan or layout. The 6 mm reglet has no material or fixing given, while the flashing specification gives surface-mounted reglets only.",
+   "question": "Please give the collar diameter and plan layout, and the reglet material, size and fixing (surface-mounted or cut into the pipe), so the flashing can be priced.",
+   "kind": "missing",
+   "trade": "Sheet metal / structural",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 3,
+     "quote": "6mm DP. REGLET c/w PERIMETER CAULKING",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 83,
+     "quote": "Install surface mounted reglets true and level, and caulk top of reglet with sealant.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Cap stone removal and reinstallation has no masonry section and no trade assigned",
+   "detail": "The 2015 sheets require cap stones to be recorded, removed, reinstalled and grouted with stainless rods. No masonry or stone section is in the package and nothing names the trade that removes, rebuilds and regrouts the stone.",
+   "question": "Which trade removes, records, reinstalls and regrouts the cap stones and parapet stones? Please provide the masonry specification, or confirm that this work is excluded from this contract.",
+   "kind": "missing",
+   "trade": "Masonry / stone",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 92,
+     "quote": "RECORD LOCATIONS OF CAP STONES PRIOR TO REMOVAL. REMOVE EXISTING COPPER FLASHINGS. REINSTALL CAP STONES AFTER NEW BOTTOM FLASHINGS ARE INSTALLED.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 90,
+     "quote": "LONG STAINLESS STEEL RODS IN ENDS OF CAP STONES WITH GUY WIRES AND ADJACENT STONES.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Copper flashing shown but the specification covers steel and aluminum only",
+   "detail": "The 2015 roof plan calls for new copper flashing around the chimney, and other sheets call for copper cap and base flashing. Section 07 62 00 covers prefinished steel and aluminum sheet only.",
+   "question": "Is copper flashing required anywhere in this contract? If so, please provide the copper flashing specification (gauge, finish, fixings), or confirm the prefinished steel or aluminum specification applies.",
+   "kind": "conflict",
+   "trade": "Sheet metal",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 89,
+     "quote": "EXISTING 500± SQ. CHIMNEY TO REMAIN. INSTALL NEW COPPER FLASHING ALL AROUND",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 81,
+     "quote": "PREFINISHED STEEL SHEET FLASHING",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Roof drain: adjust or replace, and no plumbing section",
+   "detail": "One sheet says the existing roof drain is to be adjusted to suit new conditions, another says it is to be removed and replaced. The drain detail lists new roof drains, strainers and extensions. No plumbing or roof drain specification is in the package.",
+   "question": "Is the existing roof drain to be adjusted or replaced? If replaced, please give the drain type, size, strainer and extension, and the specification that governs it.",
+   "kind": "conflict",
+   "trade": "Plumbing / roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 89,
+     "quote": "EXISTING ROOF DRAIN TO BE ADJUSTED TO SUIT NEW CONDITIONS",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 89,
+     "quote": "EXISTING ROOF DRAIN TO BE REMOVED AND REPLACED WITH NEW",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 93,
+     "quote": "INSTALL NEW ROOF DRAINS, STRAINERS, EXTENSION ASSEMBLY, CLAMPING COLLAR, ETC. CONNECT TO EXISTING LEADER.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Vent cap to be replaced, but no product or size is given",
+   "detail": "The roof plan says the existing vent cap is to be removed and a new one installed, and a vent cap detail calls for a new vent cap. The product, size and material are not given.",
+   "question": "Please give the size, material and product of the new vent cap, and confirm the vent flashing details that go with it.",
+   "kind": "missing",
+   "trade": "Roofing / sheet metal",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 89,
+     "quote": "EXISTING VENT CAP TO BE REMOVED AND NEW INSTALLED",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 93,
+     "quote": "NEW VENT CAP",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Roof tile pedestals: no product, quantity or layout fixed",
+   "detail": "The roof tile detail gives tile size and a steel collar at the centre pedestal, but no pedestal product, height range or count. The layout note says tile layout is approximate and to suit site conditions.",
+   "question": "Please give the pedestal product, height range, total pedestal and tile count, and the tile layout, or confirm the contractor sets the count on site.",
+   "kind": "missing",
+   "trade": "Roofing / paving",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 93,
+     "quote": "605x605x20 mm TILE",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "TILE LAYOUT IS APPROXIMATE. INSTALL TO SUIT SITE CONDITIONS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "Parapet membrane height missing on the level 4 detail",
+   "detail": "The level 4 parapet detail says extend 2 ply modified bitumen roofing up the parapet but gives no height. Other sheets give 600 mm and 300 mm for other parapets.",
+   "question": "What height should the 2 ply modified bitumen be carried up the level 4 tower parapet?",
+   "kind": "missing",
+   "trade": "Roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 92,
+     "quote": "EXTEND 2 PLY MODIFIED BITUMEN ROOFING UP PARAPET",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 90,
+     "quote": "EXTEND 2 PLY MODIFIED BITUMEN ROOFING 600 mm UP PARAPET",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Neoprene gasket: no size or product on one sheet, 6 mm on another",
+   "detail": "One sheet calls for a neoprene gasket between wood joist and stone or concrete with no size. Another sheet specifies a 6 mm neoprene gasket at the flag pole brackets. The product is not named.",
+   "question": "Please state the gasket size and product for the wood joist and stone or concrete bearing, and confirm whether the 6 mm gasket applies there too.",
+   "kind": "conflict",
+   "trade": "Roofing / carpentry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 91,
+     "quote": "INSTALL NEOPRENE GASKET BETWEEN WOOD JOIST AND STONE/CONCRETE SURFACES",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 93,
+     "quote": "INSTALL 6 mm NEOPRENE GASKET",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Uplift connectors called for with no product or quantity",
+   "detail": "The roof construction note calls for Strongtie connections for uplift and blocking at mid span, but no connector product, size or quantity appears anywhere on the drawings.",
+   "question": "Please give the connector product, size and quantity (or a count per joist), and the blocking requirements, so the framing can be priced.",
+   "kind": "missing",
+   "trade": "Carpentry / framing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 91,
+     "quote": "INSTALL STRONGTIE CONNECTIONS FOR UPLIFT",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Ceiling lighting and fire detectors removed and reinstalled, but no electrical or fire alarm trade assigned",
+   "detail": "The reflected ceiling plan calls for removing and reinstalling the lighting track and fixtures and the smoke and fire detectors. No electrical or fire alarm section is in the package, and nothing says who disconnects, tests or recommissions them.",
+   "question": "Who removes, stores, reinstalls, tests and recommissions the lighting and the smoke and fire detectors? Is an electrical or fire alarm trade part of this contract?",
+   "kind": "missing",
+   "trade": "Electrical / fire alarm",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "REMOVE EXISTING LIGHTING TRACK AND FIXTURES AND REINSTALL",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "REMOVE EXISTING CEILING MOUNTED SMOKE/FIRE DETECTORS AND REINSTALL.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "Interior repair and painting allowance is a fixed quantity with no owner",
+   "detail": "The reflected ceiling plan includes 10.0 m2 of gypsum board wall and ceiling repair and painting for areas not shown. No trade is named and the specification does not set an allowance basis.",
+   "question": "Is the 10.0 m2 allowance still required? Which trade carries it, and should it be priced as an allowance or as a unit rate?",
+   "kind": "unclear",
+   "trade": "Gypsum / painting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "INCLUDE IN PRICE FOR 10.0 m² OF GYPSUM BOARD WALL AND CEILING REPAIR AND PAINTING THROUGHOUT BUILDING IN AREAS NOT INDICATED ON DRAWINGS.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "No gypsum board specification, and no Division 09 in the package",
+   "detail": "The ceiling is specified on the drawings with type X board, furring and carrying channels and tie wires, but no gypsum or finishing section is included, and the table of contents has no Division 09.",
+   "question": "Please issue the gypsum board and finishing specification (board type, fixing, joint finish level, and tape and compound) or confirm the ceiling work is excluded from this contract.",
+   "kind": "missing",
+   "trade": "Gypsum / drywall",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 94,
+     "quote": "16 mm TYPE \"X\" GYPSUM BOARD",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "DIVISION 05 - METALS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 3,
+   "title": "Reinstalled equipment to be painted to match, with no paint system or colour",
+   "detail": "The demolition section says removed equipment is to be cleaned, repaired and painted to match new equipment. No paint system, colour or painter is named, and no painting specification is included.",
+   "question": "Which trade paints the reinstalled equipment, what paint system and colour are required, and does this contract include a painting section?",
+   "kind": "missing",
+   "trade": "Painting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 65,
+     "quote": "Clean and repair items to functional condition adequate for intended re use. Paint equipment to match new equipment",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 3,
+   "title": "Copper flashing removal shown in demolition, but sheet metal section covers installation only",
+   "detail": "The demolition sheets say to remove the existing copper flashing and cant strip. The flashing section covers installation only, so it is not clear whether demolition or sheet metal carries that removal.",
+   "question": "Who removes the existing copper flashings and cant strips: the demolition trade or the sheet metal trade? Please confirm the scope boundary.",
+   "kind": "conflict",
+   "trade": "Demolition / sheet metal",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 92,
+     "quote": "REMOVE EXISTING COPPER FLASHING AND CANT STRIP ALL AROUND",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 82,
+     "quote": "Install sheet metal work in accordance with CRCA FL series details",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 3,
+   "title": "Scaffolding and access platforms required but not shown or sized",
+   "detail": "The contractor must provide scaffolding and platforms, and the health and safety section requires an engineer's stamped drawing for scaffolding. No scaffolding location, size, height or load is shown.",
+   "question": "Where and how high must scaffolding or access platforms be erected for the mast and roof work, and who designs and stamps them? Please give the access height and loads.",
+   "kind": "missing",
+   "trade": "Temporary access / scaffolding",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 24,
+     "quote": "stamped by professional engineer licensed in NL for all access equipment such as scaffolding",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 36,
+     "quote": "Provide and maintain scaffolding, ramps, ladders, swing staging, platforms, and temporary stairs.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 3,
+   "title": "Site plan for fencing, trailers and storage not in package",
+   "detail": "The construction facilities section requires a site plan showing the fenced area, access, trailers and parking, but no site plan is in the package, so the site footprint cannot be priced.",
+   "question": "Please issue the site plan showing the fenced area, access routes, trailer locations and parking, or confirm that the contractor sets these with the Departmental Representative.",
+   "kind": "missing",
+   "trade": "General / site setup",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 36,
+     "quote": "Prepare site plan indicating proposed location and dimensions of area to be fenced and used by Contractor, number of trailers to be used",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 3,
+   "title": "Traffic control quantities and plan not stated for the public road",
+   "detail": "The barrier section requires signal flag operators, traffic signals, barricades and lights as required, with no quantity and no traffic control plan. The tower is at 230 Signal Hill Road, a public road.",
+   "question": "Please state the traffic control plan, the number of flag operators and signals required, and the road closures (if any) allowed during the lift.",
+   "kind": "missing",
+   "trade": "Traffic control",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 39,
+     "quote": "Provide and maintain competent signal flag operators, traffic signals, barricades and flares, lights, or lanterns as required to perform Work and protect public.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 6,
+     "quote": "located at 230 Signal Hill Rd, St. John's, NL A1C 5M",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 3,
+   "title": "Testing: no tests specified in the package, but lab storage is required",
+   "detail": "The testing section says required tests are specified in the technical sections, and it requires on-site storage for the lab. None of the included technical sections specifies a test, so the testing scope and sample count cannot be priced.",
+   "question": "Please list the tests and inspections that the testing laboratory will carry out, with sample counts and timing, or confirm that none are required beyond those in the mill certificates.",
+   "kind": "missing",
+   "trade": "Testing / inspection",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "Particular requirements for inspection and testing to be carried out by testing laboratory designated by the Departmental Representative are specified under the technical sections to which they pertain.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 3,
+   "title": "Steel support brackets on tower parapet: removal and reinstallation with no bracket detail",
+   "detail": "The drawings require the steel support brackets to be removed from the tower parapet and reinstalled after the stone cap and flashing work. No bracket size, anchorage or repair scope is shown, and no trade is named for reinstalling or repairing them.",
+   "question": "Please give the size and anchorage of the steel support brackets, and state who repairs or replaces any bracket damaged on removal and who reinstalls and fixes it.",
+   "kind": "missing",
+   "trade": "Steel / masonry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 89,
+     "quote": "REMOVE EXISTING STEEL SUPPORT BRACKET FROM TOWER PARAPET. REINSTALL AFTER STONE CAP AND FLASHINGS INSTALLED.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 3,
+   "title": "Wood siding removal and reinstallation with no siding or carpentry section",
+   "detail": "The wall details call for wood siding and corner trims to be removed and reinstalled where the new copper flashing and membrane run up the wall. No siding specification is in the package, and no trade is named for the siding work.",
+   "question": "Which trade removes and reinstalls the wood siding and corner trims? Please provide the siding specification (profile, species, finish), or state any replacement material required for damaged boards.",
+   "kind": "missing",
+   "trade": "Carpentry / cladding",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 91,
+     "quote": "REINSTALL WOOD SIDING AND CORNER TRIMS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 4,
+   "title": "Lump-sum bid only: no breakdown, unit rates or allowances in the bid form",
+   "detail": "The bid form asks for a single Total Bid Amount. The package has no schedule of unit prices and no stated allowances, while the specification expects allowances and estimated change values to be shown separately. Items with unknown quantities, such as pole length or the gypsum repair allowance, cannot be priced without them.",
+   "question": "Should we price the bid as a single lump sum only, or is a breakdown or set of unit rates required for the pole, gypsum repair and other allowance items? If allowances apply, what amounts should be carried?",
+   "kind": "missing",
+   "trade": "Administration / pricing",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 20,
+     "quote": "The Bidder offers to Canada to perform and complete the Work for the above named project in accordance with the Bid Documents for the Total Bid Amount of",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "Provisions for approved Change Orders allowances, so that the breakdown amounts indicated in the schedule of values aggregate to the current total Contract Price.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 4,
+   "title": "Which project number to quote on the bid: three different numbers in the package",
+   "detail": "The Invitation to Tender requires the project number on the bid, but the specification cover shows Contract No. 45481562, the structural drawings show PROJECT NO. 253056.01, and the 2015 sheets show R.073439.001. The bid form has no project number field.",
+   "question": "Which project number must be written on the bid (Contract No. 45481562, Project No. 253056.01, or another)? Please confirm the number to use on all bid submissions.",
+   "kind": "conflict",
+   "trade": "Administration",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 6,
+     "quote": "Must indicate Project number",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "Contract No. 45481562",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 1,
+     "quote": "PROJECT NO. 253056.01",
+     "state": "in pieces"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 4,
+   "title": "Tax treatment for evaluation: HST not stated",
+   "detail": "The bid form excludes applicable taxes, and the general instructions on applicable taxes are incorporated by reference but not reproduced. The package does not say which tax rate or treatment is used when bids are compared.",
+   "question": "For evaluation, should the bid be compared excluding HST as the form states? Please confirm that HST is excluded from the compared total and how it is to be shown on the bid.",
+   "kind": "unclear",
+   "trade": "Administration / pricing",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 20,
+     "quote": "excluding Applicable Tax(es).",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 4,
+     "quote": "GI04 Applicable Taxes",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 4,
+   "title": "No security requirement in the ITT, but specification requires paid security guards",
+   "detail": "The supplementary conditions state there is no security requirement applicable to the contract. The construction facilities section requires the contractor to provide and pay for security personnel to guard the site after hours and on holidays.",
+   "question": "Is the contractor required to provide and pay for security personnel after hours and during holidays, or is there no security requirement as the ITT states? If security is required, for what duration?",
+   "kind": "conflict",
+   "trade": "General / security",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 15,
+     "quote": "There is no security requirement applicable to this Contract.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "Provide and pay for responsible security personnel to guard site and contents of site after working hours and during holidays.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "On-site standing orders and site rules referred to but not provided",
+   "detail": "The ITT requires the contractor and its subcontractors to comply with all security measures, standing orders, policies and rules in force at the site. None of these documents is in the package.",
+   "question": "Please provide the site security measures, standing orders, policies and rules in force at Signal Hill and Cabot Tower, so that the contractor can allow for compliance costs.",
+   "kind": "missing",
+   "trade": "General / site rules",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 18,
+     "quote": "The Contractor must comply and ensure that its employees and subcontractors comply with all security measures, standing orders, policies or other rules in force at the site where the Work is performed.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Working hours not defined; interruptions only after normal occupant hours",
+   "detail": "Service interruptions must be carried out after the normal working hours of occupants, preferably on weekends, but normal working hours are not defined. No permitted working hours are given for noisy demolition or crane lifts.",
+   "question": "What are the permitted working hours for the work, including demolition, crane lifts and service interruptions? Please define normal working hours and any noise or lift restrictions.",
+   "kind": "unclear",
+   "trade": "General / site hours",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "Carry out interruptions after normal working hours of occupants, preferably on weekends.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Permits and Notice of Project: who obtains and files each",
+   "detail": "The contractor must file a Notice of Project with the Province before work starts, and must obtain demolition permits and pay permit fees. The package does not say which permits are needed for the crane, road closures or the tower, or which party files which notice.",
+   "question": "Please list each permit, approval and notice required for this work, and confirm which party obtains and files each one (the Notice of Project, demolition permit, crane and road permits, and heritage approvals).",
+   "kind": "unclear",
+   "trade": "General / permits",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 24,
+     "quote": "File Notice of Project with Provincial authorities prior to beginning of Work.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 57,
+     "quote": "Prior to commencing work on site, the Contractor is to obtain the necessary permits required for demolition and removal work.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 31,
+     "quote": "apply for, obtain, and pay fees associated with, permits, licenses, certificates, and approvals",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Notice to Proceed is not defined; the ITT uses contract award",
+   "detail": "The health and safety section sets its deadline from the date of Notice to Proceed, while the insurance section sets its start from the date of contract award. The ITT does not define Notice to Proceed.",
+   "question": "Is Notice to Proceed the same event as contract award, or is it a later written notice? Please confirm the date from which the health and safety plan and insurance deadlines run.",
+   "kind": "conflict",
+   "trade": "General / administration",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 23,
+     "quote": "Within seven (7) days after date of Notice to Proceed and prior to commencement of Work.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 15,
+     "quote": "The policies required in the Certificate of Insurance must be in force from the date of contract award",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "Indigenous participation: 'should' in one place, 'requirement' in another",
+   "detail": "The ITT says the contractor 'should' ensure Indigenous benefits, but in the same clause calls the provision 'a requirement of this contract'. The points system scores it, and the non-compliance terms penalise shortfalls, so it is unclear whether the plan is mandatory or only scored.",
+   "question": "Is the Indigenous Participation Plan mandatory for a responsive bid, or is it scored only? Are the guaranteed benefits contract obligations that trigger the holdback penalties?",
+   "kind": "unclear",
+   "trade": "Administration / Indigenous participation",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 9,
+     "quote": "As a requirement of this contract, the Contractor should ensure provision of specific and agreed upon benefits for Indigenous People and Indigenous Firms in the Area of the Contract.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Indigenous participation shortfall: holdback amount not calculated",
+   "detail": "If the contractor fails to fulfil its Indigenous participation guarantee, an amount up to the assessed value of the guarantee may be deducted from the holdback or final payment. The package does not say how that value is assessed, so the financial exposure cannot be priced.",
+   "question": "How is the assessed value of the Indigenous participation guarantee calculated, and what is the maximum deduction a contractor should price for a shortfall?",
+   "kind": "missing",
+   "trade": "Administration / Indigenous participation",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 32,
+     "quote": "an amount of up to the assessed value of the guarantee may be deducted from the hold back provisions or final payment.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 4,
+   "title": "Indigenous reports due every two months; progress claims are monthly",
+   "detail": "The Indigenous participation reports are due every second month with progress payments. The specification calls for monthly progress claims, and the ITT uses a payment period that is not defined.",
+   "question": "Which cycle governs: monthly progress claims under the specification, or the bi-monthly Indigenous reports and the undefined payment period in the ITT? Please define the payment period.",
+   "kind": "conflict",
+   "trade": "Administration / payment",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 31,
+     "quote": "The Contractor must provide a detailed report every second month detailing the benefits accomplished to date.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "Monthly progress claims, administrative procedures, photographs, hold backs.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 4,
+   "title": "Insurance deductible amount not stated",
+   "detail": "The ITT says the contractor bears any payment up to the deductible on a claim, but does not state the deductible amount or the maximum the contractor may carry.",
+   "question": "What is the maximum deductible the contractor may carry on the required policies, and is any specific deductible required?",
+   "kind": "missing",
+   "trade": "Insurance",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 15,
+     "quote": "The payment of monies up to the deductible amount made in satisfaction of a claim must be borne by the Contractor.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 4,
+   "title": "Builder's risk limit depends on contract value and declared value not stated",
+   "detail": "The builder's risk limit must be not less than the contract value plus the declared value of Canada-supplied material at site. Neither the declared value nor the contract amount is given, so the policy limit cannot be set at bid.",
+   "question": "What is the declared value of any Canada-supplied material or equipment at site for builder's risk purposes? If none, please confirm it is nil so the limit can be set at the contract value.",
+   "kind": "missing",
+   "trade": "Insurance",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 34,
+     "quote": "The policy must have a limit that is not less than the sum of the contract value plus the declared value (if any) set forth in the contract documents of all material and equipment supplied by Canada at the site of the project",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 4,
+   "title": "Commercial liability must cover removal or weakening of support: scope not stated",
+   "detail": "The insurance annex requires liability coverage for removal or weakening of support if performed by the contractor. The work includes removing stone caps and parapet brackets, but the package does not say whether this is a structural support removal.",
+   "question": "Does the work involve removal or weakening of support of any structure or land? If so, please identify the elements, so the liability cover can be confirmed.",
+   "kind": "unclear",
+   "trade": "Insurance / structural",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 34,
+     "quote": "Removal or weakening of support of any structure or land whether such support be natural or otherwise if the work is performed by the insured contractor.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 4,
+   "title": "Greenhouse gas and net-zero requirements: whether they apply to this bid",
+   "detail": "The ITT says future solicitations may include GHG evaluation criteria or required initiative membership. It is not clear whether any of these apply to this bid.",
+   "question": "Do any greenhouse gas disclosure, evaluation criteria or net-zero initiative memberships apply to this bid or to the resulting contract? If yes, please state what must be submitted.",
+   "kind": "unclear",
+   "trade": "Administration",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 3,
+     "quote": "future solicitations may include the following",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 4,
+   "title": "Occupational health and safety attestation: timing and subcontractor entries blank",
+   "detail": "The attestation must be signed before work starts on Parks Canada sites, and the prime contractor and subcontractor fields are blank. It is not clear whether the form is needed with the bid or only before work starts.",
+   "question": "Must the attestation form (Annex C) be submitted with the bid, or only signed before work starts? Who completes the subcontractor entries if these are not known at bid?",
+   "kind": "unclear",
+   "trade": "Health and safety / administration",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 35,
+     "quote": "The following form must be completed and signed prior to commencing work on Parks Canada Sites.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 4,
+   "title": "General conditions and subcontractor listing incorporated by reference only",
+   "detail": "The contract documents incorporate general conditions GC1 to GC10 and the general instructions by reference to a web address, but their text is not in the package. The bidder cannot read the full terms, including the subcontractor listing requirement, without the web source.",
+   "question": "Please confirm the general conditions and general instructions in force are those at the cited web address, and provide the text of any clause that changes the bid (including subcontractor listing and alternative materials approval).",
+   "kind": "missing",
+   "trade": "Administration / contract terms",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 14,
+     "quote": "GC1 General Provisions – Construction Services R2810D (2022-12-01);",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 4,
+   "title": "Delivery destination referenced as 'See Herein' but no location given",
+   "detail": "The bid form gives the destination of goods, services and construction as 'See Herein', but no delivery point is given beyond the site, so the delivery location for the pole and equipment is not defined.",
+   "question": "Please state the delivery point for the pole, equipment and materials (the Cabot Tower site, a staging area, or another point), and whether the contractor is responsible for transport from the supplier.",
+   "kind": "missing",
+   "trade": "Administration / delivery",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 1,
+     "quote": "See Herein – Voir aux présentes",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 4,
+   "title": "Contract language and sealed documents: language of the bid versus the drawings",
+   "detail": "The contract is in the language of the bid form submitted, but sealed documents must remain in their originally authored language. The drawings and specifications are in English with bilingual title blocks, and the package does not say which language applies to the sealed set.",
+   "question": "Which language governs the contract documents and the sealed drawings and specifications? Is the English version the authoritative one?",
+   "kind": "unclear",
+   "trade": "Administration",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 14,
+     "quote": "The language of the contract documents is the language of the Bid and Acceptance Form submitted.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 19,
+     "quote": "they must be in their originally authored language.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 4,
+   "title": "Addenda referenced but none in the package, including site-visit clarifications",
+   "detail": "The bid documents list addenda and say clarifications from the site visit will be issued as an amendment. The package contains no addendum, and the site visit took place without any amendment in the package.",
+   "question": "Have any addenda or site-visit clarifications been issued? If so, please provide them, so the bid reflects the latest documents.",
+   "kind": "missing",
+   "trade": "Administration",
+   "evidence": [
+    {
+     "file": 4,
+     "page": 6,
+     "quote": "Any amendment issued prior to solicitation closing.",
+     "state": "found"
+    },
+    {
+     "file": 4,
+     "page": 7,
+     "quote": "Any clarifications or changes to the bid solicitation resulting from the site visit will be included as an amendment to the bid solicitation.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 5,
+   "title": "Signal and communication service during the mast swap is not stated",
+   "detail": "The package requires existing active services to be protected, relocated or maintained, but it does not say whether the signal service on the mast must stay live during the swap or may be interrupted.",
+   "question": "Must the existing signal and communication service on the mast stay live during removal and reinstallation? If interruption is allowed, for how long and on what notice?",
+   "kind": "unclear",
+   "trade": "Signal / telecom",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "Protect, relocate, or maintain existing active services.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 5,
+   "title": "Maximum length of any service interruption not stated",
+   "detail": "The work restrictions require 48 hours' notice and say interruptions should be kept to a minimum, but no maximum duration is given for power, signal or communication outages.",
+   "question": "What is the maximum permitted duration of each service interruption (power, signal, communications) and how many interruptions are allowed?",
+   "kind": "missing",
+   "trade": "Electrical / signal",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "Keep duration of interruptions minimum.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 5,
+   "title": "No service records; unknown services discovered during work not priced",
+   "detail": "The summary of work requires the contractor to establish the location of service lines before starting work, and to stop and report unknown services. No service records or locate drawings are in the package, and no cost for unknown services is defined.",
+   "question": "Does Parks Canada hold records of the services serving the tower roof and mast (power, communications, drains)? Who pays for capping, rerouting or repairing any unknown service found during work?",
+   "kind": "missing",
+   "trade": "General / services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "Establish location and extent of service lines in area of work before starting Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 5,
+   "title": "No condition survey of the mast, hardware and roof before removal",
+   "detail": "The demolition section requires the contractor to inventory and record the condition of items to be removed and reinstalled, but no existing condition report is included, and the owner takes no responsibility for the condition of areas to be demolished.",
+   "question": "Will Parks Canada provide a condition survey of the mast, hardware, roof and mast base? If not, who records the existing condition, and is pre-existing damage at removal the contractor's responsibility?",
+   "kind": "missing",
+   "trade": "General / existing conditions",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 63,
+     "quote": "Inventory and record the condition of items to be removed and reinstalled and items to be removed and salvaged.",
+     "state": "other page"
+    },
+    {
+     "file": 1,
+     "page": 62,
+     "quote": "Departmental Representative assumes no responsibility for condition of areas to be selectively demolished.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 5,
+   "title": "Hidden deterioration of roof sheathing and joists not addressed",
+   "detail": "The demolition note says structures are removed based on their condition on the date of tender. No condition survey of the roof sheathing, joists or stone wall is in the package, so the cost of replacing rotten or damaged roof framing found on opening is not defined.",
+   "question": "If the roof sheathing, joists or stone wall are found rotten or damaged once opened, who replaces them, and at what extent and unit basis should they be priced?",
+   "kind": "unclear",
+   "trade": "Carpentry / roofing / masonry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 56,
+     "quote": "Structures and Site Conditions to be demolished/removed based on their condition on date of tender.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 5,
+   "title": "Salvaged items: delivery location for the Departmental Representative not given",
+   "detail": "The definitions say salvaged items are to be delivered to the Departmental Representative ready for reuse. The package does not say where that is, or whether the contractor must store them on site or off site.",
+   "question": "Where should salvaged items (hardware, parts of the old mast, salvaged cap stones or trim) be delivered, and for how long must the contractor store them?",
+   "kind": "missing",
+   "trade": "General / salvage",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 59,
+     "quote": "Remove and Salvage: Detach items from existing construction and deliver them to Departmental Representative ready for reuse.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 5,
+   "title": "Old wooden mast: retained by Parks Canada or disposed of by contractor",
+   "detail": "The demolition section requires the old wooden mast to be removed and disposed of. The package does not say whether Parks Canada wants any of it (for example for display or heritage reasons), or where disposal happens.",
+   "question": "Does Parks Canada want to keep any part of the removed wooden mast or its hardware? If not, confirm disposal is by the contractor and state the approved disposal site.",
+   "kind": "unclear",
+   "trade": "General / demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 56,
+     "quote": "Dispose of the existing wooden signal mast",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 5,
+   "title": "Temporary power, water and utilities for the work not assigned",
+   "detail": "The section on temporary facilities covers utilities, but no temporary power, water or lighting supply is assigned to the contractor or to Parks Canada for the tower and roof work.",
+   "question": "Will Parks Canada provide temporary power and water for the work at the tower, and if so, at what point of supply? If not, the contractor must allow for generators and water.",
+   "kind": "missing",
+   "trade": "Temporary services",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "Requirements for temporary facilities, site sign, offices, storage sheds, utilities, fences in accordance with Section 01 52 00 - Construction Facilities.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "turn": 5,
+   "title": "Warranty contact must be a local bonded and licensed company, not named",
+   "detail": "The closeout section requires a bonded and licensed company to be named for warranty work within the local service area and continuously available. No company or local area is identified, so the warranty cover cannot be set up at bid.",
+   "question": "Are we required to name the warranty company at bid or at completion, and must it be a Newfoundland local company? Please state the required local service area and response time.",
+   "kind": "missing",
+   "trade": "Closeout / warranty",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 50,
+     "quote": "bonded and licensed company for warranty work action",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "turn": 5,
+   "title": "Steel fabricator qualification: ten years' experience and CSA certifications",
+   "detail": "The metal fabrication section requires the fabricator to have ten years' documented experience and CSA W47.1 and W55.3 approval, and a letter from the Canadian Welding Bureau. No list of qualifying fabricators is given, and the requirement may narrow the bidding pool.",
+   "question": "Please confirm the fabricator qualifications and any approved fabricators or list. Is a Newfoundland fabricator required or preferred, and may the contractor use a fabricator from outside the Province?",
+   "kind": "unclear",
+   "trade": "Metal fabrication",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 72,
+     "quote": "Fabricator: Company specializing in welded structural building components with 10 years documented experience and approved under CSA W47.1 and CSA W55.3.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "turn": 5,
+   "title": "Membrane applicator must be approved by the manufacturer; no approval process given",
+   "detail": "The membrane section requires an applicator with five years' experience approved by the material manufacturer, and a written statement from the manufacturer. The package does not say who approves the applicator or how long that takes.",
+   "question": "How is the membrane applicator approved (who issues the written statement, and by when), and is a named applicator required at bid?",
+   "kind": "unclear",
+   "trade": "Waterproofing / roofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 77,
+     "quote": "Applicator: Company specializing in performing work of this section with minimum five (5) years documented experience approved by materials manufacturers.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "turn": 5,
+   "title": "Crane supply and operator not stated",
+   "detail": "The construction facilities section requires the contractor to provide hoists and cranes, operated by a qualified operator. It is not stated whether the crane is supplied by the contractor or by Parks Canada, or who holds the crane operator qualification.",
+   "question": "Is the crane to be supplied by the contractor, or by Parks Canada? Please state the crane capacity, reach and operator qualification required.",
+   "kind": "missing",
+   "trade": "Crane",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 36,
+     "quote": "Hoists and cranes to be operated by qualified operator.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "turn": 5,
+   "title": "Temporary enclosure and heating for the tower roof openings not defined",
+   "detail": "The demolition section says insulated temporary enclosures must be provided where heating or cooling is needed and the permanent enclosure is not complete. It does not say whether the tower must be heated, who supplies heat, or what enclosure size is required.",
+   "question": "Is heating needed for the tower interior during the work? If so, who supplies and pays for the heat and the temporary enclosure, and what size and duration apply?",
+   "kind": "missing",
+   "trade": "Temporary enclosures / heating",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 64,
+     "quote": "Where heating or cooling is needed and permanent enclosure is not complete, provide insulated temporary enclosures.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "turn": 5,
+   "title": "Protection of tower interior and contents not defined",
+   "detail": "The demolition section requires the interior of the building to be protected from weather, but the tower is a historic site and the package does not identify fixtures, displays or finishes to be protected.",
+   "question": "What interior fixtures, displays, finishes or collections must be protected inside the tower, and who is responsible for their removal, protection and reinstatement?",
+   "kind": "missing",
+   "trade": "Protection / heritage",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 58,
+     "quote": "Protect interior of building from weather elements.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "turn": 5,
+   "title": "Parking for crew on site: location and number not given",
+   "detail": "Parking is allowed only at locations designated by the Departmental Representative and must not disrupt the work. No parking location, number of spaces or site plan is given.",
+   "question": "Where and how many parking spaces will be designated for the contractor's crew and vehicles, and is parking on Signal Hill to be paid or free?",
+   "kind": "missing",
+   "trade": "General / site access",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 37,
+     "quote": "Parking will be permitted on site at locations designated by the Departmental Representative provided it does not disrupt performance of Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "turn": 5,
+   "title": "Disposal site and waste containers not designated",
+   "detail": "The cleaning section requires disposal of waste off site at a location approved by the Departmental Representative and requires on-site containers, but no disposal site is named and no container size or number is given.",
+   "question": "Which disposal site will be used for waste roofing, timber and metal, and who provides, pays for and empties the waste containers?",
+   "kind": "missing",
+   "trade": "Waste / disposal",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 46,
+     "quote": "Dispose of waste materials and debris off site at location approved by the Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "turn": 5,
+   "title": "Winter snow and ice clearance of access not assigned",
+   "detail": "The cleaning section requires the contractor to clear snow and ice from access to the building, with snow banked only in designated areas. No snow clearing responsibility is set for the period before or after the contractor's work.",
+   "question": "Who clears snow and ice from access to the tower during the work, and where may snow be banked? Is this included in the contractor's price?",
+   "kind": "unclear",
+   "trade": "General / winter access",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 46,
+     "quote": "Clear snow and ice from access to building, bank/pile snow in designated areas only or remove from site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "turn": 5,
+   "title": "Other contractors and Parks Canada work at the same site not identified",
+   "detail": "The summary of work says the use of premises is coordinated under the direction of the Departmental Representative. It does not say whether other contractors or Parks Canada crews will be working at Signal Hill or on the tower during the same period.",
+   "question": "Will other contractors or Parks Canada crews be working on the tower, roof or Signal Hill site during this contract? If so, who are they and what areas and times do they occupy?",
+   "kind": "unclear",
+   "trade": "General / coordination",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "Co-ordinate use of premises under direction of the Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "turn": 5,
+   "title": "Load limits on the existing roof and tower structure for staging not stated",
+   "detail": "The construction facilities section and the quality control section say not to load any part of the work beyond what will endanger it, and to prevent overloading parts of the structure. No load limit or staging weight for the roof or tower floors is given.",
+   "question": "What maximum live or point loads are allowed on the existing roof, tower floors and stairs for staging, materials, the new pole and the crane outriggers?",
+   "kind": "missing",
+   "trade": "Structural / temporary works",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 36,
+     "quote": "Do not load or permit to load any part of Work with weight or force that will endanger Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "turn": 5,
+   "title": "Utility companies: approvals and notice for shutdowns not identified",
+   "detail": "The work restrictions require the contractor to notify utility companies of any intended interruption and obtain their permission. The package does not identify which utility companies serve the tower, or who makes the application.",
+   "question": "Which utility companies serve the tower, and who applies to them for interruption permission (Parks Canada or the contractor)? Please give their notice periods.",
+   "kind": "missing",
+   "trade": "Electrical / utilities",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "Notify the Departmental Representative and utility companies of intended interruption of services and obtain required permission.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "turn": 5,
+   "title": "Ownership of removed metal and timber: contractor or Parks Canada",
+   "detail": "The demolition section says demolished materials become the contractor's property, except items to be reused, salvaged or kept as owner's property. The package does not say whether removed copper, aluminum, hardware, or the old pole are owner's property, which affects scrap value and disposal.",
+   "question": "Who owns the removed copper, aluminum, steel and timber, including the old pole, the hardware and the eye-bolts? Are any of these to remain Parks Canada property?",
+   "kind": "unclear",
+   "trade": "Demolition / salvage",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 60,
+     "quote": "demolished materials shall become Contractor's property and shall be removed from Project site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "turn": 5,
+   "title": "Owner's written hot work procedures referred to but not provided",
+   "detail": "The structural notes require a fire watch for hot work in accordance with OH&S and the owner's written procedures. The owner's procedures are not in the package, so the hot work requirements (permits, fire watch duration, extinguishers) cannot be priced.",
+   "question": "Please provide Parks Canada's written hot work procedures for Cabot Tower, including permit process, fire watch duration and required fire suppression equipment.",
+   "kind": "missing",
+   "trade": "Health and safety / hot work",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "IMPLEMENT FIRE WATCH FOR HOT WORK IN ACCORDANCE WITH OH&S AND OWNERS WRITTEN PROCEDURES.",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

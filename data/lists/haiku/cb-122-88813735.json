@@ -1,0 +1,2489 @@
+{
+ "model": "claude-haiku-5-5",
+ "files": [
+  "25-58295 - Drawings English.pdf",
+  "25-58295 - Tender Package English.pdf"
+ ],
+ "cost_usd": 0.7855,
+ "seconds": 641,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Division 26 covers only two breaker sections; no specs for other equipment",
+   "detail": "Section 00 01 10 lists only 26 05 00 and 26 28 16.01, but the drawings show transformers, MV switchgear, MV cable, bus duct, generator, ATS, MCCs, panelboards, PF capacitors, lightning arresters and grounding. None of these has a specification, so their required standards and performance cannot be priced.",
+   "question": "Please issue specification sections for transformers T1 to T23, MV switchgear and disconnects, MV cable and terminations, bus duct, the generator and ATS, panelboards and MCCs, motor starters, PF capacitors, lightning arresters, grounding and metering. If any of these are out of scope, please say so.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 27,
+     "quote": "26 28 16.01 Air Circuit Breakers",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 28,
+     "quote": "6920-E01, E02, E03 Electrical Single Line Diagram",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "No floor plans, layouts or cable routes; single-line diagrams only",
+   "detail": "The package contains only single-line diagrams E01 to E03. Rooms are named (for example MECHANICAL ROOM 3-B-10, ELECTRICAL ROOM 2-1-38, AUXILIARY ELECTRICAL ROOM) but no plan shows equipment locations, cable routes, or the basement the spec refers to. The spec says the drawings are not to be scaled.",
+   "question": "Please issue plans and sections showing equipment locations, cable and conduit routes, room layouts and the basement ceiling joists. Otherwise confirm that the single-line set is the complete electrical drawing package.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 53,
+     "quote": ".2 The electrical drawings are not to be scaled.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "MECHANICAL ROOM 3-B-06",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Breakers called existing in Table 1 but spec says install them; supply unclear",
+   "detail": "Spec 26 28 16.01 uses 'Existing' ratings and says 'Install air circuit breakers as indicated', without saying whether breakers are reused, refurbished or supplied new. Spec 01 10 00 says owner-supplied items are 'described on drawings and in this specification', but none are named.",
+   "question": "Are the breakers in Table 1 existing units to be reused or replaced with new units? Which equipment, if any, will NRC supply, and which will the contractor supply?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 59,
+     "quote": "Existing continuous current rating: Ref. Table 1.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 61,
+     "quote": "Install air circuit breakers as indicated.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "Work and materials not included in this contract are described on drawings and in this specification.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Tender form says taxes included; Article 11 says HST must be excluded",
+   "detail": "The tender form says the amount is inclusive of all applicable federal, provincial and municipal taxes. Article 11 says the bidder shall not include HST in the bid price. This changes the bid amount directly.",
+   "question": "Should the lump-sum tender price include HST or exclude it? Please confirm which clause governs.",
+   "kind": "conflict",
+   "trade": "general administration",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "The above amount is inclusive of all applicable (*) Federal, Provincial and Municipal taxes",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 15,
+     "quote": "the bidder shall NOT include any amount in the bid price for said HST.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "CB2 and CB12 shown 2160A but Table 1 lists 2400A sensors",
+   "detail": "The drawings label CB2 and CB12 as 2160A on the 3200A-frame breakers. Table 1 gives existing sensors of 2400A for both. The rating to supply or set is unclear.",
+   "question": "Should CB2 and CB12 be supplied and set at 2160A, or at the 2400A sensor shown in Table 1? Please confirm the trip settings required.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "CB2 2160A",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 62,
+     "quote": "CB2 US1A Westinghouse DS 632 65 Drawout 3200 2400 27.6",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 62,
+     "quote": "CB 12 US1B Westinghouse DS 632 65 Drawout 3200 2400 27.7",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "CB1 shown 800A on drawing but Table 1 gives 1600A",
+   "detail": "CB1 on US2 is labelled 800A on the single-line diagram. Table 1 lists the same breaker with a 1600A frame and 1600A sensor.",
+   "question": "Is CB1 an 800A or 1600A breaker? Please confirm the rating to be supplied.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "CB1 800A",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 62,
+     "quote": "CB 1 US2 Westinghouse DS 416 42 Drawout 1600 1600 23.7",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "CB39 tie breaker shown 1800A but Table 1 gives 2000A",
+   "detail": "The tie breaker between US1A and US1B is labelled 1800A on the drawing. Table 1 lists a 2000A frame and 2000A sensor for CB39.",
+   "question": "Should the CB39 tie breaker be 1800A or 2000A? Please confirm.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "CB39 1800A",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 62,
+     "quote": "CB 39 US1 Westinghouse DS 420 50 Drawout 2000 2000 27.6",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "CB51 shown 1500A on drawing but Table 1 gives 1200A sensor",
+   "detail": "CB51 on US3 is labelled 1500A on the drawing. Table 1 lists a 1600A frame with a 1200A sensor for the same breaker.",
+   "question": "Which rating governs CB51: 1500A as drawn, or 1200A as in Table 1?",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "CB51 1500A",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 62,
+     "quote": "CB 51 US3 Westinghouse DS 416 42 Drawout 1600 1200 22.9",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "CB76 shown 2400A on drawing but Table 1 gives 3000A",
+   "detail": "CB76 on US5 (the 3000 kVA unit substation) is labelled 2400A on the drawing. Table 1 lists a 3000A frame and 3000A sensor. A 3000 kVA transformer at 600 V carries about 2,900 A, so the rating matters.",
+   "question": "Should CB76 be 2400A or 3000A? Please confirm the rating and whether it is to be supplied new.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "CB76 2400A",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 62,
+     "quote": "CB 76 US5 Westinghouse SPB100 85 Bolt-on 3000 3000 40.1",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Spec requires draw-out breakers but Table 1 lists CB76 and CB77 bolt-on",
+   "detail": "Spec 26 28 16.01 says breakers shall be draw-out mounted, 600 V class. Table 1 lists CB76 and CB77 as Bolt-on, so these two units do not meet the spec.",
+   "question": "Are CB76 and CB77 to be draw-out as the spec requires, or bolt-on as Table 1 shows? If draw-out, what is the cubicle or frame required?",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 59,
+     "quote": "Breakers shall be draw-out mounted, 600 V class.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 62,
+     "quote": "CB 77 US6 Siemens SBS2020 65 Bolt-on 2000 1200 6.7",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "CB16 shown 150A but Table 1 gives 400A; feeder to ATS is small",
+   "detail": "CB16 on US1B is labelled 150A on the drawing. Table 1 lists a 400A sensor. The feeder it protects (CBL 44, note 16) is 4 #3 RW-90 plus 1 #6 ground, which is much smaller than either rating.",
+   "question": "Please confirm the CB16 rating and the conductor size for CBL 44 feeding the ATS. Does the 4 #3 conductor shown in note 16 apply?",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "CB16 150A",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 62,
+     "quote": "CB 16 US1B Westinghouse DS 206 30 Drawout 800 400 27.6",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "4 #3RW-90 PLUS 1 #6 TW GROUND IN 32mm CONDUIT",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "CB3 shown 720A on drawing but Table 1 gives 800A sensor",
+   "detail": "CB3 on US1A is labelled 720A on the single-line diagram. Table 1 gives an 800A frame and 800A sensor. The same mismatch appears on CB15, CB17 and CB53 (drawn 720A, sensor 800A).",
+   "question": "Are CB3, CB15, CB17 and CB53 to be 720A or 800A? Please confirm.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "CB3 720A",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 62,
+     "quote": "CB 3 US1A Westinghouse DS 206 30 Drawout 800 800 27.5",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Table 1 omits many drawn 600 V breakers; no ratings for them",
+   "detail": "Table 1 covers about 26 breakers on the unit substation buses. Many 600 V breakers on the drawings, such as CB9 60A and CB23 800A, have no datasheet entry, so their make, model and interrupting rating are unknown.",
+   "question": "Please provide breaker data for every 600 V breaker shown on E01 to E03, or confirm which breakers Table 1 covers and which are not in scope.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "CB9 60A",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "CB23 800A",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 62,
+     "quote": "CB 77 US6 Siemens SBS2020 65 Bolt-on 2000 1200 6.7",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "250 kVA generator shown with 100A disconnect, fuse and feeder",
+   "detail": "The generator is 250 kVA at 347/600 V, which gives roughly 240 A at 600 V. The disconnect DISC 14 and FUSE 21 are both 100A, and the feeder CBL 45 is note 16 (4 #3 conductors), so the generator output is limited to about 100 A.",
+   "question": "Please confirm the generator output, disconnect, fuse and feeder sizes. Is 100A intended or should these be sized for the full 250 kVA?",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "250 KVA 347/600V",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "DISC 14 100A",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "FUSE 21 100A",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "ATS 1 has no ampere rating, type or supply responsibility",
+   "detail": "The emergency transfer switch is labelled only 'ATS 1' with no current rating, voltage, transition type or enclosure. It is needed to price the generator and 2EMA emergency work.",
+   "question": "Please give the ATS 1 ampere rating, voltage, transition type, enclosure and whether the contractor supplies it.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "ATS 1",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "EMERGENCY TRANSFER SWITCH SOUTH BUILDING",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "MUN service equipment and CBL 1 scope and ownership unclear",
+   "detail": "The drawings show a dashed box 'MUN SERVICE TO NRC BUILDING' with SWGR_MUN (ENG. BLDG), FUSE 1 200E and cable CBL 1 feeding SWGR MV1. It is not stated whether this equipment is in the contract, existing, or owned and connected by the university.",
+   "question": "Is the MUN service, SWGR_MUN, FUSE 1 and CBL 1 part of this contract? If not, who owns, supplies and connects them, and what is the contractor's interface point?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "MUN SERVICE TO NRC BUILDING",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "SWGR_MUN (ENG. BLDG)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "CBL 84 feeder to Unit Substation 6 has no designation or cable size",
+   "detail": "CBL 84 is a 12.5 kV feeder shown with an unnumbered circle, so no note gives its conductor size, insulation or conduit. The same blank circle appears on CBL 3 and CBL 87.",
+   "question": "What are the conductor, insulation, shield and conduit requirements for CBL 84, and for the blank-circle feeders CBL 3 and CBL 87?",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "CBL 84",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "TO UNIT SUBSTATION #6 SEE DRAWING E02",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Unnumbered feeder circles and unlabeled STR starters for 100 HP motors",
+   "detail": "On E03 the feeders CBL 128 to CBL 151 each have an unnumbered circle, and the boxes STR1-1 to STR6-4 have no rating or description. They feed 24 motors labelled OEB1-1 to OEB6-4, each 100 HP, with no starter or VFD specified.",
+   "question": "What are the unnumbered circles and the STR1-1 to STR6-4 devices (starters, VFDs or fuses), with their ratings? Please also confirm the control and protection required for the 100 HP motors.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "CBL 128",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "STR1-1",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "OEB1-1 100 HP",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "DP3 is shown as a fed panel but nothing downstream is drawn",
+   "detail": "Feeder CBL 127 from DISC 42 and FUSE 41 200A ends at a bus labelled DP3. No panel, feeders, loads or equipment size are shown for DP3.",
+   "question": "What equipment is DP3, what does it feed, and what are its bus rating, voltage and feeder schedule?",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "DP3",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "CBL 127",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Ice tank tow carriage shown with two different feeds",
+   "detail": "One feed comes from US2 through CB1 and CBL 4 to 'TO ICE TANK TOW CARRIAGE'. A second feed comes from 2GPA through CBL 21 and DISC 5 100A labelled '100A ICE TANK TOW CARRIAGE'. The drawings do not say which feed is the supply or whether the other is existing or to be removed.",
+   "question": "Which feed serves the ice tank tow carriage? Is the other feed existing, to be removed, or a standby?",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "TO ICE TANK TOW CARRIAGE",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "100A ICE TANK TOW CARRIAGE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Clearwater tank tow carriage shown with two different feeds",
+   "detail": "One feed comes from US4 through CB60 and CBL 60 to 'TO CLEARWATER TANK TOW CARRIAGE'. A second comes from 1GPA through CBL 71 and DISC 22 100A to 'CLEARWATER TANK TOW CARRIAGE'. The supply intent is unclear.",
+   "question": "Which feed serves the Clearwater tank tow carriage? Is the other feed existing, to be removed, or a standby?",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "TO CLEARWATER TANK TOW CARRIAGE",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "CLEARWATER TANK TOW CARRIAGE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Feeder breakers 40A and 50A smaller than 45 kVA transformer full load",
+   "detail": "T14, T15 and T16 are 45 kVA transformers with 347-600 V primaries, fed through CB69 50A, CB70 50A and CB71 40A. At 600 V the transformer draws about 43 A, and at 347 V about 75 A, so the breakers may trip under normal load.",
+   "question": "At what primary voltage are T14, T15 and T16 connected? Please confirm whether breakers CB69, CB70 and CB71 are correctly sized for the transformers.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "CB71 40A",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "CB69 50A",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "45 KVA",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Power-disruption notice is 48 hours in one section and 72 in another",
+   "detail": "Section 26 05 00 says 48-hour written notice before power disruptions. Section 01 10 00 requires 72 hours notice before any interruption of electrical services, and a minimum 72-hour notice for shutdowns. The shutdown and after-hours work schedule depends on which applies.",
+   "question": "Is the notice before a power interruption 48 hours or 72 hours? Please confirm the shutdown scheduling rule.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 57,
+     "quote": ".2 Provide 48-hour notice in writing to Departmental Representative prior to any power disruptions for NRC Building.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 35,
+     "quote": "Notify the Departmental Representative in writing, 72 hours prior to any intended interruption of facilities, areas, corridors, mechanical or electrical services",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 38,
+     "quote": "allow minimum 72 hours notice",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Conduit type not stated on most cable runs",
+   "detail": "Some notes specify conduit material, for example 'IN 75mm RIGID STEEL CONDUIT' and EMT on E02. Many others give only 'CONDUIT', such as note 5, '4-500 MCM RW-90 IN 100mm CONDUIT'. The spec also refers to cables across a basement ceiling but does not state the conduit or cable support system.",
+   "question": "Please confirm the conduit type (rigid, EMT, sealtite, PVC, or direct-buried or encased in duct bank) for every run that gives only 'CONDUIT'.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "4-500 MCM RW-90 IN 100mm CONDUIT",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "IN 75mm RIGID STEEL CONDUIT",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 56,
+     "quote": "Installation of cables across the basement ceiling shall use the existing holes in joists where possible.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 1,
+   "title": "Future ice tank circulation pump drawn on CB6; is it in scope",
+   "detail": "The feed labelled 'ICE TANK CIRCULATION PUMP (FUTURE)' is drawn on CB6 70A from US1A, and the pump is marked future. It is not clear whether the feeder, breaker and cable are part of the base price or a provisional or optional item.",
+   "question": "Is the ice tank circulation pump feeder (CB6 70A and its cable) in the base tender price, or a future item to be priced separately or excluded?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "ICE TANK CIRCULATION PUMP",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "(FUTURE)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Spec mandates ARMS and remote racking on breakers Table 1 lists as existing",
+   "detail": "Spec 26 28 16.01 requires every breaker to have ARMS, Rogowski sensors and remote racking. Table 1 lists the 600 V breakers as existing Westinghouse DS and Siemens units, which are unlikely to take these retrofit features.",
+   "question": "Are the breakers in Table 1 to be replaced with new units that meet every feature in 2.2 and 2.3, or should the spec features be waived for the existing units? Please confirm which.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 59,
+     "quote": "All circuit breakers shall include an Arc Flash Reduction Maintenance System (ARMS).",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 60,
+     "quote": "Provide a module for remote racking capability (connected/test/disconnected).",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 62,
+     "quote": "CB 16 US1B Westinghouse DS 206 30 Drawout 800 400 27.6",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "CB77 available fault listed at 6.7 kA, far below other unit substations",
+   "detail": "Spec 2.1 refers to Table 1 for available short-circuit amps. Table 1 gives 6.7 kA for CB77 on US6 but 22.9 to 40.1 kA for the other units. The value may be wrong, and it affects the breaker and interrupting-rating choice.",
+   "question": "Please confirm the available three-phase fault current at US6 (CB77), since 6.7 kA appears inconsistent with the other buses in Table 1.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 59,
+     "quote": "d. Available short-circuit amps: Ref. Table 1 : kA, RMS symmetrical",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 62,
+     "quote": "CB 77 US6 Siemens SBS2020 65 Bolt-on 2000 1200 6.7",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Manuals to be in English only in 26 05 00 but bilingual in 01 10 00",
+   "detail": "Section 26 05 00 requires manuals in English. Section 01 10 00 requires two bilingual copies, or two English and two French copies. The language of the O&M manuals for the electrical work is therefore unclear.",
+   "question": "Should the electrical O&M manuals be in English only, or bilingual as required by section 01 10 00?",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 53,
+     "quote": ".6 Manuals to be supplied in English.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 40,
+     "quote": "Provide two (2) bilingual copies of maintenance manuals or two (2) English and two (2) French maintenance manuals",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Insurer certificate deadline is 30 days in IC1 but 25 days in GIC3",
+   "detail": "IC1 requires the Contractor to deposit the insurer's certificate within 30 days of acceptance. GIC3 requires the Insurer to deposit it with the Contractor within 25 days. The two deadlines and the depositing party differ.",
+   "question": "Which deadline applies to the insurer's certificate of insurance, and who deposits it: the Contractor within 30 days, or the insurer within 25 days?",
+   "kind": "conflict",
+   "trade": "insurance",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 97,
+     "quote": "Within thirty (30) days after acceptance of the Contractor's tender, the Contractor shall",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 98,
+     "quote": "Within twenty five (25) days after acceptance of the Contractor's tender, the Insurer shall",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Labour Conditions marked N/A in the tender but listed as contract documents",
+   "detail": "The tender table of contents marks Labour Conditions and Fair Wage Schedule D as N/A. The Articles of Agreement make the Labour Conditions and the Fair Wage Schedules part of the contract documents.",
+   "question": "Do the Labour Conditions and the Fair Wage Schedules for Federal Construction Contracts apply to this contract? If so, please issue Schedule D.",
+   "kind": "conflict",
+   "trade": "general administration",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "Labour Conditions and Fair Wage Schedule D",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "1.1.12 the document entitled Fair Wage Schedules for Federal Construction Contracts",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Completion date left as placeholder in the Articles of Agreement",
+   "detail": "Articles A2.1 still reads '[End Date of Contract]'. Section 01 10 00 gives a 16-week period from acceptance, so the calendar completion date and the liquidated damages basis are not fixed.",
+   "question": "Please confirm the completion date for the Articles of Agreement, or confirm that the 16-week period from acceptance of tender governs.",
+   "kind": "unclear",
+   "trade": "general administration",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "2.1 The contractor shall, between the date of these Articles of Agreement and the [End Date of Contract]",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 29,
+     "quote": "Complete all work within 16 week(s) after receipt of notification of acceptance of tender.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Engineer and Departmental Representative not identified in the package",
+   "detail": "Articles A1.2 leaves the Engineer's designation and address blank. Article 8 refers to notifying the Engineer, and the specifications refer to the Departmental Representative, but no name, address or contact is given for either.",
+   "question": "Please name the Engineer and the Departmental Representative with their addresses and contact details, so that questions and notices under GC11 can be sent.",
+   "kind": "missing",
+   "trade": "general administration",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "The Council hereby designates of",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 15,
+     "quote": "should at once notify the Engineer who will send written instructions or explanation to all bidders.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Designated substances referred to but no survey or list provided",
+   "detail": "Section 01 10 00 requires compliance for designated substances 'specifically listed' on site, and 01 70 12 refers to hazards 'identified in paragraph 1.5', which lists none. Section 01 74 00 refers to asbestos waste, but no survey or list accompanies the package.",
+   "question": "Please provide the hazardous materials or designated substances survey for the building, including asbestos, for the areas where the electrical work will be done.",
+   "kind": "missing",
+   "trade": "safety",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 31,
+     "quote": "Comply with NL legislation if encountering specifically listed designated substances on the work site",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 46,
+     "quote": "hazardous substances and/or hazardous conditions known and identified in paragraph 1.5 above",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 48,
+     "quote": "Asbestos Waste has special handling requirements.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Temporary power source described but its voltage and capacity are not given",
+   "detail": "Section 01 10 00 says a source of temporary power will be made available in the area, and the contractor must bear the cost of connections and distribution. No voltage, capacity, location or metering is stated.",
+   "question": "Please give the voltage, available capacity, location and metering of the temporary power source, and confirm that the contractor provides the distribution.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 35,
+     "quote": "A source of temporary power will be made available in the area.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Abandoned service lines referenced as shown on drawings but none are drawn",
+   "detail": "Section 01 10 00 requires removal and capping of abandoned service lines 'as indicated on the contract documents'. No abandoned or existing feeder to be removed is marked on sheets E01 to E03.",
+   "question": "Please identify on the drawings any abandoned or existing electrical service lines to be removed, capped or sealed, or confirm there are none.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 38,
+     "quote": "Remove any abandoned service lines as indicated on the contract documents and as approved by the Departmental Representative",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Metering cubicle in legend but no metering specification or details",
+   "detail": "The drawing legend includes a metering cubicle with PTs, CTs and meter, and instrument meters appear on the single line. Neither the metering scope nor the owner or utility responsibility is stated in the specifications.",
+   "question": "Who supplies, installs and owns the metering cubicles and meters shown, and what metering specification applies?",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "METERING CUBICLE C/W P.T.'S, C.T.'S AND METER",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Grounding appears on drawings and in tests but no grounding specification",
+   "detail": "Grounding symbols appear on the transformers and generator, and 26 05 00 requires testing of the grounding. No section sets the grounding electrode, conductor sizes, ground grid or test values.",
+   "question": "Please issue the grounding specification, including electrode and conductor requirements and acceptance test values, or confirm that grounding design is by others.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 56,
+     "quote": "Power distribution system including phasing, voltage and grounding.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "GROUNDING",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "No high-voltage acceptance tests; megger spec covers only 350 V",
+   "detail": "Section 26 05 00 specifies megger testing only for circuits and equipment up to 350 V. The drawings include 12.5 kV transformers and 15 kV cables, and no high-voltage test method, voltage or acceptance criteria is given.",
+   "question": "What acceptance tests apply to the 12.5 kV and 15 kV cables, terminations and equipment, including test voltage, method and acceptance values?",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 56,
+     "quote": "Megger circuits, feeders and equipment up to 350 V with a 500 V instrument.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "12.5KV",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Phase C colour missing from the wiring colour table",
+   "detail": "Section 26 05 00 gives colours for phase A, phase B, neutral and ground but not phase C. Phase C is needed for all three-phase feeders.",
+   "question": "What colour should phase C conductors be?",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 55,
+     "quote": "Neutral White/Grey",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 55,
+     "quote": "Ground Green",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Disconnect and fuse types not specified; only sizes shown",
+   "detail": "The legend shows interrupter or disconnect switches and fuses 'size as shown', but no type, enclosure, fuse class or switch rating is given. No specification covers them.",
+   "question": "What type, enclosure and fuse class is required for the disconnects and fuses shown, and are they to be supplied by the contractor?",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "INTERRUPTER OR DISCONNECT SWITCH SIZE AS SHOWN",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "FUSE SIZE AS SHOWN",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Elevator 1 shown but no scope for controller or supply",
+   "detail": "A 25 HP elevator is fed through DISC 30, FUSE 26 and CBL 111. No elevator specification exists, so it is unclear whether the controller, disconnect and elevator wiring are in this contract or by the elevator contractor.",
+   "question": "Is the elevator controller, machine-room wiring and any elevator-specific disconnect in this contract, or by the elevator supplier?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "ELEVATOR 1",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "25 HP",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Quonset hut feeder drawn but building and scope not identified",
+   "detail": "A feeder labelled CBL 83 with an unnumbered circle runs to a 'QUONSET HUT'. The drawings give no building location or boundary for it, and it is unclear whether it is inside the NRC scope.",
+   "question": "Is the Quonset hut within the contract scope? Please confirm its location, the feeder size, and the point at which the contractor's work ends.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "QUONSET HUT",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "New Wave Generation Substation ownership and scope unclear",
+   "detail": "The New Wave Generation Substation, its 800 kVA transformer, switchgear and NWGS-MCC1 to MCC4 are shown, but the drawings do not say who owns or operates them, or whether they are in this contract.",
+   "question": "Is the New Wave Generation Substation, including T-NWGS and NWGS-MCC1 to MCC4, in this contract, or are they owned and supplied by New Wave?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "NEW WAVE GENERATION SUBSTATION",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "T22 secondary voltage printed as 120/08V",
+   "detail": "The secondary of T22 (112.5 kVA, research office) is labelled 120/08V. This is probably a typo for 120/208V, but it is not confirmed and it governs the feeder and panel voltage.",
+   "question": "Please confirm that the secondary of T22 is 120/208V, and correct the drawing label if it is a typo.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "120/08V",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "No approved manufacturers named for new equipment",
+   "detail": "Section 01 10 00 says acceptable manufacturers are stated for specified equipment by name and model, but no manufacturer or model is named for any new equipment in the package. Table 1 names only existing Westinghouse and Siemens units.",
+   "question": "Please name the acceptable manufacturers and models for the new breakers, transformers, switchgear, cable and panels, or confirm that equipment is to be to a performance standard.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 29,
+     "quote": "In most cases, acceptable manufacturers are stated for any material or equipment specified by manufacturer's name and model number.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 2,
+   "title": "Install only new materials rule conflicts with reuse of existing breakers",
+   "detail": "Section 01 10 00 requires only new materials unless noted otherwise. Section 26 28 16.01 and Table 1 refer to existing breakers and their existing ratings, so it is unclear whether those breakers are to be reused.",
+   "question": "Is an exception to the new-materials rule intended for the existing breakers listed in Table 1, and if so, which breakers?",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "Install only new materials on this project unless specifically noted otherwise.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 59,
+     "quote": "Existing continuous current rating: Ref. Table 1.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 2,
+   "title": "HV-6, HV-7 and HV-13 fuses unrated and HV-7 feeder ends open",
+   "detail": "On the MV switchgear, HV-6 and HV-13 are fuses with no rating label, and HV-7 is fed from DISC 7 1200A but ends with no cable or load. It is unclear whether these are spares to be left open or equipment to be connected.",
+   "question": "Are HV-6, HV-7 and HV-13 spares to be left unconnected, and what fuse ratings should be provided for them?",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "HV-7",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "DISC 7 1200A",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 2,
+   "title": "Power factor capacitors PF1 to PF3 shown with no kvar rating",
+   "detail": "PF1, PF2 and PF3 are drawn on the buses but no kvar, voltage, switching or protection is given, and no specification covers them.",
+   "question": "Please give the kvar, voltage, switching and protection for capacitors PF1, PF2 and PF3.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "PF1",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "PF2",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 2,
+   "title": "Named panels and MCCs have no schedules, ratings or loads",
+   "detail": "Many panels and MCCs are shown by name, for example MCC #1 and PANEL A, but none has a bus rating, voltage, phase, circuit schedule or connected load. The contractor cannot verify the feeders or price the work from these.",
+   "question": "Please issue panel and MCC schedules, with bus ratings, voltages, circuit lists and connected loads, for all named panels, MCCs and distribution boards.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "MCC #1",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 2,
+   "title": "Tender 6.1 requires reliability status for all staff, but SRCL level is unclear",
+   "detail": "Tender section 6.1 requires all personnel to hold Reliability Status. The SRCL asks whether unscreened personnel may do parts of the work, and the checkbox state is not legible in the copy provided.",
+   "question": "Must all personnel hold Reliability Status, or may unscreened personnel work under escort on parts of the work? Please confirm the screening level and the SRCL selections.",
+   "kind": "unclear",
+   "trade": "security",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "All personnel that will be involved with the project must be security screened to RELIABILITY STATUS level",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 105,
+     "quote": "10. b) May unscreened personnel be used for portions of the work?",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "No concrete pads or housekeeping bases shown for transformers or switchgear",
+   "detail": "Transformers from 45 kVA up to the 3000 kVA T21, the 800 kVA T-NWGS and the generator are drawn with no pad, plinth, bollard or anchorage. Concrete and anchorage work has no drawing or spec, so no civil trade can price it.",
+   "question": "Who provides and installs the concrete pads or plinths and anchorage for the transformers, switchgear and generator, and what are their size and height?",
+   "kind": "missing",
+   "trade": "civil and concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "3000 kVA",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "800 kVA",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Cut openings and new supports need structural input; no structural drawings",
+   "detail": "Spec 01 10 00 requires written approval before cutting openings through structural members, and conduit and cable runs pass through walls and floors. The package has no structural drawings or framing information, so the trade cannot tell where openings are allowed or how loads will be carried.",
+   "question": "Please provide the structural drawings or framing details for the rooms affected, and identify the floors and walls where new openings and supports are permitted.",
+   "kind": "missing",
+   "trade": "structural",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 38,
+     "quote": "Obtain written approval of the Departmental Representative before cutting openings through existing or new structural members.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Access route and rigging for large transformers and switchgear not described",
+   "detail": "Large units such as the 3000 kVA T21 and the 800 kVA T-NWGS must be moved and placed in rooms that are not shown on any plan. The spec requires approval of access, but no door size, route, crane or lift location is given.",
+   "question": "Please identify the access route, door and floor openings, and any lifting or crane constraints for delivering the largest equipment to its room.",
+   "kind": "missing",
+   "trade": "rigging and general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 34,
+     "quote": "Obtain approval of Departmental Representative for regular means of access during the construction period.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "No cable tray, ladder or support system shown for feeders",
+   "detail": "Many MV and LV feeders are drawn as runs through rooms, and the spec only says cables run across a basement ceiling using joist holes. No tray, rack, hanger, support spacing or bracket is shown or specified for these runs.",
+   "question": "What cable supports are required (tray, ladder, racks, hangers or straps), and who provides them?",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 56,
+     "quote": "Installation of cables across the basement ceiling shall use the existing holes in joists where possible.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "No room ventilation or heat rejection for transformer and switchgear rooms",
+   "detail": "Transformers totalling several thousand kVA and the switchgear sit in electrical rooms, but no ventilation, exhaust or heat-load calculation is shown. The spec says temporary heating and ventilating cannot use the building systems, and no mechanical scope is given.",
+   "question": "Is any ventilation, cooling or heat rejection for the electrical rooms in this contract? If so, please give the heat loads and the design temperatures for each room.",
+   "kind": "missing",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 37,
+     "quote": "Submit tenders assuming existing or new equipment and systems will not be used for temporary heating and ventilating.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "MAIN ELECTRICAL ROOM SOUTH BUILDING",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Generator mechanical systems (fuel, exhaust, cooling, air) not in any scope",
+   "detail": "The 250 kVA generator is drawn in a GENERATOR ROOM with its disconnect, fuse and ATS, but no fuel system, exhaust, cooling, combustion air, louvres or block heater is shown. No spec covers the generator package.",
+   "question": "Who supplies and installs the generator package and its mechanical systems (fuel, exhaust, cooling, air, louvres, block heater), and is it in this contract?",
+   "kind": "missing",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "GENERATOR ROOM",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Fire alarm device connection and fire alarm contractor interface unclear",
+   "detail": "The drawings show a fused fire alarm power supply on 2EMD, but nothing shows the fire alarm panel, its devices or who connects them. The spec has no fire alarm section and does not say whether the fire alarm contractor works in this contract.",
+   "question": "Who connects the fire alarm system, including the panel and devices, and is the fire alarm contractor working under this contract or separately?",
+   "kind": "unclear",
+   "trade": "fire alarm",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "FIRE ALARM",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "End-device connection responsibility unclear for cavitation tunnel and similar loads",
+   "detail": "Several loads are drawn as ending at a label, including TO CAVITATION TUNNEL, the Wind and Current supply, the Quonset hut and the tow carriages. It is not clear whether the contractor makes the final connection, supplies the equipment, or stops at a disconnect or terminal.",
+   "question": "For each end-load labelled on the single line (cavitation tunnel, wind and current supply, tow carriages, Quonset hut, ice tank pump), where does the contract work stop, and who makes the final connection?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "CAVITATION TUNNEL",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "100 HP motors shown with no motor, starter or driven equipment supply stated",
+   "detail": "Twenty-four 100 HP motors (OEB1-1 to OEB6-4) are drawn on HPS feeders. Nothing says whether the contractor supplies the motors, the starters or the driven equipment, or whether they are furnished by others.",
+   "question": "Who supplies the 100 HP motors and the driven equipment, and who supplies and wires the starters or VFDs that feed them?",
+   "kind": "unclear",
+   "trade": "electrical and mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "OEB1-1 100 HP",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Mechanical equipment identification responsibility unclear under the nameplate clause",
+   "detail": "The spec says nameplates for mechanical equipment are supplied by the electrical contractor only in the absence of a mechanical trade identification. No mechanical trade is shown on the drawings or in the package, so the responsibility cannot be priced.",
+   "question": "Is there a mechanical trade in this contract that will identify its own equipment, or does the electrical contractor supply all mechanical equipment nameplates?",
+   "kind": "unclear",
+   "trade": "electrical and mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 55,
+     "quote": "are to be supplied and installed by the electrical contractor in the absence of any mechanical trade identification.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Protection coordination study required but no one is assigned to prepare it",
+   "detail": "Spec 26 28 16.01 requires time-current coordination curves for the breakers as part of the shop drawings. No protection study is in the package and no party is assigned, and the coordination work affects the settings and relay work.",
+   "question": "Who prepares the protection coordination study, the time-current curves and the trip settings, and is that study in this contract?",
+   "kind": "missing",
+   "trade": "electrical engineering",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 58,
+     "quote": "Time-current phase protection co-ordination characteristic curves for breakers.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "Arc flash study and labelling not specified despite ARMS requirement",
+   "detail": "The breaker spec requires arc flash reduction maintenance systems on every breaker. No arc flash study, incident energy calculations or arc flash labelling is required anywhere in the package.",
+   "question": "Is an arc flash study with incident energy labelling for each piece of equipment required in this contract, and who prepares it?",
+   "kind": "missing",
+   "trade": "electrical engineering",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 59,
+     "quote": "All circuit breakers shall include an Arc Flash Reduction Maintenance System (ARMS).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "Removal and disposal of existing equipment not shown or specified",
+   "detail": "The spec says to remove all items shown or specified, but the drawings do not mark any existing equipment for removal, and nothing states who disposes of it or who owns it.",
+   "question": "Which existing transformers, switchgear, breakers, panels and cables are to be removed? Who takes ownership and disposes of them?",
+   "kind": "missing",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 38,
+     "quote": "Remove all items as shown or specified.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 3,
+   "title": "Existing or new status not marked for transformers, panels and MCCs",
+   "detail": "Transformers, panels and MCCs such as PANEL A and MCC #1 are drawn without any new, existing, relocated or to-be-removed mark. The contractor cannot tell which units to price as supply, reuse, or removal.",
+   "question": "Please mark each transformer, panel, MCC and disconnect on the single line as new, existing to remain, relocated or existing to be removed.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "PANEL A",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 3,
+   "title": "Patching and finish materials for openings are not specified",
+   "detail": "Section 01 10 00 requires patching and making good with identical materials, but no finish schedule, wall or ceiling types, or fire-rating details are given. The trade cannot price the finish repair.",
+   "question": "What finish materials and wall or ceiling types should be used for patching, and are there finish schedules for the rooms affected?",
+   "kind": "missing",
+   "trade": "finishes",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 38,
+     "quote": "Patch and make good with identical materials, the surfaces that have been disturbed, cut or damaged",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 3,
+   "title": "Fire-rated walls and floors not identified on any drawing",
+   "detail": "Spec 01 10 00 requires fire-stop caulking and compressed glass fibre where cables pass through fire-rated walls and floors. No drawing marks which walls or floors are fire-rated, or the rating required.",
+   "question": "Please identify on the drawings the fire-rated walls and floors that the cables and conduits pass through, and the rating of each.",
+   "kind": "missing",
+   "trade": "firestopping",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 38,
+     "quote": "Where cables, conduits and pipes pass through fire rated walls and floors, pack space between with compressed glass fibres and seal with fire stop caulking",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 3,
+   "title": "Temporary doors for electrical rooms required but not assigned",
+   "detail": "Spec 26 05 00 requires temporary doors for rooms containing electrical distribution equipment, to be kept locked. No door, frame or lock is shown or specified, and the work is not assigned to a trade.",
+   "question": "Who provides and installs the temporary doors and locks for the electrical rooms, and what size and type are required?",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 56,
+     "quote": "Arrange for installation of temporary doors for rooms containing electrical distribution equipment.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 3,
+   "title": "No cable or conduit lengths or route quantities for pricing",
+   "detail": "The notes give cable sizes and conduit sizes, but no feeder has a length, number of bends or route distance. The electrical trade cannot take off cable, conduit or pulling quantities from the package.",
+   "question": "Please provide the approximate length of each feeder and conduit run, including the number of bends, or confirm a quantity basis to price from.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": []
+  },
+  {
+   "id": 69,
+   "turn": 3,
+   "title": "Lighting, receptacles and branch circuits in the work areas not addressed",
+   "detail": "The drawings show distribution only: no lighting, receptacles, branch circuits or emergency lighting is drawn or mentioned. It is unclear whether any of the affected rooms need lighting or receptacle work, including relocation during shutdowns.",
+   "question": "Is any lighting, receptacle, branch circuit or emergency lighting work in the affected rooms part of this contract? If so, please provide the drawings.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": []
+  },
+  {
+   "id": 70,
+   "turn": 3,
+   "title": "Seismic restraint of equipment not specified",
+   "detail": "The spec refers to the National Building Code 2020, but no seismic restraint, anchorage or bracing requirement is given for the transformers, switchgear, generator or cable supports.",
+   "question": "Are seismic restraints required for the equipment and supports, and if so, what design criteria and who designs and installs them?",
+   "kind": "missing",
+   "trade": "structural",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 52,
+     "quote": "NBC, National Building Code of Canada 2020.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 3,
+   "title": "Excavation, trenching and duct banks not defined",
+   "detail": "The spec refers to digging and excavation permits, but no trench, duct bank, burial depth, backfill or restoration is shown for any underground feeder. Excavation and restoration work is not assigned.",
+   "question": "Are there any underground feeders or duct banks in this contract? If so, please give the route, depth, encasement and restoration requirements.",
+   "kind": "missing",
+   "trade": "civil",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 46,
+     "quote": "such as but not limited to digging/excavation permits, hot work permits, confined space entry permits.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 3,
+   "title": "Site signage content left blank in safety spec",
+   "detail": "Section 01 70 12 requires site signage showing project name, contractor, superintendent and NRC contact, but the fields are listed without any entry or template. The signage cannot be produced until the content is given.",
+   "question": "Please give the project name, NRC point of contact and phone number for the signage, and confirm whether the contractor provides the signs.",
+   "kind": "missing",
+   "trade": "safety",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 44,
+     "quote": ".1 Information to be provided on the signage is as follows:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 3,
+   "title": "Escort hours for after-hours work not estimated",
+   "detail": "Spec 01 10 00 says an escort may be required for work outside normal hours, at the contractor's cost. No estimate of escort hours or frequency is given for the shutdowns.",
+   "question": "How many escort hours should be allowed for after-hours or shutdown work, and will NRC provide escorts at no cost?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 32,
+     "quote": "An escort may be required whenever working outside normal hours. Contractor to bear the associated costs.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 3,
+   "title": "Oil containment for oil-filled transformers not addressed",
+   "detail": "The package includes several large oil-type transformers, including the 3000 kVA T21, but no spill containment, sump or bunding is shown or specified.",
+   "question": "Are the transformers oil-filled, and is any oil containment or spill protection required for them?",
+   "kind": "missing",
+   "trade": "civil and environmental",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "T21",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 3,
+   "title": "Working clearances around switchgear and panels not shown",
+   "detail": "Canadian Electrical Code working-space clearances apply to the switchgear, panels and MCCs, but no plan or dimension shows the clear space needed in front of or behind each unit, which affects room layout and cost.",
+   "question": "Please confirm the working-space clearances the room layouts must provide, or issue the layouts that show them.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 52,
+     "quote": "CSA C22.1-24, Canadian Electrical Code, Part 1, Safety Standard for Electrical Installations.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Which buildings and sites are inside the scope boundary is not defined",
+   "detail": "Section 01 10 00 describes the work as upgrades 'in the Council's Building', but the drawings also show MUN service equipment, the Quonset hut, a New Wave substation and MUN's Engineering building. The bidder cannot tell which buildings and sites to price.",
+   "question": "Please list the buildings and sites that are inside this contract, and state which of the drawn facilities are outside the scope.",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 29,
+     "quote": "Work under this contract covers the high voltage electrical upgrades in the Council's Building",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "MUN SERVICE TO NRC BUILDING",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Access to inspect existing conditions beyond the mandatory site visit is unclear",
+   "detail": "Attendance at one of two site visits is mandatory, and the spec says starting work implies acceptance of existing conditions. The bidder has no stated way to measure, probe or inspect the electrical rooms beyond that visit.",
+   "question": "Will bidders be allowed further access to the electrical rooms and the switchgear to measure and inspect before the tender closes, and if so, how is it arranged?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 34,
+     "quote": "Commencement of work will imply acceptance of existing conditions.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "The site visits will be held on March 18 and March 19, 2026 at 10:00am.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Electrical permit fees and municipal building fees both assigned to contractor, amounts unknown",
+   "detail": "Section 26 05 00 requires the contractor to obtain the electrical permit and pay the fees, and GC14 requires a tender to the municipal authority within 30 days. No fee amounts are stated, and the contractor cannot tell whether NRC pays any of them.",
+   "question": "What are the electrical permit and inspection fees and the municipal building fees, and does NRC pay any of them or reimburse the contractor?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 52,
+     "quote": "Obtain an electrical work permit from a Government Service Centre office and pay associated fees for",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 74,
+     "quote": "The Contractor shall, within 30 days after the date of the contract, tender to a municipal authority an amount equal to all fees and charges",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Notice of Project filing: who files it and at what cost is not stated",
+   "detail": "Section 01 70 12 requires a Notice of Project to be filed with provincial authorities before work starts. It does not say who prepares it, who pays any fee, or what information it needs.",
+   "question": "Who files the Notice of Project with the provincial authority, and is any fee payable by the contractor or NRC?",
+   "kind": "unclear",
+   "trade": "safety",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 46,
+     "quote": "File Notice of Project and any other required Notices with the Provincial authorities prior to commencement of the work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "Shop drawing list deadline falls after the approval it lists",
+   "detail": "Section 01 10 00 says the complete list of shop drawings must be submitted within one week after the approval date of the shop drawings. The list must be available before submissions are approved, so the sequence is inverted.",
+   "question": "When must the complete shop drawing list be submitted: before shop drawing submissions, or within a week of their approval?",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "Submit to Departmental Representative for a complete list of all shop drawings, product data and samples specified and written confirmation of corresponding delivery dates within one (1) week after shop drawings, product data and samples approval date.",
+     "state": "in pieces"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Long-lead equipment delivery not addressed against the 16-week completion",
+   "detail": "Work must be completed within 16 weeks of acceptance, and shop drawings for the breakers are due within two weeks of award. The package gives no lead-time or procurement requirement for transformers, switchgear or breakers, so the bidder cannot tell if the 16-week schedule is achievable.",
+   "question": "Please state the expected lead times for the new transformers, switchgear and breakers, and confirm whether the 16-week completion is based on delivery of those items within a set period.",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 29,
+     "quote": "Complete all work within 16 week(s) after receipt of notification of acceptance of tender.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "Submit to Departmental Representative for review, shop drawings, product data and samples specified within two (2) week(s) after contract award.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 4,
+   "title": "Owner's right to use installed electrical equipment before acceptance is unclear",
+   "detail": "Section 26 05 00 lets the Departmental Representative use any installed equipment for reasonable periods during testing. It does not say who is responsible for wear, damage, maintenance or warranty during that use.",
+   "question": "During NRC use of installed equipment before acceptance, who is responsible for damage, maintenance, warranty and operating costs?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 57,
+     "quote": "The Departmental Representative reserves the right to use any piece of electrical equipment, device or material installed under this Contract for such reasonable lengths of time",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 4,
+   "title": "Warranty term for equipment and manufacturers' guarantees not stated",
+   "detail": "GC32 sets a 12-month defect period, and section 01 10 00 requires manufacturers' guarantees to be issued in the names of the contractor and NRC. No longer manufacturer warranty term is given for the transformers, switchgear or breakers.",
+   "question": "What warranty period is required for the transformers, switchgear and breakers, beyond the 12-month defect period, and is any extended warranty required?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 40,
+     "quote": "Ensure that all manufacturers' guarantees and warranties are issued in the name of the General Contractor and the National Research Council.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 4,
+   "title": "As-built timing conflicts between electrical section and general instructions",
+   "detail": "Section 26 05 00 requires as-built drawings to be finalized before testing starts. Section 01 10 00 requires the marked-up as-built copy only with the application for payment and the final certificate. The two dates differ.",
+   "question": "When must the as-built drawings be finalized and submitted: before testing, or with the progress claim and final certificate?",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 54,
+     "quote": "Prior to start of Testing, finalize production of as-built drawings.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 35,
+     "quote": "shall be provided to the Departmental Representative with the Application for Payment and for the Final Certificate of Completion.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 4,
+   "title": "Which bond or security option applies is left to the bidder",
+   "detail": "Article 5 offers two security options: a security deposit plus a labour and material payment bond, or a performance bond plus a labour and material payment bond. Contract Security CS2 adds a third option. The bidder cannot price the bonding without knowing which applies.",
+   "question": "Which contract security option applies: the security deposit with a payment bond, the performance and payment bonds, or the third option in CS2.1?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 14,
+     "quote": "The tenderer must furnish EITHER:",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 103,
+     "quote": "2.1 The Contractor shall deliver to the Departmental Representative pursuant to CS1",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 4,
+   "title": "Late-completion damages not stated as a rate",
+   "detail": "GC37.2 makes the contractor pay NRC's salaries, lost use and other costs for each delay day, with no daily rate or cap given. The contractor cannot price the risk of late completion.",
+   "question": "Is there a fixed daily rate or cap for late completion, or do the GC37 costs apply without a limit?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 85,
+     "quote": "37.2 If the Contractor does not complete the work by the day fixed for its completion by the Articles of",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 4,
+   "title": "Special Instructions to Tenderers cited for security but not in the package",
+   "detail": "Section 01 10 00 says personnel must be security cleared in accordance with the 'Section entitled Special Instructions to Tenderers'. That section is not in the package, so the clearance requirements cannot be confirmed.",
+   "question": "Please issue the Special Instructions to Tenderers that the security clearance requirement refers to.",
+   "kind": "missing",
+   "trade": "security",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 31,
+     "quote": "must be security cleared in accordance with the requirements of the Section entitled Special Instructions to Tenderers.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 4,
+   "title": "Standard contract form specimen said to be enclosed but not in the package",
+   "detail": "Article 3 says a blank specimen of the Standard Contract Form for Fixed Price Construction Contracts is enclosed in the package. The package has no such specimen, so the bidder cannot review the contract terms the tender relates to.",
+   "question": "Please issue the blank specimen of the Standard Contract Form for Fixed Price Construction Contracts referred to in Article 3.",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "a blank specimen of which is enclosed in the package for reference purposes.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 4,
+   "title": "Required submittal documents conflict with statement that only tender form and bid security are needed",
+   "detail": "Article 4 says the only documents required with the tender are the tender form and the bid security. The CanadaBuys notice says Annex H must be included with all bid submissions, and section 9.0 requires a WHSCC certificate with the tender or before award.",
+   "question": "Must Annex H and the WHSCC certificate be included with the tender, or may they be provided after award?",
+   "kind": "conflict",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "Unless otherwise specified, the only documents required to be submitted with the tender are the Tender form and the Bid Security.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "Completed Annex \"H\" – Declaration – Reciprocal Procurement MUST be included with all bid submissions.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 11,
+     "quote": "All Bidders must provide a valid WHSCC certificate with their Tender or prior to contract award.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 4,
+   "title": "Bid security original mailed to Ottawa while tender is email only",
+   "detail": "Article 1 requires tenders to be received by email only. Article 5 requires a certified-cheque bid security to be sent in its original form by mail to Ottawa, and the bond may be forwarded separately. The bidder cannot tell how the security must be delivered before closing.",
+   "question": "Must the original bid security be mailed to the Ottawa address, or may an e-bond be submitted by email with the tender? Please confirm the required delivery method and timing.",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "Tenders must be received electronically no later than 2:00 pm NST",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 14,
+     "quote": "Bid security must be sent in his original form to: National Research Council Canada",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 4,
+   "title": "Cost breakdown format and content not defined",
+   "detail": "Section 01 10 00 requires a cost breakdown of tender 72 hours after award for approval, and all claims are based on it. It does not describe the format, detail, or whether it must follow the bid form items.",
+   "question": "What format and level of detail must the cost breakdown have, and must it follow the lump-sum items of the tender?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 31,
+     "quote": "Submit, for approval by the Departmental Representative, a cost breakdown of tender 72 hours after the contract is awarded.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 4,
+   "title": "Notice to Proceed referenced but never defined or dated",
+   "detail": "Section 01 70 12 requires the health and safety plan within 7 days after the Notice to Proceed, and other submittals run from contract award. The package does not say when the Notice to Proceed is issued.",
+   "question": "When will the Notice to Proceed be issued relative to contract award, and does it trigger the 7-day and 14-day submittal periods?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 42,
+     "quote": "Submit site-specific Health and Safety Plan, within 7 days after date of Notice to Proceed and prior to mobilization to site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 4,
+   "title": "Work by NRC and other contractors not identified in the tender",
+   "detail": "Section 01 70 12 says any work by NRC or other contractors on the site will be specified in the tender documents. None is listed, yet the drawings show New Wave, MUN and other outside loads, and GC16 requires cooperation with other contractors.",
+   "question": "Will NRC or any other contractor carry out work on the site during this contract? If so, please list the work and the period.",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 44,
+     "quote": ".4 Any activities that will be required to be performed on the work site by NRC or other Contractor(s) will be specified in the tender documents.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 4,
+   "title": "Partial occupancy possible but its effect on the work is not defined",
+   "detail": "Section 01 10 00 lets NRC request partial occupancy if the contract runs past the expected completion date, and says access and services must stay open. It does not say whether the contractor must keep areas energized or how this affects the sequence or cost.",
+   "question": "If NRC takes partial occupancy, which areas and services must remain available, and how will extra cost from that be handled?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 40,
+     "quote": "NRC may request partial occupancy of the facility if the contract extends beyond the expected completion date.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 4,
+   "title": "Snow clearing area and period undefined",
+   "detail": "Section 01 10 00 requires the contractor to provide snow clearing and removal during the contract period. The area to be cleared, the access routes, and how often it must be done are not stated.",
+   "question": "What areas must be cleared of snow, which access routes are included, and what clearing frequency is required?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 34,
+     "quote": ".5 Provide snow clearing and removal as required during the contract period",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 4,
+   "title": "Subsurface and soil information not provided for underground work",
+   "detail": "GC35 allows claims for soil conditions that differ from those in the Plans and Specifications. The package includes no soil, geotechnical or subsurface information, so the bidder has no basis for underground ducts or excavation.",
+   "question": "Is any soil or geotechnical information available for the underground work, and what information is in the Plans and Specifications on soil conditions?",
+   "kind": "missing",
+   "trade": "civil",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 83,
+     "quote": "a substantial difference between the information relating to soil conditions at the work site that is contained in the Plans and Specifications",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 4,
+   "title": "Minor interferences to be solved at no extra cost, with no threshold",
+   "detail": "Section 01 10 00 says minor interferences found on the job must be solved by offsets, bends or rerouting at no extra cost. It does not define minor, or say who decides beyond the Departmental Representative, so the risk cannot be priced.",
+   "question": "What is the cost threshold or scope limit for a minor interference that must be solved at no extra cost?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 37,
+     "quote": ".4 Where minor interferences as determined by the Departmental Representative are encountered on the job",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 4,
+   "title": "Level B protective equipment required for every work area, not suited to electrical work",
+   "detail": "Section 01 70 12 sets Level B protection, including SCBA and chemically resistant coveralls, as the minimum for each work area. This is a hazardous-materials standard, and no electrical arc-flash or energized-work PPE is specified.",
+   "question": "Which protection level applies to the electrical work: Level B as in section 01 70 12, or the electrical PPE required for energized equipment? Please confirm the PPE that NRC requires.",
+   "kind": "unclear",
+   "trade": "safety",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 45,
+     "quote": ".1 Respiratory: SCBA",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 4,
+   "title": "No electrical safety standard for energized work referenced",
+   "detail": "Section 26 05 00 lists the CEC, WHMIS and NBC as the installation standards. It does not reference an electrical workplace safety standard for energized HV and LV work, switching, lockout or arc flash.",
+   "question": "Which electrical workplace safety standard governs energized work, switching and lockout for this project, and is an energized-work procedure required?",
+   "kind": "missing",
+   "trade": "safety",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 52,
+     "quote": "Complete installation in accordance with latest edition of the following standards:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "turn": 4,
+   "title": "French version of the tender documents referred to but not in the package",
+   "detail": "Article 2 says the English version takes precedence over the French version if there is a discrepancy. The package provided is English only, and no French tender documents are included.",
+   "question": "Is a French version of the tender documents available, and if so, please issue it.",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "If there is discrepancy between the English version and the French version of this document",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "turn": 5,
+   "title": "No phasing or staging plan for keeping existing loads energized",
+   "detail": "The spec requires a schedule for all work that might disrupt normal work in the building, but no phasing drawing or sequence shows which loads stay energized at each stage. The contractor cannot price temporary supplies, bypasses or the number of stages.",
+   "question": "Please issue the outage phasing plan, or state which loads must stay energized during each stage, so bidders can price the temporary arrangements.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 35,
+     "quote": "Work out in advance, a schedule for all work which might disrupt normal work in the building.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "turn": 5,
+   "title": "Maximum outage duration per building, substation or circuit not stated",
+   "detail": "The spec requires approval for any shutdown but gives only a minimum notice period. It does not say how long each feeder or substation may be out of service, so the number and length of outages cannot be priced.",
+   "question": "What is the maximum outage duration allowed for each unit substation, panel and building, and how many outages will NRC allow?",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 38,
+     "quote": ".3 Submit a schedule to and obtain approval from the Departmental Representative for any shut-down or closure of active service or facility",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "turn": 5,
+   "title": "Temporary supply during outages and who provides it not defined",
+   "detail": "The spec requires the contractor to coordinate disconnection and reconnection of electrical services. It does not say whether temporary generation, cable bypass or a standby supply is required, or whether the existing generator may be used during outages.",
+   "question": "Is a temporary bypass, standby generator or cable supply required during the outages, and if so, who provides it and at what rating?",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 57,
+     "quote": ".1 The contractor shall liaise with Departmental Representative for coordination of disconnection and reconnection of electrical services.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "turn": 5,
+   "title": "No baseline record of existing conditions before work starts",
+   "detail": "The spec requires the contractor to report discrepancies between the drawings and physical conditions, but it requires no pre-work survey, photographs or record of existing equipment and damage. Without a baseline, disputes over pre-existing damage cannot be resolved.",
+   "question": "Will NRC provide a baseline condition record of the existing equipment, or will the contractor be required to make one before work starts?",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 36,
+     "quote": ".2 Contractor to immediately inform the Departmental Representative in writing, of any discrepancies between the plans and the physical conditions",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "turn": 5,
+   "title": "Condition, age and test history of existing breakers and equipment not given",
+   "detail": "Table 1 gives make, model, frame, sensor and interrupting rating for existing breakers, but nothing on age, condition, last maintenance, insulation tests or as-found trip settings. The reuse or replacement decision cannot be made from the package.",
+   "question": "Please provide the condition, age, maintenance history and latest test results for the existing breakers and transformers, including as-found trip settings.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 62,
+     "quote": "Table 1 Breaker Datasheet",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "turn": 5,
+   "title": "Storage and return of removed material: location and handling not stated",
+   "detail": "The spec requires removed materials returned to the Owner to be delivered to a storage place as directed. It does not name a storage location, distance, or who loads and transports removed transformers, switchgear and breakers.",
+   "question": "Where is the storage location for returned materials, and who loads, transports and unloads removed equipment such as transformers and switchgear?",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 33,
+     "quote": ".2 Deliver to a storage place, as directed by the Departmental Representative, all materials returned to the Owner.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "turn": 5,
+   "title": "Contractor's material laydown area not designated",
+   "detail": "The spec requires temporary structures and storage to be placed in designated areas, but no laydown, storage or staging area is shown on any drawing. The contractor cannot price site storage, handling or security.",
+   "question": "Please identify the designated areas for contractor storage, laydown and staging, including any outdoor or secure indoor space.",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 34,
+     "quote": "Locate all temporary structures, equipment, storage, etc., to the designated areas.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "turn": 5,
+   "title": "Site office and parking locations not identified",
+   "detail": "The spec requires a temporary site office at the contractor's expense and restricts parking to designated areas. No location for the office or parking is shown, and the cost of power and services to the office is not stated.",
+   "question": "Where is the temporary site office and the designated parking to be located, and what services are available to it?",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 34,
+     "quote": ".3 Restrict parking to the designated areas.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "turn": 5,
+   "title": "Dust barrier locations not shown",
+   "detail": "The spec requires dust barriers to prevent dust spreading through the building and covers over furniture and equipment. No barrier locations, zone boundaries or protected routes are identified.",
+   "question": "Please identify the rooms, corridors and equipment that need dust barriers and protective covers during each stage of the work.",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 35,
+     "quote": ".2 Erect dust barriers to prevent dust and debris from spreading through the building.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "turn": 5,
+   "title": "No PCB or oil testing of existing transformers, capacitors or oil-filled equipment",
+   "detail": "Existing oil-filled and capacitor equipment may contain PCB or other regulated fluids, and removal would need testing and special disposal. The package requires only safe disposal off NRC property and says nothing about testing or handling.",
+   "question": "Have the existing oil-filled transformers, breakers and PF capacitors been tested for PCBs or other regulated fluids, and who handles their removal and disposal?",
+   "kind": "missing",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 40,
+     "quote": ".1 Dispose of waste materials including volatiles, safely off NRC property.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "turn": 5,
+   "title": "Existing underground and concealed services not located before work",
+   "detail": "The spec requires the contractor to establish the location and extent of service lines in the work area before starting, but no record of existing underground or concealed services is given. The contractor cannot assess the risk of striking them.",
+   "question": "Please provide records of existing service lines and concealed utilities in the work area, or confirm that the contractor must locate them by survey.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 38,
+     "quote": ".2 Before commencing work, establish location and extent of service lines in area of work and notify Departmental Representative of findings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "turn": 5,
+   "title": "Cost and responsibility for damage to unknown services not allocated",
+   "detail": "The spec requires immediate advice and written confirmation when unknown services are found, and the contractor must protect and repair existing services. It does not say who pays for repairs to unknown services or the resulting outage.",
+   "question": "If an unknown service is damaged or found, who pays for repair, and is the resulting outage charged as an extra?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 38,
+     "quote": ".4 Where unknown services are encountered, immediately advise Departmental Representative and confirm findings in writing.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "turn": 5,
+   "title": "Critical research loads and their tolerance to interruption not identified",
+   "detail": "The spec asks the contractor to keep disruption to research work to an absolute minimum, but it does not identify which research loads are sensitive, the acceptable interruption time, or whether any need uninterruptible power.",
+   "question": "Please list the research loads that cannot be interrupted or can tolerate only a short interruption, with the acceptable outage time for each.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 35,
+     "quote": ".1 Co-operate with NRC staff in order to keep disruption of normal research work to an absolute minimum.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "turn": 5,
+   "title": "No noise, vibration or dust limits for work near research areas",
+   "detail": "The spec requires doors and windows to be kept closed to stop noise, fumes and dust reaching other areas. It sets no numeric noise, vibration or dust limits, and the research equipment sensitivity is not stated.",
+   "question": "Are there noise, vibration or dust limits for the work near research areas, and if so, what values must the contractor meet?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 36,
+     "quote": ".7 Ensure that all doors, windows, etc., that could allow transfer of dust, noise, fumes, etc., to other areas of the building are kept closed.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "turn": 5,
+   "title": "Power quality and sensitivity limits for research loads not given",
+   "detail": "The spec sets voltage ratings by reference to CSA C235, but no limits for harmonics, voltage flicker, unbalance or transient disturbance are given for the sensitive research equipment that will be on the same systems.",
+   "question": "Are there power quality limits (harmonics, flicker, voltage unbalance, transients) that the new equipment and its operation must meet for research loads?",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 52,
+     "quote": "Operating voltages: Refer to CSA-C235-19 Preferred voltage levels for AC systems up to 50 000V.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "turn": 5,
+   "title": "Vehicular traffic and corridor closures for work not defined",
+   "detail": "The spec requires minimum disruption to NRC personnel and vehicular traffic, and it lets the contractor schedule closures. No traffic plan, corridor closure list or delivery route is given for the work.",
+   "question": "Which corridors, roads and loading areas will be affected, and what traffic or corridor closures are allowed for the work?",
+   "kind": "missing",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 37,
+     "quote": "minimum disruption to NRC Personnel and vehicular traffic",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "turn": 5,
+   "title": "Water for testing and cleaning: 'if required' decision left open",
+   "detail": "The spec says a source of temporary water will be made available 'if required', and the contractor must pay for distribution. The package does not say whether water is needed for tests or cleaning, so the cost cannot be decided.",
+   "question": "Is water required for the electrical tests or cleaning, and if so, will NRC provide a source and at what point?",
+   "kind": "unclear",
+   "trade": "general",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 35,
+     "quote": ".4 A source of temporary water will be made available if required.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "turn": 5,
+   "title": "Licensed contractor requirement for electrical work not reflected in the scope",
+   "detail": "Section 26 05 00 requires the work to be done by a contractor holding a valid Master Electrical Contractor licence in Newfoundland and Labrador. Any subcontractor must also meet this, and it is not clear if the HV work needs a separate licence or specialist.",
+   "question": "Do all electrical subcontractors, including any HV or testing subcontractors, need a Master Electrical Contractor licence, and is any other licence or certification required?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 56,
+     "quote": "The work of this Division shall be carried out by a Contractor who holds a valid Master Electrical Contractor license",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "turn": 5,
+   "title": "Manufacturer's service visits: number and payment not limited",
+   "detail": "The spec requires the contractor to arrange and pay for the manufacturer's factory service consultant for as many visits as needed to put the equipment in operation. The number of visits and the duration are not estimated.",
+   "question": "How many factory service visits should be allowed for each piece of equipment, and what is the expected duration of each visit?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 52,
+     "quote": ".3 Provide these services for such period, and for as many visits as necessary to put equipment in operation",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "turn": 5,
+   "title": "Professional engineer stamp required on breaker shop drawings",
+   "detail": "Spec 26 28 16.01 requires shop drawings to be stamped and signed by a professional engineer registered in Newfoundland and Labrador. No engineer is named, and the cost of the stamped design is not assigned.",
+   "question": "Is the professional engineer for the breaker shop drawings to be engaged by the contractor, and does the contractor's price include the engineering?",
+   "kind": "unclear",
+   "trade": "electrical engineering",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 58,
+     "quote": "Submit drawings stamped and signed by professional engineer registered or licensed in Newfoundland / Labrador, Canada.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "turn": 5,
+   "title": "Electrical inspection certificates required but timing and inspector visits not given",
+   "detail": "Section 26 05 00 requires submission of drawings to Service NL for approval before work starts, and certificates of acceptance at completion. The number of inspections and the inspector's lead time are not given.",
+   "question": "How many electrical inspections does the inspector require, and what is the lead time for drawing approval before work starts?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 52,
+     "quote": "Furnish Certificates of Acceptance from Electrical Inspection Department on completion of work to Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "turn": 5,
+   "title": "Who operates NRC switchgear during shutdowns and cutovers not stated",
+   "detail": "The spec says the contractor must not operate any NRC equipment or plant. Shutdowns and cutovers on the switchgear will need operation of NRC equipment, but the package does not say who operates it or whether NRC staff are available.",
+   "question": "Who operates the existing NRC switchgear and disconnects during shutdowns and cutovers, and is NRC staff time included in the outage plan?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 37,
+     "quote": "Do not operate any NRC equipment or plant.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "turn": 5,
+   "title": "Cutover sequence between the two 1200A switchgear sections not defined",
+   "detail": "The drawings show a tie breaker between US1A and US1B, but the package does not say how loads are transferred, which tie operation is used during cutovers, or how long the tie will be closed.",
+   "question": "What cutover sequence is intended between US1A and US1B using the tie breaker, and which loads may be transferred to the other section during each stage?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "TIE BREAKER",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 124,
+   "turn": 5,
+   "title": "Reuse of existing cables and conduit paths not stated",
+   "detail": "The spec says cables across the basement ceiling should use existing joist holes where possible. It does not say whether existing cables or conduits may be reused, abandoned or removed, or how their condition is verified.",
+   "question": "Are existing cables or conduits to be reused, and if so, which ones and how is their condition verified before reuse?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 56,
+     "quote": "Installation of cables across the basement ceiling shall use the existing holes in joists where possible.",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

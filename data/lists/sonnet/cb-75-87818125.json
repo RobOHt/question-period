@@ -1,0 +1,2266 @@
+{
+ "model": "claude-sonnet-5-6",
+ "files": [
+  "5P468-26-0275A - CCHM-2870_PLANS.pdf",
+  "5P468-26-0275A - CCHM-2870_SPECIFICATIONS.pdf",
+  "5P468-26-0275A - ITT.pdf",
+  "5P468-26-0275A - Integrity form.pdf"
+ ],
+ "cost_usd": 1.8656,
+ "seconds": 372,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Wall elevations use two incompatible datums",
+   "detail": "The S05 sections and the S02/S04 elevation markers use about EL. 16730, 15330 and 13930. The S04 spot grades and the wall-base levels are about 9.6 to 11.4 m, and no benchmark is identified.",
+   "question": "Which elevation datum governs? Please reconcile EL. 16730/15330/13930 with the EL. 9,630 to 11,400 values on S02 and S04, identify the site benchmark, and confirm the height of new concrete along the wall.",
+   "kind": "conflict",
+   "trade": "concrete / surveying",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "15330",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "EL. 11,400",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "EL. 9980",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "16730",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Form ties both prohibited and required for the retaining wall",
+   "detail": "Section 03 10 00 bans formwork ties on the retaining wall, then requires watertight ties with neoprene washers for retaining walls. This changes the whole formwork method for the thin facing.",
+   "question": "Are form ties permitted on the retaining wall facing? If not, please confirm that a tie-free (braced) formwork system is to be priced; if so, state the tie type and the patching and layout requirements.",
+   "kind": "conflict",
+   "trade": "formwork",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 121,
+     "quote": "specifically for the retaining wall, no",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 121,
+     "quote": "for retaining walls. In general use",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Is wall reinforcement galvanized or black steel?",
+   "detail": "Section 03 20 00 includes galvanizing and chromate treatment requirements without saying which bars they apply to. It also gives plain grade 400 steel unless otherwise indicated, and S06 shows no coating on the 10M and 15M bars.",
+   "question": "Must the 10M and 15M bars and chemically anchored dowels on S06 be hot-dip galvanized, or is uncoated CSA G30.18 steel acceptable?",
+   "kind": "unclear",
+   "trade": "reinforcing steel",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 133,
+     "quote": "Galvanizing of non-prestressed reinforcement: To ASTM A123/A123M coating Grade 85,",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 135,
+     "quote": "Galvanizing to include chromate treatment.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "10M @ 150c/c CH. DIR.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Barbed wire on new fence: specified but not drawn",
+   "detail": "Section 32 31 13 specifies barbed wire, and the photos show barbed wire on existing fences at the site. The new fence and gate details on S06 show 1830 mm fabric with no barbed wire or extension arms.",
+   "question": "Does the new fence and gate require barbed wire? If so, state the number of strands, the arm type and direction, and which lengths receive it.",
+   "kind": "conflict",
+   "trade": "fencing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 160,
+     "quote": "Barbed Wire: To ASTM A121 2-mm diameter galvanized steel wire 4 point barbs at 125-mm",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 161,
+     "quote": "Install barbed wire strands and clip securely to lugs of each projection.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "1830 DE HAUTEUR",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Asphalt thickness and paving specification are missing",
+   "detail": "S06 names an ESG-10 PG 58S-28 mix but gives no layer thickness, number of lifts or granular base thickness. The sections list has no asphalt paving section.",
+   "question": "Please give the asphalt thickness and number of lifts on both sides of the wall (parking and rest area), the granular base thickness, and the paving specification including tack coat, compaction and joint treatment.",
+   "kind": "missing",
+   "trade": "paving",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "SUPPLY AND INSTALL ESG-10 PG 58S-28 ASPHALT LAYER,",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 20,
+     "quote": "the supply and installation of materials and for paving, base, and sub-base",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "No control or expansion joints shown for the new wall facing",
+   "detail": "The pricing description includes joints and Section 03 15 00 says to locate them as indicated. No sheet shows joint locations, spacing or a joint detail over the 61 m wall or the 2.87 m wall.",
+   "question": "Please provide the locations and spacing of construction, control and expansion joints in the new concrete, with a joint detail, sealant and treatment of any existing wall joints.",
+   "kind": "missing",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 129,
+     "quote": "",
+     "state": "seen"
+    },
+    {
+     "file": 2,
+     "page": 128,
+     "quote": "Locate and construct construction and expansion joints as indicated.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 19,
+     "quote": "of protective sealer, saw cuts, joints, chamfers, shop drawings",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Completion date: April 30 or May 15, 2027",
+   "detail": "Section 01 32 16.19 requires completion including deficiencies by April 30, 2027, while the Bid and Acceptance Form requires May 15, 2027. It also allows mobilization from October 26, 2026, which is before the ITT closing date.",
+   "question": "Which completion date is contractual, April 30 or May 15, 2027, and what is the actual earliest mobilization date?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 27,
+     "quote": "Completion of work, including rectification of deficiencies: April 30, 2027.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 20,
+     "quote": "The Contractor must perform and complete the Work by May 15, 2027.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 26,
+     "quote": "The Contractor may mobilize starting October 26, 2026.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Confirm the transformer beside the wall is de-energized",
+   "detail": "Drawings call the transformer out of order but do not say it is disconnected. The S07 photo shows a high-voltage danger sign on its enclosure, and excavation is required between it and the wall.",
+   "question": "Is the transformer and its underground and overhead feed permanently disconnected and de-energized? If not, who isolates it, at whose cost, and what clearances apply to the excavation and fence work?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "TRANSFORMATEUR",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "FEASIBILITY OF PARTIAL EXCAVATION BETWEEN THE RETAINING WALL AND THE ELECTRICAL",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Pole and lamp post support: requirement, ownership and utility charges",
+   "detail": "S02 marks poles and lamp posts to be temporarily supported, while S05 says only if required. The package does not say who owns the poles, guy wire and lines, or who performs and pays for any utility company work.",
+   "question": "Which poles and lamp posts must be supported? Who owns them and the overhead lines, may the contractor support them or must the utility do it, and who pays utility charges for support, guy adjustment or line protection?",
+   "kind": "unclear",
+   "trade": "electrical / shoring",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "TO BE TEMPORARILY SUPPORTED",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "(IF REQUIRED)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Who removes and reinstalls conduits and cables on the wall face?",
+   "detail": "Parks Canada removes and reinstalls the EV chargers and their barriers. The S01 photos show conduits and cables fixed along the wall that is to be demolished and recast, and no one is assigned to them.",
+   "question": "Who disconnects, temporarily supports, reinstalls and reconnects the conduits, wiring and boxes mounted on or crossing the wall, including the EV charger feeds? Please identify their number and length.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "OF THE EV CHARGING STATIONS (BY PARKS CANADA) AND THEIR METAL PROTECTIVE BARRIERS (BY PARKS CANADA)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Fence across the transformer enclosure is unclear",
+   "detail": "The S02 and S04 elevations leave a gap in the fence in front of the transformer, and S02 keeps the enclosure on three sides only. The S04 plan does not clearly show whether the side along the wall gets a new fence.",
+   "question": "Is new fence required on top of the wall along the transformer enclosure (about 6.4 m)? If not, how is that side closed, and how do the retained three sides connect to the new fence?",
+   "kind": "unclear",
+   "trade": "fencing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "TO CONSERVE (3 SIDES)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "6275",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "± 41734",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "No construction section for the short wall at axes 11-12",
+   "detail": "S03 section 2 shows demolition of the lower wall with grass on both sides (about 750 mm). The only reinforced construction section on S06 shows the tall wall with asphalt on both sides.",
+   "question": "Please provide the construction section for the 2870 mm wall between axes 11 and 12: facing thickness, height, reinforcement, anchors and grade restoration on each side.",
+   "kind": "missing",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "± 750",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "± 2870",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "TYPICAL WALL CONSTRUCTION SECTION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Fence post spacing: 3100 typical versus 3000 maximum",
+   "detail": "The S04 elevation spaces the new posts at 3100 mm typical. The S06 fence detail limits spacing to 3000 mm, which changes the number of posts, plates and anchors.",
+   "question": "Is post spacing 3100 mm as on S04 or 3000 mm maximum as on S06?",
+   "kind": "conflict",
+   "trade": "fencing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "3100",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "3000 MAX.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Width of the new single gate at the stairs",
+   "detail": "S06 refers to the plan for the gate clear opening, but the S04 plan gives only the 1550 mm spacing between axes 2 and 3. S05 section 2 dimensions 1600 mm at the gate.",
+   "question": "What are the clear opening and post centres of the new single gate, and which way does it swing relative to the stairs?",
+   "kind": "conflict",
+   "trade": "fencing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "(VOIR VUE PLAN PLAN)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "1550",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "1600",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Double gate detail has no location",
+   "detail": "S06 details a double gate, but the construction plan calls out only a new single gate. The existing fence door at the east end is shown outside the new work.",
+   "question": "Is any double gate to be supplied? If so, give its location and clear opening; if not, please confirm the double gate detail does not apply.",
+   "kind": "unclear",
+   "trade": "fencing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "TYPICAL DETAIL - DOUBLE GATE",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "NEW SIMPLE FENCE DOOR",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Protective concrete sealer has no product or extent",
+   "detail": "The pricing description includes applying a protective sealer. Neither the concrete sections nor the drawings name a product or the surfaces to be sealed.",
+   "question": "Is a protective sealer required? If so, specify the product type, coverage and surfaces (top, exposed face, existing steps).",
+   "kind": "missing",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 19,
+     "quote": "of protective sealer, saw cuts, joints, chamfers, shop drawings",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Required finish on the exposed wall face",
+   "detail": "Section 03 30 00 calls for a sandblast finish unless otherwise indicated, and Section 03 10 00 treats the wall as architectural concrete. The drawings indicate no finish.",
+   "question": "Must the new exposed wall faces and top be sandblasted, or is a smooth as-formed finish accepted? Is a mock-up required?",
+   "kind": "unclear",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 145,
+     "quote": "Provide sandblast finish unless otherwise indicated.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 121,
+     "quote": "These elements must be considered architectural.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Site plan lacks storage, stockpile and site facility areas",
+   "detail": "Section 01 52 00 says S-01 indicates areas for site facilities, storage, soil characterization and access. S01 shows only temporary fencing, yet excavated soil must be stockpiled for sampling.",
+   "question": "Where on Parks Canada property may the contractor place trailers, the Departmental Representative's office, material storage, soil stockpiles, the concrete wash-out (30 m from the canal) and the decontamination pad? May the bike path be closed or occupied?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 87,
+     "quote": "areas reserved for the characterization of potentially contaminated materials;",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "THE CONTRACTOR SHALL PROVIDE FOR STOCKPILING OF THE EXCAVATED MATERIALS FOR",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "No price item for soil above criterion C",
+   "detail": "The unit price table covers only A-B (49 t) and B-C (19 t) soils. The specification also requires managing soils above C and at or above the RESC limits.",
+   "question": "How will excavated soil exceeding criterion C, or hazardous material, be paid if found: by change order, or should unit price items be added?",
+   "kind": "missing",
+   "trade": "earthwork / environmental",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 22,
+     "quote": "falling within the B-C range",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 37,
+     "quote": "for all types of soils that the Contractor must manage: <A, AB, BC,> C, ≥ RESC",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Are the concrete stairs to be demolished or only repaired?",
+   "detail": "The demolition price item includes disposal of concrete stairs. The drawings show the existing steps kept, roughened to no more than 6 mm and resurfaced with mortar.",
+   "question": "Is any part of the existing stairs to be demolished and rebuilt? If not, please confirm that step repair is carried in item 1.3.2 and give the mortar thickness and repair area.",
+   "kind": "conflict",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 18,
+     "quote": "and disposal of concrete retaining walls and stairs",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "WITHOUT EXCEEDING A DEMOLITION DEPTH OF 6 mm.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Fence grounding rods are not shown",
+   "detail": "Section 32 31 13 requires grounding rods as indicated on the drawings, but none are shown. The new fence runs below overhead lines and next to a transformer.",
+   "question": "Is fence grounding required? If so, give the number and locations of rods, bonding details and testing requirements.",
+   "kind": "missing",
+   "trade": "electrical / fencing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 161,
+     "quote": "Install grounding rods as indicated on Drawings.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 160,
+     "quote": "Grounding Rod: 16-mm diameter copperwell rod, 3 m long.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Bottom of new fence: rail or tension wire?",
+   "detail": "S06 shows a 42.2 mm bottom rail on the new fence. Section 32 31 13 calls for a bottom tension wire stretched with turnbuckles.",
+   "question": "Is the bottom of the new fence a 42.2 mm rail as on S06, a tension wire as in Section 32 31 13, or both?",
+   "kind": "conflict",
+   "trade": "fencing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "TRAVERSE INVERSE",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 161,
+     "quote": "Install bottom tension wire, stretch tightly and fasten securely",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Scope of 'refurbishment' of existing site equipment",
+   "detail": "The price item covers removal, refurbishment or reinstallation of tables, shed, trash cans and other items. The drawings ask only to move, keep and reinstall them, and no refurbishment work is described.",
+   "question": "Is any repair, painting or new anchorage required on the tables, shed, garbage bins and bike rack, or only removal, storage and reinstallation as they are?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 21,
+     "quote": "Removal, refurbishment, or reinstallation of existing equipment",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "RELOCATE, PRESERVE AND REINSTALL EXIST. OUTDOOR",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 2,
+   "title": "No record drawings, wall survey or soil reports provided",
+   "detail": "Section 02 41 16 refers to record documents provided by the Departmental Representative, but none are in the package. Appendix A says wall thickness, depth, footing and post anchorage are unknown.",
+   "question": "Please issue any record drawings of the wall, concrete condition or core results, and geotechnical and environmental soil reports. If none exist, please confirm this.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 116,
+     "quote": "Review project record documents of existing construction provided by Departmental",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 164,
+     "quote": "the footing and the details of how the fence posts are anchored in the concrete are",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 2,
+   "title": "Payment for deeper unsound concrete and corroded existing bars",
+   "detail": "Demolition and repair are lump sums with a set demolition depth on the drawings. Section 03 30 00 requires replacing existing bars with over 25% loss, and Appendix A notes deeper degradation at the top, with no quantity given.",
+   "question": "How will removal beyond the drawn depth, extra repair concrete and replacement of existing reinforcement be measured and paid? If they are in the lump sum, what quantities should bidders carry?",
+   "kind": "unclear",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 147,
+     "quote": "When the section loss of the existing reinforcement exceeds 25%,",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 19,
+     "quote": "as well as all other concrete",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "DEMOLISH CONCRETE SURFACE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Crack injection specified with no location or quantity",
+   "detail": "Section 03 15 00 gives products and a procedure for crack injection, and the price item covers all other concrete repairs. The drawings show no cracks to be injected.",
+   "question": "Is any crack injection or other repair required beyond the new facing and the steps? If so, give locations and lengths or add a unit price.",
+   "kind": "missing",
+   "trade": "concrete repair",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 129,
+     "quote": "Crack injection is only possible when the concrete temperature is between 15 and 30",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 19,
+     "quote": "as well as all other concrete",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Buried service relocation: contractor or owner pays?",
+   "detail": "Section 31 23 33.01 first tells the contractor to pay for relocating interfering services, then says the Departmental Representative pays for removing or re-routing utility lines.",
+   "question": "Who pays to relocate or re-route buried services found in the excavation?",
+   "kind": "conflict",
+   "trade": "earthwork",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 151,
+     "quote": "interfere with execution of work: pay costs of relocating services.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 152,
+     "quote": "be paid by Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Fence post holes specified, but drawings show base plates",
+   "detail": "Section 32 31 13 calls for excavated post holes, 20 MPa footing concrete and a 7-day cure. S06 shows posts on base plates chemically anchored to the wall.",
+   "question": "Are any new fence or gate posts set in ground footings? If so, identify them and give the footing size; if not, please confirm the post hole clauses do not apply.",
+   "kind": "conflict",
+   "trade": "fencing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 161,
+     "quote": "Excavate post holes [to dimensions indicated on Drawings]",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "4- THREADED ROD",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Fence base plate grade, coating and bedding not specified",
+   "detail": "S06 gives only the plate size and 12 mm thickness, with no finish, post-to-plate weld or grout. Section 03 15 00 gives a steel grade for recessed parts but no coating.",
+   "question": "Please confirm the base plate steel grade, galvanizing (before or after welding to the post), weld, anchor nut and washer requirements, and whether grout or a levelling pad is required under the plates.",
+   "kind": "missing",
+   "trade": "fencing / metals",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PL 12 mm",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 126,
+     "quote": "Recessed steel parts: to CSA G40.21 Grade 300W or greater.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Weep hole extension sleeves have no size or material",
+   "detail": "S06 calls for extending the existing weep holes and cleaning them, without a diameter or material. Section 03 15 00 lists nozzles only as galvanized steel or plastic, and the existing holes are shown at 3000 mm centres.",
+   "question": "Please give the sleeve material, diameter, number of existing weep holes and the extent of cleaning required. Are any new weep holes needed?",
+   "kind": "missing",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "WEEP HOLE EXTENSION",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 128,
+     "quote": "Evacuation nozzles: galvanized steel/plastic",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Allowable construction load behind the wall is not given",
+   "detail": "Section 01 52 00 limits storage at the wall top to 2.4 kPa for a complete structure or as indicated on the drawings. The drawings give no limit for equipment or storage during demolition and excavation.",
+   "question": "What surcharge and equipment loads are permitted behind the existing wall during the work, and at what setback? Is any temporary wall support expected?",
+   "kind": "missing",
+   "trade": "shoring / earthwork",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 89,
+     "quote": "The maximum load that may be stored on the ground at the top of the walls is 2.4 kPa if the",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "EXCAVATION PROFILE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Impact noise limits may rule out mechanical demolition",
+   "detail": "Section 01 35 43 limits repetitive impact noise to 70 dB for 12 minutes or 80 dB for 3 minutes per hour, with no measurement point. Concrete removal over more than 60 m of wall would likely be governed by this.",
+   "question": "Do these impact noise limits apply to concrete demolition and surface preparation? If so, where are they measured, and are breakers or hydrodemolition expected or excluded?",
+   "kind": "unclear",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 78,
+     "quote": "Repetitive impact noise on the work site shall not exceed the following dB limitations:",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 115,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Pre-wetting and drainage times differ before concreting",
+   "detail": "S06 allows 2 hours for drainage after saturating the existing concrete. Section 03 30 00 requires at least 4 hours of wetting and then 1 hour of drainage.",
+   "question": "Which wetting and drainage times apply, and is surface saturation still required where the bonding agent is applied?",
+   "kind": "conflict",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "ALLOW A PERIOD OF 2 HOURS TO ENSURE COMPLETE DRAINAGE",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 148,
+     "quote": "moisten the surface for at least four (4) hours before pouring",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Stair surface profile: CSP 6 versus CSP 7 minimum",
+   "detail": "S05 requires a CSP-6 profile on the steps with no more than 6 mm removal. Section 03 30 00 requires at least CSP7 on existing concrete receiving fresh concrete.",
+   "question": "Is CSP-6 with a 6 mm limit correct for the step mortar repair, overriding the CSP7 minimum?",
+   "kind": "conflict",
+   "trade": "concrete repair",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "ROUGHEN SURFACES (CSP-6 PROFILE)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 143,
+     "quote": "Surfaces must have a minimum surface profile corresponding to the CSP7",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Sandblasting of reinforcement both required and prohibited",
+   "detail": "Section 03 15 00 requires wet or dry sandblasting of reinforcement before the bonding agent. Section 03 30 00 forbids sandblast or water jet on existing reinforcement.",
+   "question": "How must exposed existing reinforcement be cleaned, and is an anti-corrosion coating required on it?",
+   "kind": "conflict",
+   "trade": "concrete repair",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 130,
+     "quote": "Clean reinforcements with a dray or wet sandblast",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 147,
+     "quote": "clean existing reinforcement by grinding or other method, but do not use",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Is scanning for existing rebar required before drilling?",
+   "detail": "Section 03 20 00 requires existing reinforcement to be detected before drilling to position anchors. An S06 note permits cutting bars during anchor installation.",
+   "question": "Is bar detection required for the dowels and fence anchors, and does permission to cut bars apply to both or only to the fence plate anchors?",
+   "kind": "conflict",
+   "trade": "reinforcing steel",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 136,
+     "quote": "Detect existing reinforcement before drilling to position new anchors or",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "CUTTING REINFORCING BARS DURING ANCHOR INSTALLATION",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Soil characterization falls under two price items",
+   "detail": "Item 1.2.2 is a lump sum for characterizing soil for disposal. The contaminated soil unit prices also include characterization.",
+   "question": "Should sampling and laboratory analysis be priced in lump sum 1.2.2 or in unit prices 1.4.2.1 and 1.4.2.2? How many samples or what sampling frequency should be assumed?",
+   "kind": "conflict",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 18,
+     "quote": "professional services, expertise and engineering for the characterization of the soil to",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 20,
+     "quote": "all tasks required for soil characterization by a qualified",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Who retains and pays for concrete and compaction testing?",
+   "detail": "Section 01 45 00 has the owner pay for inspection and testing except where indicated otherwise. Other parts put quality control in the contractor's site organization price, and S03 makes the contractor retain an environmental laboratory.",
+   "question": "Please confirm which tests (concrete, compaction, asphalt, granular materials, environmental) the contractor retains and pays for, and which the owner pays for.",
+   "kind": "unclear",
+   "trade": "testing laboratory",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 85,
+     "quote": "Departmental Representative will retain and pay for independent inspection and testing",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 17,
+     "quote": "Quality control.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "THE CONTRACTOR SHALL PROVIDE THE SERVICES OF AN INDEPENDENT LABORATORY FOR THE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Kentucky bluegrass sod conflicts with native planting requirements",
+   "detail": "S06 specifies cultivated sod, mainly or wholly Kentucky bluegrass. Appendix A requires native plants, soil and seed approved by Parks Canada for revegetation, and Section 01 35 43 also asks for native plants.",
+   "question": "Is the S06 sod accepted for restoration, or is a native seed mix or native sod required? If native, specify the mix and topsoil.",
+   "kind": "conflict",
+   "trade": "landscaping",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "NUMBER ONE KENTUCKY BLUEGRASS SOD: GROWN EXCLUSIVELY FROM KENTUCKY",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 167,
+     "quote": "If site revegetation is required, use a mixture of native plants, soil, and seeds approved",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 79,
+     "quote": "Choose locally grown, native plants",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Are removed plantings to be replaced?",
+   "detail": "S02 has the plantings near axes 11-12 removed, but the construction drawings show no replanting. Section 01 29 00 requires surfaces to be restored to equal or better condition.",
+   "question": "Must the removed shrubs and plantings be replaced? If so, give species, size and quantity; if not, is sod sufficient?",
+   "kind": "unclear",
+   "trade": "landscaping",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "REMOVE PLANTINGS",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "condition prior to the start of the work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Fence section is missing from the sections list",
+   "detail": "The list of sections, headed with a lock 5 project title, has no Division 32. Section 32 31 13 for chain-link fences is nevertheless bound into the specifications.",
+   "question": "Please confirm that Section 32 31 13 forms part of the contract and reissue the sections list for this project, adding any other section that was left out.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "Retaining wall of lock 5 (downstream left bank)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 158,
+     "quote": "Chain-Link Fences and Gates",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Referenced specification sections are not in the package",
+   "detail": "The earthwork and demolition sections rely on Sections 31 11 00 and 31 32 19.01, and Section 03 30 00 relies on 01 60 00. None of these is included.",
+   "question": "Please issue Sections 01 60 00, 31 11 00 and 31 32 19.01, or delete the references and state the geotextile requirement for erosion protection.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 154,
+     "quote": "(see section 31 32 19.01)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 152,
+     "quote": "Section 31 11 00",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 140,
+     "quote": "Section 01 60 00",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Expected archaeological stoppages are not quantified",
+   "detail": "Downtime for archaeological excavations is carried in the site organization lump sum. Parks Canada's archaeology team also wishes to take part in preliminary excavation work, with no duration stated.",
+   "question": "How many days of archaeological monitoring or stoppage should be included, and will time or cost beyond that be paid as a change?",
+   "kind": "unclear",
+   "trade": "earthwork",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 17,
+     "quote": "and lost time associated with archaeological excavations, where",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "team wishes to participate in the preliminary work to locate known and potential archaeological",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Is vibration monitoring required, and on which structures?",
+   "detail": "A 25 mm/s vibration limit is set for adjacent structures, but the package does not say whether monitoring instruments are required or who supplies them.",
+   "question": "Must the contractor monitor vibration? If so, on which structures, with how many instruments and with what reporting?",
+   "kind": "unclear",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "affecting existing structures adjacent to the site must not exceed 25 mm/s",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "Health and safety authority over Parks Canada's own contractors",
+   "detail": "The safety section marks the expected external contractor work as not used, yet Parks Canada is to remove and reinstall the EV chargers and barriers during the contract.",
+   "question": "Who removes the EV chargers and barriers, when, and will those workers be under the Principal Contractor's authority with a subordination agreement?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 48,
+     "quote": "it is anticipated that work will be performed by an external contractor",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "OF THE EV CHARGING STATIONS (BY PARKS CANADA)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 2,
+   "title": "Confined space list is blank",
+   "detail": "The safety section introduces a list of confined spaces the contractor will likely enter, but no spaces are listed.",
+   "question": "Are there any confined spaces within this scope? If so, please list them; if not, please confirm the confined space requirements do not apply.",
+   "kind": "missing",
+   "trade": "health and safety",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 59,
+     "quote": "List of confined spaces",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 2,
+   "title": "Cement type for the wall concrete",
+   "detail": "Section 03 30 00 lists both GU Portland cement and GUb-SF blended cement, and the mix requirements do not say which applies to the C-1 wall concrete.",
+   "question": "Is GUb-SF silica fume cement required for the wall facing, or is GU with supplementary materials acceptable?",
+   "kind": "unclear",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 141,
+     "quote": "Portland Cement: GU.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 141,
+     "quote": "Blended Hydraulic Cement: Type GUb-SF to CSA A3000",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 2,
+   "title": "Waste to leave the site sorted or unsorted?",
+   "detail": "One clause says waste is stored on site and removed unsorted, and the next requires sorting into categories for reuse or recycling.",
+   "question": "Is source separation on site required, or may commingled waste be sent to an off-site sorting facility?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 101,
+     "quote": "then removed in an unsorted",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 101,
+     "quote": "Waste materials must be sorted into categories suitable for reuse or recycling.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 3,
+   "title": "May the whole wall be opened at once, or is phasing required?",
+   "detail": "Section 31 23 33.01 limits trenching to 30 m ahead of installation and 15 m left open overnight. The drawings show one continuous work area and leave demolition areas to the contractor, with no phasing.",
+   "question": "Do the 30 m and 15 m limits apply to excavation along this wall? Are there other phasing limits for parking, the garage, exits or the rest area?",
+   "kind": "unclear",
+   "trade": "earthwork / general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 155,
+     "quote": "Trenching: Excavate trenches maximum 30 m ahead of installation; leave maximum 15 m",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "LOCATED WITHIN THE DEMOLITION AREAS DEFINED BY THE CONTRACTOR",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 3,
+   "title": "Repair of the side walls at the stairs is not detailed",
+   "detail": "The plans call for partial demolition and repair on two sides of the walls at the stairs. No section or elevation gives the faces, lengths, depth, thickness or reinforcement there.",
+   "question": "Please provide details of the stair side walls: which faces and tops are demolished and recast, their dimensions, thickness and reinforcement, and the joint with the steps.",
+   "kind": "missing",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "CONCRETE WALL (2 SIDES)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "WALL (2 SIDES), SEE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "No detail where the wall meets buildings or ends",
+   "detail": "The new facing stops against the buildings and garage area at the ends of both wall segments, but no sheet shows the termination, return or joint.",
+   "question": "Please detail the ends of the new concrete at axes 1, 10, 11 and 12, including any return at the garage, the joint and sealant against buildings, and the limit of demolition.",
+   "kind": "missing",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "",
+     "state": "seen"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Old fence posts embedded below the demolition depth",
+   "detail": "The top of the wall is removed to about 300 mm and Appendix A says the post anchorage is unknown. Nothing says what to do if old posts go deeper.",
+   "question": "If existing fence posts extend below the demolition limit, should they be cut flush, cored out or left in place, and is any treatment required?",
+   "kind": "unclear",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "DEMOLISH TOP OF CONCRETE WALL",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 164,
+     "quote": "details of how the fence posts are anchored in the concrete are",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Fence pipe wall thickness or weight class is missing",
+   "detail": "S06 gives only outside diameters for posts and rails. Section 32 31 13 refers back to the drawings for dimensions.",
+   "question": "Please give the wall thickness, weight class or CGSB type for the 88.9, 60.3 and 42.2 mm posts, rails and braces.",
+   "kind": "missing",
+   "trade": "fencing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "60,3 mm EXT.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 159,
+     "quote": "Dimensions as indicated",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "No detail for joining new fence to retained fence",
+   "detail": "At axis 12 the new fence meets an existing post and fence that are to remain. No connection detail is given.",
+   "question": "Does the new fence end at its own terminal post or connect to the retained post? Is any repair or adjustment of the retained fence and gate included?",
+   "kind": "missing",
+   "trade": "fencing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "EXIST POST",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "EXIST FENCE ",
+     "state": "in pieces"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Corner post plate detailed but no corner posts located",
+   "detail": "S06 gives a corner post base plate, while the new fence runs look straight on the S04 plan.",
+   "question": "How many corner posts are required and where are they?",
+   "kind": "unclear",
+   "trade": "fencing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "CORNER POST PL DETAIL",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Temporary fence type and security level not specified",
+   "detail": "S01 shows the temporary fence line only. The existing fence being removed encloses the yard and appears to carry barbed wire.",
+   "question": "What height, type, anchorage on asphalt and screening is required for the temporary fence, and must it maintain site security equivalent to the existing fence outside working hours?",
+   "kind": "missing",
+   "trade": "temporary works / fencing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "TEMPORARY CONSTRUCTION FENCE",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Repainting of parking lines is assigned to nobody",
+   "detail": "Parking stalls run up to the wall, where asphalt is removed and replaced. No sheet or paving price description mentions pavement markings.",
+   "question": "Is repainting of stall lines and any EV stall markings included? If so, give the extent, paint type and number of coats.",
+   "kind": "missing",
+   "trade": "paving / marking",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "",
+     "state": "seen"
+    },
+    {
+     "file": 2,
+     "page": 20,
+     "quote": "Supply, transportation and installation of pavement",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 3,
+   "title": "Signs on the wall and fence are not addressed",
+   "detail": "The S01 photos show reserved EV parking signs at the chargers. Parks Canada's stated removals cover only chargers and their barriers.",
+   "question": "Who removes, stores and reinstalls the signs and other small items fixed to the wall or fence, and are new supports needed?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "",
+     "state": "seen"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "AND THEIR METAL PROTECTIVE BARRIERS (BY PARKS CANADA)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 3,
+   "title": "Anchors or sleeves for reinstalling EV chargers",
+   "detail": "Chargers and barriers are reinstalled by Parks Canada against the rebuilt wall. No anchors, sleeves or embedded items are shown for the new concrete.",
+   "question": "Must the contractor build anchors, sleeves or conduit penetrations into the new concrete for the chargers and barriers? If so, provide their details and locations.",
+   "kind": "missing",
+   "trade": "electrical / concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "FOR THE REINSTALLATION OF THE EV CHARGING STATIONS (BY PARKS CANADA)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 144,
+     "quote": "The Contractor is solely responsible for providing the anchors, sleeves",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 3,
+   "title": "Cable to protect at the short wall is not defined",
+   "detail": "An existing electric cable at axes 11-12 is marked to be protected. Its owner, voltage, route and attachment to the wall or fence being demolished are not given.",
+   "question": "What is this cable, is it attached to the fence or wall, and must it be temporarily supported, relocated or reattached? Who does that work?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXIST. ELECTRIC CABLE",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "TO PROTECT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 3,
+   "title": "Temporary gutter diversion has no detail",
+   "detail": "S02 asks for a gutter to be temporarily diverted near axis 1. No length, method or reinstatement is given.",
+   "question": "Please identify the gutter or downpipe to be diverted, where it discharges, and whether it is reinstated as existing or replaced.",
+   "kind": "missing",
+   "trade": "roofing / mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "DIVERT GUTTER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 3,
+   "title": "Who empties the shed and manages the wheeled bins?",
+   "detail": "The shed is to be moved and reinstalled, and the photos show wheeled refuse and recycling bins beside it. Neither the shed contents nor the bins are mentioned.",
+   "question": "Will Parks Canada empty the shed and relocate the wheeled bins? Does the shed need a new base or anchorage when reinstalled?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "EXIST. SHED TO REINSTALL",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 3,
+   "title": "Sod maintenance and acceptance period not stated",
+   "detail": "S06 specifies sod materials and topsoil but no watering, mowing, maintenance or acceptance period.",
+   "question": "How long must the contractor water and maintain the sod, what are the acceptance criteria, and does this extend past the completion date?",
+   "kind": "missing",
+   "trade": "landscaping",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PROVIDE AND INSTALL SOD OVER 150 MM OF TOPSOIL",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 3,
+   "title": "Asphalt counter-slope dimensions do not tie together",
+   "detail": "S06 notes a 5% slope with a 25 mm rise at the wall, but the asphalt replacement strip is about 875 mm wide. At 5%, 25 mm is taken up in only 500 mm.",
+   "question": "Over what width is the 5% counter-slope formed, and how does it meet the existing pavement on each side?",
+   "kind": "unclear",
+   "trade": "paving",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "P.H. (+25)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "± 575",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 3,
+   "title": "Number of extra exploratory excavations is unknown",
+   "detail": "Beyond the transformer test pit shown, Section 01 14 00 says the Departmental Representative may require further controlled excavations.",
+   "question": "How many additional exploratory excavations should be carried in the excavation lump sum, or will they be paid as extras?",
+   "kind": "unclear",
+   "trade": "earthwork",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "The Contractor must anticipate that surveys (controlled excavations) may be required",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 4,
+   "title": "Which documents take precedence, and what is 'Appendix 1'?",
+   "detail": "Section 01 11 00 says plans govern over specifications and that Appendix 1 governs over specification sections. The specifications contain only Appendix A, while Appendix 1 of the ITT is the price form, and the ITT also incorporates general conditions R2810D.",
+   "question": "Please identify 'Appendix 1' and confirm the order of precedence between drawings, specifications and general conditions R2810D.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "Plans take precedence over specifications.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "Appendix 1 takes precedence over the specification sections.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 14,
+     "quote": "GC1 General Provisions – Construction Services R2810D",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 4,
+   "title": "Award basis stated two different ways",
+   "detail": "SI06 says the highest point rated compliant bid will be recommended. SI13 and Appendix 4 say award is on combined rating, 90% price and 10% Indigenous participation.",
+   "question": "Please confirm that award is on the 90/10 combined price and IPP rating and correct SI06.4.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "The highest point rated compliant bid will be recommended for contract award.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "The Contractor selection will be based on the highest responsive combined rating of IPP and price.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 4,
+   "title": "IPP 'Applicable Multiplier' is never defined",
+   "detail": "The Indigenous business and training values are calculated with an applicable multiplier. No multiplier values or conditions are given.",
+   "question": "What multipliers apply to Indigenous subcontract, supply and training values, and under what conditions?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 30,
+     "quote": "Applicable Multiplier",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 31,
+     "quote": "x Applicable Multiplier(s)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 4,
+   "title": "Unit of measure for contaminated soil surcharges",
+   "detail": "The price form sets the surcharges per metric ton. Section 01 29 00 says per tonne or per cubic metre depending on the item, and measures by volume or tonnage.",
+   "question": "Please confirm both surcharge items are paid per metric tonne from weigh tickets, and whether the unit price includes all disposal or only the extra over clean soil carried in item 1.4.1.",
+   "kind": "conflict",
+   "trade": "earthwork / environmental",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 19,
+     "quote": "these prices cover, on a per metric tonne (t) or per cubic metre",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 22,
+     "quote": "Surcharge for disposal and",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 4,
+   "title": "Anticipated award date is not stated",
+   "detail": "Completion is fixed at May 15, 2027, while bids stay valid 30 days after closing. Concrete submittals are due four weeks before work starts, so the award date drives winter costs and the schedule.",
+   "question": "What award and site-access dates should bidders assume in planning and pricing the work?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 20,
+     "quote": "thirty (30) days following the date of solicitation closing.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 138,
+     "quote": "Submit the following action submittals minimum 4 weeks before starting work of this Section:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 4,
+   "title": "Asphalt and sod may not be possible before the completion date",
+   "detail": "Work must be complete by May 15, 2027 at the latest, over a winter period. The package does not say whether temporary surfacing is accepted or whether final asphalt and sod may follow in season.",
+   "question": "If hot-mix asphalt or sod cannot be placed properly before the completion date, may they be completed afterwards as deficiencies, and is temporary surfacing required and paid?",
+   "kind": "unclear",
+   "trade": "paving / landscaping",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 20,
+     "quote": "complete the Work by May 15, 2027.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "The Contractor shall include in the bid price all costs associated with special work methods or",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 4,
+   "title": "Environmental permits and their conditions are not provided",
+   "detail": "Section 01 35 43 requires compliance with the conditions of the environmental permits, but no permit is included. The package does not say which approvals Parks Canada already holds.",
+   "question": "Please list the permits and approvals already obtained, issue their conditions, and identify any the contractor must obtain for this federal site.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 73,
+     "quote": "The requirements associated with each of the conditions of the environmental permits;",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 82,
+     "quote": "Permits and applicable approvals should be obtained by the Contractor before the work",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 4,
+   "title": "No hazardous materials survey for the items affected",
+   "detail": "Appendix A lists hazardous materials such as creosote-treated wood, asbestos and lead paint, and Section 02 41 16 says the owner removes hazardous substances. No survey states whether any are present.",
+   "question": "Is there a designated substances survey for the wall, coatings, conduits, poles and transformer area? If so, please issue it; if not, please confirm any discovery is a change to the work.",
+   "kind": "missing",
+   "trade": "demolition / environmental",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 113,
+     "quote": "Hazardous Substances will be removed by Owner under a separate contract or as a",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 170,
+     "quote": "creosote-treated wood, asbestos",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 4,
+   "title": "Do the work-near-water rescue requirements apply?",
+   "detail": "Section 01 35 29.06 requires a moored rescue boat wherever a worker may fall into water, plus rescue plans. The wall work is separated from the canal by the rest area and bike path.",
+   "question": "Do the near-water measures, including the rescue vessel and water transport plan, apply to this work area?",
+   "kind": "unclear",
+   "trade": "health and safety",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 68,
+     "quote": "Ensure that a rescue vessel moored and in the water is available at each place where a worker",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "BIKE PATH",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 4,
+   "title": "Daylight mitigation measure versus 7:00 to 17:00 hours",
+   "detail": "Working hours are 7:00 a.m. to 5:00 p.m., while Appendix A asks for daylight work avoiding dawn and dusk when possible. In winter this would shorten the working day considerably.",
+   "question": "May the full 7:00 to 17:00 hours be worked with temporary lighting during winter, or must work be limited to daylight excluding dawn and dusk?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "Working hours are from 7:00 a.m. to 5:00 p.m., Monday through Friday.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 166,
+     "quote": "conduct activities during daylight hours to avoid critical foraging",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 4,
+   "title": "Who retains the cultural resources consultant and archaeologists?",
+   "detail": "Appendix A requires working with a cultural resources management consultant and specialists. It does not say whether the contractor or Parks Canada retains and pays them.",
+   "question": "Does Parks Canada provide and pay the cultural resources consultant and archaeologists, or must the contractor carry any of these services?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 165,
+     "quote": "Work with a cultural resources management consultant",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 4,
+   "title": "Federal property limits are not shown",
+   "detail": "All work must stay within federal property unless the contractor agrees otherwise with other authorities. No drawing shows the property line.",
+   "question": "Please show the federal property limits, and confirm whether the fenced work area, sidewalk and access routes on S01 lie entirely within them.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "All work must be performed within federal property boundaries",
+     "state": "other page"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 4,
+   "title": "Extent of snow removal on the Parks Canada property",
+   "detail": "One section limits snow removal to the construction area and access routes outside existing roads. Another simply requires snow removal during the work.",
+   "question": "Is the contractor responsible for snow removal only inside the construction fence and its own access, or also in the parking lot, traffic lane, rest area and bike path?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "Snow removal from the construction area is the Contractor’s responsibility.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 90,
+     "quote": "Provide snow removal during period of Work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 4,
+   "title": "Are subcontractor bonds required despite no contract security?",
+   "detail": "The ITT says bid and contract security are not required. Section 01 78 00 requires warranties and bonds from subcontractors and suppliers, notarized.",
+   "question": "Please confirm that no bonds are required from the contractor, subcontractors or suppliers, and that warranties need not be notarized or state which must be.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 2,
+     "quote": "not required for this project.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 108,
+     "quote": "Obtain warranties and bonds, executed in duplicate by Subcontractors, suppliers, and",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 4,
+   "title": "Specifications are marked not for construction and lack seals",
+   "detail": "The specifications issued for tender are stamped not for construction. The sections list includes Section 00 01 07, Seals and signatures, which is not in the package.",
+   "question": "Please issue Section 00 01 07 and confirm these specifications are the contract version, or say when the sealed version will be issued and whether it changes anything.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "NOT FOR CONSTRUCTION",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "Seals and signatures",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 4,
+   "title": "Original language of the specifications",
+   "detail": "The ITT says translations of sealed documents are for reference only and do not form part of the contract. The English specifications do not say whether they are the original or a translation.",
+   "question": "Are the English specifications the original authored version? If not, please issue the original, which will govern.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 19,
+     "quote": "they must be in their originally authored language.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "SPECIFICATIONS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 4,
+   "title": "Will CAD files of the drawings be provided?",
+   "detail": "Construction and as-built plans must be submitted in DWG format. The ITT promises the successful contractor only an electronic copy of the sealed drawings and specifications.",
+   "question": "Will Parks Canada provide the DWG files of the contract drawings for layout, shop drawings and as-builts, at no cost?",
+   "kind": "unclear",
+   "trade": "surveying",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 33,
+     "quote": "plans must be provided in DWG files, version 2004",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 10,
+     "quote": "one electronic copy of the sealed and signed drawings",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 5,
+   "title": "No plan of underground services in the excavation zone",
+   "detail": "No sheet shows buried services, although lamp posts, chargers and a transformer are next to the wall. Appendix A says only that most utilities are a considerable distance away.",
+   "question": "Please provide any utility locate or as-built plan showing buried power, lighting, charger, telecom, water and drainage lines near the wall, and state which are live.",
+   "kind": "missing",
+   "trade": "earthwork / electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 164,
+     "quote": "Most underground utilities are located at a considerable distance from the work",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 5,
+   "title": "Which yard lighting, cameras and speakers must stay in service?",
+   "detail": "The photos show floodlights, a camera and a loudspeaker on poles beside the wall. The package does not say which systems must keep working or need temporary replacement.",
+   "question": "Which lamp posts, floodlights, cameras and speakers must stay in service, and is temporary lighting or security coverage required if any is disconnected?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "",
+     "state": "seen"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "TO BE TEMPORARILY SUPPORTED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 5,
+   "title": "Allowable service outages, their duration and notice",
+   "detail": "Section 01 11 00 asks for notice of interruptions, with the period left in brackets, and gives no permitted duration or time of day.",
+   "question": "Which services to the workshop buildings may be interrupted, for how long and at what times? Is 48 hours the confirmed notice period, and is temporary power required?",
+   "kind": "unclear",
+   "trade": "electrical / mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "minimum [48] hours' notice when work involves",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "turn": 5,
+   "title": "How long may the EV chargers be out of service?",
+   "detail": "Parks Canada removes and reinstalls the chargers, but no notice period, outage duration or temporary charging requirement is given.",
+   "question": "How much notice does Parks Canada need to remove and reinstall the chargers, may they stay out for the whole work period, and is any temporary charging required from the contractor?",
+   "kind": "unclear",
+   "trade": "electrical / general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "PRIOR TO THE START OF THE WORK.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "FOLLOWING COMPLETION OF THE WORK",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "turn": 5,
+   "title": "Can the air conditioning unit be disconnected or moved?",
+   "detail": "The unit at the building near axis 10 is to be protected. The package does not say whether it must keep running or may be moved if it obstructs demolition or forming.",
+   "question": "Must the air conditioning unit and its lines stay in operation, and may they be temporarily disconnected or moved? If so, who does it?",
+   "kind": "unclear",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "EXISTING AIR CONDITIONING UNIT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "turn": 5,
+   "title": "Short closures of the garage access during wall work",
+   "detail": "Garage access must be kept at all times, yet the wall and pavement beside it are to be demolished, excavated and poured.",
+   "question": "What clear width and vehicle size must be maintained to the garage, and may it be closed for short periods such as demolition, concrete pours and paving?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "TO THE GARAGE AT ALL TIMES",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "turn": 5,
+   "title": "May the stairs be closed, and is temporary access needed?",
+   "detail": "The steps and adjacent walls are repaired and a new gate is added. Nothing says whether this route between the yard and rest area may be closed.",
+   "question": "May the stairs be closed for the duration of the work, or must temporary access be provided between the yard and the upper level?",
+   "kind": "unclear",
+   "trade": "temporary works",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "EXIST. CONCRETE STEPS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "turn": 5,
+   "title": "Existing ponding and drainage at the foot of the wall",
+   "detail": "The S01 photos show standing water on the pavement near the garage and stairs. No grading, catch basin or drainage correction is shown beyond the local asphalt strip.",
+   "question": "Is correction of the existing ponding part of this work? If so, provide grades and drainage details; if not, confirm only the narrow strip is to be regraded.",
+   "kind": "unclear",
+   "trade": "paving / civil",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "turn": 5,
+   "title": "Standby and redesign if excavation beside transformer is not feasible",
+   "detail": "After the test pit the contractor must notify the engineer and wait. No response time, alternative method or payment for waiting is given.",
+   "question": "How soon will instructions be given after the exploratory excavation, and how will standby time and any alternative method beside the transformer base be paid?",
+   "kind": "unclear",
+   "trade": "earthwork",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "NOTIFY THE ENGINEER AND AWAIT FURTHER INSTRUCTIONS.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "turn": 5,
+   "title": "Is the slab a generator base or a transformer base?",
+   "detail": "On S02 the French label calls it an existing generator base and the English label a transformer base.",
+   "question": "Please confirm what equipment sits on this base, and whether any generator exists that must stay operational or be protected.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "BASE DE GÉNÉRATRICE EXIST. EN BÉTON",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "EXIST. CONCRETE TRANSFORMATOR BASE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "turn": 5,
+   "title": "Blackout dates for noisy work or site activity",
+   "detail": "Appendix A asks for noisy work outside the peak tourist season where possible. No dates or Parks Canada operating periods are given.",
+   "question": "Are there dates or periods, such as events, canal opening or bike path peak use, when work, noise or deliveries are prohibited or restricted?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 168,
+     "quote": "schedule noisy activities to take place outside the peak tourist",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "turn": 5,
+   "title": "Site rules and access procedures are not provided",
+   "detail": "The contractor must comply with all security measures and standing orders in force at the site, but none are included.",
+   "question": "Please provide the site rules, access and key procedures, gate hours and any worker registration or escort requirements.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 18,
+     "quote": "standing orders, policies or other rules in force at the site",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "turn": 5,
+   "title": "Do Quebec construction licensing and labour rules apply?",
+   "detail": "The work is on federal land. The specifications invoke provincial safety and vocational qualification rules, but the package does not state whether an RBQ licence or CCQ labour conditions are required.",
+   "question": "Are an RBQ licence and CCQ-qualified labour and wage conditions required for the contractor and subcontractors on this project?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 54,
+     "quote": "accordance with the provincial regulation respecting vocational training and qualification.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "turn": 5,
+   "title": "Are any particular firms or suppliers mandatory?",
+   "detail": "Parks Canada keeps the charger work, but the package does not say whether its electrical, security, telecom or utility systems must be handled by specific firms.",
+   "question": "Must any designated firm or utility be used for work on poles, lighting, cameras, transformer or other site systems? If so, identify it and say who pays.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "BY PARKS CANADA",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "turn": 5,
+   "title": "Who supplies the gate padlock and keys?",
+   "detail": "The new gate has a padlockable latch, but no padlock, keying or temporary locking is mentioned.",
+   "question": "Will Parks Canada supply the padlock and keys, or must the contractor supply them to a particular keying system?",
+   "kind": "unclear",
+   "trade": "fencing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "CADENASSABLE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "turn": 5,
+   "title": "Snow piling area is not designated",
+   "detail": "Cleared snow is to be piled in designated areas, and none are shown.",
+   "question": "Where may cleared snow be piled, or must it be removed from the property?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 99,
+     "quote": "Pile cleared snow in",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "turn": 5,
+   "title": "Other work on or near the site during the contract",
+   "detail": "The contractor must coordinate site use as the Departmental Representative instructs, but no concurrent Parks Canada projects or other users of the access routes are identified.",
+   "question": "Will other contracts or Parks Canada operations share the work area or access from Avenue Bourgogne or Rue Caron during the work?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "The Contractor must coordinate the use of the site in accordance with the Departmental",
+     "state": "other page"
+    }
+   ]
+  }
+ ]
+}

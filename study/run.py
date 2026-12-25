@@ -9,6 +9,7 @@ Needs the tender files in work/files/<ref>/day1 and work/files/<ref>/later. They
 from __future__ import annotations
 
 import json
+import random
 import sys
 import time
 import traceback
@@ -21,6 +22,7 @@ from qp.match import hold, match
 from qp.order import SHAPES, score
 from qp.package import read
 from qp.review import review
+from qp.still_open import still_open
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA, WORK = ROOT / "data", ROOT / "work"
@@ -107,6 +109,23 @@ def step_hold(t: dict, _: str) -> float:
     return spent
 
 
+def step_open(t: dict, _: str) -> float:
+    """Draws ten questions from each list and asks, with the package in hand, which of them are still open."""
+    dice = random.Random(f"open {t['ref']}")
+    drawn = []
+    for kind in ("sonnet", "blind"):
+        items = load(DATA / "lists" / kind / f"{t['ref']}.json")["items"]
+        drawn += [{"list": kind, "item": i["id"], "question": i["question"]} for i in dice.sample(items, 10)]
+    dice.shuffle(drawn)
+    package = read(WORK / "files" / t["ref"] / "day1", WORK / "pages")
+    verdicts, cost = still_open(
+        package, [d["question"] for d in drawn], model=LARGE, pictures=WORK / "pictures"
+    )
+    rows = [{**d, **v} for d, v in zip(drawn, verdicts, strict=True)]
+    save(DATA / "open" / f"{t['ref']}.json", rows)
+    return cost
+
+
 def step_score(t: dict, name: str) -> float:
     kind, seed = name.split(":")
     items = load(DATA / "lists" / "sonnet" / f"{t['ref']}.json")["items"]
@@ -127,6 +146,7 @@ STEPS = {
         8,
     ),
     "hold": (step_hold, ["all"], lambda t, n: DATA / "matches" / f"{t['ref']}.json", 8),
+    "open": (step_open, ["both"], lambda t, n: DATA / "open" / f"{t['ref']}.json", 4),
     "score": (
         step_score,
         [f"{k}:{s}" for k in SHAPES for s in (1, 2, 3)],

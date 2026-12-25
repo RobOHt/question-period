@@ -1,0 +1,1913 @@
+{
+ "model": "claude-sonnet-5-6",
+ "files": [
+  "26-58043_Annex Aii_Drawings.pdf",
+  "26-58043_Annex_Ai_Specifications.pdf",
+  "26-58043_Annex_Aiii_Project specific Designated Substances Report.pdf",
+  "26-58043_Notice of Proposed Procurement NPP - Publication d_un avis de projet de marche APM.pdf",
+  "26-58043_S77 Washroom Renovations_ITT.pdf"
+ ],
+ "cost_usd": 2.3842,
+ "seconds": 308,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Terrazzo floor: retain and refinish, or demolish and replace?",
+   "detail": "The drawings keep the existing terrazzo and only clean and refinish it. Section 02 41 19.16 says to demolish the terrazzo finish and prepare the floor for a new finish, but no new floor finish is specified.",
+   "question": "Please confirm the existing terrazzo in 1062 and 1102 is to remain and be refinished, and delete article 3.04.7 of Section 02 41 19.16. If it is to be removed, specify the new floor finish and how the suspected asbestos in the terrazzo is to be handled.",
+   "kind": "conflict",
+   "trade": "flooring / demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXISTING TERRAZZO FLOOR TO REMAIN. EXISTING SURFACE TO BE CLEANED AND",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 38,
+     "quote": "Demolish existing terrazzo floor finishes.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Asbestos in wall cavities, terrazzo and plaster: who carries the abatement work?",
+   "detail": "The DSR reports asbestos debris in Room 62, suspects it in the walls of 1062 and 1102, and suspects the terrazzo. The work opens these walls, removes plaster ceilings and cores the floor, but the demolition section excludes abatement and no abatement specification is included.",
+   "question": "Is Type 2 entry, clean-up and abatement of asbestos (wall cavities, pipe fittings, terrazzo coring, any plaster) in the base bid? If so, provide the abatement specification and quantities; if not, confirm it is by NRC or by change order and when it will be done. Will NRC sample the terrazzo and plaster before closing?",
+   "kind": "unclear",
+   "trade": "hazardous materials abatement",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 18,
+     "quote": "BCE recommends Type 2 (Moderate Risk) precautions for entry into wall cavities of the other Project Areas",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 15,
+     "quote": "Terrazzo flooring, throughout the project areas",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 32,
+     "quote": "Removal of hazardous materials or asbestos abatement.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Basement work: Room 102 or Room 62, and what is its scope?",
+   "detail": "The drawings show basement ceiling and drain work in Room 102, below 1102. Detail 8/A01 is titled Room 62 but draws Room 102. The specification says to start in the basement washroom to give access for 1062, and no Room 62 work is drawn.",
+   "question": "Which basement rooms are in the contract, 102, 62 or both? Provide removal and new-work plans for any Room 62 work, and correct the phasing sequence and the title of detail 8/A01.",
+   "kind": "conflict",
+   "trade": "general / mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "NEW CEILING ROOM 62",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PROVIDE NEW SANITARY DRAIN PIPING AND ACCESSORIES IN ROOM 102",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "The Contractor will begin the Work in the Basement",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Extent and construction of walls to be opened for carriers, piping and blocking",
+   "detail": "A01 leaves the extent of wall removal to coordination and shows only tile removal to about 1219. New lavatory and urinal carriers, piping and in-cavity plywood need the walls opened, and the wall build-up is not drawn. The DSR describes drywall over plaster on brick masonry.",
+   "question": "For each wall in 1062 and 1102, give the existing construction, the height and length to be opened, any chasing of masonry required for carriers and piping, and the new wall assembly (framing, board type, tile backer) to be built.",
+   "kind": "missing",
+   "trade": "drywall / masonry / mechanical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "COORDINATE EXTENT OF WALL REMOVAL TO FACILITATE INSTALLATION OF WOOD BLOCKING",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PROVIDE NEW ADA COMPLIANT WALL-MOUNTED SINKS AND FINISHINGS AS SPECIFIED, TYPICAL OF 5, COMPLETE WITH WALL CARRIERS.",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "Drywall (exterior finish) over top of plaster on brick masonry, stone and ceramic tiles",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Water closet supply shown as 13 mm for flush-valve toilets",
+   "detail": "M02 shows a 13ø cold water branch to each new water closet. The schedule calls for 1.6 gpf flushometer toilets with 1-1/2 in. top spud, which normally need a 25 mm supply, and the urinals are shown at 19ø.",
+   "question": "Confirm the cold water branch size to each WC1 flush valve, and the size of any upstream branch or riser connection that must be increased to suit.",
+   "kind": "conflict",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "13ø",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "TOUCHLESS TOILET FLUSH VALVE FOR 1-½\" TOP SPUD FLUSHOMETER BOWLS, 1.6 GPF",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Ceiling removal and replacement extent does not cover new exhaust ductwork",
+   "detail": "A01 removes only the light trough strips and infills them with gypsum board. M01 routes new exhaust duct to shafts beyond those strips, including over the janitor closet area in 1102, and does not show whether existing duct is removed.",
+   "question": "Define the full extent of ceiling to be removed and rebuilt in each room for the new exhaust ductwork and grilles, and state what existing ductwork is to be removed, up to which connection point.",
+   "kind": "unclear",
+   "trade": "drywall / HVAC",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "INFILL AT SAME HEIGHT.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "CONNECT TO NEW EXHAUST DUCTWORK.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "No ductwork specification, duct units or fire damper requirements",
+   "detail": "New exhaust duct is shown with sizes such as 14x12 and 24x12 with no units, while the grille legend uses mm. The table of contents has no ductwork section, and nothing states gauge, sealing, insulation or fire dampers at shaft connections.",
+   "question": "Provide the ductwork specification, confirm whether duct sizes are in inches or mm, and state whether fire dampers or access doors are required where the ducts enter the shafts.",
+   "kind": "missing",
+   "trade": "HVAC",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "24x12",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PROVIDE NEW EXHAUST GRILLES WITH INTEGRATED BALANCING DAMPERS AS SPECIFIED, TYPICAL OF 4. CONNECT TO NEW EXHAUST DUCTWORK.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "Section 23 37 13 – Diffusers, Registers and Grilles",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Controls scope: what is by Ainsworth, and who pays; are control valves new?",
+   "detail": "M01 says the new DDC thermostats and wiring are by Ainsworth, without saying whether the bidder carries that cost. The sequence and Division 25 require EMCS controllers and a modulating radiator valve, but no new valve or controller is drawn.",
+   "question": "Is Ainsworth's work to be carried in the bid price (as a subcontractor or cash allowance) or paid directly by NRC? Are new radiator control valves, actuators, controllers and EMCS programming required, and by whom?",
+   "kind": "unclear",
+   "trade": "controls",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "NEW DDC-CONTROLLED THERMOSTAT, BY AINSWORTH",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 211,
+     "quote": "Existing hot water radiator control valve to modulate",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Room 1062 floor drain: cap only, or new drain with trap primer?",
+   "detail": "M01 calls only for a new floor drain cap in 1062. The M02 riser shows the 1062 floor drain, trap, 75ø drain and water connection within the new-work box.",
+   "question": "In Room 1062, is only the drain cover to be replaced, or are a new floor drain, trap, trap seal primer and piping required?",
+   "kind": "conflict",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PROVIDE NEW FLOOR DRAIN CAP IN ROOM 1062 AS SPECIFIED.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "FD",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "No detail for coring and patching terrazzo at new 1102 floor drain",
+   "detail": "A new floor drain, trap and primer line go into the 1102 terrazzo floor, which is to remain. No architectural detail covers cutting, waterproofing or terrazzo patching, or firestopping through the slab.",
+   "question": "Provide a detail for the new floor drain installation in 1102, including the extent of terrazzo cut-out, patch material (matching terrazzo or other), slope to drain and firestopping at the slab penetrations.",
+   "kind": "missing",
+   "trade": "terrazzo / plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PROVIDE NEW FLOOR DRAIN IN ROOM 1102 COMPLETE WITH NEW TRAP SEAL PRIMER AS SPECIFIED.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXISTING TERRAZZO FLOOR TO REMAIN.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Sheet A05 referenced for new stall doors is not in the package",
+   "detail": "A01 note 10 refers to sheet 6962-A05 for stall door details, but the drawing list and specification stop at A04. The A04 notes are also headed as sheet A08.",
+   "question": "Is there a sheet A05 (or A08) with stall door details? If so, issue it; if not, confirm that A04 contains all stall door requirements.",
+   "kind": "missing",
+   "trade": "millwork",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "TO SHEET 6962-A05 AND SPECIFICATIONS FOR MORE DETAILS.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "DRAWING NOTES - SHEET A08",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Door A lock: mortise lock and latchset, or bored storeroom latchset?",
+   "detail": "The drawing hardware group H1 lists a lever latchset and a mortise lock. The specification H1 lists only a Yale 5305LN storeroom latchset with Medeco cylinders, plus a dome door stop.",
+   "question": "Confirm the lockset for door A: is a mortise lock required, or only the Yale bored storeroom lockset in Section 08 71 00? Is the dome stop required in addition to the closer's overhead stop?",
+   "kind": "conflict",
+   "trade": "door hardware",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "MORTISE LOCK",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 93,
+     "quote": "Latchset: Storeroom \"Yale\" AU-5305LN x 10B, keyed",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Kick plate material: chrome or brass",
+   "detail": "A01 calls for a chrome kick plate matching the existing stall door hardware. Section 08 71 00 calls for a 1.27 mm brass kick plate.",
+   "question": "What material and finish is required for the kick plate on door A?",
+   "kind": "conflict",
+   "trade": "door hardware",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "NEW CHROME KICK PLATE, FINISHED TO MATCH EXITING STALL DOOR HARDWARE",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 91,
+     "quote": "Door protection plates: kick plate, 1.27 mm",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Mirror sizes differ between A02/A03 and A04",
+   "detail": "A02 and A03 dimension the typical mirror at 551 wide (1028 high on A02). Elevation 1/A04 shows 575 x 1052 for the mirror above the vanity shelf.",
+   "question": "Confirm the mirror sizes, including whether the mirror over the vanity shelf differs from those over the lavatories.",
+   "kind": "conflict",
+   "trade": "glazing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "551 TYP.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "575",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Mirror type: specification calls for one-way mirrored glass",
+   "detail": "Section 08 80 00 specifies only one-way mirrored glass, which is not a normal washroom mirror. No frame or edge treatment is given, and the clips are 'scissor' on A04 but 'z' type in the specification.",
+   "question": "Specify the washroom mirror product (silvered mirror or one-way glass, thickness, edge or frame) and the concealed clip type.",
+   "kind": "unclear",
+   "trade": "glazing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 95,
+     "quote": "One-way mirrored glass: to CAN/CGSB-12.6, 6mm thick.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "CONCEALED SCISSOR CLIPS.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Mirror mounting height: 1010 or about 1100 mm",
+   "detail": "The elevations set the bottom of the mirrors at 1010 above the floor. Section 10 28 00 gives approximately 1100.",
+   "question": "Confirm the height to the bottom edge of the mirrors. This affects the tile cutting and blocking.",
+   "kind": "conflict",
+   "trade": "glazing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "1010",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 137,
+     "quote": "1100mm above finished floor",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Wall tile base: 150 mm band does not match the listed tile courses",
+   "detail": "Elevation 4/A02 splits the 1219 height into 150, 1019 and 50. The legend note lists 15 rows of 75 mm tile from the floor plus the trim, with no base tile, and the DSR reports existing grey ceramic baseboard tiles.",
+   "question": "Is a separate 150 mm base tile required (or is the existing base to remain)? If new, give its type, colour and shape, and confirm the course arrangement that makes up 1219.",
+   "kind": "unclear",
+   "trade": "ceramic tile",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "150",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "5 ROWS WHITE TILE",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "Terrazzo, ceramic tiles, and ceramic baseboard tiles",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "New laminate stall width: 914 on plan, 939 on elevation",
+   "detail": "The 1062 new-work plan dimensions the new plastic laminate stall at 914 by 1524. Elevation 2/A04 dimensions it at 939.",
+   "question": "Confirm the width and depth of the new laminate stall in 1062 and the door width in it (617 shown, against 585 typical).",
+   "kind": "conflict",
+   "trade": "toilet partitions",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "914",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "939",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Vanity shelf length and material details disagree",
+   "detail": "The A01 plan gives the curved shelf in 1102 as 1108 long by 315 deep, while elevation 1/A02 gives 1073. A01 calls it a solid wood shelf and A04 a 19 mm birch counter; the front shape and support are not dimensioned.",
+   "question": "Confirm the shelf length (1108 or 1073), depth, curved front radius, support method and stain or finish code.",
+   "kind": "conflict",
+   "trade": "millwork",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "1108",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "1073",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "NEW SOLID 19mm BIRCH VANITY COUNTER.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Access panels and riser access doors not located or sized",
+   "detail": "M01 calls for wall access panels for flush valves, sinks and urinals and an access door to the risers. The architectural plans and elevations show none, and the elevations show exposed flush valves.",
+   "question": "Give the number, size, location and finish of access panels and riser access doors, and confirm whether panels are needed for the exposed flush valves.",
+   "kind": "unclear",
+   "trade": "mechanical / access doors",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PROVIDE WALL ACCESS PANELS FOR FLUSH VALVES.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PROVIDE ACCESS DOOR TO ACCESS PIPING RISERS.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Radiators and covers: remove for tiling, refinish or replace?",
+   "detail": "The elevations show new tile around the existing radiator cabinets below the windows, and 3/A03 draws grey bands across the cabinet. No note says whether radiators or cabinets are removed, tiled behind, patched or painted.",
+   "question": "Are the existing radiators and cabinets to be removed and reinstalled for tiling, and is any cabinet repair, replacement or painting required?",
+   "kind": "unclear",
+   "trade": "mechanical / ceramic tile",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "",
+     "state": "seen"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "612 +/-",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 37,
+     "quote": "Prefinished sheet steel, colour to match",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Pendant light mounting height not given",
+   "detail": "E01 asks for pole lengths to be cut 'per site instruction' and gives no mounting height. The ceiling is 3137 above the floor, and the height affects pole length and the seismic certification.",
+   "question": "Give the mounting height above finished floor for the Type A pendants in both rooms, and confirm the pole length to be ordered.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "REDUCE POLE LENGTH AS REQUIRED PER SITE INSTRUCTION.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "3137 A.F.F.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Feminine napkin disposal bins required by specification but not shown",
+   "detail": "Section 10 28 00 requires a bin in each toilet compartment, supplied by NRC and installed by the contractor. The drawings show none and do not say whether this includes the men's stalls in 1062.",
+   "question": "How many napkin disposal bins are to be installed, and in which rooms?",
+   "kind": "unclear",
+   "trade": "washroom accessories",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 137,
+     "quote": "Feminine napkin disposal bin: one in each toilet compartment",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "NEW TOILET PAPER DISPENSER, SUPPLIED BY CLIENT, INSTALLED AS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Riser diagram titles and electrical drawing number do not match project",
+   "detail": "M02 details 2 and 3 are titled for Rooms 1022, 1024A and 1142 but show work boxed as 1102 and 1062. The electrical sheet is numbered 6952-E01 while the drawing list calls for 6962-E01.",
+   "question": "Confirm that M02 details 2 and 3 apply to Rooms 1102 and 1062 and that 6952-E01 is the correct electrical sheet for this project.",
+   "kind": "conflict",
+   "trade": "mechanical / electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "ELEVATION DETAIL - ROOMS 1022, 1024A DOMESTIC WATER, SANITARY DRAIN & VENT RISERS",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "ROOM 1142 DOMESTIC WATER, SANITARY DRAIN & VENT RISERS",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "6952-E01",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 1,
+     "quote": "6962-E01: ELECTRICAL - LIGHTING",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 2,
+   "title": "Electrical demolition section removes fire alarm, communications and telephone systems",
+   "detail": "Section 26 05 05 says to remove the existing fire alarm, communication systems and telephone outlets unless noted otherwise. E01 shows only removal of the light rows and sensor switches.",
+   "question": "Confirm that no fire alarm, communications or telephone removal is in this contract. If any is, show the devices and state what replaces them.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 228,
+     "quote": "Disconnect and remove existing fire alarm system including",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "DISCONNECT AND REMOVE EXISTING ROW OF LIGHTING FIXTURES WITH ASSOCIATED CIRCUIT WIRING.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Security screening level not identified in the SRCL",
+   "detail": "The ITT makes the SRCL part of the contract and requires personnel to meet it, but the copy issued appears to be a blank form with no screening level or contract details filled in.",
+   "question": "What security screening level is required for the contractor's and subcontractors' personnel, may unscreened workers be escorted, and who pays for escorts? Please issue the completed SRCL.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 49,
+     "quote": "The security requirement (Annex “B” Security Requirement Check List (SRCL) and related clauses) applies and",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 59,
+     "quote": "SECURITY REQUIREMENTS CHECK LIST (SRCL)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Which work must be done outside normal hours?",
+   "detail": "Section 26 05 00 says to price all electrical work after normal hours. Section 01 10 00 gives normal hours and leaves off-hours work open, with NRC paying commissionaires but the contractor paying escorts.",
+   "question": "Is all electrical work, or only work on de-energized equipment and shutdowns, to be priced after hours? Must noisy demolition, coring and plumbing shutdowns also be after hours, and will escorts be required and at what rate?",
+   "kind": "unclear",
+   "trade": "general contractor / electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 224,
+     "quote": "quotation assume that all work is to be done after normal working",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "An escort may be required whenever working outside normal",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Plastic laminate stall: solid compact laminate or laminate on a core?",
+   "detail": "Section 06 40 23 specifies solid compact laminate (CGS) panels for partitions, pilasters and headrails. Section 06 40 00 specifies thin HPDL surfacing bonded with epoxy, and A04 requires the top rail to match the marble profile.",
+   "question": "Which construction is required for the new 1062 partition, and can the specified material be profiled to match the marble top rail as A04 requires?",
+   "kind": "conflict",
+   "trade": "toilet partitions / millwork",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 75,
+     "quote": "CGS for partition panels, pilasters and headrails:",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 71,
+     "quote": "Vertical Surfaces: VDS to suit application, 0.71mm thick.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "PROFILE TO MATCH ADJACENT MARBLE PROFILE.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "No material specification for the solid birch stall doors",
+   "detail": "The drawings require solid birch panel stall doors. Section 08 14 16 covers flush doors, and Section 06 40 00 gives only a door mock-up, with no species cut, panel construction or quality grade.",
+   "question": "Specify the stall door construction: solid or veneered panels and stiles, birch grade and cut, AWMAC quality grade, and moisture resistance requirements.",
+   "kind": "missing",
+   "trade": "millwork",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "NEW SOLID BIRCH PANEL STALL DOORS.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 70,
+     "quote": "Shop prepare one toilet partition door, complete with hardware",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Restoration of reused stall hardware and supply of missing parts",
+   "detail": "Existing hinges and hardware are to be reused and restored to like-new condition. No section defines the restoration (cleaning or replating) or who supplies broken or missing pieces.",
+   "question": "Does restoration include replating? Who pays for replacing damaged or missing stall hardware, and is there a cash allowance or a product to match?",
+   "kind": "unclear",
+   "trade": "millwork / hardware",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "TO BE CLEANED AND POLISHED TO 'LIKE NEW' CONDITION",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "REMOVED, CLEANED AND RESTORED PRIOR TO",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Fixture mounting heights are not given",
+   "detail": "Section 22 42 16 sets wall-hung fixtures at heights 'as indicated' and requires handicapped fixtures to meet NBC or B651. The elevations give no lavatory rim or urinal lip heights.",
+   "question": "Give the mounting heights for lavatories, urinals and flush valves, and identify which fixtures, if any, must be barrier-free.",
+   "kind": "missing",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 154,
+     "quote": "Wall-hung fixtures: as indicated, measured from finished floor.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "NEW SINK. REFER TO MECHANICAL DRAWINGS AND SPECIFICATIONS.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Extent and method of electrical removals and rewiring",
+   "detail": "Section 26 05 05 defines removal as taking conduit and wiring back to the panel. E01 connects the new pendants to the existing lighting circuit, and does not say whether existing boxes and conduit may be reused or how new wiring is concealed.",
+   "question": "Are existing circuits to be removed back to the panel or retained to a junction box for reuse? Confirm that new wiring is to be concealed, and identify any ceiling or wall opening needed for it.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 225,
+     "quote": "panels to source (home run removal)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "PROVIDE WIRING AND CONNECTION TO EXISTING LIGHTING CIRCUIT.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Gypsum board: textured finish or smooth, and which board type?",
+   "detail": "Section 09 21 16 calls for Level 5 finish and then primer and textured finish. The drawings require a flush, painted infill, and the section lists both 12 mm regular and 16 mm Type X board without saying where each goes.",
+   "question": "Confirm whether any surface is to be textured, and state the board thickness and type (including moisture resistance) for ceiling infill and walls.",
+   "kind": "unclear",
+   "trade": "drywall",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 101,
+     "quote": "When dry apply textured finish in accordance with manufacturer's",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 99,
+     "quote": "Standard board: to ASTM C1396/C1396M-14 regular, 12 mm thick and",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "FLUSH LEVEL WITH ADJACENT.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Terrazzo cleaning and refinishing method is not specified",
+   "detail": "A01 requires the terrazzo to be cleaned and refinished to TTMAC maintenance guidelines. No section says whether this includes grinding or honing, crack and hole repair or sealing, and the terrazzo is suspected to contain asbestos.",
+   "question": "Define the refinishing process for the terrazzo (cleaning only, honing or grinding, repairs where stall or fixture elements were removed, sealer type).",
+   "kind": "missing",
+   "trade": "terrazzo",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "REFINISHED PER TTMAC GENERAL CLEANING AND MAINTENANCE GUIDELINES.",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 15,
+     "quote": "Terrazzo flooring, throughout the project areas",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Extent of marble masonry cleaning",
+   "detail": "Section 04 03 01.13 requires cleaning all stone masonry surfaces in the contract area, including correcting past uneven cleaning. The drawings only mention removing caulking and glue from the marble stall partitions.",
+   "question": "List the stone surfaces to be cleaned (partitions both faces, top rails, any other stone, any basement room) and whether stain poulticing or stone repair is included.",
+   "kind": "unclear",
+   "trade": "masonry restoration",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 56,
+     "quote": "Clean all stone masonry surfaces in Contract area to remove",
+     "state": "other page"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "ANY CAULKING, GLUE, AND CLEAN PER SPECIFICATIONS.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Soap dispenser quantity in 1062",
+   "detail": "Section 10 28 00 requires one soap dispenser per two washbasins. Elevation 2/A03 shows two dispensers for the two basins in 1062.",
+   "question": "How many soap dispensers are to be installed in 1062 and in 1102?",
+   "kind": "conflict",
+   "trade": "washroom accessories",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 137,
+     "quote": "Soap dispenser: one per two washbasins.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "NEW WALL MOUNTED SOAP DISPENSER, SUPPLIED BY CLIENT,",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Number and locations of new corner guards",
+   "detail": "All existing stainless corner guards are to be removed. New guards are tagged only at a few door openings on elevations, and no plan shows the full set.",
+   "question": "Give the number and location of new stainless steel corner guards in each washroom.",
+   "kind": "unclear",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "REMOVAL OF ALL STAINLESS STEEL CORNER GUARDS.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 61,
+     "quote": "Install corner guards in locations as indicated.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Grout colour and black trim tile product not specified",
+   "detail": "Section 09 30 13 gives no grout colour and no standard of acceptance for the WT3 trim tile, and describes WT3 only as '50mm size'.",
+   "question": "Specify the grout colour, and give the WT3 length and height, profile and acceptable product.",
+   "kind": "missing",
+   "trade": "ceramic tile",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 108,
+     "quote": "WT3 Curved edge wall trim tile",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 109,
+     "quote": "Job coloured grout are not acceptable.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Two interior painting sections apply to the same surfaces",
+   "detail": "Both the repainting section (09 01 90.63) and the painting section (09 91 23) cover gypsum board and the door frame, with different system codes and colour selection rules. The drawings cite only 'specifications'.",
+   "question": "State which painting section applies to each surface (existing walls, new ceiling infill, existing door frame).",
+   "kind": "unclear",
+   "trade": "painting",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 117,
+     "quote": "Gypsum Board Vertical and Horizontal: RIN 9.2B - High",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 128,
+     "quote": "High performance architectural latex G5 (over latex",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "HVAC balancing scope on exhaust risers shared with other floors",
+   "detail": "Each exhaust riser serves washrooms on several floors and the basement. The notes balance only 1102 and 1062, while Section 23 05 93 requires full TAB by an AABC or NEBB firm.",
+   "question": "Is balancing limited to the new grilles in 1102 and 1062, or must the whole riser, including other floors, be measured before and after? Are existing airflow readings available?",
+   "kind": "unclear",
+   "trade": "HVAC / balancing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "BALANCE TOTAL EXHAUST AIRFLOW TO 150 CFM AS INDICATED.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 178,
+     "quote": "Do TAB of systems, equipment, components, controls specified",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Temporary barrier section and other referenced sections are missing",
+   "detail": "Section 02 41 19.16 relies on Section 01 56 00 for hoarding materials, which is not in the package. Fire stopping (07 84 00) and outlet boxes (26 05 32) are also referenced but not included.",
+   "question": "Issue Sections 01 56 00, 07 84 00 and 26 05 32, or state the requirements, particularly the type and location of dust partitions.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 37,
+     "quote": "Hoarding and Dust Screens: Refer to Section 01 56 00 - Temporary",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 63,
+     "quote": "Section 07 84 00 - Fire Stopping",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 213,
+     "quote": "26 05 32 - Outlet Boxes, Conduit Boxes and Fittings",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Must HVAC and controls subcontractors be listed with the bid?",
+   "detail": "The mandatory subcontractor list has rows for Divisions 6, 8, 9, 10, 22 and 26 only. The specification also includes Divisions 2, 4, 5, 23 and 25, and an incorrect list disqualifies a bid.",
+   "question": "Confirm that only the six listed divisions must be named, or issue a revised Appendix 3 that includes Divisions 23 and 25 and any others required.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 54,
+     "quote": "Division 22",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "Division 25 - EMCS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Waste diversion requirement: 90% or 50%",
+   "detail": "Section 01 74 19 sets a 90% diversion target with tracking and reports. Section 09 30 13 asks for proof of 50%, and demolition Section 02 41 19.16 forbids sorting on site.",
+   "question": "Which diversion target is contractual, and may waste be sorted off site by the hauler?",
+   "kind": "conflict",
+   "trade": "general contractor / demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 28,
+     "quote": "Project Waste Diversion Target: 90%.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 107,
+     "quote": "salvage rates, and landfill rates demonstrating that 50%",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 36,
+     "quote": "immediately with no salvage, selling, sorting or burning",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 2,
+   "title": "Salvage of removed light fixtures and other items for NRC",
+   "detail": "Section 02 42 00 lists lighting fixtures to be salvaged for reinstallation. E01 says to remove them and provides all new fixtures.",
+   "question": "Are the removed light fixtures, sensor switches, plumbing fixtures and mirrors to be disposed of, or salvaged and delivered to NRC, and where?",
+   "kind": "conflict",
+   "trade": "demolition / electrical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 42,
+     "quote": "Lighting fixtures for salvage and",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "DISCONNECT AND REMOVE EXISTING ROW OF LIGHTING FIXTURES WITH ASSOCIATED CIRCUIT WIRING.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 2,
+   "title": "Are temporary roads, snow removal and site office required?",
+   "detail": "The general instructions require temporary roads, snow removal and a temporary site office. The work is two interior washrooms due by November 20, 2026.",
+   "question": "Confirm whether temporary roads, snow clearing and a site office are required, and if so where and for which areas.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "Build and maintain temporary roads and provide snow removal",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "Contractor to erect a temporary site office at his own",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 3,
+   "title": "Limits of new drain, vent and water piping are not defined",
+   "detail": "M02 draws all branches to the new fixtures in 1102 and 1062 as new work, including drains below the floor, up to the risers. The M01 plans show the drain lines without saying what is replaced, and no tie-in points or isolation valves are identified.",
+   "question": "Are all branch drains, vents and water lines to be replaced back to the risers, including those in the basement ceiling? Mark the tie-in points and say whether the branch isolation valves are existing and working or new.",
+   "kind": "unclear",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "PROVIDE NEW FIXTURES AND DOMESTIC COLD, HOT, SANITARY DRAIN, AND VENT PIPING TO EXISTING WASHROOMS 1102",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PROVIDE SANITARY DRAIN AND DOMESTIC WATER PIPING AS REQUIRED AND AS SPECIFIED.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 3,
+   "title": "Exhaust ducts run outside the washrooms into areas with no work shown",
+   "detail": "M01 routes the new ducts beyond the washroom walls to shafts, apparently into adjacent space. The architectural plans mark the surroundings N.I.C. and show no ceiling removal, shaft opening or patching there.",
+   "question": "Identify the rooms or corridors the new ducts pass through and who removes and restores ceilings, cuts and firestops the shaft walls, and paints in those areas.",
+   "kind": "unclear",
+   "trade": "HVAC / general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "",
+     "state": "seen"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "N.I.C.",
+     "state": "in pieces"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 3,
+   "title": "Supply diffusers and return grilles removed with no replacement",
+   "detail": "The demolition note removes exhaust grilles, return grilles and supply diffusers. New work provides exhaust grilles only.",
+   "question": "Are there existing supply diffusers or return grilles in 1062 or 1102? If so, show them and state whether they are replaced, or how the openings and ducts are capped and patched.",
+   "kind": "unclear",
+   "trade": "HVAC",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "REMOVE EXISTING EXHAUST GRILLES, RETURN GRILLES, AND SUPPLY DIFFUSERS.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PROVIDE NEW EXHAUST GRILLES WITH INTEGRATED BALANCING DAMPERS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 3,
+   "title": "Tile removal and installation where marble partitions meet the walls",
+   "detail": "The marble partitions stay, while wall tile behind the stalls is removed and replaced. No detail shows whether the partitions are built into or anchored through the walls, or whether they must be taken down.",
+   "question": "Is the new tile to be cut around the marble partitions in place, or are partitions to be removed and reset? If reset, who does it and what anchors are required?",
+   "kind": "missing",
+   "trade": "ceramic tile / masonry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXISTING MARBLE STALL PARTITION TO REMAIN.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "EXISTING MARBLE STALL PARTITIONS TO REMAIN.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 3,
+   "title": "Janitor closet finishes and making good are not shown",
+   "detail": "The closet gets a new door, mop sink and faucet, with piping work behind. The P1 paint line excludes the closet, and no elevation or note covers its walls, tile or floor.",
+   "question": "What wall, floor, ceiling and splash finishes are required in the 1102 janitor closet after the service sink replacement?",
+   "kind": "missing",
+   "trade": "ceramic tile / painting",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PROVIDE NEW SERVICE SINK AND FINISHINGS AS SPECIFIED.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXISTING JANITOR CLOSET DOOR TO BE REMOVED. FRAME TO REMAIN.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Cleanout number, type and location not shown",
+   "detail": "M01 asks for cleanouts 'as required'. M02 shows cleanouts at the ends of the branches, apparently at floor level, but no plan locates them, and they could require cuts in the terrazzo.",
+   "question": "Show the number, location and type (floor, wall or ceiling below) of the new cleanouts.",
+   "kind": "missing",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PROVIDE CLEANOUTS AS REQUIRED.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "CO",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Tempering valves: number, type and location",
+   "detail": "M01 requires a hot water tempering valve 'as required', and the faucet schedule also lists a thermostatic mixing valve and a tempering valve. It is unclear whether one device meets both.",
+   "question": "Is the faucet's thermostatic mixing valve sufficient, or is a separate tempering valve required at each lavatory or for each room? Give the model and location.",
+   "kind": "unclear",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "HOT WATER TEMPERING VALVE AS REQUIRED",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "THERMOSTATIC",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Support posts for the new laminate stall",
+   "detail": "A04 note 10 calls for new 'laminate' posts and flanges matching existing, note 3 restores existing posts in place, and A01 removes the old stall with its bracing. No elevation tags note 10.",
+   "question": "Are the posts and flanges for the new 1062 stall new or reused, and of what material and finish? What bracing is required?",
+   "kind": "unclear",
+   "trade": "toilet partitions",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "NEW LAMINATE STALL SUPPORT POSTS AND FLANGES. TO",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "STALL SUPPORT POSTS AND FLANGES. POSTS AND",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Existing door frame: preparation for new door and hardware",
+   "detail": "The new janitor closet door and its hardware go in the existing steel frame. Nothing states the existing hinge and strike preparation or who modifies or reinforces the frame for the closer.",
+   "question": "Confirm the existing frame's hinge locations, strike preparation and throat, and whether frame modification or reinforcement is part of the work.",
+   "kind": "unclear",
+   "trade": "doors and hardware",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXISTING STEEL FRAME TO REMAIN, FINISH P2.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 93,
+     "quote": "Hinges: 1 ½ pair, Dorex 114.3mm x 101.6mm x 179 454 NRP",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Blocking for the 1062 mirrors is not shown",
+   "detail": "The 1102 elevations outline plywood blocking behind the mirrors and dispensers. Elevation 2/A03 outlines it only at the paper towel dispenser, although the mirrors and soap dispensers are also new.",
+   "question": "Confirm the extent of plywood blocking in 1062, including behind the mirrors, soap dispensers and toilet paper dispensers.",
+   "kind": "unclear",
+   "trade": "carpentry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "",
+     "state": "seen"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "DENOTES EXTENT OF NEW 13mm PLYWOOD BLOCKING WITHIN",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Grab bars, coat hooks and urinal screens: none shown",
+   "detail": "The fixtures are specified as ADA compliant and Section 10 28 00 asks for grab bar anchor details, but no grab bars, hooks or urinal screens are drawn or scheduled.",
+   "question": "Confirm that no grab bars, coat hooks or urinal screens are required, or give quantities, products and locations.",
+   "kind": "unclear",
+   "trade": "washroom accessories",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 134,
+     "quote": "of anchors for grab bars.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PROVIDE NEW ADA COMPLIANT URINALS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Existing receptacles in walls that are retiled or rebuilt",
+   "detail": "E01 shows an existing receptacle in each washroom but has no note on removing, extending, reinstating or replacing it, and only the 1102 one is marked GFCI.",
+   "question": "Are the existing receptacles to be retained, raised or replaced with GFCI units, including new cover plates and box extensions?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "L1036-4",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "GFCI",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 4,
+   "title": "Basement Room 102 is not covered by the designated substances survey",
+   "detail": "The drawings remove ceiling and core for drain work in Room 102. The DSR surveyed Washrooms 62, 1062, 1067C and 1102 only, so nothing is known about asbestos or lead in Room 102.",
+   "question": "Please survey Room 102, including the ceiling, ceiling space, pipe insulation, paint and floor slab area to be cored, and issue the results before closing.",
+   "kind": "missing",
+   "trade": "hazardous materials / general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "The Project Area included Washrooms #62, #1062, #1067C, and #1102.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "CEILING REMOVALS ROOM 102",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 4,
+   "title": "Are bid security or contract bonds required?",
+   "detail": "The completeness review refers to securities required at closing, but the bidding documents and bid form do not ask for a bid bond, deposit, performance bond or payment bond.",
+   "question": "Confirm whether bid security or performance and labour and material payment bonds are required, and if so their form and amount.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 7,
+     "quote": "That certifications and securities required at bid closing are included.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 4,
+   "title": "Unit price and equipment list asked with tender, but no place on form",
+   "detail": "Section 25 05 01 asks for a list of re-used field control devices with a unit price in the tender, and an equipment and manufacturers list. The bid form takes only one total amount.",
+   "question": "Must any unit prices or control equipment lists be submitted with the bid? If so, issue the form; if not, delete the requirement.",
+   "kind": "conflict",
+   "trade": "controls",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 192,
+     "quote": "List existing field control devices to be re-used included in",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 51,
+     "quote": "for the Total Bid Amount of",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 4,
+   "title": "Phasing against the November 20 completion date and security clearance",
+   "detail": "The three areas must be done in sequence, each released by NRC, and only cleared personnel are allowed on site, with Canada not liable for clearance delays. No start date, phase durations or clearance processing time is given.",
+   "question": "What award and site start dates should bidders assume, how long does clearance take, and may the 1102 work overlap 1062 to meet November 20, 2026?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "Tasks will be Substantially complete to",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 52,
+     "quote": "The Contractor must perform and complete the Work before November 20, 2026.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 6,
+     "quote": "Individuals who do not have the required level of",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 4,
+   "title": "Warranty clause cites General Conditions that are not in the package",
+   "detail": "The specification refers to General Conditions 'C', section GC32, for warranty. The ITT conditions put the 12-month warranty in GC3.13.",
+   "question": "Confirm that GC3.13 (12 months) is the only warranty period, or state any longer warranties required by trade.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "Refer to General Conditions \"C\", section GC32.",
+     "state": "found"
+    },
+    {
+     "file": 5,
+     "page": 30,
+     "quote": "GC3.13 Warranty and rectification of defects in work",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 4,
+   "title": "Building permit and electrical inspection: which apply on this federal site?",
+   "detail": "The conditions have the contractor pay municipal building permit equivalents, and Section 26 05 00 requires submission to an Electrical Inspection Department and Supply Authority. Neither names the authority or says whether a permit applies to this work.",
+   "question": "Is a City of Ottawa building permit (or equivalent fee) required, and which electrical inspection authority applies? Should any fee be carried in the bid?",
+   "kind": "unclear",
+   "trade": "general contractor / electrical",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 19,
+     "quote": "amount equal to all fees and charges that would be lawfully payable to that municipal authority in respect of building",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 213,
+     "quote": "Submit to Electrical Inspection Department and Supply Authority",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 4,
+   "title": "Site access route, bin location, parking and elevator use",
+   "detail": "Door #11 is named for the basement phase only. Waste containers are required on site, but no bin, laydown or parking area or route to the first floor is identified.",
+   "question": "Show the access route and door for each phase, the waste bin and storage locations, available parking and any elevator use or restrictions.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "The Contractor is to utilize Door #11 (Visitors",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 16,
+     "quote": "Provide on-site dump containers for collection of waste",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "Restrict parking to the designated areas.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 4,
+   "title": "Fire alarm and sprinkler isolation during the work",
+   "detail": "Protection systems may not be shut off without authorization, and NRC prescribes alternative measures. The package does not show whether the rooms have detectors or sprinklers, or who isolates them and pays for fire watch.",
+   "question": "Are there detectors or sprinklers in or near the work areas? Who isolates and reinstates them, and are any NRC or service contractor charges to be carried?",
+   "kind": "unclear",
+   "trade": "general contractor / fire protection",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 19,
+     "quote": "ALTERNATIVE MEASURES AS PRESCRIBED BY THE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 4,
+   "title": "Extent of water flushing, disinfection and laboratory testing",
+   "detail": "Section 22 11 16 requires flushing the entire system and two rounds of laboratory samples. The work only alters branches in two washrooms of an occupied building.",
+   "question": "Does flushing, disinfection and potability testing apply only to the new branch piping? Who operates NRC valves and pays the laboratory?",
+   "kind": "unclear",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 149,
+     "quote": "Flush entire system for 8 h.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "operate any NRC equipment or plant.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 4,
+   "title": "Who retains and pays the Paint Inspection Agency?",
+   "detail": "The repainting section requires inspection and approval of each coat with a Paint Inspection Agency, but does not say who engages it.",
+   "question": "Is a Paint Inspection Agency required, and is its fee carried by the contractor or paid by NRC?",
+   "kind": "unclear",
+   "trade": "painting",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 120,
+     "quote": "and Paint Inspection Agency when",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 4,
+   "title": "NRC locksmith keying charges are unknown",
+   "detail": "The contractor must pay NRC's standing-offer locksmith for cylinders and keying, with information available only from a contract coordinator. The hardware group names Lister Lock.",
+   "question": "Confirm that Lister Lock is the NRC locksmith, and give the cylinder and keying cost or a cash allowance to carry.",
+   "kind": "unclear",
+   "trade": "door hardware",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 92,
+     "quote": "Contractor will be responsible to carry all associated costs",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 93,
+     "quote": "M19CA5 by Lister",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 4,
+   "title": "Storage location and delivery timing of NRC-supplied accessories",
+   "detail": "The contractor collects owner-supplied items from their storage location and transports them, but the location and availability are not stated.",
+   "question": "Where will the NRC-supplied dispensers and bins be picked up (on campus or elsewhere), and when will they be available?",
+   "kind": "missing",
+   "trade": "washroom accessories",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "Unless otherwise specified, accept owner-supplied materials",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 5,
+   "title": "Which services may be shut down, how often and for how long?",
+   "detail": "The risers also serve washrooms on other floors. The package asks for 72 hours notice but sets no permitted shutdown length or number for water, drainage, vent, exhaust or heating.",
+   "question": "For domestic water, sanitary/vent, the exhaust risers and radiator heating, state what areas each shutdown affects, the maximum duration and permitted times, what must stay in service temporarily, and who drains, refills and restarts.",
+   "kind": "missing",
+   "trade": "mechanical",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "Notify the Departmental Representative in writing, 72 hours",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "CONT. TO CENTRAL EXHAUST LOOP",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 5,
+   "title": "What else do the affected electrical circuits feed?",
+   "detail": "E01 reuses circuits LP14-4, LP27-4 and L1036-4. It does not say what other loads are on them or whether temporary lighting or power is needed for other areas when they are de-energized.",
+   "question": "Do these circuits serve anything outside 1102 and 1062 that must stay live, and are panel directories and panel locations available?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "LP14-4",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "LP27-4",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 5,
+   "title": "Record drawings of concealed services and construction",
+   "detail": "The drawings show existing piping and finishes only schematically, and the hazardous materials consultant received no historical documentation. Bidders cannot tell what is behind the walls and above the ceilings.",
+   "question": "Are record drawings or photos of the wall construction, piping, ducts and ceiling spaces available to bidders? Please issue them.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "BCE was not provided historical documentation for review in advance of the field work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 5,
+   "title": "Condition of existing piping and who pays if it is unfit",
+   "detail": "New branches connect to old risers and, possibly, old branch piping whose material and condition are not given.",
+   "question": "What are the material and condition of the existing risers and connection points? Confirm that replacing corroded or defective piping or valves beyond the tie-ins is an extra.",
+   "kind": "unclear",
+   "trade": "plumbing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "EXISTING DOMESTIC COLD, HOT, RECIRCULATION, SANITARY WASTE, VENT, AND STORM WATER RISER PIPING UP TO FLOOR",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 5,
+   "title": "Repair of existing damage to marble partitions",
+   "detail": "The partitions stay and are to be cleaned. No survey of cracks, chips or loose anchors is given, and repair is not stated as part of the work.",
+   "question": "Is any marble repair, repolishing or re-anchoring included? If so, identify it or give an allowance; if not, confirm it is extra.",
+   "kind": "unclear",
+   "trade": "masonry restoration",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 56,
+     "quote": "deteriorated masonry not noted on Contract Drawings found",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "MARBLE STALL PARTITIONS TO REMAIN.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 5,
+   "title": "Are removed stall and closet doors kept by NRC?",
+   "detail": "Historic items remain NRC property and are delivered to NRC, but the list names partitions and hardware, not the old doors.",
+   "question": "Are the existing stall doors and janitor closet door to be disposed of, or delivered to NRC? If kept, where and in what packaging?",
+   "kind": "unclear",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 34,
+     "quote": "other items of interest or value to Departmental",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXISTING STALL DOOR TO BE REMOVED.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 5,
+   "title": "Occupant washrooms and locker room use during the work",
+   "detail": "The package does not say whether the basement locker room stays in use during ceiling and drain work, or whether temporary facilities for building staff are needed.",
+   "question": "Confirm that NRC arranges alternative washrooms and locker facilities, and state whether the basement room will be closed to users and for how long.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 6,
+     "quote": "The Contractor is to minimize the disruption to the",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "LOCKER ROOM F",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 5,
+   "title": "Who empties and moves NRC and custodial contents?",
+   "detail": "The janitor closet and basement room may hold custodial supplies, lockers or other contents. No one is assigned to move, store or protect them.",
+   "question": "Will NRC clear all loose contents, supplies and furniture from the work areas before handover? If not, list what the contractor must move and where to store it.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXISTING JANITOR CLOSET DOOR TO BE REMOVED.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 5,
+   "title": "Other designated or mandatory contractors",
+   "detail": "The package names Ainsworth for controls and an NRC locksmith. It does not say whether fire alarm, abatement, or other building systems also require a particular firm.",
+   "question": "List every contractor that must be used, the scope reserved to each, their contacts, and whether their costs go in the bid.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "NEW WIRING, BY AINSWORTH, AS REQUIRED.",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 92,
+     "quote": "NRC has a bonded locksmith for our keying system on standing",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 5,
+   "title": "Other work in the building during this contract",
+   "detail": "Canada may send other contractors to site, and the hazardous materials survey includes Washroom 1067C, which is not in this scope. No concurrent projects are identified.",
+   "question": "Is other work, including on 1067C or Room 62, planned during the contract period, and does it share access, shutdowns or safety responsibility?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 5,
+     "page": 29,
+     "quote": "Canada reserves the right to send other contractors or workers, with or without Plant and Material, onto the site of the",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 8,
+     "quote": "The Project Areas included the Washrooms #62 in the basement, and Washrooms #1062, #1067C and",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 5,
+   "title": "Fire ratings of walls, floors and shafts being penetrated",
+   "detail": "The specification requires fire stopping at rated assemblies, but no drawing identifies which walls, floors or shafts are rated.",
+   "question": "Identify the fire ratings of the floor, shaft and washroom walls penetrated, and confirm whether fire dampers or listed firestop systems are required.",
+   "kind": "missing",
+   "trade": "firestopping",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 14,
+     "quote": "Where cables, conduits and pipes pass through fire rated walls",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 5,
+   "title": "Floor scanning method and limits on coring",
+   "detail": "The floor must be scanned before coring, but the method, any radiography restrictions, and any noise or vibration limits near research spaces are not stated.",
+   "question": "Is ground-penetrating radar acceptable, are X-ray scans permitted and when, and are there noise or vibration limits for coring and demolition?",
+   "kind": "unclear",
+   "trade": "coring / general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "SCAN FLOOR BEFORE CORING TO CONFIRM PIPING LOCATIONS.",
+     "state": "picture only"
+    }
+   ]
+  }
+ ]
+}

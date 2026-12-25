@@ -88,8 +88,21 @@ def tender_file(row: dict) -> dict:
     }
 
 
+def key_file(ref: str) -> list[dict]:
+    """The questions with their final labels, in the form that `qp grade` reads."""
+    labels = final_labels(ref)
+    return [
+        {**q, **{k: labels[q["id"]][k] for k in ("about", "kind", "gap")}}
+        for q in load(DATA / "questions" / f"{ref}.json")
+    ]
+
+
 def main() -> None:
     WEB.mkdir(parents=True, exist_ok=True)
+    (DATA / "keys").mkdir(exist_ok=True)
+    for row in load(DATA / "tenders.json"):
+        path = DATA / "keys" / f"{row['ref']}.json"
+        path.write_text(json.dumps(key_file(row["ref"]), indent=1, ensure_ascii=False) + "\n")
     results = load(DATA / "results.json")
     done = {t["ref"] for t in results["each"]}
     front = []
@@ -122,8 +135,9 @@ def main() -> None:
             {
                 "tenders": front,
                 "curves": curves,
-                **{k: results[k] for k in ("coverage", "orders")},
+                **{k: results[k] for k in ("coverage", "orders", "noise")},
                 "lists": LISTS,
+                "words": load(DATA / "words.json"),
             },
             ensure_ascii=False,
             separators=(",", ":"),

@@ -78,7 +78,7 @@ def scores(ref: str, items: list[dict]) -> dict[int, dict]:
 
 def tender(row: dict) -> dict:
     ref = row["ref"]
-    labels, hits = final_labels(ref), raised(ref)
+    labels, hits, named = final_labels(ref), raised(ref), raised(ref, "names")
     gaps = [q for q, label in labels.items() if label["about"] == "gap"]
     lists = {k: load(DATA / "lists" / k / f"{ref}.json") for k in LISTS}
     items = lists["sonnet"]["items"]
@@ -95,6 +95,7 @@ def tender(row: dict) -> dict:
         "labels": Counter(label["about"] for label in labels.values()),
         "gaps": {q: labels[q]["kind"] for q in gaps},
         "hits": {k: {q: hits[k].get(q, []) for q in gaps} for k in LISTS},
+        "named": {k: {q: named[k].get(q, []) for q in gaps} for k in LISTS},
         "items": {k: len(lists[k]["items"]) for k in LISTS},
         "cost": {k: lists[k]["cost_usd"] for k in LISTS},
         "seconds": {k: lists[k].get("seconds", 0) for k in LISTS},
@@ -130,41 +131,55 @@ def interval(tenders: list[dict], measure, times: int = 4000, seed: int = 11) ->
 
 def coverage(tenders: list[dict]) -> dict:
     pairs = [(t, q) for t in tenders for q in t["gaps"]]
-    has = lambda t, q, k: bool(t["hits"][k][q])
-    both = sum(has(t, q, "sonnet") and has(t, q, "blind") for t, q in pairs)
-    read = sum(has(t, q, "sonnet") for t, q in pairs)
-    blind = sum(has(t, q, "blind") for t, q in pairs)
-    # The read list is longer. This is what 60 items drawn from it at random would still hold.
-    cut = sum(
-        expected_at_random(t["items"]["sonnet"], len(t["hits"]["sonnet"][q]), t["items"]["blind"])
-        for t, q in pairs
-    )
-    kinds = {}
-    for kind in KINDS:
-        some = [(t, q) for t, q in pairs if t["gaps"][q] == kind]
-        kinds[kind] = {
-            "questions": len(some),
-            **{k: sum(has(t, q, k) for t, q in some) for k in LISTS},
-            "read_cut": round(
-                sum(
-                    expected_at_random(t["items"]["sonnet"], len(t["hits"]["sonnet"][q]), t["items"]["blind"])
-                    for t, q in some
-                ),
-                1,
+
+    def count(some: list[tuple[dict, int]], how: str, *lists: str) -> int:
+        return sum(all(t[how][k][q] for k in lists) for t, q in some)
+
+    def cut(some: list[tuple[dict, int]], how: str) -> float:
+        """What is left of the list from reading when it is cut at random to the length of the other one."""
+        return round(
+            sum(
+                expected_at_random(t["items"]["sonnet"], len(t[how]["sonnet"][q]), t["items"]["blind"])
+                for t, q in some
             ),
-        }
+            1,
+        )
+
+    def table(some: list[tuple[dict, int]]) -> dict:
+        out = {"questions": len(some)}
+        for how in ("hits", "named"):
+            read, blind, both = (
+                count(some, how, "sonnet"),
+                count(some, how, "blind"),
+                count(some, how, "sonnet", "blind"),
+            )
+            out[how] = {
+                **{k: count(some, how, k) for k in LISTS},
+                "both": both,
+                "only_read": read - both,
+                "only_blind": blind - both,
+                "neither": len(some) - read - blind + both,
+                "read_cut": cut(some, how),
+            }
+        return out
+
     return {
         "questions": sum(sum(t["labels"].values()) for t in tenders),
         "labels": dict(sum((t["labels"] for t in tenders), Counter())),
-        "gaps": len(pairs),
-        "raised": {k: sum(has(t, q, k) for t, q in pairs) for k in LISTS},
-        "read_cut_to_length_of_blind": round(cut, 1),
-        "both": both,
-        "only_read": read - both,
-        "only_blind": blind - both,
-        "neither": len(pairs) - read - blind + both,
-        "kinds": kinds,
+        "gaps": table(pairs),
+        "kinds": {kind: table([(t, q) for t, q in pairs if t["gaps"][q] == kind]) for kind in KINDS},
+        "intervals": {
+            f"{how} {k}": interval(
+                tenders,
+                lambda ts, how=how, k=k: (
+                    sum(bool(h) for t in ts for h in t[how][k].values()) / sum(len(t["gaps"]) for t in ts)
+                ),
+            )
+            for how in ("hits", "named")
+            for k in LISTS
+        },
         "items": {k: sum(t["items"][k] for t in tenders) for k in LISTS},
+        "items_matched": sum(len({i for h in t["hits"]["sonnet"].values() for i in h}) for t in tenders),
         "cost_usd": {k: round(sum(t["cost"][k] for t in tenders), 2) for k in LISTS},
         "minutes": {k: round(statistics.median(t["seconds"][k] for t in tenders) / 60, 1) for k in LISTS},
         "quotes": dict(sum((t["quotes"] for t in tenders), Counter())),
@@ -203,6 +218,19 @@ def orders(tenders: list[dict]) -> dict:
     return out
 
 
+def noise() -> dict | None:
+    """How many of the questions drawn from each list were still open with the whole package in hand."""
+    rows = [r for path in sorted((DATA / "open").glob("*.json")) for r in load(path)]
+    if not rows:
+        return None
+    out = {}
+    for kind in ("sonnet", "blind"):
+        some = [r for r in rows if r["list"] == kind]
+        states = Counter(r["state"] for r in some)
+        out[kind] = {"drawn": len(some), **{s: states[s] for s in ("open", "answered", "idle")}}
+    return out | {"tenders": len(list((DATA / "open").glob("*.json")))}
+
+
 def tenders_done() -> list[dict]:
     return [r for r in load(DATA / "tenders.json") if (DATA / "matches" / f"{r['ref']}.json").exists()]
 
@@ -220,35 +248,40 @@ def main() -> None:
         "tenders": {k: len(v) for k, v in groups.items()},
         "coverage": {k: coverage(v) for k, v in groups.items()},
         "orders": {k: orders(v) for k, v in groups.items()},
+        "noise": noise(),
         "each": [
             {k: t[k] for k in ("ref", "round", "title", "labels", "items", "rankings")}
             | {
                 "gaps": len(t["gaps"]),
                 "raised": {k: sum(bool(h) for h in t["hits"][k].values()) for k in LISTS},
+                "named": {k: sum(bool(h) for h in t["named"][k].values()) for k in LISTS},
             }
             for t in done
         ],
     }
     (DATA / "results.json").write_text(json.dumps(result, indent=1, ensure_ascii=False) + "\n")
     for name, c in result["coverage"].items():
+        print(f"\n{name}: {result['tenders'][name]} tenders, {c['questions']} questions {c['labels']}")
+        for part, row in [("all", c["gaps"]), *c["kinds"].items()]:
+            for how in ("hits", "named"):
+                x, n = row[how], row["questions"]
+                print(
+                    f"  {part:9}{how:6}{n:4}  read {x['sonnet']:3} {x['sonnet'] / n:4.0%}  small {x['haiku']:3} {x['haiku'] / n:4.0%}"
+                    f"  not read {x['blind']:3} {x['blind'] / n:4.0%}  both {x['both']} only read {x['only_read']}"
+                    f" only blind {x['only_blind']} neither {x['neither']}  read cut to length {x['read_cut']}"
+                )
+        print("  intervals", {k: f"{a:.0%} to {b:.0%}" for k, (a, b) in c["intervals"].items()})
         print(
-            f"\n{name}: {result['tenders'][name]} tenders, {c['questions']} questions {c['labels']}, {c['gaps']} gaps"
-        )
-        print(
-            f"  raised {c['raised']}  both {c['both']} only read {c['only_read']} only blind {c['only_blind']} neither {c['neither']}"
-        )
-        print(
-            "  kinds",
-            c["kinds"],
-            "\n  items",
+            "  items",
             c["items"],
+            "matched",
+            c["items_matched"],
             "cost",
             c["cost_usd"],
             "minutes",
             c["minutes"],
-            "\n  quotes",
-            c["quotes"],
         )
+        print("  quotes", c["quotes"])
         o = result["orders"][name]
         print(f"  found {o['found']}   " + "  ".join(f"first {k}" for k in DEPTHS))
         print("   random   " + "  ".join(f"{o['random'][k]:7.0%}" for k in DEPTHS))
@@ -262,6 +295,8 @@ def main() -> None:
                     for k in DEPTHS
                 )
             )
+
+    print("\nnoise", result["noise"])
 
 
 if __name__ == "__main__":

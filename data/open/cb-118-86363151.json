@@ -1,0 +1,377 @@
+[
+ {
+  "list": "blind",
+  "item": 19,
+  "question": "Is there a maximum air velocity at cage or rearing shelf level, or a required type of low-velocity diffuser?",
+  "state": "open",
+  "why": "M200 calls for new supply/transfer grilles and M300 gives only total airflow. No velocity limit at shelf level or low-velocity diffuser type appears.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 186,
+    "quote": "PROVIDE NEW SUPPLY/TRANSFER AIR GRILLES AT EACH END OF CHAMBER",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 38,
+  "question": "Are envelope upgrades (vapour barrier, insulation, wall and ceiling panels, sealing, doors, floors) in our scope, by others, or not required?",
+  "state": "open",
+  "why": "No drawing or specification section covers chamber panels, vapour barrier, doors, floors or sealing, or says they are excluded or by others.",
+  "evidence": []
+ },
+ {
+  "list": "sonnet",
+  "item": 13,
+  "question": "Provide the chamber ceiling and wall construction, and state whether a ceiling is new, removed and reinstated, or existing. Who carries cutting, patching, sealing and finishes after demolition?",
+  "state": "open",
+  "why": "A dropped ceiling is mentioned, but its construction, and whether it is new, existing or reinstated, is never stated. There are no architectural drawings.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 185,
+    "quote": "EXTEND EXISTING SPRINKLER HEAD DOWN TO U/S OF DROPPED CEILING",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 54,
+  "question": "Show how ECU-1 is supported, whether existing supports are reused, and who supplies any new structural steel.",
+  "state": "answered",
+  "why": "Section 23 82 20 requires hanging from structure on galvanized rods with vibration isolators, with the contractor providing any additional structural steel.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 273,
+    "quote": "Provide additional structural steel for fan coil unit support installation as required.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 273,
+    "quote": "Secure each horizontal fan coil unit in place from the structure by means of galvanized",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 40,
+  "question": "Is the reclaimed refrigerant kept by the Owner or disposed of by the contractor, and what are the existing refrigerant type and approximate charge?",
+  "state": "open",
+  "why": "Section 20 05 35 conflicts with itself: hand containers to the Owner, yet dispose through a licensed firm. Existing refrigerant type and charge are not given.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 233,
+    "quote": "Hand the containers of refrigerant to the Owner at the site.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 233,
+    "quote": "Dispose of reclaimed refrigerant by engaging the services of a licensed firm specializing",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 48,
+  "question": "Will the schedule be adjusted for long equipment lead times, and can the owner pre-approve shop drawings or pay for early procurement and stored materials?",
+  "state": "answered",
+  "why": "Completion date is fixed and bidders are assumed to have allowed for delivery times. Progress claims cover material delivered to site but not yet incorporated.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 51,
+    "quote": "The Contractor must perform and complete the Work by March 31st 2027.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 192,
+    "quote": "assumed that the Contractor has accounted for the delivery times of their suppliers when submitting",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 33,
+    "quote": "Material that was delivered to the Work site but not incorporated into the Work, during that",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 54,
+  "question": "Are removal and disposal of existing equipment, fixtures and refrigerant included, and does the owner want to keep any items?",
+  "state": "answered",
+  "why": "Removal and disposal are in the contract for everything not relocated or reused. The Owner's hand-over list is left blank, so no equipment is named.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 232,
+    "quote": "Unless otherwise specified, remove from the site and dispose of all existing materials",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 233,
+    "quote": "Remove and reclaim refrigerant from all applicable equipment to be decommissioned",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 19,
+  "question": "Please issue the designated substances survey for rooms 020 and 011 and the pipe routes, and state who carries abatement and disposal, including fluorescent lamps, ballasts and interceptor contents.",
+  "state": "open",
+  "why": "No designated substances survey is included or referenced. The specifications only give general hazardous material duties and warn that interceptors may contain unidentified waste.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 233,
+    "quote": "may contain unidentified hazardous waste and caution is to be taken when",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 9,
+  "question": "Who supplies the six roll-in shelving units, are they existing or new, and how are their fixtures to be mounted, powered and connected to GrowWise?",
+  "state": "open",
+  "why": "E100 shows six roll-in shelves with power and GrowWise control, but never says who supplies the shelving or whether it is existing.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 61,
+    "quote": "ROLL-IN SHELVES TYPICAL OF 6",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 22,
+  "question": "Provide the points list and the list of sensors, valves, actuators and controlled equipment for Chamber 20 (including humidifier and defrost), or confirm that all of these are carried in the Argus allowance.",
+  "state": "open",
+  "why": "No points or device list is issued, though one is referenced. The allowance mentions only Argus \"services\", without stating that all devices are covered.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 274,
+    "quote": "The Argus control system is to have their services paid for through a cash allowance,",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 268,
+    "quote": "system as per the drawing points list.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 276,
+    "quote": "therefore not described in these specifications.",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 15,
+  "question": "Should the Appendix 2 entry read Division 22 – Plumbing? Is a sprinkler (Division 21) subcontractor also to be listed for the sprinkler head work?",
+  "state": "open",
+  "why": "Appendix 2 calls plumbing Division 21, while the specifications put it in Division 22. Sprinkler work has no section or listing instruction.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 53,
+    "quote": "Division 21 – Plumbing",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 188,
+    "quote": "DIVISION 22 PLUMBING",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 56,
+  "question": "Should the price include preventive maintenance, sensor recalibration, spare parts and operator training, and for what duration?",
+  "state": "answered",
+  "why": "Training hours, a controls spare parts kit and one-year warranty service are specified. No separate preventive maintenance or recalibration contract is requested.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 96,
+    "quote": "Provide these services over a period of 8 hours, divided into four 2-hour visits, to start",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 275,
+    "quote": "The control system vendor shall include a spare parts kit containing all major control",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 148,
+    "quote": "Provide a full one-year warranty on the equipment, including complete on-site service",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 269,
+    "quote": "Include for a one half day on-site operation demonstration and",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 79,
+  "question": "Confirm whether Sections 01 11 26 to 01 78 26 apply to the whole contract, and which submittal and closeout rules govern mechanical and general work.",
+  "state": "answered",
+  "why": "The 01 sections are electrical specifications for electrical, communications and security contractors. Section 20 00 00 sets mechanical submittal and closeout rules; general conditions prevail.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 63,
+    "quote": "These general electrical specifications form an integral part of the general",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 189,
+    "quote": "addressed to all mechanical and electrical Specialized Contractors.",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 205,
+    "quote": "No request for final acceptance of work from the specialty contractor will be considered unless it is",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 42,
+  "question": "Who decontaminates and certifies the rooms, ductwork and equipment as safe before demolition, and when will that be complete?",
+  "state": "open",
+  "why": "Nothing in the package mentions decontaminating the insectary or equipment, a clearance certificate, or a date for handing the room over.",
+  "evidence": []
+ },
+ {
+  "list": "sonnet",
+  "item": 56,
+  "question": "Specify the head type and temperature rating, number of heads, and who performs drain-down, testing and any fire watch.",
+  "state": "open",
+  "why": "M100 only says to extend the existing head. Head type, temperature rating, drain-down, testing and fire watch are not specified, and there is no sprinkler section.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 185,
+    "quote": "EXTEND EXISTING SPRINKLER HEAD DOWN TO U/S OF DROPPED CEILING",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 50,
+  "question": "What sensitive operations adjoin the work area, and what dust, infection control or isolation measures are required?",
+  "state": "open",
+  "why": "Only general duties not to disturb occupants and a 24/7 facility note appear. Sensitive neighbouring operations and specific dust or isolation measures are not identified.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 233,
+    "quote": "This is a 24/7 operating facility therefore provisions must be may before any",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 11,
+  "question": "Must the insectary have a dedicated air-handling system, or may it stay connected to the central building supply and exhaust?",
+  "state": "idle",
+  "why": "Design is already fixed: a dedicated evaporator and condensing unit replace existing ones. No work on central supply or exhaust is in the contract.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 186,
+    "quote": "NEW BOHN INDOOR COOLING EVAPORATOR - REFER TO SCHEDULE ON DRAWING M300",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 187,
+    "quote": "INDOOR EVAPORATOR IN CEILING SPACE OF INSECTARY CHAMBER",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "blind",
+  "item": 7,
+  "question": "Which insect or arthropod species will be reared, and will any be infected with pathogens, genetically modified or regulated as quarantine pests?",
+  "state": "open",
+  "why": "The package never names the species reared or says whether any are infected, genetically modified or quarantine-regulated.",
+  "evidence": []
+ },
+ {
+  "list": "blind",
+  "item": 28,
+  "question": "Is separate task or red observation lighting required for staff, including during the dark period, with override and automatic timeout?",
+  "state": "open",
+  "why": "The schedule lists only horticultural fixture types A and B. Staff task or red observation lighting, override and timeout are neither required nor excluded.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 61,
+    "quote": "LIGHTING FIXTURE SCHEDULE",
+    "state": "found"
+   }
+  ]
+ },
+ {
+  "list": "sonnet",
+  "item": 21,
+  "question": "Is a site visit required to bid? State the meeting location, and whether another visit will be arranged for trades to see existing conditions.",
+  "state": "open",
+  "why": "SI03 says attendance is not mandatory, but Section 20 00 00 says bidders must visit. The meeting location is an unfilled placeholder.",
+  "evidence": [
+   {
+    "file": 1,
+    "page": 5,
+    "quote": "Attendance to this visit is NOT MANDATORY, however bidders that do not attend will not be given an alternative",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 197,
+    "quote": "Before submitting their bid, the Contractor must visit the site to observe the existing conditions and",
+    "state": "found"
+   },
+   {
+    "file": 1,
+    "page": 5,
+    "quote": "Interested bidders are to meet at [location of",
+    "state": "found"
+   }
+  ]
+ }
+]

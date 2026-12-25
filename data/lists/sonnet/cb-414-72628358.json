@@ -1,0 +1,1931 @@
+{
+ "model": "claude-sonnet-5-6",
+ "files": [
+  "5P468-26-0267A - CCHM-2869_PLANS.pdf",
+  "5P468-26-0267A - CCHM-2869_SPECIFICATIONS.pdf",
+  "5P468-26-0267A - ITT.pdf",
+  "5P468-26-0267A - Integrity form.pdf"
+ ],
+ "cost_usd": 1.588,
+ "seconds": 304,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Completion date: January 15, 2027 or April 30, 2027?",
+   "detail": "The bid form requires completion by January 15, 2027, while the schedule section gives April 30, 2027 and allows mobilization from October 26, 2026, which is before the November 11 closing. The appendix gives a third window, October 15, 2026 to May 15, 2027.",
+   "question": "Which completion date is contractual, what is the earliest date we can mobilize after award, and do liquidated or other consequences apply to any interim date?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 22,
+     "quote": "The Contractor must perform and complete the Work by January 15, 2027.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 27,
+     "quote": "Completion of work, including rectification of deficiencies: April 30, 2027.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 26,
+     "quote": "Start of work (mobilization): The Contractor may mobilize starting October 26, 2026.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 135,
+     "quote": "Scheduled start date: October 15, 2026, through May 15, 2027",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "Excavating the canal bed: prohibited, yet drawings and cribwork section require it",
+   "detail": "The summary of work forbids any excavation of the waterbed. S03 and S05 show excavation about 450 mm below the wall base, extending into the canal in front of the wall, with new stone placed there, and Section 31 53 13 says to dredge the crib base.",
+   "question": "Is excavation of the canal bed in front of and under the new wall authorized as shown on S03 and S05? If so, what is the permitted limit into the canal, and how is that material to be handled and paid?",
+   "kind": "conflict",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "No dredging or excavation of the waterbed is permitted.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 131,
+     "quote": "Dredge area of crib base to elevations indicated on Drawings.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "SUPPLY AND INSTALL NEW 150-25 mm STONE",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "UNDISTURBED \nNATIVE SOIL",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "Founding level and height of new wall do not match existing elevations",
+   "detail": "The new wall is 3355 mm (11 courses) with its top matching existing at about El. 18.675, but the canal bottom is shown at about El. 15.675, only 3000 mm lower. The demolition drawings give the existing wall as both ±3000 and ±3200, and the 11th course is left to site coordination.",
+   "question": "What are the design elevations of the top of wall, underside of the first course and underside of the stone bed? Should we price 11 full courses over the whole length, and how will a change in courses be paid under the lump sum?",
+   "kind": "unclear",
+   "trade": "timber cribwork",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "LE 11e RANG \nÀ COORDONNER AU CHANTIER\nEN FONCTION DE \nL'ASSISE RENCONTRÉE",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "SUPPLY AND INSTALL NEW 3355 × 22450 \nTREATED-TIMBER RETAINING WALL,",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "DEMOLISH EXIST. TIMBER RETAINING WALL \n±3200X22450",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "± 3000",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Dewatering, cofferdam and equipment access in the canal are not defined",
+   "detail": "The work must be done dry and water always remains in the canal, but no water level, inflow, cofferdam limit or access route is given. The environmental section says equipment is to operate on land only and bars machinery in the Canal without prior authorization.",
+   "question": "What water depth and flow should be assumed during the work, may a temporary cofferdam be placed on the canal bed (and within what limits), and may machinery work from the canal bed?",
+   "kind": "missing",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "Water is always present \nat the bottom of the Canal and must be managed in order to perform the work in dry conditions",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 78,
+     "quote": "Operate construction equipment on land only.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 79,
+     "quote": "No movement of machinery and/or equipment is permitted directly within the Canal without \nprior authorization from the Departmental Representative.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "PROVIDE AN EFFECTIVE DEWATERING SYSTEM, SUITABLE FOR THE CONDITIONS \nENCOUNTERED AT THE TIME OF THE WORK",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Crib construction in Section 31 53 13 differs from the drawings",
+   "detail": "The specification calls for three courses of bottom timbers, levelling pieces, a ballast floor and full-height assembly before sinking into position. The drawings show a crib built on a 450 mm stone bed with cross ties every second course and no floor or levelling pieces.",
+   "question": "Are the bottom timber courses, ballast floor, levelling pieces and pre-assembly and sinking requirements of 31 53 13 part of the work, or is the crib to be built in place exactly as shown on S04 to S06?",
+   "kind": "conflict",
+   "trade": "timber cribwork",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 131,
+     "quote": "Place bottom timbers lengthwise and crosswise to form bottom three courses of cribs.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 132,
+     "quote": "Place ballast floor on pockets on bottom or middle course of bottom timbers.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 131,
+     "quote": "Construct timber cribwork to full height before sinking in final position.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "CROSS TIE \nEVERY 2 COURSES",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Machine bolts at every longitudinal or every second course?",
+   "detail": "S06 calls for a machine bolt at each longitudinal, but the specification requires bolts to vertical posts every second course. This changes bolt and boring quantities considerably.",
+   "question": "Are machine bolts required at every longitudinal course as on S06, or every second course as in 31 53 13?",
+   "kind": "conflict",
+   "trade": "timber cribwork",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "M.B. @ EACH LONGITUDINAL",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 132,
+     "quote": "to intersection of \nvertical posts with machine bolts every second course of longitudinals.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Longitudinal splice: 1200 mm bolted piece or 1.5 m block with drift bolts",
+   "detail": "The S06 joint detail shows a 1200 mm timber piece fixed with 24 mm machine bolts. The specification requires a 1.5 m splice block secured with drift bolts.",
+   "question": "Which splice governs (length and fasteners), and does it apply to both the front wall and the crib longitudinals?",
+   "kind": "conflict",
+   "trade": "timber cribwork",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "1200",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "TYPICAL LONGITUDINAL JOINT DETAIL",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 132,
+     "quote": "Butt join exterior and interior longitudinals in centre of 1.5 m block.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 132,
+     "quote": "Secure longitudinals and splice \nto block, at ends, with drift bolts.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Vertical posts 3050 long versus 3355 wall height",
+   "detail": "S05 gives posts of 300x300x3050 and a 3050 dimension beside a 3355 high wall, while the specification requires posts in one length from bottom to top of the cribwork. S04 only says to see the detail for length.",
+   "question": "Confirm the post length and the top and bottom elevations of the posts, including whether posts must extend into the 11th course.",
+   "kind": "unclear",
+   "trade": "timber cribwork",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "300x300x3050",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "3355",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 132,
+     "quote": "Vertical Posts: One length from bottom of cribwork to top of cribwork..",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Wall length: plan dimension chain does not add to 22450",
+   "detail": "The S04 chain (930 + 3000 + five bays of 3660) totals 22230, and the 21300 overall excludes the 930. The wall and cribwork are described as 22450 long and the elevation shows ±22400.",
+   "question": "Confirm the length of the new front wall and crib, the bay layout, and what is built in the 930 mm segment at the cut-stone structure.",
+   "kind": "conflict",
+   "trade": "timber cribwork",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "930 3000 3660 3660 3660 3660 3660",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "3355x3660x22450 EN BOIS TRAITÉ 300x300",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "± 22400",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Timber grade and CCA retention level are not specified",
+   "detail": "The specification gives Douglas Fir treated with CCA and refers to NLGA rules without naming a grade, retention or treatment standard. The appendix says treated wood is restricted depending on preservative and environment.",
+   "question": "What NLGA grade, preservative retention or CSA O80 use category is required, and is CCA confirmed as acceptable to Parks Canada for this in-water use?",
+   "kind": "missing",
+   "trade": "timber cribwork",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 130,
+     "quote": "Grade: To NLGA Standard Grading Rules for Canadian Lumber.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 130,
+     "quote": "Preservative treatment: Chromated copper arsenate (CCA.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 136,
+     "quote": "The use of treated wood is subject to restrictions, depending on the preservative \nselected, the type of use, and the environment in which the treated wood is used.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Drift pin length is not given",
+   "detail": "S06 gives the drift pins as 24 mm galvanized and shows them in details A to F, but no length or number of courses penetrated is given.",
+   "question": "What length of 24 mm drift pin is required, and how many courses must each one penetrate?",
+   "kind": "missing",
+   "trade": "timber cribwork",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "D.P. 24MM DIA. GALV.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "TYPICAL DRIFT PIN DETAIL (D.P.)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Bent plate at cut-stone structure lacks height and anchorage",
+   "detail": "Detail D shows a 6.4 mm galvanized bent plate between the new wall and the heritage cut-stone structure. Its height, developed width, fasteners and any anchorage into the stone are not shown.",
+   "question": "Provide the bent plate dimensions, height, steel grade and fastening, and state whether drilling or anchoring into the cut stone is permitted.",
+   "kind": "missing",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "6.4mm THICK BENT PLATE GALV.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "ZÉRO",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "Ballast stone is included in two lump-sum items",
+   "detail": "The payment description for timber crib reconstruction includes ballast, and a separate item covers supply and placement of ballast stone.",
+   "question": "Should ballast supply and placement be priced in item 1.3.2 or in item 1.4.3?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 19,
+     "quote": "such as timber members, their \nconnections, ballast, shop drawings",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 20,
+     "quote": "Supply, transport, and placement of ballast stone",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 23,
+     "quote": "1.4.3 Supply, transport and placement of ballast stone $",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Reuse of excavated soil and backfill material are contradictory",
+   "detail": "S03 says to assume no excavated soil is reused, the Class B definition includes excavated material, and the appendix, which takes precedence over the specification sections, says to reuse excavated materials and to backfill excavations with topsoil.",
+   "question": "Confirm that all backfill is imported material as shown on S05, and that appendix measures 56 and 86 do not require topsoil backfill or reuse of excavated soil.",
+   "kind": "conflict",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "THE CONTRACTOR SHALL ASSUME THAT EXCAVATED SOILS (EXCAVATED MATERIALS) WILL NOT \nBE REUSED AS ACKFILL MATERIAL.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 123,
+     "quote": "Class B materials: all compactable soils complying with MTQ 1101 standard from excavated \nmaterial",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 143,
+     "quote": "Reuse excavated materials on site, unless there are indications of potential \ncontamination.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 139,
+     "quote": "Backfill all excavations with clean, weed-free topsoil.",
+     "state": "other page"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "No price item for soil at or above RESC limits",
+   "detail": "The specification defines soils at or above the RESC standards and requires proof of acceptance for them, but the unit price table stops at the C-RESC range.",
+   "question": "How will soils at or above the RESC Appendix I values be paid if found? Please add a unit price item or confirm it will be a change to the contract.",
+   "kind": "missing",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 36,
+     "quote": "Soils ≥ RESC: Soils with concentrations at or above the standards of Annex I of the RESC",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 24,
+     "quote": "within the C-RESC range",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Preservative in the existing timber to be demolished is not identified",
+   "detail": "About 22 m of timber wall and buried cribwork must be disposed of, but no document says whether it is untreated, creosoted or CCA treated. This determines the disposal site and cost.",
+   "question": "What preservative, if any, is in the existing timber? Is there a test report, and if it is hazardous, is disposal included in item 1.3.1 or paid separately?",
+   "kind": "missing",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "DEMOLISH EXIST. BURIED TIMBER CRIBWORK SYSTEM",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 141,
+     "quote": "Any hazardous material (e.g., asphalt shingles, creosote-treated wood",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Ballast stockpiling is both required and forbidden on site",
+   "detail": "The summary of work says no stone stockpiles may be stored on site, but the cribwork section requires enough ballast to fill the cribs to be stockpiled before construction.",
+   "question": "May ballast and crushed stone be stockpiled inside the site fence? If not, confirm that the stockpile requirement of 31 53 13 is deleted.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 10,
+     "quote": "No stockpiles of stone may be stored on-site.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 131,
+     "quote": "Before construction, stockpile sufficient ballast to completely fill cribs.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "S01 does not show the storage, access and traffic information it is said to",
+   "detail": "Section 01 52 00 says S-01 indicates work, facility and storage areas, access points, public access and traffic routes. S01 shows only existing features and a temporary fence.",
+   "question": "Please issue S01 showing the storage and stockpile areas, site access points, temporary public access and traffic routes, or confirm these are at our choice within the fence shown.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 87,
+     "quote": "areas available for the work, sites facilities and material storage;",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "TEMPORARY CONSTRUCTION FENCE \n(BY CONTRACTOR)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Depth of water main and sewer crossing near the west end is not shown",
+   "detail": "A water line and a sanitary sewer cross the embankment and canal just beyond the west end of the wall, near the excavation slopes. No depths, pipe sizes or materials are given for them.",
+   "question": "Provide as-built depths, sizes and materials of the water main and sanitary sewer crossing near the west end, and any required clearance or support.",
+   "kind": "missing",
+   "trade": "civil",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "EXIST. WATER LINE",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "EXIST. SANITARY SEWER",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 134,
+     "quote": "A sanitary sewer line and a water main run under the canal \nand its embankment.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Membrane limits, ends and terminations are not shown",
+   "detail": "The bentonite geomembrane and geotextiles appear only on the typical section. Their extent along the wall, end treatment at the cut stone and gabion, laps and top anchorage are not shown.",
+   "question": "Provide the plan limits and termination details for the bentonite geomembrane and geotextiles, including at both ends of the wall.",
+   "kind": "missing",
+   "trade": "waterproofing",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "SUPPLY AND INSTALL NEW BENTONITE GEOMEMBRANE",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "SUPPLY AND INSTALL \nNEW GEOTEXTILE MEMBRANE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "West end tie-in to existing gabion and riprap is not detailed",
+   "detail": "The gabion fill and mesh are to be preserved, but the west end excavation and new crib abut them. Detail F shows only the timber connection, with no tie-in, temporary support or mesh repair.",
+   "question": "How is the new wall to terminate against the existing gabion, and is cutting, removing or rebuilding any gabion fill or wire mesh part of the work?",
+   "kind": "missing",
+   "trade": "civil",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "PROTECT AND PRESERVE \nEXIST. GABION FILL + WIRE MESH",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "CONNECTION DETAIL",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 1,
+   "title": "Referenced erosion control and clearing sections are not in the package",
+   "detail": "The excavation section refers to Section 31 32 19.01 for the erosion protection geotextile and to Section 31 11 00 for clearing and grubbing. Neither appears in the sections list or the specifications.",
+   "question": "Please issue Sections 31 32 19.01 and 31 11 00, or delete the references and state the requirements.",
+   "kind": "missing",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 125,
+     "quote": "The erosion protection must at least be a geotextile (see section 31 32 19.01) anchored at the \ntop of the slope.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 122,
+     "quote": "in accordance with Section 31 11 00 – Clearing and Grubbing.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 1,
+   "title": "Shed and refurbishment in the equipment item are not identified",
+   "detail": "The equipment item includes refurbishment and lists a shed, but the drawings show only two tables and a garbage bin to relocate and reinstall.",
+   "question": "Is there a shed or other equipment to remove and reinstall, and what refurbishment, if any, is required on the tables and bin?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 21,
+     "quote": "removal and reinstallation of existing equipment \n(tables, shed, trash cans, etc.)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "RELOCATE, PRESERVE AND REINSTALL \nEXISTING OUTDOOR FURNITURE \n(WOOD/CONCRETE TABLE)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 1,
+   "title": "Kentucky bluegrass sod versus native revegetation requirement",
+   "detail": "S05 specifies Kentucky bluegrass sod, while the appendix, which has precedence, calls for native plants, soil and seed approved by Parks Canada. The environmental section also asks for native plants.",
+   "question": "Is the sod specified on S05 accepted, or is a native seed or plant mix required? Is the removed shrub to be replaced?",
+   "kind": "conflict",
+   "trade": "landscaping",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "NUMBER ONE KENTUCKY BLUEGRASS SOD",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 137,
+     "quote": "If site revegetation is required, use a mixture of native plants, soil, and seeds approved \nby designated Parks Canada staff.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "REMOVE EXIST. SHRUB",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 2,
+   "title": "Backfill compaction and material: 90% Class B or 95% MG20?",
+   "detail": "S05 requires Class B fill compacted to 90% modified Proctor. Section 31 23 33.01 calls for MG20 compacted to at least 95% in other locations, and also lists unshrinkable fill said to be shown on the drawings, where none appears.",
+   "question": "Confirm the backfill material and compaction for each zone behind and around the wall, and whether any MG20 or unshrinkable fill is required (if so, where).",
+   "kind": "conflict",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "SUPPLY AND INSTALL NEW CLASS B FILL \nCOMPACTED TO 90% OF MODIFIED PROCTOR",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 127,
+     "quote": "In other locations, place MG20 type backfill and compact to at least 95% of the maximum dry \ndensity",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 127,
+     "quote": "Place unshrinkable fill in areas as indicated on Drawings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Contaminated soil: what do the per-tonne surcharges pay for?",
+   "detail": "Excavation, transport and disposal of uncontaminated material is a lump sum, characterization is a separate lump sum, yet the surcharge items also describe characterization, transport and disposal.",
+   "question": "Are the surcharge unit prices only the extra cost over the excavation lump sum, or the full transport and disposal cost? In which single item should characterization be priced?",
+   "kind": "unclear",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 19,
+     "quote": "these prices cover, on a per metric tonne (t) or per cubic metre \n(m³) basis, all work related to the characterization, transport, disposal, and off-site \nelimination of contaminated materials",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 18,
+     "quote": "for the characterization of the soil to \ndispose according to the regulations.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 19,
+     "quote": "The price also includes loading, transporting, and disposing of uncontaminated \nexcavated material off-site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Sampling frequency and available soil data are not given",
+   "detail": "The contractor must sample, characterize and allow for stoppages while awaiting results, but no sampling frequency, lot size or existing environmental results are provided.",
+   "question": "What sampling frequency or stockpile lot size is required for characterization, and can any existing environmental characterization results for this site be issued?",
+   "kind": "missing",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "THE CONTRACTOR SHALL PROVIDE FOR ON-SITE SAMPLING OF THE EXCAVATED SOILS PRIOR \nTO REMOVAL OF THE MATERIALS FROM THE SITE",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 36,
+     "quote": "The following parameters must be minimally analyzed in the laboratory on the samples:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Treatment and disposal of dewatering water has no criteria or pay item",
+   "detail": "Dewatering water must be tested and treated, and must not be discharged off site if it may have touched contaminated material. No discharge point, criteria basis or pay item is identified.",
+   "question": "May treated excavation water be returned to the canal, under which criteria, and how is treatment or off-site disposal of contaminated water paid?",
+   "kind": "unclear",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 40,
+     "quote": "Test and analyse water generated from dewatering activities and treat to meet required \ndischarge or disposal criteria.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 39,
+     "quote": "Do not discharge decontaminated water, or surface water runoff, or groundwater which may \nhave come in contact with potentially contaminated material, off site or to municipal sewers.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Who pays compaction and material testing?",
+   "detail": "Section 01 45 00 has the Departmental Representative pay independent testing except where indicated otherwise. S03 and the payment section put laboratory services on the contractor, and the fill items mention only coordination with the laboratory.",
+   "question": "Confirm who retains and pays the laboratory for compaction tests, aggregate conformity tests and environmental monitoring of the excavation.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 85,
+     "quote": "Departmental Representative will retain and pay for independent inspection and testing \nagencies",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "THE CONTRACTOR SHALL PROVIDE THE SERVICES OF AN INDEPENDENT LABORATORY FOR THE\nENVIRONMENTAL MONITORING AND FOLLOW-UP OF THE SITE EXCAVATION WORK.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 20,
+     "quote": "coordination with the laboratory and \nthe Departmental Representative for the approval of backfill materials",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Who pays to relocate buried services?",
+   "detail": "One clause of the excavation section makes the contractor pay to relocate interfering services, and another says rerouting costs are paid by the Departmental Representative.",
+   "question": "Confirm that relocating or rerouting any buried service found in conflict with the work is paid by Parks Canada as a change.",
+   "kind": "conflict",
+   "trade": "civil",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 121,
+     "quote": "Arrange with appropriate authority for relocation of buried services and utilities that \ninterfere with execution of work: pay costs of relocating services.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 122,
+     "quote": "Costs for such Work to \nbe paid by Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Number of four-hour archaeological stoppages to carry",
+   "detail": "Clause 1.6.5 first requires one extended four-hour stoppage, then refers to \"these four-hour periods\" being used as needed and combined.",
+   "question": "How many four-hour stoppages must be included in the bid, in addition to the 30 minutes per half-day?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "The Contractor must allow for one (1) extended stoppage period of four hours",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "These four-hour periods may be used as needed and combined",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Controlled exploratory excavations are not quantified",
+   "detail": "The contractor is told to anticipate controlled excavations that the Departmental Representative may require, with no number, size or method.",
+   "question": "How many exploratory excavations should be allowed for, of what size and by what method (hand or hydrovac), or will they be paid as extra?",
+   "kind": "missing",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "The Contractor must anticipate that surveys (controlled excavations) may be required \nby the Departmental Representative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Sodding may not be possible before the completion date",
+   "detail": "All work must finish in winter or by April 30, but the environmental section defers vegetation to the following spring when the growing season is insufficient.",
+   "question": "May sodding be done after the completion date without penalty? If so, by what date, with what maintenance period, and what temporary cover is required meanwhile?",
+   "kind": "conflict",
+   "trade": "landscaping",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 79,
+     "quote": "When there is insufficient time remaining in the current growing season, stabilize such areas \nand vegetate the following spring.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 27,
+     "quote": "Completion of work, including rectification of deficiencies: April 30, 2027.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Site area on grass conflicts with appendix staging and buffer measures",
+   "detail": "S01 fences a grassed area beside the canal. The appendix requires staging in already disturbed areas or areas approved by Parks Canada, and a 15 to 30 m vegetated buffer from the high-water line.",
+   "question": "Confirm that offices, storage, stockpiles and machinery may be placed on the grass inside the S01 fence, or identify the approved staging area and whether Parks Canada provides it.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 137,
+     "quote": "Maintain a vegetated buffer zone of 15 to 30 m from the natural high-water line of \nsurrounding bodies of water.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 136,
+     "quote": "Delimit staging areas, material/equipment storage areas, and parking areas within an \nexisting disturbed area",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXIST. GRASS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Allowable surcharge behind the new and existing walls is not on drawings",
+   "detail": "The storage limit is 2.4 kPa \"or as indicated on the drawings\", and loads within 3 m of walls to be demolished are banned without temporary supports. The drawings give no allowable or design load.",
+   "question": "What surcharge and equipment loads is the new wall designed for, and what setback applies to machinery and stockpiles during demolition, construction and backfilling?",
+   "kind": "missing",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 88,
+     "quote": "The maximum load that may be stored on the ground at the top of the walls is 2.4 kPa if the \nstructure is complete, or as indicated on the drawings.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Pre-boring before treatment conflicts with site-verified dimensions",
+   "detail": "Timber must be cut and bored before treatment, yet new elevations must be set from site measurements and the lowest course is coordinated on site after the existing base is exposed. This affects ordering and the winter schedule.",
+   "question": "May timbers be ordered to drawing dimensions and field cut, bored and re-treated on site, particularly the bottom course, end pieces and posts?",
+   "kind": "conflict",
+   "trade": "timber cribwork",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 131,
+     "quote": "Pre-cut and pre-bore timber before preservative treatment.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "The \nelevations of new structural elements must be adjusted based on these measurements",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "LE 11e RANG \nÀ COORDONNER AU CHANTIER",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Is an equipment decontamination pad required, and what size?",
+   "detail": "Section 01 35 13.43 requires a decontamination pad, wastewater storage and records before work on potentially contaminated material. The size wording is still in draft brackets and S01 shows no location.",
+   "question": "Is a decontamination pad required for this site? If so, confirm the minimum size, type and location.",
+   "kind": "unclear",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 37,
+     "quote": "construct equipment decontamination pad [to accommodate largest piece of on-site \npotentially contaminated equipment].",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Over-excavation is corrected with footing concrete that is not specified",
+   "detail": "Section 31 23 33.01 corrects excavation beyond the design profile with footing or fill concrete, but the package has no concrete for this work and the drawings show a stone bed.",
+   "question": "Confirm that over-excavation under the crib may be made good with 150-25 mm stone, and state whether any concrete is required in the contract.",
+   "kind": "conflict",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 127,
+     "quote": "Place concrete specified for footings or fill concrete beneath bearing surfaces and \nfootings.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "SUPPLY AND INSTALL NEW 150-25 mm STONE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Is a moored rescue boat required with the canal drawn down?",
+   "detail": "The health and safety section requires a rescue vessel moored in the water wherever a worker may fall in, but the work is done with the canal lowered and the area dewatered.",
+   "question": "Is a moored rescue vessel required during the drawn-down period, and what water depth should the rescue plan assume?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 68,
+     "quote": "Ensure that a rescue vessel moored and in the water is available at each place where a worker \nmay fall in the water.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "During this period, the water level is lowered.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Impact noise limits may not be achievable for demolition and pin driving",
+   "detail": "Repetitive impact noise is limited to 70 dB for 12 minutes per hour or 80 dB for 3 minutes per hour, without stating where it is measured.",
+   "question": "Where are these noise limits measured, do they apply to demolition and drift pin driving, and who monitors them?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 78,
+     "quote": "Repetitive impact noise on the work site shall not exceed the following dB limitations:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "List of confined spaces is left blank",
+   "detail": "The section says a list of confined spaces follows, but only the heading \"List of confined spaces\" appears, while confined-space requirements are extensive.",
+   "question": "Are there any confined spaces we must enter, such as the manholes shown near the site? Please complete the list or confirm there are none.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 59,
+     "quote": "List of confined spaces",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXIST. SANITARY MANHOLE",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 2,
+   "title": "Use of Migneault Street and public paths is not defined",
+   "detail": "Work must stay on federal property and keep traffic and access open, and the public includes cyclists. No access point, lane closure allowance or detour is shown.",
+   "question": "May we use or temporarily close any part of Migneault Street or a bicycle path for deliveries, excavation or hoisting, and is any detour or flagging plan required?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "All work must be performed within federal property boundaries, unless the Contractor has \nreached an agreement with other authorities.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 51,
+     "quote": "Recreational activities (bicycle path, fishing, other)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "RIGHT-OF-WAY LIMIT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 2,
+   "title": "Waste is to be removed unsorted or sorted?",
+   "detail": "The waste section says waste is removed in an unsorted state, then requires sorting into categories for reuse or recycling and separate containers.",
+   "question": "Is on-site source separation required, or may mixed demolition waste be sent off site to a sorting facility?",
+   "kind": "conflict",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 101,
+     "quote": "then removed in an unsorted \nstate.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 101,
+     "quote": "Waste materials must be sorted into categories suitable for reuse or recycling.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 3,
+   "title": "Support of the cut-stone lock structure during excavation is not detailed",
+   "detail": "Excavation goes about 450 mm below the new crib next to the heritage cut-stone structure, but its founding level is not shown and there is no section at that end.",
+   "question": "What are the founding depth and construction of the cut-stone structure, and is underpinning, shoring or a reduced excavation required beside it?",
+   "kind": "missing",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "PROTECT AND PRESERVE THE \nEXISTING CUT-STONE STRUCTURE",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "± 450",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 3,
+   "title": "Existing concrete slab in the canal at the east end is not addressed",
+   "detail": "S01 shows an existing concrete slab running across the canal up to the wall's east end, where excavation and stone bedding are required. Its depth and treatment are not given.",
+   "question": "Does the concrete slab extend into the excavation limits? If so, is it to be preserved, cut or reinstated, and what are its thickness and elevation?",
+   "kind": "missing",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXIST. CONCRETE SLAB",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 3,
+   "title": "Who removes the fill inside the existing crib, under which item?",
+   "detail": "The demolition lump sum covers removal and disposal of the crib wall, while the excavation lump sum covers excavation and S03 calls the fill inside and around the crib granular fill. Any stone ballast in the crib is not mentioned.",
+   "question": "Is emptying the existing crib, including any stone ballast, priced in item 1.3.1 (demolition) or item 1.4.1 (excavation)?",
+   "kind": "unclear",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 18,
+     "quote": "for the demolition, removal, transport, and \ndisposal of timber crib retaining walls",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "CHARACTERIZE AND DISPOSE \nEXIST. GRANULAR FILL",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 3,
+   "title": "Tie rods or anchors in the existing wall are not shown",
+   "detail": "The appendix describes the existing wall as having tie rods, but the demolition drawings show only timber longitudinals and cross ties.",
+   "question": "Does the existing structure include steel tie rods, anchors or deadmen? If so, give their number, size, length and whether they must be fully removed.",
+   "kind": "conflict",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 134,
+     "quote": "The retaining wall consists of wooden posts (300x300x3660 mm; crossbeams and tie rods)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "(LONGITUDINALS AND CROSS TIES)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 3,
+   "title": "Riprap removal length and replacement of lost stone not defined",
+   "detail": "Riprap at the west end is to be stockpiled and replaced to the existing profile, but the length affected is not dimensioned, no stone size is given for make-up stone and no payment item names this work.",
+   "question": "Over what length must riprap be removed and reinstated, in which price item, and what size of new stone is to be supplied if there is a shortfall?",
+   "kind": "missing",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "EXIST. RIPRAP TO BE STOCKPILED \nAND REPLACED TO MATCH \nTHE EXISTING PROFILE.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "EXCAVATE, STOCKPILE \nAND PROTECT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 3,
+   "title": "Geotextiles are not named in any payment item",
+   "detail": "Geotextiles are shown under and behind the crib. The fill item names Class B and crushed stone, and the membrane item refers to dike waterproofing membranes.",
+   "question": "In which lump-sum item should the geotextiles be priced, 1.4.4 or 1.4.5?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "SUPPLY AND INSTALL GEOTEXTILE MEMBRANE",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 21,
+     "quote": "and installation of the dike waterproofing membranes",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 23,
+     "quote": "1.4.4 Supply, transport and placement of Class B borrow fill and 150-25 mm crushed \nstone $",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 3,
+   "title": "Levels of the Class B fill and drainage stone are not dimensioned",
+   "detail": "The typical section shows Class B fill over 150-25 mm stone and ballast, but gives no thickness, interface elevation or width for the stone behind the crib.",
+   "question": "Dimension the top of ballast, the top and width of the 150-25 mm stone behind the crib, and the thickness of the Class B fill.",
+   "kind": "missing",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "SUPPLY AND INSTALL NEW 150-25 mm STONE",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "SUPPLY AND INSTALL NEW CLASS B FILL",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Actual timber section: 300 mm or 305 mm, rough or dressed?",
+   "detail": "Timbers are called 300x300 but the courses are dimensioned at 305 and the section also shows 305x305. A dressed size would change the number of courses and the wall height.",
+   "question": "Confirm the actual finished section of the timbers and whether they are to be rough sawn or surfaced.",
+   "kind": "unclear",
+   "trade": "timber cribwork",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "305x305",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 5,
+     "quote": "3355x3660x22450 EN BOIS TRAITÉ 300x300",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Washers, nuts and countersinks for the bolts are not sized",
+   "detail": "Washers are required at both ends of each machine bolt and some heads are countersunk, but no washer type or size or countersink dimension is given.",
+   "question": "What washer type, diameter and thickness, and what countersink diameter and depth, are required for the 24 mm bolts?",
+   "kind": "missing",
+   "trade": "timber cribwork",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "PROVIDE A WASHER AT EACH END OF MECANIC BOLT (M.B.)",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "M.B. COUNTERSUNK @ EACH LONGITUDINAL",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Sustainability or certification requirement for timber refers to missing section",
+   "detail": "The timber clause points to a LEED section, left in draft brackets, that is not in the package. This may affect timber sourcing and price.",
+   "question": "Is any LEED, FSC or SFI certification required for the treated Douglas Fir? If not, please delete the reference.",
+   "kind": "missing",
+   "trade": "timber cribwork",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 130,
+     "quote": "Sustainability Characteristics: In accordance with Section [ 01 35 21 – LEED",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "No survey benchmark, and spot elevations differ between sheets",
+   "detail": "No benchmark, datum or control point is shown, and several existing spot elevations on S01 differ from S02 and S04 (for example 20,050 and 20,040, 19,350 and 19,300).",
+   "question": "Provide the benchmarks, datum and control coordinates, and confirm which existing elevations govern for layout and reinstatement.",
+   "kind": "missing",
+   "trade": "surveying",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "ÉL. 20,050",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "ÉL. 20,040",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 94,
+     "quote": "Establish sufficient permanent benchmarks on site by referring back to established \nbenchmarks based on survey reference points.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Overhead line and pole: who arranges and pays utility company measures?",
+   "detail": "An overhead line, pole and guy wire are within the fenced work area and are to be preserved. No voltage, owner, or responsibility for covering, de-energizing or supporting them is given.",
+   "question": "Identify the line owner and voltage, and confirm who arranges and pays for any de-energizing, covering, relocation or pole support needed for the excavation and hoisting.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "PROTECT AND PRESERVE EXIST. \nELECTRICAL POLE AND GUY WIRE",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 88,
+     "quote": "temporary support for utility poles (if required);",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 3,
+   "title": "Temporary fence type and canal-side closure are not specified",
+   "detail": "S01 shows a contractor's temporary fence without type, height or gates, and it does not close the canal side.",
+   "question": "What type and height of fence is required, where are the gates, and is closure or fall protection required along the canal side and at both ends?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "TEMPORARY CONSTRUCTION FENCE \n(BY CONTRACTOR)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 3,
+   "title": "Is a guard or fence required on top of the finished wall?",
+   "detail": "The S07 photo of the existing timber wall shows a mesh fence near its top, next to public picnic tables. No permanent or temporary guard is shown for the new wall.",
+   "question": "Is any guardrail or fence to be supplied or reinstated at the top of the new wall? If so, provide its type, extent and fixing detail.",
+   "kind": "unclear",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "",
+     "state": "seen"
+    },
+    {
+     "file": 1,
+     "page": 6,
+     "quote": "EL. TOP OF WALL \nTO MATCH EXISTING.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 4,
+   "title": "IPP value formula uses multipliers that are never defined",
+   "detail": "Both IPP criteria score the guaranteed value as contract or training value times an \"Applicable Multiplier\", but no multiplier is given.",
+   "question": "What multipliers apply to Indigenous subcontracting and training values, or should they be deleted?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 32,
+     "quote": "Contract Value ($) x \nApplicable Multiplier",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 33,
+     "quote": "x Applicable Multiplier(s)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 4,
+   "title": "Which submission holds the integrity and reciprocal procurement forms?",
+   "detail": "Appendices 2 and 3 are requested at closing, but the two-submission instructions list neither of them in Submission 1 or Submission 2.",
+   "question": "In which file should the integrity documents and the reciprocal procurement declaration be submitted, and is omission at closing grounds for rejection?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 26,
+     "quote": "RECIPROCAL PROCUREMENT DECLARATION (Requested for solicitation closing)",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "The Bid and Acceptance Form (BA), and Combined \nPrice Form (Appendix 1) shall be labelled “Submission 2”.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 4,
+   "title": "IPP appendix is numbered 3 in one place and 4 elsewhere",
+   "detail": "The contents and SI14 call the Indigenous Participation Plan Appendix 4, but the appendix is headed Appendix 3, the same number as the reciprocal declaration.",
+   "question": "Confirm the appendix numbering, and that no separate Appendix 4 document is missing from the package.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 11,
+     "quote": "See “Appendix 4 - Indigenous Participation Plan Evaluation”",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 27,
+     "quote": "APPENDIX 3 - INDIGENOUS PARTICIPATION PLAN CRITERIA",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 4,
+   "title": "Order of precedence between drawings, specifications and contract conditions",
+   "detail": "Section 01 11 00 gives plans priority over specifications and the appendix priority over sections. The contract also incorporates General Conditions R2810D, which carry their own precedence rules that these clauses may contradict.",
+   "question": "Which order of precedence applies for pricing: Section 01 11 00 clause 1.5.3 or General Conditions R2810D?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "Plans take precedence over specifications.\nAppendix 1 takes precedence over the specification sections.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 15,
+     "quote": "GC1 General Provisions – Construction Services R2810D (2022-12-01);",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 4,
+   "title": "Specifications are marked not for construction and the seals section is absent",
+   "detail": "The tender specifications are stamped \"NOT FOR CONSTRUCTION\", and Section 00 01 07 Seals and signatures is listed but not included.",
+   "question": "Please issue Section 00 01 07 and confirm that these specifications are the contract version, or identify what will change in the sealed issue.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 2,
+     "quote": "NOT FOR CONSTRUCTION",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "00 01 07 Seals and signatures",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 4,
+   "title": "Which language version of the specifications is the sealed original?",
+   "detail": "The bidding documents say translations of sealed documents are for reference only and may not be relied upon. The specifications do not say whether this English text is the original.",
+   "question": "Is the English specification the original authored version? If not, please issue the original.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 20,
+     "quote": "they \nmust be in their originally authored language.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 3,
+     "quote": "Prepared by :\n[name], eng.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 4,
+   "title": "Environmental permits and their conditions are not identified",
+   "detail": "The contractor must comply with each condition of the environmental permits and obtain any not covered, but no permit or authorization is listed or issued.",
+   "question": "Which environmental permits or authorizations has Parks Canada obtained for this in-water work, what are their conditions, and which must the contractor obtain?",
+   "kind": "missing",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 73,
+     "quote": "The requirements associated with each of the conditions of the environmental permits;",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 4,
+   "title": "Parks Canada treated wood guidelines and assessment document not issued",
+   "detail": "The appendix requires treated wood to be handled, installed and disposed of under Parks Canada guidelines, and relies on a 2019 pre-approved assessment. Neither document is in the package.",
+   "question": "Please issue the Parks Canada treated wood guidelines and the Front-country Sites PRIA, or confirm Appendix A contains all requirements to be priced.",
+   "kind": "missing",
+   "trade": "timber cribwork",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 136,
+     "quote": "Treated wood must be handled, installed, and disposed of in accordance with Parks \nCanada guidelines.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 135,
+     "quote": "Pre-approved Routine Impact Assessment “Front-country Sites” (PRIA, 2019).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 4,
+   "title": "Who retains the cultural resource consultant and specialists?",
+   "detail": "The appendix calls for working with a cultural resources consultant, archaeologists, historians and built heritage consultants. The work restrictions mention only an archaeologist paid by the Departmental Representative.",
+   "question": "Confirm that Parks Canada retains and pays all cultural heritage specialists and that the contractor carries no consultant fees for measure 4.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 135,
+     "quote": "Work with a cultural resources management consultant and cultural resources \nmanagement specialists (archaeologists, historians, and built heritage consultants)",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 13,
+     "quote": "an archaeologist hired and paid by the Departmental Representative \nwill be present on site",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 4,
+   "title": "Who removes hazardous substances found during demolition?",
+   "detail": "Section 02 41 16 says hazardous substances are removed by the Owner under a separate contract or as a change, and later tells the contractor to remove and dispose of contaminated or dangerous materials.",
+   "question": "Confirm that removal and disposal of any hazardous material not identified in the tender documents is paid as a change and is not included in the lump sum.",
+   "kind": "conflict",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 113,
+     "quote": "Hazardous Substances will be removed by Owner under a separate contract or as a \nchange to the Work.",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 118,
+     "quote": "Remove contaminated or dangerous materials as defined by authorities having jurisdiction, \nrelating to environmental protection, from site",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 4,
+   "title": "Is vibration monitoring required, and on which structures?",
+   "detail": "A 25 mm/s vibration limit applies to adjacent structures, but no monitoring, instruments, locations or reporting are stated.",
+   "question": "Must we supply vibration monitoring? If so, on which structures (including the cut-stone lock structure and buried services), and with what limits and reporting?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 7,
+     "quote": "vibration velocities generated by construction operations and \naffecting existing structures adjacent to the site must not exceed 25 mm/s",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 4,
+   "title": "Is a project sign required?",
+   "detail": "The preconstruction agenda includes a site sign, while the construction facilities section bans contractor signs and all signs other than warning signs. No sign detail or price item exists.",
+   "question": "Is a project or site sign to be supplied? If so, provide its size, content and location.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 22,
+     "quote": "Requirements for temporary facilities, site sign, offices",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 90,
+     "quote": "No other signs or advertisements, other than warning signs, are permitted on site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 5,
+   "title": "Geotechnical report is not issued",
+   "detail": "S03 gives a short soil profile for tender purposes and Section 31 23 33.01 refers to existing studies, but no geotechnical report, borehole logs or groundwater level are in the package.",
+   "question": "Please issue the geotechnical report and borehole logs, including groundwater level, on which the soil description on S03 is based, or confirm that none exists.",
+   "kind": "missing",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 4,
+     "quote": "FOR TENDER PURPOSES, ALLOW FOR :",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 121,
+     "quote": "If required, the Contractor shall use experts, at its expense, to interpret existing studies",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 5,
+   "title": "Record drawings of the existing wall and embankment are not provided",
+   "detail": "The demolition section tells the contractor to review record documents provided by the Departmental Representative, but none are included. Existing dimensions on the drawings are approximate.",
+   "question": "Please issue any as-built or repair drawings of the existing crib wall, gabions, cut-stone structure and buried services, or confirm none are available.",
+   "kind": "missing",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 116,
+     "quote": "Review project record documents of existing construction provided by Departmental \nRepresentative.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 5,
+   "title": "Inspection reports on the existing wall's condition are not provided",
+   "detail": "The appendix cites inspections in 2023 and 2026 finding advanced decay and instability, but neither report is in the package. They affect demolition method and temporary support.",
+   "question": "Please issue the 2023 SNC-Lavalin and 2026 CIMA+ inspection reports.",
+   "kind": "missing",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 134,
+     "quote": "These issues were identified during an inspection conducted \nin 2023 by SNC-Lavalin and again in 2026 during a visual inspection carried out by CIMA+.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 5,
+   "title": "Responsibility for the unstable wall before demolition",
+   "detail": "The existing wall is described as at probable risk of collapse, especially relevant while the canal is drawn down. It is not stated who monitors and secures it before we take possession, or what happens if it fails.",
+   "question": "Who is responsible for the existing wall until demolition starts, is any immediate stabilization included in our contract, and how would a collapse before or during mobilization be paid?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 134,
+     "quote": "The instability of the structure poses a probable risk of collapse",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 125,
+     "quote": "Contractor must take the necessary precautions to prevent buckling of the existing wall during \nthe work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 5,
+   "title": "Which services may be interrupted, when and for how long?",
+   "detail": "Interruptions need notice and permission, with the notice period still in draft brackets. The package does not say whether the water main, hydrant, sewers or gas may be shut at all.",
+   "question": "Confirm which services near the work must remain in service throughout, which may be interrupted, for how long, and with what notice and temporary supply.",
+   "kind": "unclear",
+   "trade": "civil",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "Give the Departmental Representative a minimum [48] hours' notice when work involves \nbreaking into, or connecting to, existing services.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 3,
+     "quote": "PROTECT AND PRESERVE THE \nEXISTING FIRE HYDRANT",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 5,
+   "title": "Conditions for working or crossing near the high-pressure gas line",
+   "detail": "A 168 mm high-pressure steel gas line runs along Migneault Street beside the site. No operator, depth, clearance or crossing requirement for heavy equipment is given.",
+   "question": "Identify the gas line operator and depth, and any permits, supervision, crossing protection or setbacks we must price.",
+   "kind": "missing",
+   "trade": "civil",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXIST. H.P. GAS LINE 168mm DIA. STEEL",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 5,
+   "title": "Other work or lock operations during the construction window",
+   "detail": "The external-contractor clause is marked not used, and the package does not say whether Parks Canada or others will work at Lock 5 or use the site area during the same period.",
+   "question": "Will any lock maintenance, other contracts, public events or Parks Canada operations take place at or through the site during the work, and what access must we leave for them?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 48,
+     "quote": "it is anticipated that work will be performed by an external contractor \nthat has not been hired by the Contractor:\n.1 Not used",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 8,
+     "quote": "may be used without restriction until \nsubstantial completion of the work.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 5,
+   "title": "Responsibility for canal drawdown, lock leakage and early refilling",
+   "detail": "The package says the water level is lowered between two dates, but not who controls it, how lock gate leakage is handled, or what happens if water is released or the canal is refilled during the work.",
+   "question": "Confirm that Parks Canada controls the drawdown and lock gates for the whole period, and how flooding from releases, leakage or early refilling is treated for cost and time.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 9,
+     "quote": "shall be carried out outside the navigation season, from october 26, \n2026, to april 30, 2027. During this period, the water level is lowered.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 5,
+   "title": "Who captures fish trapped in the dewatered work area?",
+   "detail": "Dewatering against the wall may trap fish. The environmental section only asks for extra precaution and assigns no capture, relocation or permit.",
+   "question": "Is a fish salvage required before or during dewatering, who performs and pays for it, and who obtains any permit?",
+   "kind": "unclear",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 73,
+     "quote": "Take extra precaution when fish or species at risk are present at the work site.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 5,
+   "title": "Are invasive species present on the site?",
+   "detail": "The appendix refers to infested areas, extra cleaning and sequencing, but does not say whether any invasive species are present, which affects soil handling and disposal.",
+   "question": "Are invasive plants or other species known within the work area? If so, identify them, their limits and the required handling and disposal of affected soil.",
+   "kind": "unclear",
+   "trade": "environmental",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 138,
+     "quote": "Work in non-infested areas before moving on to infested areas.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 5,
+   "title": "Existing-condition photos are not captioned, dated or located",
+   "detail": "Plan notes say to see the photo for particular items, but S07 gives no numbers, captions, viewpoints or dates, and its photos show differing site conditions.",
+   "question": "Please key each S07 photo to the plan with its date and viewpoint, and confirm which show the current condition of the bank and wall.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "EXISTING CONDITIONS - PHOTOS",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 2,
+     "quote": "EXIST. WOOD RETAINING WALL, SEE PHOTO",
+     "state": "found"
+    }
+   ]
+  }
+ ]
+}

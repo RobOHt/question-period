@@ -75,7 +75,31 @@
 <section class="band washed" id="method">
   <div class="wide">
     <h2>How it was done, and what it cannot tell you</h2>
-    <div class="columns" id="method-text"></div>
+    <div class="columns">
+      <div>
+        <h3>The tenders</h3>
+        <p>Federal construction jobs on CanadaBuys that were published and closed in 2026, with 3 to 50 drawing sheets, 60 to 450 other pages and at least eight questions answered in public. That left 28, of which 16 are building jobs and 12 are civil work such as a weir, a bridge and a watermain. Defence, police and prison work was left out. The files of the first day are the package, and everything that came later is the answer key.</p>
+        <h3>The lists</h3>
+        <p>Claude Sonnet 5.6 got every page as text and every drawing sheet as a picture, cut in four when a large sheet holds little text. In five turns it listed what a bidder would have to ask. Every item quotes the page it comes from, and code looked every quote up. The other list was written by the same model from the title and the notice alone.</p>
+        <h3>The marking</h3>
+        <p>Two models labelled each question as a gap in the documents, as answered by the documents, or as something else, and agreed on 705 of 751. A judge compared each list with the questions twice, and Claude Opus 5.6 then looked at every match again without knowing which list it came from. The sample, the prompts and the measures were <a href="https://github.com/RobOHt/question-period/blob/main/PROTOCOL.md">written down first</a>, with later changes listed there.</p>
+      </div>
+      <div>
+        <h3>What it cannot tell you</h3>
+        <ul>
+          <li>No estimator has checked any of this. The labels, the matches and the ratings all come from models.</li>
+          <li>Bidders ask about what worries them and keep quiet about what gives them an edge. A point that nobody raised can still be right, and expensive.</li>
+          <li>The sort by who pays follows the four buckets of <a href="https://provision.com/blog/how-to-triage-700-ai-flagged-conflicts">a post by Provision</a>. The post says that the answer depends on how you package the trades and on your scope letters, and the model that filled the buckets knew neither. I also put missing sizes and products into the third bucket, which the post does not mention.</li>
+          <li>Some bidders clearly write their questions with the same kind of model, so a match is not always two minds arriving at the same point.</li>
+          <li>All 28 are federal jobs and none is a hospital or a tower.</li>
+        </ul>
+        <h3>Mark your own list</h3>
+        <p>Export the findings of any tool for one of these tenders as a CSV with a column called title, detail or question, best first. This says how many of the bidders' questions it raised and how far down they are. The RFI log of a closed private job works as the answer key too, as a CSV with the columns question and answer.</p>
+        <pre>git clone https://github.com/RobOHt/question-period
+cd question-period
+uv run qp grade data/keys/cb-485-10790832.json findings.csv</pre>
+      </div>
+    </div>
   </div>
 </section>
 </main>

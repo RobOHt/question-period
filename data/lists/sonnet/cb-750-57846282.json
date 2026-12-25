@@ -1,0 +1,1913 @@
+{
+ "model": "claude-sonnet-5-6",
+ "files": [
+  "30008322 - Drawings.pdf",
+  "30008322 - ITT - Wharf Reconstruction - Port au Choix_ NL.pdf",
+  "30008322 - Specifications.pdf"
+ ],
+ "cost_usd": 2.8698,
+ "seconds": 400,
+ "items": [
+  {
+   "id": 1,
+   "turn": 1,
+   "title": "Crib timber preservative retention is given as both 24/30 and 10 kg/m3",
+   "detail": "The retention table lists Douglas Fir and Hemlock crib timbers at CCA 24 / ACZA 30 kg/m3, then lists crib timbers again with wheelguards at 10 kg/m3. This affects the price of the 3844 m3 cribwork item.",
+   "question": "Which minimum assay retention applies to the crib timbers, CCA 24 / ACZA 30 kg/m3 or 10 kg/m3? If it varies by location (for example below or above a given elevation), please define the limits.",
+   "kind": "conflict",
+   "trade": "timber cribwork",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 145,
+     "quote": "Douglas Fir (crib \ntimbers) 24 30",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 145,
+     "quote": "Hemlock, Douglas \nFir (wheelguards \nand wheelguard \nblocking, crib \ntimbers)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "turn": 1,
+   "title": "63 mm conduits cannot fit between the reinforcing mats of the 250 mm deck",
+   "detail": "The deck has two-way 20M mats top and bottom with 70 mm cover, leaving about 30 mm clear between them. The electrical drawings put 53 mm and 63 mm conduits in this slab, and the specification requires them between the mats.",
+   "question": "How are the 53 mm and 63 mm conduits to be accommodated in the 250 mm deck? Please confirm whether the deck is to be thickened, the reinforcing altered or the conduits rerouted, and issue a detail.",
+   "kind": "conflict",
+   "trade": "electrical and concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 17,
+     "quote": "+ 1 #1 TW GROUND IN 63mm RIGID PVC",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "20M BARS AT 200 o.c., LONGITUDINAL (T.U.L. & B.L.L.)",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 177,
+     "quote": ".3 Place conduit between mats of steel and",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "turn": 1,
+   "title": "10.6 m light pole is too short for 8.8 m mounting and detailed embedment",
+   "detail": "C10 shows the pole extending 1800 mm below the underside of the 250 mm deck, about 2.05 m below the deck surface. A 10.6 m pole then stands only about 8.55 m above the deck, less than the 8.8 m fixture height.",
+   "question": "Please confirm the pole length, the embedment below the deck and the fixture mounting height, as a 10.6 m pole cannot satisfy both the 1800 mm dimension on C10 and the 8.8 m height on E4.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 200,
+     "quote": ".1 10.6m long poles for lighting",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 17,
+     "quote": "SHALL BE MOUNTED 8.8 METERS ABOVE FINISHED DECK.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "1800",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "turn": 1,
+   "title": "Block retaining wall: new or salvaged blocks, and from where",
+   "detail": "C7 calls it a new block wall, C11 and the specification say blocks salvaged from Phase I, and the invitation describes removal and reinstallation. Sheets C6 to C11 and the specification give no block count, sizes or storage location (C1 to C5 were not checked).",
+   "question": "Are all blocks salvaged Phase I blocks? Please state where they are now, their number and sizes, who moves them to the work area, and who supplies replacements for missing or damaged units.",
+   "kind": "unclear",
+   "trade": "precast concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "NEW CONCRETE BLOCK RETAINING WALL",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "SALVAGED FROM PHASE I",
+     "state": "picture only"
+    },
+    {
+     "file": 2,
+     "page": 82,
+     "quote": "Removal, salvage and reinstallation of a precast concrete block retaining wall.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "turn": 1,
+   "title": "Dredged sediment: reuse as infill or dispose off site, and where",
+   "detail": "The environmental assessment says all excavated material will be reused as infill, while the specification requires disposal, including of contaminated material, within the dredging price. The assessment also reports PHC and PAH impacts.",
+   "question": "Must all dredged material be disposed of off site, or may some be reused as infill? Please name the approved disposal site and state whether any volume is to be handled as contaminated, and how that is paid.",
+   "kind": "conflict",
+   "trade": "dredging",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 319,
+     "quote": "All excavated material will be reused in the",
+     "state": "other page"
+    },
+    {
+     "file": 3,
+     "page": 304,
+     "quote": ".13 Payment will include disposal of",
+     "state": "other page"
+    },
+    {
+     "file": 3,
+     "page": 325,
+     "quote": "Marine sediments are impacted with PHCs and PAHs.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "turn": 1,
+   "title": "Environmental approvals may not cover the 73.2 m length or contract period",
+   "detail": "The DFO letter describes replacing 65 m of wharf and is valid to 31 December 2027, but the work is 73.2 m with completion by 31 March 2029. The assessment states it is accurate only until 20 August 2026.",
+   "question": "Will DFO obtain amended or extended approvals covering 73.2 m and the full construction period before work starts? Please confirm who is responsible and how any resulting delay or added conditions are treated.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 352,
+     "quote": "Remove and replace 65m x 7.32m of existing timber wharf",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 355,
+     "quote": "Please note that the advice provided in this letter will remain valid until December 31,",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 321,
+     "quote": "assessment should, therefore, be considered accurate until August 20, 2026",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 73,
+     "quote": "The Contractor must perform and complete the Work no later than March 31, 2029.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "turn": 1,
+   "title": "Which Phase I circuits move from Panel A to the new Panel B",
+   "detail": "E2 shows feeds continuing to the Phase I pedestals and light poles, but the Panel B schedule lists only one Phase I circuit (existing pedestal #1, receptacle #1) for relocation.",
+   "question": "Please list every existing Phase I pedestal and light pole circuit that is to be relocated or reconnected, with breaker size and existing wiring, or confirm that only circuit B30,32 is affected.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 19,
+     "quote": "PH-1 EX.PEDESTAL #1 (RECEPT. #1)",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 15,
+     "quote": "TO PHASE I ELECTRICAL PEDESTALS AND LIGHT POLES.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "turn": 1,
+   "title": "Seabed grounding conductor and plate differ between E4 and specification",
+   "detail": "E4 calls for a #6 bare wire to a 600 x 600 x 10 steel plate. The specification calls for a 3/0 AWG bare copper conductor from the service board ground bus to building ground, a bronze ground plate and a 25 m coil at the seabed.",
+   "question": "Please confirm the conductor size from the service to ground and to the seabed, the plate material and size, and whether the 25 m coil is required.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 17,
+     "quote": "1 #6 BARE GROUND WIRE TO RUN TO A POINT 2.0M",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 185,
+     "quote": ".5 Run one grounding conductor 3/0",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 171,
+     "quote": ".3 Bronze ground plate as indicated.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "turn": 1,
+   "title": "Deck joint sealant: silicone on drawings, polysulfide in specification",
+   "detail": "C9 shows silicone sealant in the construction and control joints. Section 07 92 00 designates only two-part polysulfide sealants.",
+   "question": "Which sealant is required in the deck and slab-on-grade joints, silicone or two-part polysulfide?",
+   "kind": "conflict",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 10,
+     "quote": "SILICONE SEALANT FOR",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 152,
+     "quote": ".1 Polysulfide two part:",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "turn": 1,
+   "title": "Pedestal supply conduit shown as 53 mm and as 63 mm",
+   "detail": "The typical pedestal junction box detail shows a 53 mm conduit from the shed. The routing table gives 63 mm for pedestals #2 and #3 and 53 mm only for pedestal #1.",
+   "question": "Please confirm the conduit size entering each pedestal junction box, and whether the existing Phase I conduits reused for these runs are of matching size.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 16,
+     "quote": "53mmØ CONDUIT FROM ELECTRICAL SHED.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 17,
+     "quote": "CONDUIT (PHASE II – NEW PEDESTAL #2)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "turn": 1,
+   "title": "Bids to be sent by email or through SAP Business Network",
+   "detail": "The special and general instructions require bids by email. GI08 says all bid documents other than paper bid security must go through the SAP Business Network.",
+   "question": "Please confirm that bids, including electronic bid bonds, are to be submitted by email and not through the SAP Business Network.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "Bidders must submit their bid electronically by email to the email address identified on the cover",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 14,
+     "quote": "documents must be submitted through the SAP Business Network in accordance with",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "turn": 1,
+   "title": "Jib crane foundations are in the concrete scope but not detailed",
+   "detail": "Section 03 30 00 includes jib crane foundations. No such foundation appears on sheets C6 to C11 or the electrical plans, or in the price form (C1 to C5 were not checked), and E2 shows the existing jib crane in Phase I.",
+   "question": "Is any jib crane foundation included in this contract? If so, please give its location, dimensions, reinforcing, anchors and how it is paid; if not, please delete the reference.",
+   "kind": "missing",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 129,
+     "quote": "reinforced concrete wharf deck, jib \ncrane foundations and the reinforced",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 15,
+     "quote": "JIB CRANE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "turn": 1,
+   "title": "No reinforcing shown for new concrete deck strip under block wall",
+   "detail": "C11 section A shows a new 1000 mm wide reinforced concrete deck supporting the block wall beside the existing deck. It gives no thickness, reinforcing or dowelling into the existing slab.",
+   "question": "Please provide the thickness, reinforcing and connection to the existing deck for the new concrete strip under the block wall, and confirm which price item pays for it.",
+   "kind": "missing",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "NEW REINFORCED CONCRETE DECK",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "NEW REINFORCED CONCRETE SLAB",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "turn": 1,
+   "title": "Responsibility if existing cribwork of unknown depth needs support during dredging",
+   "detail": "C7 says the existing crib bottom is unknown, it may not be on bedrock and must not be undermined, while the sand is to be removed beside it. No support method or payment is given.",
+   "question": "If the existing cribwork is founded above bedrock, what support or modified dredge limit is required, and will it be paid as a change? Please provide any as-built founding elevations.",
+   "kind": "unclear",
+   "trade": "dredging",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "IT MAY NOT BE FOUNDED ON BEDROCK AND CARE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "turn": 1,
+   "title": "Vertical hardwood fender lag screw spacing: 1200 mm or 800 mm",
+   "detail": "The C10 fender detail notes lag screws at 1200 mm on the vertical fenders. The C11 rubber fender elevation dimensions the same fenders' fasteners at 800 mm typical.",
+   "question": "What is the required vertical spacing of lag screws in the vertical hardwood fenders, 800 mm or 1200 mm?",
+   "kind": "conflict",
+   "trade": "timber",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "1200mm o.c. (TYP.)",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "800\n(TYP.)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "turn": 1,
+   "title": "Bollards at light pole locations: six on C10, seven on E3",
+   "detail": "The C10 layout shows six bollards where there is a light pole. The E3 wharf plan draws seven at light poles #1 and #2, with an extra one on the water side of the pole.",
+   "question": "How many bollards are required at each combined pedestal and light pole location, six or seven?",
+   "kind": "conflict",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "IF NO LIGHT POLE PRESENT,",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 16,
+     "quote": "",
+     "state": "seen"
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "turn": 1,
+   "title": "Catch basin bedding depth: 300 mm on drawing, 150 mm in specification",
+   "detail": "The C11 detail shows at least 300 mm of Type B bedding under the base. Section 33 05 16 calls for a 150 mm minimum.",
+   "question": "What is the required minimum bedding depth under the catch basins, 150 mm or 300 mm?",
+   "kind": "conflict",
+   "trade": "site drainage",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "300\n(MIN)",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 283,
+     "quote": ".3 Set precast concrete base on 150 mm",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "turn": 1,
+   "title": "Light pole circuits shown with 30 mA ground fault, specification says 5 mA",
+   "detail": "The Panel B schedule marks the 15 A light pole breakers GF30 (30 mA). Section 26 28 20 gives a 5 mA trip for 15 A breakers.",
+   "question": "Are the 15 A light pole circuits to have 30 mA or 5 mA ground fault breakers?",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 19,
+     "quote": "GF30 – INDICATES GFCI CIRCUIT BREAKER WITH GROUND FAULT",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 196,
+     "quote": "1. 15 Amp – 5mA trip",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "turn": 1,
+   "title": "Service board wiring and metering do not match the single line diagram",
+   "detail": "The specification calls for a 4 wire single phase board with 3 current transformers and owner's metering. E5 shows a 3 wire board with a single 600:5 CT symbol and utility metering only.",
+   "question": "Please confirm the board configuration (3 wire or 4 wire), the number of current transformers, and whether separate owner's metering is required.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 183,
+     "quote": ".2 Rating: 120/240 V, SINGLE phase, \n4 wire, 600 A",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 184,
+     "quote": ".1 3 current transformers.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 18,
+     "quote": "600 AMP, 120/240 VOLT, 1ø, 3W",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "turn": 1,
+   "title": "Extent of geotextile is unclear",
+   "detail": "The specification says to place geotextile from the base of the crib to its top, without saying which face or which cribs. C7 shows it only in the infill area over the existing cribwork. It has no separate pay item.",
+   "question": "Please define every location requiring geotextile, including whether it covers any full-height face of the new cribs.",
+   "kind": "unclear",
+   "trade": "timber cribwork",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 226,
+     "quote": ".1 Place geotextile material from \nbase elevation of crib to top of",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "NEW\nGEOTEXTILE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "turn": 1,
+   "title": "Catch basin frame mortar bed maximum: 250 mm or 150 mm",
+   "detail": "C11 permits a cast in place mortar bed of up to 250 mm. Section 33 05 16 limits the gap below the frame to 150 mm.",
+   "question": "What is the maximum mortar bed thickness under the catch basin frames, 150 mm or 250 mm?",
+   "kind": "conflict",
+   "trade": "site drainage",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "(25mm MIN. TO 250mm MAX.)",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 284,
+     "quote": "not more than 150 millimetres below the",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "turn": 2,
+   "title": "Deck reinforcing cover: 70 mm on drawings, 75 mm in specification",
+   "detail": "C8 dimensions 70 mm top and bottom cover in the deck. Section 03 30 00 requires at least 75 mm, and the specification governs over the drawings.",
+   "question": "Is the required cover in the 250 mm deck 70 mm or 75 mm? If 75 mm, please confirm the bar arrangement and slab thickness.",
+   "kind": "conflict",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "CVR.",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 136,
+     "quote": ".2 Minimum concrete cover over reinforcing",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "turn": 2,
+   "title": "Is any blasting or bedrock removal required",
+   "detail": "The dredging section defines solid rock needing blasting and requires blasting submissions, while C7 shows only loose sand removed down to limestone bedrock. The price form has a single dredging item.",
+   "question": "Is any rock excavation or blasting required? If so, please give its limits and quantity and a separate pay item; if not, please delete the blasting requirements.",
+   "kind": "unclear",
+   "trade": "dredging",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 293,
+     "quote": "requiring drilling and blasting",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 296,
+     "quote": "four (4) weeks before blasting,",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "LIMESTONE BEDROCK",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "turn": 2,
+   "title": "Salvaged crib backfill: where it may be reused and who bears unsuitability",
+   "detail": "The demolition section requires the existing backfill to be salvaged and reused. The rock fill section only permits reuse if deemed suitable, limits size to 150 mm in some places and pays only for new rock.",
+   "question": "What volume of salvaged backfill should bidders assume is reusable, where may it be placed, and how are screening, disposal of unsuitable material and its replacement paid?",
+   "kind": "unclear",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 115,
+     "quote": "existing crib backfill to",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 219,
+     "quote": "Existing rock fill",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 218,
+     "quote": "Only new quarried rock",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "turn": 2,
+   "title": "Scour protection excavation: paid as dredging or incidental",
+   "detail": "Section 31 36 19 says dredging within the rock mattress and scour protection limits is paid under 35 20 23. The same section says all excavation needed for scour protection is incidental to its unit price.",
+   "question": "Is excavation for the scour protection paid in the dredging quantity or included in the scour protection unit price?",
+   "kind": "conflict",
+   "trade": "marine civil",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 228,
+     "quote": "rock will be measured for",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 229,
+     "quote": "incidental to the unit price.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "turn": 2,
+   "title": "Pull boxes every 30 m are specified but none are shown",
+   "detail": "Section 26 05 31 limits conduit runs between pull boxes to 30 m. The drawings show continuous runs along the 73.2 m deck with no pull boxes and no locations for them.",
+   "question": "Are intermediate pull boxes required in the deck runs? If so, please give their number, type, location and deck detail.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 172,
+     "quote": "exceed 30 m of conduit run between pull",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 16,
+     "quote": "SEE CONCRETE DECK",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "turn": 2,
+   "title": "Minimum ground conductor #10 in specification, #12 on drawings",
+   "detail": "Section 26 05 28 requires at least a #10 AWG insulated ground throughout the conduit system. E4 and E6 show #12 TW grounds for light pole and several receptacle circuits.",
+   "question": "Are the #12 ground conductors shown to be increased to #10 AWG?",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 170,
+     "quote": "a minimum #10 AWG insulated green ground",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 19,
+     "quote": "2 #10 RW90 + 1 #12 TW GROUND IN 27mm RIGID PVC CONDUIT",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "turn": 2,
+   "title": "Surge suppressor is to be tested but is not specified or shown",
+   "detail": "Section 26 24 02 requires checking the transient voltage surge suppressor. Neither the section's product requirements nor the single line diagram includes one.",
+   "question": "Is a surge suppressor required on the new service board? If so, please give its rating and connection.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 186,
+     "quote": "voltage surge suppressor.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 18,
+     "quote": "NEW SINGLE SECTION SERVICE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "turn": 2,
+   "title": "Who supplies the lighting arms and photocells",
+   "detail": "E4 says the fixtures, photocells and upswing arms are supplied by the owner. The specification lists only the fixtures as supplied by Canada.",
+   "question": "Please confirm that Canada supplies the upswing arms and photocells as well as the fixtures, and give the quantity of each.",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 17,
+     "quote": "LIGHT FIXTURE, PHOTOCELL AND UPSWING ARM TO BE",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 22,
+     "quote": ".1 Fixtures for the light poles will be",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "turn": 2,
+   "title": "Lag screws from top cross-tie into deck are not detailed",
+   "detail": "Section 31 53 13 requires 19 x 250 mm lag screws at 500 mm across the top cross-tie into the concrete \"as indicated\". The deck details on C8 to C11 do not show them.",
+   "question": "Are these lag screws required? If so, at which cross-ties and with what projection into the deck?",
+   "kind": "missing",
+   "trade": "timber cribwork",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 243,
+     "quote": "250 mm long lag screws at",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "CROSS−TIES AND",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "turn": 2,
+   "title": "Scribing cribs to bedrock conflicts with seating on rock mattress",
+   "detail": "Section 31 53 13 refers to probing for a flat bottom, stepped bases and scribing cribwork to bedrock. C7 shows the new cribs seated on a rock mattress at -5.200 m.",
+   "question": "Please confirm that no new crib is to be stepped or scribed to bedrock. If any is, identify it and give the founding elevations.",
+   "kind": "conflict",
+   "trade": "timber cribwork",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 240,
+     "quote": "Scribe cribwork to bedrock where",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "NEW ROCK",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "turn": 2,
+   "title": "Asphalt specification assumes paving over a concrete deck",
+   "detail": "Section 32 12 16 requires patching the existing concrete deck and tack coating the entire concrete deck before paving. The drawings show asphalt on granular base.",
+   "question": "Is any asphalt to be placed over a concrete deck? If so, please show the area and thickness; if not, please delete those requirements.",
+   "kind": "unclear",
+   "trade": "asphalt paving",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 271,
+     "quote": "tack coat over entire concrete deck",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "NEW ASPHALT PAVEMENT STRUCTURE:",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "turn": 2,
+   "title": "Block wall specification requires soil and levelling pad; C11 shows concrete deck",
+   "detail": "Section 34 71 13.01 calls for evaluating and compacting foundation soil and installing a levelling pad. C11 shows the blocks bearing on a new concrete deck strip over rock fill, with no pad.",
+   "question": "Do the blocks bear directly on the concrete deck, or is a levelling pad required anywhere along the wall? Please give its material, size and limits.",
+   "kind": "conflict",
+   "trade": "precast concrete",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 291,
+     "quote": "installing levelling pad.",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "NEW REINFORCED",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "turn": 2,
+   "title": "Compaction standard for Class A and B granulars is ambiguous",
+   "detail": "Section 31 23 26 calls for 98 percent \"standard modified proctor\", which names two different tests.",
+   "question": "Is compaction of Class A and B to be 98 percent of Standard Proctor or of Modified Proctor maximum dry density?",
+   "kind": "unclear",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 221,
+     "quote": "to 98 percent standard modified",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "turn": 2,
+   "title": "Catch basin frame and grate have no size or load rating",
+   "detail": "The specification refers to dimensions as indicated. C11 shows only a hinged perforated cast iron grate, with no size, load rating or model.",
+   "question": "Please give the frame and grate dimensions, load rating and acceptable model.",
+   "kind": "missing",
+   "trade": "site drainage",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 282,
+     "quote": ".6 Frames, gratings, covers to dimensions",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "FLAT GRATE (HINGED TYPE)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "turn": 2,
+   "title": "Price form cites wrong specification sections for two unit items",
+   "detail": "Rubber fenders are referenced to 03 30 00 instead of 35 59 13. Catch basins are referenced to 34 71 13.01, which covers the lump sum gravity block wall, instead of 33 05 16.",
+   "question": "Please correct the references for items 15 and 16 and confirm that 33 05 16 and 35 59 13 govern their measurement and payment.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 76,
+     "quote": "16 03 30 00 Rubber Fenders",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 76,
+     "quote": "13.01 Catch Basin Structures",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 290,
+     "quote": "CONCRETE GRAVITY BLOCKS",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "turn": 2,
+   "title": "Floating plant registry rules differ between instructions and specification",
+   "detail": "GI06 accepts Canadian, EU or UK registered plant. Section 35 20 23 requires Canadian registry, make or manufacture, or an Industry Canada certificate.",
+   "question": "Is EU or UK registered floating plant with a Coasting Trade Act licence acceptable without an Industry Canada certificate?",
+   "kind": "conflict",
+   "trade": "dredging",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "b. European Union member state or United Kingdom registry",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 299,
+     "quote": "to be of Canadian registry, make,",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "turn": 2,
+   "title": "Periods when dredging is not permitted are not stated",
+   "detail": "Section 35 20 23 gives no payment for delays during periods when dredging is not permitted. It does not identify those periods, and refers bidders to the Harbour Authority for operating schedules.",
+   "question": "Please list any seasonal, fisheries or harbour operating periods when dredging or other in-water work is prohibited or restricted.",
+   "kind": "missing",
+   "trade": "dredging",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 304,
+     "quote": "periods when no dredging is",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "turn": 2,
+   "title": "Precision tolerance for deck finish is stated two ways",
+   "detail": "Section 03 30 00 first allows 8 mm under a 3 m straight edge, then requires 1 mm in 500, which is about 6 mm over 3 m.",
+   "question": "Which surface tolerance governs the deck and slab on grade?",
+   "kind": "conflict",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 138,
+     "quote": "tolerance to be 8 mm under a three-metre",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 139,
+     "quote": "to a maximum tolerance of 1 mm in 500",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "turn": 2,
+   "title": "Does six-month drying apply to the untreated hardwood fenders and ladders",
+   "detail": "The wood treatment section requires birch and maple to be air dried for six months or kiln dried. The structural timber section specifies them untreated and does not mention drying, which affects supply cost and lead time.",
+   "question": "Must the untreated birch or maple fenders and ladder uprights be air dried for six months or kiln dried?",
+   "kind": "unclear",
+   "trade": "timber",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 145,
+     "quote": "Note: Birch and Maple must be air",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 251,
+     "quote": "(Untreated).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "turn": 2,
+   "title": "Resin anchors into existing concrete deck have no location",
+   "detail": "Section 31 53 16 specifies resin anchors to fix coping or wheelguard to an existing concrete deck \"where required\". Sheets C6 to C11 do not show where (C1 to C5 not checked).",
+   "question": "Is any coping or wheelguard to be anchored to existing concrete deck? If so, please give the location, length, spacing and anchor embedment.",
+   "kind": "unclear",
+   "trade": "timber",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 253,
+     "quote": "resin cartridge anchors.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "turn": 3,
+   "title": "Crib #13 has no construction section or tie-in detail",
+   "detail": "C7 gives an approximate width, a top elevation and a note to tie into the existing wharf. Sheets C7 to C11 show no connection hardware or section through this crib (C1 to C5 not checked).",
+   "question": "Please provide a section and tie-in detail for crib #13, showing its founding level, timber layout, connection to the existing wharf and deck construction.",
+   "kind": "missing",
+   "trade": "timber cribwork",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 8,
+     "quote": "(TIE INTO EXISTING WHARF)",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "turn": 3,
+   "title": "Light pole opening through the deck is not detailed",
+   "detail": "C10 shows the wood pole passing through the reinforced deck. No opening size, sleeve, extra reinforcing, joint filler or seal is shown.",
+   "question": "Please detail the deck opening at each light pole, including its size, any sleeve, trim reinforcing and sealant.",
+   "kind": "missing",
+   "trade": "concrete",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "NEW LIGHT POLE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "turn": 3,
+   "title": "Who supplies and sets the wood light poles",
+   "detail": "The electrical scope says to supply and install the poles, while the pole section refers installation to the civil drawings and specification and to coordination with the general contractor. The poles are bolted into the cribwork before the deck is poured.",
+   "question": "Please confirm which work includes supplying the poles, setting them, and supplying and installing the blocking and through bolts in the crib.",
+   "kind": "unclear",
+   "trade": "electrical and timber cribwork",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 166,
+     "quote": ".6 Supply and installation of new wooden",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 201,
+     "quote": "installation shall be as outlined on Civil",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 17,
+     "quote": "GENERAL CONTRACTOR AND",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "turn": 3,
+   "title": "Bollards have no specification for materials or finish",
+   "detail": "The electrical drawings refer bollards to the civil drawings, which give a detail on C10. No specification section covers pipe grade, concrete fill, galvanizing, painting or the reflector product.",
+   "question": "Please specify the bollard pipe and plate grades, concrete fill, galvanizing, any paint colour and the reflector product, and confirm they are in the lump sum.",
+   "kind": "missing",
+   "trade": "miscellaneous metals",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 11,
+     "quote": "SCH 40 PIPE FILLED",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 15,
+     "quote": "SEE CIVIL DRAWINGS",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "turn": 3,
+   "title": "Outlet pipe termination at the wharf face is not detailed",
+   "detail": "The outlet pipe leaves the face at +0.980 m among the vertical fenders. The details show notching of crib timbers but not the pipe projection, end protection, fender interruption or any flap valve.",
+   "question": "Please detail the outlet pipe termination at the face, including projection, protection, treatment of the fenders and whether a backflow valve is required.",
+   "kind": "missing",
+   "trade": "site drainage",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 7,
+     "quote": "NEW OUTLET PIPE",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 12,
+     "quote": "NOTCH SPLICE BLOCKS AND FIELD TREAT",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "turn": 3,
+   "title": "Pay item for granular base under the slab on grade",
+   "detail": "C8 shows 100 mm of Type A under the slab. The slab measurement clause includes excavation, concrete and reinforcing but not granulars, and there is a separate Class A volume item.",
+   "question": "Is the 100 mm Type A base under the slab on grade paid under the Class A granular item or included in the slab unit price?",
+   "kind": "unclear",
+   "trade": "earthworks",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 9,
+     "quote": "100mm TYPE A GRANULARS",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 133,
+     "quote": "including excavation, concrete,",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "turn": 3,
+   "title": "Ground conductor route from the shed to the seabed is not shown",
+   "detail": "E4 takes a bare conductor from the service board to a plate on the harbour bottom. No route, protection, trenching or pavement reinstatement is shown on the plans.",
+   "question": "Please show the route and protection of the seabed ground conductor and confirm who does any trenching, pavement reinstatement and underwater placement.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 17,
+     "quote": "CONNECTION AND FOUNDED ON THE HARBOR BOTTOM",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "turn": 3,
+   "title": "Who removes and reinstates Phase I coping to expose conduit stubs",
+   "detail": "E1 requires the completed coping timber to be removed to reach five conduits. It does not say who does this, how much coping is affected or whether new timber is required.",
+   "question": "Please confirm who removes and reinstates the Phase I coping, its length, whether it may be reused, and how replacement timber and hardware are paid.",
+   "kind": "unclear",
+   "trade": "electrical and timber",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 14,
+     "quote": "COPING TIMBER TO EXPOSE",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "turn": 3,
+   "title": "Temporary power during the service changeover is not defined",
+   "detail": "The existing service is replaced, and the specification requires temporary services only when directed. No extent or duration is given for the Phase I pedestals, lights or jib crane.",
+   "question": "Must temporary power be provided during the changeover? If so, please state the loads and duration to be carried in the bid, or confirm it will be paid as a change.",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 15,
+     "quote": ".4 Provide temporary services, when",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 14,
+     "quote": "EXISTING AND NEW ELECTRICAL SERVICE WITH UTILITY ON SITE.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "turn": 3,
+   "title": "Shed patching and service mast roof penetration are assigned to no trade",
+   "detail": "The electrical drawings call for patching the old meter opening and for flashing and sealing two masts through the eave, with guys to the roof. The shed's wall and roof construction is not described.",
+   "question": "Please describe the shed wall and roof materials and confirm who does the patching, flashing, roofing repair and any framing needed for the mast guys.",
+   "kind": "unclear",
+   "trade": "roofing and carpentry",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 18,
+     "quote": "HOLE AS REQUIRED.",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 17,
+     "quote": "FLASH AND SEAL WEATHERTIGHT",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "turn": 3,
+   "title": "Concrete housekeeping pad in the shed: who builds it and to what detail",
+   "detail": "E5 shows a 75 mm concrete pad under the new service board, with no plan size, reinforcing, anchorage or responsible trade.",
+   "question": "Please give the pad dimensions and reinforcing and confirm whether it is part of the electrical or the concrete work.",
+   "kind": "unclear",
+   "trade": "concrete and electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 18,
+     "quote": "CONCRETE PAD",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "turn": 3,
+   "title": "Terminating enclosure has no size or rating",
+   "detail": "A new terminating enclosure is shown in the shed with DIN rail terminal blocks, but no dimensions, material or enclosure rating are given.",
+   "question": "Please give the size, material and enclosure rating of the terminating enclosure.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 18,
+     "quote": "NEW TERMINATING",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 19,
+     "quote": "TERMINATING BOX WITHIN ELECTRICAL ENCLOSURE.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "turn": 3,
+   "title": "Pedestal aluminum alloy and isolation from concrete are not specified",
+   "detail": "E3 gives pipe and plate sizes for the welded aluminum pedestals but no alloy, welding standard, finish or isolation from the concrete deck.",
+   "question": "Please specify the aluminum alloy and temper, welding standard, finish and any isolation required between the base plates and the concrete.",
+   "kind": "missing",
+   "trade": "electrical and miscellaneous metals",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 16,
+     "quote": "219 O.D. X 8.18 ALUMINUM HOLLOW STRUCTURAL",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "turn": 3,
+   "title": "Galvanized steel ground plate or bronze plate supplier size is not coordinated with diving",
+   "detail": "The grounding section requires a 25 m conductor coil and plate electrode at the sea bed, but neither it nor the diving requirements say whether divers must place or secure the electrode.",
+   "question": "Must the seabed electrode be placed and anchored by divers, and is a dive record of its installation required?",
+   "kind": "unclear",
+   "trade": "electrical and diving",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 171,
+     "quote": "Provide 25 meter coil of ground conductor at",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "turn": 4,
+   "title": "Subcontractor listing form names no divisions of work",
+   "detail": "Appendix 3 requires names for the divisions listed in its table, and failure disqualifies the bid. The table as issued lists no divisions.",
+   "question": "Please issue Appendix 3 with the divisions of work for which subcontractors and suppliers must be named, and explain what the percentage column is to show.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 78,
+     "quote": "for any division of the Work as listed in",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "Failure to do so will result in the disqualification of its bid.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "turn": 4,
+   "title": "Does in-water work have to be isolated from open water",
+   "detail": "The DFO letter recommends doing all in-water work in isolation from open water, and the specification requires its stipulations to be followed. No cofferdam, silt curtain or pay item is specified for dredging, rock placement or crib sinking.",
+   "question": "Is isolation such as cofferdams or silt curtains required for any in-water operation? If so, which operations, to what standard, and how is it paid?",
+   "kind": "unclear",
+   "trade": "marine civil",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 353,
+     "quote": "Conduct all in-water works, undertakings or activities in isolation of open",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 18,
+     "quote": "Letter of Advice regarding this",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "turn": 4,
+   "title": "May machinery work from floating plant given the DFO letter",
+   "detail": "The DFO letter says machinery should be operated on land and not in water. The dredging section and instructions provide for floating plant, and the assessment allows stable floating platforms.",
+   "question": "Please confirm that excavators, cranes and dredges may work from barges or other floating platforms.",
+   "kind": "unclear",
+   "trade": "dredging",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 354,
+     "quote": "operated in water.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 299,
+     "quote": "Dredges or other floating plants",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "turn": 4,
+   "title": "Permitted working hours and tidal restrictions",
+   "detail": "The electrical notes require normal working hours, the general instructions expect longer days may be needed, and the DFO letter limits in-water work to low tide periods.",
+   "question": "What working days and hours are permitted, including evenings and weekends, and is in-water work restricted to low tide as a condition of the contract?",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 14,
+     "quote": "WORK SHALL BE SCHEDULED DURING NORMAL WORKING HOURS.",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 20,
+     "quote": "longer working days and additional",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 353,
+     "quote": "Conduct in-water undertakings and activities during periods of low tide",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "turn": 4,
+   "title": "Which berths and upland areas may be closed during construction",
+   "detail": "The package requires access to adjacent harbour facilities and no interference with daily operations. It does not say whether the whole wharf section and the area behind it may be closed, or for how long.",
+   "question": "May the full 73.2 m berth and adjoining upland be closed for the duration of the work? Please identify berths, access routes and facilities that must stay in service and any seasonal limits.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 90,
+     "quote": "adjacent harbour facilities.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 14,
+     "quote": "Do not interfere",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "turn": 4,
+   "title": "Status of the Navigable Waters Act approval",
+   "detail": "The assessment refers to work approved under the Canadian Navigable Waters Act, but its Transport Canada signature fields are blank and no such approval appears in the readable text of the appendix.",
+   "question": "Has Transport Canada approved the work under the Canadian Navigable Waters Act? Please provide the approval and its conditions, or say when it is expected.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 317,
+     "quote": "Canadian Navigable Waters Act.",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 322,
+     "quote": "Canadian Navigable Waters Act (CNWA).",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "turn": 4,
+   "title": "Expected award and site start dates",
+   "detail": "Completion is fixed at 31 March 2029, but no award date or site start date is given. This determines the number of construction seasons, winter shutdown, escalation and overheads.",
+   "question": "What are the expected award date and earliest site start, and is completion in one season expected?",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 73,
+     "quote": "The Contractor must perform and complete the Work no later than March 31, 2029.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "turn": 4,
+   "title": "Cost and delay if treated wood tests as hazardous",
+   "detail": "The owner is to test treated wood and give results before disposal, while the price must include disposal at an approved site. It does not say what happens if the results rule out landfill disposal.",
+   "question": "Should bids assume all demolished treated timber is acceptable at an approved landfill? Please confirm that any hazardous result, and any waiting time for results, will be handled as a change.",
+   "kind": "unclear",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 117,
+     "quote": "testing of the treated wood in",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 117,
+     "quote": "prior to the disposal of any treated wood.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "turn": 4,
+   "title": "Which insurance policies are required",
+   "detail": "The certificate marks insurance types as required when checked, but the text as issued does not show which boxes are checked. Marine, aviation and pollution cover affect the price.",
+   "question": "Please confirm which of the listed insurance types are required, and whether marine liability may be carried by the marine subcontractor alone.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 80,
+     "quote": "(Required when Checked)",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "turn": 4,
+   "title": "Floating plant appendix and certification form are not attached",
+   "detail": "GI06 and Section 35 20 23 refer to a floating plant appendix and form PWGSC-TPSGC 2843 attached to the Bid and Acceptance Form. Only Appendices 1 to 4 are included.",
+   "question": "Please issue the Floating Plant Appendix and form PWGSC-TPSGC 2843, or confirm they do not apply.",
+   "kind": "missing",
+   "trade": "dredging",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 12,
+     "quote": "Floating Plant Appendix of the Bid and Acceptance Form",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 299,
+     "quote": "(06/2007) attached to the Bid",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "turn": 4,
+   "title": "Inspector's board and lodging during shutdowns and off-site periods",
+   "detail": "Board and lodging must be provided for the duration of the project and priced on all calendar days. It is not said whether this covers winter shutdown, mobilization or off-site fabrication.",
+   "question": "Are board, lodging and meal allowances required only while work is active on site? Please state how many days and how many inspectors bidders should carry.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 92,
+     "quote": "Inspector's sole use for the",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 93,
+     "quote": "calendar days, including weekends",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "turn": 4,
+   "title": "Start of the electrical warranty period",
+   "detail": "The electrical section runs a one year guarantee from the date of acceptance. The General Conditions run 12 months from Substantial Performance for accepted work.",
+   "question": "Does the electrical guarantee start at Substantial Performance, as in GC3.13, or at a separate acceptance date?",
+   "kind": "conflict",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 158,
+     "quote": "of one (1) year from the date of",
+     "state": "found"
+    },
+    {
+     "file": 2,
+     "page": 39,
+     "quote": "within 12 months from the date of Substantial",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "turn": 4,
+   "title": "Declared value of Canada-supplied material for builder's risk",
+   "detail": "The builder's risk limit must include the declared value of material supplied by Canada. No value is stated for the light fixtures and related items, which the contractor must also replace if damaged.",
+   "question": "Please state the declared value of the Canada-supplied material, or confirm it is nil for insurance purposes.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 81,
+     "quote": "the declared value (if any) set",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 22,
+     "quote": "Canada will supply certain materials",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "turn": 4,
+   "title": "Is a dedicated full-time waste management coordinator required",
+   "detail": "The waste section requires a full-time person on site as coordinator. It does not say whether the superintendent or safety representative may hold the role.",
+   "question": "May the superintendent or safety representative also act as waste management coordinator, or must it be a dedicated person?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 106,
+     "quote": "designate full-time person on site",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "turn": 4,
+   "title": "Whether COVID-19 protocols are still to be priced",
+   "detail": "The general instructions require COVID-19 standardized protocols, including entry screening and cleaning, in the safety plan.",
+   "question": "Are the COVID-19 protocols still required, and should bidders carry any cost for screening and additional cleaning?",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 7,
+     "quote": "must incorporate COVID-19 standardized",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "turn": 4,
+   "title": "Site visit: not required, recommended or mandatory before bidding",
+   "detail": "The invitation says no site visit is required, while the dredging section says the contractor is to visit the site before bidding.",
+   "question": "Please confirm that a site visit is not a condition of bidding, and give the contact for bidders who wish to arrange one.",
+   "kind": "conflict",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 5,
+     "quote": "No site visit is required for this project",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 299,
+     "quote": "Contractor to visit site of Work",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "turn": 5,
+   "title": "Do the 1983 boreholes apply to the Phase II footprint and datum",
+   "detail": "The only subsurface logs supplied date from 1983, were drawn for a wharf extension and use their own datum note. They show widely varying seabed and rock levels, which affects dredging and rock mattress pricing.",
+   "question": "Please locate the 1983 boreholes relative to cribs 1 to 13, confirm their datum matches chart datum, and provide any newer geotechnical or probe information for the Phase II footprint.",
+   "kind": "unclear",
+   "trade": "dredging and marine civil",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 13,
+     "quote": "TOP OF CONCRETE DECK",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 299,
+     "quote": "interpretation of soil",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "turn": 5,
+   "title": "Payment for removing obstructions found in the dredge area",
+   "detail": "The dredging section defines obstructions and says to mark them, bypass them and continue. It does not say who removes them later or how that is paid, although they would lie under the rock mattress.",
+   "question": "If obstructions such as old cribwork or large boulders are within the mattress footprint, who removes them and will it be paid as a change? Are any known?",
+   "kind": "unclear",
+   "trade": "dredging",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 307,
+     "quote": "after clearly marking its",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "turn": 5,
+   "title": "Who moves vessels, gear and structures off the work area",
+   "detail": "The package does not say who relocates boats, fishing gear, floats, containers or other items now on or beside the wharf, or where they go. Canada accepts no cost for interference with moored vessels.",
+   "question": "Will the Harbour Authority clear the wharf, adjacent water and upland before the start date and keep them clear? If not, please list what the contractor must move and where.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 298,
+     "quote": "interference with moored vessels",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "turn": 5,
+   "title": "Which existing fittings must be salvaged, and where delivered",
+   "detail": "Demolished materials become the contractor's unless designated for reuse, but removed electrical equipment goes to the owner. Existing cleats, ladders, fenders, lights and harbour equipment are not listed either way.",
+   "question": "Please list every existing item to be salvaged or reinstalled, and state where salvaged items, including electrical equipment, are to be delivered and stored.",
+   "kind": "unclear",
+   "trade": "demolition",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 116,
+     "quote": "will become property of contractor",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 14,
+     "quote": "ALL EXISTING ELECTRICAL EQUIPMENT REMOVED TO BE TURNED OVER",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "turn": 5,
+   "title": "Water, fuel or other services on the existing wharf",
+   "detail": "The contractor is to establish existing service lines before work, but the electrical and later civil sheets show only electrical services (C1 to C5 not checked).",
+   "question": "Are there water, fuel, communication, drainage or ice lines in the work area? Please show them and say whether each is removed, kept in service, temporarily rerouted or replaced, and by whom.",
+   "kind": "unclear",
+   "trade": "mechanical and site services",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 15,
+     "quote": "establish location and extent of service lines",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "turn": 5,
+   "title": "Phase I record drawings are not provided",
+   "detail": "The work connects to Phase I conduits, coping, cribs, deck and salvaged blocks, but no Phase I as-built drawings are included.",
+   "question": "Please issue the Phase I as-built civil and electrical drawings.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 15,
+     "quote": "EXISTING CONDUIT FROM",
+     "state": "picture only"
+    },
+    {
+     "file": 3,
+     "page": 290,
+     "quote": "from the Phase I construction.",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "turn": 5,
+   "title": "Condition of existing conduits to be reused",
+   "detail": "New wiring is to be pulled into conduits from the previous phase, with sizes to be confirmed on site. It is not stated whether they are clear, dry and intact, or who pays for repairs.",
+   "question": "Have the existing conduits been proved clear and intact? If one is blocked, damaged or undersized, will repair or replacement be paid as a change?",
+   "kind": "unclear",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 1,
+     "page": 16,
+     "quote": "COORDINATE EXACT EXISTING",
+     "state": "picture only"
+    },
+    {
+     "file": 1,
+     "page": 15,
+     "quote": "IN EXISTING CONDUIT.",
+     "state": "picture only"
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "turn": 5,
+   "title": "Condition and load capacity of the existing wharf for construction equipment",
+   "detail": "Potential structural weakness of the existing structure is listed as a hazard, but no inspection report or load limit is given for the existing wharf or the Phase I deck.",
+   "question": "What loads may construction equipment place on the existing wharf and Phase I deck? Please provide any condition inspection reports.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 58,
+     "quote": "Potential structural weakness",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "turn": 5,
+   "title": "Other contracts at the harbour during this work",
+   "detail": "Canada reserves the right to send other contractors to the site, and later wharf phases are planned. No concurrent work is identified.",
+   "question": "Will any other contract, including later wharf phases, be under way at the harbour during this contract? Please describe it and say who is responsible for construction safety where areas overlap.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 2,
+     "page": 37,
+     "quote": "Canada reserves the right to send other contractors",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 352,
+     "quote": "Phases 3 and 4 of the project will be conducted at a later date",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "turn": 5,
+   "title": "Name of the power utility and any contribution estimate obtained",
+   "detail": "Bidders must include the utility's contribution cost and consult the power company before bidding, but the utility, its contact and any service application are not identified.",
+   "question": "Please name the utility and contact, provide any application or estimate already obtained for the 600 A service, or state a cash allowance for all bidders to carry.",
+   "kind": "missing",
+   "trade": "electrical",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 165,
+     "quote": "power company prior to bidding for amount",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "turn": 5,
+   "title": "Harbour Authority charges for berthing and use of harbour property",
+   "detail": "The contractor must arrange space and access and coordinate with the Harbour Authority. The package does not say whether the authority charges contractors for berthing, laydown or wharf use.",
+   "question": "Will the Harbour Authority charge berthing, wharfage or laydown fees to the contractor? If so, please give the rates or waive them for this contract.",
+   "kind": "unclear",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 14,
+     "quote": "for space and access will be made by",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "turn": 5,
+   "title": "Seawater intakes or other sensitive users near the dredging",
+   "detail": "The assessment notes a shrimp processing plant in the community and impacted sediments, but no intakes or turbidity limits are identified.",
+   "question": "Are there seawater intakes, live holding facilities or other users near the site that restrict dredging or rock placement? Please give their locations and any turbidity limits.",
+   "kind": "unclear",
+   "trade": "dredging",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 320,
+     "quote": "a modern shrimp",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "turn": 5,
+   "title": "Sediment and timber test reports are not included",
+   "detail": "The assessment summarizes January 2022 sampling of sediment and creosote timber, with PCBs detected in two sediment samples, but the laboratory results and sample locations are not given.",
+   "question": "Please issue the sediment and timber laboratory reports with sample locations, so that disposal sites can confirm acceptance and price.",
+   "kind": "missing",
+   "trade": "dredging and demolition",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 319,
+     "quote": "Marine sediment sampling and timber sampling were conducted in January 2022",
+     "state": "found"
+    },
+    {
+     "file": 3,
+     "page": 319,
+     "quote": "PCB’s were detected in two samples;",
+     "state": "found"
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "turn": 5,
+   "title": "Hazardous materials survey for the electrical shed and structures",
+   "detail": "Work includes removing equipment and patching openings in the existing shed. The package addresses discovery of sprayed asbestos but provides no hazardous materials survey.",
+   "question": "Is there a hazardous materials survey for the electrical shed and existing structures? If so, please issue it; if not, please confirm that any abatement will be paid as a change.",
+   "kind": "missing",
+   "trade": "general contractor",
+   "evidence": [
+    {
+     "file": 3,
+     "page": 21,
+     "quote": "trowel-applied asbestos be",
+     "state": "found"
+    },
+    {
+     "file": 1,
+     "page": 18,
+     "quote": "HOLE AS REQUIRED.",
+     "state": "picture only"
+    }
+   ]
+  }
+ ]
+}
